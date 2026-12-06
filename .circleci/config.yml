@@ -1,0 +1,65 @@
+# CI cascade — CircleCI parallel second system for mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start
+# Mirrors the repo's own checks from package.json:
+#   lint = tsc --noEmit
+#   test = vitest run src/lib
+#   test:tests = vitest run tests/ci-budgets.test.ts tests/type-chart.test.ts
+#                tests/opponent-direction.test.ts tests/tiled-map-gates.test.ts
+#                tests/dialogue-structure.test.ts tests/dialogue-exit-flag.test.ts
+#                tests/wiring.test.ts tests/exitGate.test.ts tests/region1-rescue.test.ts
+#                tests/regions2-maps.test.ts tests/regions3-5-maps.test.ts
+#   build = vite build
+#   test:e2e = playwright test (gates + smoke specs; playwright.config.ts
+#              starts the dev server on :3000 itself when no MOCHIICHAO_BASE_URL
+#              is set)
+# IMPORTANT: CircleCI runs these same checks as a SECOND system. It does NOT
+# auto-take-over when GitHub Actions dies — if GitHub is down, someone still
+# has to look at CircleCI. Honest parallel backup, not automatic failover.
+# NOTE: playwright.config.ts says CI was DELIBERATELY untouched and Playwright
+# belongs to the parent playtest session (needs a live browser). The e2e job
+# below runs on CircleCI's browser image, which has the browsers installed —
+# if it proves flaky, drop the e2e job and keep lint/test/build.
+# Intended path in the repo: .circleci/config.yml
+version: 2.1
+
+jobs:
+  checks:
+    docker:
+      - image: cimg/node:22.14
+    steps:
+      - checkout
+      - run:
+          name: Install dependencies
+          command: npm ci
+      - run:
+          name: Lint (tsc --noEmit)
+          command: npm run lint
+      - run:
+          name: Tests (vitest run src/lib)
+          command: npm test
+      - run:
+          name: Tests (tests/ suite)
+          command: npm run test:tests
+      - run:
+          name: Build (vite build)
+          command: npm run build
+  e2e:
+    docker:
+      - image: cimg/node:22.14-browsers
+    steps:
+      - checkout
+      - run:
+          name: Install dependencies
+          command: npm ci
+      - run:
+          name: Build (vite build)
+          command: npm run build
+      - run:
+          name: E2E (playwright test)
+          command: npm run test:e2e
+
+workflows:
+  version: 2
+  checks:
+    jobs:
+      - checks
+      - e2e
