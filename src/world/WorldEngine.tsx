@@ -790,6 +790,10 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     return () => window.removeEventListener('keyup', up);
   }, []);
   const [heldDir, setHeldDir] = useState<{dx:number, dy:number} | null>(null);
+  // Opening pause/menu drops any held direction (2026-12-12 Dex-close
+  // encounter): closing the menu must not resume a stale hold; moving
+  // again takes a fresh press, like the confirm-key rule above.
+  useEffect(() => { if (pauseOpen || menuOpen) setHeldDir(null); }, [pauseOpen, menuOpen]);
 
   // ── NPC MOVEMENT, PRODUCER SIDE (PR #130 seam consumer) ──
   // FireRed template (PR #130 research): each map object event
@@ -1258,7 +1262,13 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
   }, [playerTeam, rivalName]);
 
   const move = useCallback((dx: number, dy: number) => {
-    if (screen !== "overworld" || isTransitioning) return;
+    // Playtest 2026-12-12: closing the Dex dropped the player into a
+    // wild encounter. Root cause: move() and the held-direction poll
+    // below never checked pauseOpen/menuOpen, so a held direction kept
+    // stepping behind the pause menu and could walk into tall grass
+    // (encounter roll) while the menu was up. Field movement stops
+    // while any menu is open, as in the decomps' field input.
+    if (screen !== "overworld" || isTransitioning || pauseOpen || menuOpen) return;
     const nx = playerPos.x + dx;
     const ny = playerPos.y + dy;
     const dir = dx === 1 ? "right" : dx === -1 ? "left" : dy === 1 ? "down" : "up";
@@ -1477,7 +1487,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
         }
       }
     }
-  }, [screen, isTransitioning, playerPos, mapData, hasStarter, defeatedTrainers, completedEvents, triggerWildBattle, badges, techniqueFlags, party, effectiveTile, currentMap, gameHour]);
+  }, [screen, isTransitioning, pauseOpen, menuOpen, playerPos, mapData, hasStarter, defeatedTrainers, completedEvents, triggerWildBattle, badges, techniqueFlags, party, effectiveTile, currentMap, gameHour]);
 
   // FOLLOWER (sequence build, 2026-10-28) — consumes movement.json:
   // follower.trail.model is "command_buffer_replay": the player's
@@ -1668,7 +1678,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
   // stakes fight = the classic duel via the existing triggerWildBattle;
   // a creature-mode wild scrap resolves as a real-time exchange here.
   useEffect(() => {
-    if (screen !== "overworld" || isTransitioning) return;
+    if (screen !== "overworld" || isTransitioning || pauseOpen || menuOpen) return;
     const tickMs = (encounterModesConfig as any).roamers?.tickMs ?? 700;
     const iv = setInterval(() => {
       // Ranger pool: founded on the first tick the dyad exists
@@ -1806,7 +1816,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     }, tickMs);
     return () => clearInterval(iv);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [screen, isTransitioning, currentMap, controlMode, companionCommand]);
+  }, [screen, isTransitioning, pauseOpen, menuOpen, currentMap, controlMode, companionCommand]);
 
   // The swap itself. OWNER SLOT: the binding is data
   // (encounter-modes.json bindings.swapControl, default KeyT) — the
@@ -1906,12 +1916,12 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
   // walking stays 140 ms. Mom's dialogue promises exactly this
   // ("Hold B and you can run"); before, nothing read the key.
   useEffect(() => {
-    if (!heldDir || screen !== "overworld" || isTransitioning) return;
+    if (!heldDir || screen !== "overworld" || isTransitioning || pauseOpen || menuOpen) return;
     const interval = setInterval(() => {
       move(heldDir.dx, heldDir.dy);
     }, (useGameStore.getState().fastForward || (sprintHeld && hasSprintBoots)) ? 70 : 140);
     return () => clearInterval(interval);
-  }, [heldDir, move, screen, isTransitioning, sprintHeld, hasSprintBoots]);
+  }, [heldDir, move, screen, isTransitioning, pauseOpen, menuOpen, sprintHeld, hasSprintBoots]);
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
