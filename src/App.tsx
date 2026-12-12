@@ -26,6 +26,13 @@ export default function App() {
   const completeIntro = useGameStore(s => s.completeIntro);
   const [view, setView] = useState<ViewState>('WORLD');
   const [battleEnemyId, setBattleEnemyId] = useState<string | null>(null);
+  // Playtest 2026-12-12: B (Escape/X) from a pause sub-screen
+  // (Team/Shop/Bag/PC/Dex) dumped the player in the overworld.
+  // Pokemon menus back out one level, to the pause menu itself.
+  // WorldEngine unmounts while a sub-screen shows, so App holds
+  // the return flag and hands it back on remount, once.
+  const [returnToPause, setReturnToPause] = useState(false);
+  const backToPause = () => { setReturnToPause(true); setView('WORLD'); };
   const [isMindOpen, setIsMindOpen] = useState(false);
 
   // Playtest 2026-12-12: pause sub-screens (Team/Shop/Bag/PC/Dex)
@@ -40,7 +47,7 @@ export default function App() {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       e.preventDefault();
-      setView('WORLD');
+      backToPause();
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
@@ -57,18 +64,18 @@ export default function App() {
 
   return (
     <div className="game-screen">
-      {view === 'WORLD' && <WorldEngine setView={setView} setBattleEnemy={setBattleEnemyId} />}
+      {view === 'WORLD' && <WorldEngine setView={setView} setBattleEnemy={setBattleEnemyId} startWithPause={returnToPause} onPauseRestored={() => setReturnToPause(false)} />}
       {view === 'BATTLE' && <BattleView enemyId={battleEnemyId} onLeave={() => setView('WORLD')} />}
-      {view === 'ROSTER' && <RosterView onBack={() => setView('WORLD')} />}
-      {view === 'SHOP' && <ShopView onBack={() => setView('WORLD')} />}
-      {view === 'BAG' && <BagView onBack={() => setView('WORLD')} />}
-      {view === 'PC' && <PcView onBack={() => setView('WORLD')} />}
+      {view === 'ROSTER' && <RosterView onBack={backToPause} />}
+      {view === 'SHOP' && <ShopView onBack={backToPause} />}
+      {view === 'BAG' && <BagView onBack={backToPause} />}
+      {view === 'PC' && <PcView onBack={backToPause} />}
       {view === 'GARDEN' && <GardenView onBack={() => setView('WORLD')} />}
       {view === 'RING' && <RingCaptureView onBack={() => setView('WORLD')} />}
       {view === 'ARENA' && <ArenaBattleView onBack={() => setView('WORLD')} />}
       {view === 'CREATURE' && <CreatureModeView onBack={() => setView('WORLD')} />}
       {view === 'CHEATS' && <CheatConsoleView onBack={() => setView('WORLD')} />}
-      {view === 'DEX' && <DexView onBack={() => setView('WORLD')} />}
+      {view === 'DEX' && <DexView onBack={backToPause} />}
 
       {/* MochiiMind toggle — v4: moved below the HUD (top 4.5rem) so it
           no longer overlaps the WorldEngine A/B cluster at bottom-right,
