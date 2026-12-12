@@ -157,7 +157,7 @@ export default function GbaBattleScene(props: Props) {
   const playerFainted = playerHp <= 0;
 
   return (
-    <div className="w-screen h-screen flex items-center justify-center bg-black select-none">
+    <div className="w-screen h-[100dvh] flex items-center justify-center bg-black select-none">
       <style>{`
         .gba-box{background:#f8f8e0;border:3px solid #384850;box-shadow:inset 0 0 0 2px #a8b8a0, 0 3px 0 rgba(0,0,0,.35)}
         .gba-text{color:#383838;text-shadow:2px 2px 0 #d0d0c0;font-family:var(--dialogue-font,"Trebuchet MS",system-ui,sans-serif)}
