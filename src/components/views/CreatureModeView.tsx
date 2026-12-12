@@ -564,7 +564,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
         <div className="game-panel p-6 text-center max-w-md">
           <div className="font-bold text-white text-xl mb-2">Creature Mode needs a partner</div>
           <div className="text-slate-300 text-sm mb-4">Visit Prof. Aeon's Lab and choose a starter first.</div>
-          <button onClick={onBack} className="game-button px-4 py-2">Back</button>
+          <button onClick={onBack} className="game-button min-h-[48px] px-4 py-2">Back</button>
         </div>
       </div>
     );
@@ -596,8 +596,8 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           <div className="text-[11px] text-slate-300">Wilds alive: {aliveWilds.length}/5 {target ? `• Target: ${target.nickname} ${target.hp}/${target.maxHp} HP (${target.temperament})${target.telegraph ? ' — ATTACK INCOMING, DODGE!' : ''}` : ''}</div>
         </div>
         <div className="flex gap-2">
-          <button onClick={() => setShowGarden(true)} className="game-button px-3 py-2 text-sm">Garden / Daycare</button>
-          <button onClick={onBack} className="game-button px-3 py-2 text-sm">Exit Creature Mode</button>
+          <button onClick={() => setShowGarden(true)} className="game-button min-h-[48px] px-3 py-2 text-sm">Garden / Daycare</button>
+          <button onClick={onBack} className="game-button min-h-[48px] px-3 py-2 text-sm">Exit Creature Mode</button>
         </div>
       </div>
       <div className="absolute bottom-0 left-0 right-0 z-40 game-panel-bottom p-3 max-h-[52vh] overflow-y-auto" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
@@ -606,23 +606,23 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           {active.moves.slice(0, 4).map((mId, i) => {
             const remaining = Math.max(0, (cooldowns[i] || 0) - now);
             return (
-              <button key={i} onClick={() => attackTarget(i)} disabled={remaining > 0} className="game-button px-2 py-2 text-sm disabled:opacity-50">
+              <button key={i} onClick={() => attackTarget(i)} disabled={remaining > 0} className="game-button min-h-[48px] px-2 py-2 text-sm disabled:opacity-50">
                 {i + 1}. {MOVES_DB[mId]?.name || mId}{remaining > 0 ? ` (${Math.ceil(remaining / 1000)}s)` : ''}
               </button>
             );
           })}
         </div>
         <div className="flex gap-2 mt-2">
-          <button onClick={doDodge} className="game-button px-3 py-1.5 text-sm flex-1">Dodge (Space)</button>
-          <button onClick={doHop} className="game-button px-3 py-1.5 text-sm flex-1">Hop (Q)</button>
-          <button onClick={doSwitch} disabled={switchRemaining > 0} className="game-button px-3 py-1.5 text-sm flex-1 disabled:opacity-50">Tag-Switch (Tab){switchRemaining > 0 ? ` (${Math.ceil(switchRemaining / 1000)}s)` : ''}</button>
-          <button onClick={catchTarget} className="game-button px-3 py-1.5 text-sm flex-1">Catch (Luigi Cube)</button>
+          <button onClick={doDodge} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Dodge (Space)</button>
+          <button onClick={doHop} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Hop (Q)</button>
+          <button onClick={doSwitch} disabled={switchRemaining > 0} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1 disabled:opacity-50">Tag-Switch (Tab){switchRemaining > 0 ? ` (${Math.ceil(switchRemaining / 1000)}s)` : ''}</button>
+          <button onClick={catchTarget} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Catch (Luigi Cube)</button>
         </div>
         <div className="mt-3">
           <div className="text-white font-bold text-sm mb-1">Wild creatures (tap to target)</div>
           <div className="flex flex-wrap gap-2">
             {wilds.map(w => (
-              <button key={w.id} onClick={() => { setTargetId(w.id); setLog(`Target: ${w.nickname} (${w.temperament}), ${w.hp}/${w.maxHp} HP at (${Math.floor(w.x)}, ${Math.floor(w.y)}).`); }} className={`game-button px-3 py-1.5 text-sm ${w.id === target?.id ? 'ring-2 ring-yellow-300' : ''} ${w.hp <= 0 ? 'opacity-50' : ''}`}>
+              <button key={w.id} onClick={() => { setTargetId(w.id); setLog(`Target: ${w.nickname} (${w.temperament}), ${w.hp}/${w.maxHp} HP at (${Math.floor(w.x)}, ${Math.floor(w.y)}).`); }} className={`game-button min-h-[48px] px-3 py-1.5 text-sm ${w.id === target?.id ? 'ring-2 ring-yellow-300' : ''} ${w.hp <= 0 ? 'opacity-50' : ''}`}>
                 {w.nickname} ({w.temperament}) {w.hp}/{w.maxHp}{w.telegraph ? ' ⚠' : ''}
               </button>
             ))}
@@ -632,7 +632,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           <div className="text-white font-bold text-sm mb-1">Data Tape Transform — play as a recorded creature</div>
           <div className="flex flex-wrap gap-2">
             {party.map((p, i) => (
-              <button key={p.id} onClick={() => { setActiveIdx(i); setLog(`Data Tape Transform: playing as ${p.nickname} (recorded creature).`); }} className={`game-button px-3 py-1.5 text-sm ${i === activeIdx ? 'ring-2 ring-yellow-300' : ''}`}>
+              <button key={p.id} onClick={() => { setActiveIdx(i); setLog(`Data Tape Transform: playing as ${p.nickname} (recorded creature).`); }} className={`game-button min-h-[48px] px-3 py-1.5 text-sm ${i === activeIdx ? 'ring-2 ring-yellow-300' : ''}`}>
                 Tape: {p.nickname}
               </button>
             ))}
@@ -650,7 +650,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
               if (guardian) { setGuardian(null); setLog('Guardian released from Garden duty.'); }
               else if (active) { setGuardian({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' }); setLog(`${active.nickname} assigned as Guardian of the Mainframe Gardens!`); }
             }}
-            className="game-button px-3 py-1.5 text-sm mt-2"
+            className="game-button min-h-[48px] px-3 py-1.5 text-sm mt-2"
           >
             {guardian ? 'Release Guardian' : 'Assign as Garden Guardian'}
           </button>
@@ -663,7 +663,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
         <div className="game-screen bg-[#0b1526] absolute inset-0 z-50 overflow-y-auto p-4" style={{ paddingTop: 'max(1rem, env(safe-area-inset-top))', paddingBottom: 'env(safe-area-inset-bottom)' }}>
           <div className="flex justify-between items-center mb-3">
             <div className="font-bold text-white text-lg">Garden / Daycare</div>
-            <button onClick={() => setShowGarden(false)} className="game-button px-3 py-2 text-sm">Back</button>
+            <button onClick={() => setShowGarden(false)} className="game-button min-h-[48px] px-3 py-2 text-sm">Back</button>
           </div>
           <div className="text-sm text-slate-300 mb-3">Dedicated full screen, in the FireRed screen pattern (menu / summary screens are full screens, not popups). Garden Form is palette + accessories + aura — it never changes species or evolution.</div>
           {gardenFormPres ? (
@@ -707,13 +707,13 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
             <div className="text-sm text-slate-200">Daycare steps (persisted, tile changes while a Guardian is assigned): {daycareSteps} • EXP on retrieve: {daycareSteps * DAYCARE_EXP_PER_STEP} (FireRed: 1 EXP per step).</div>
             <div className="text-sm text-slate-200">Slot 1: {guardian ? `${guardian.nickname} — Guardian, ${guardian.garden}` : 'Empty — assign a Guardian from Creature Mode'}</div>
             <div className="text-sm text-slate-200">Slot 2 (Partner): {daycarePartner ? `${daycarePartner.nickname} — Partner, ${daycarePartner.garden}` : 'Empty — assign a Partner from Creature Mode'}</div>
-            <button className="game-button mt-1 mr-2" onClick={() => {
+            <button className="game-button min-h-[48px] mt-1 mr-2" onClick={() => {
               if (!active) return;
               if (guardian && active.id === guardian.creatureId) { setLog('That creature is already the Guardian — pick a different party creature as Partner.'); return; }
               setDaycarePartner({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' });
               setLog(`${active.nickname} assigned as Daycare Partner.`);
             }}>Assign active creature as Partner</button>
-            {daycarePartner && <button className="game-button mt-1" onClick={() => { setDaycarePartner(null); setLog('Daycare Partner released.'); }}>Release Partner</button>}
+            {daycarePartner && <button className="game-button min-h-[48px] mt-1" onClick={() => { setDaycarePartner(null); setLog('Daycare Partner released.'); }}>Release Partner</button>}
             <div className="text-sm text-slate-200">Compatibility: {(() => {
               if (!guardian || !daycarePartner) return '— no pair yet (needs Guardian + Partner)';
               const g = party.find(p => p.id === guardian.creatureId);
@@ -724,7 +724,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
             })()}</div>
             <div className="text-sm text-slate-200">Egg: {daycareEgg ? `${daycareEgg.speciesId} egg (parents ${daycareEgg.parentA} + ${daycareEgg.parentB}) — hatch after ${Math.max(0, 256 - (daycareSteps - daycareEgg.createdAtSteps))} more steps` : (daycareEggReady(daycareSteps, !!daycarePartner) ? 'check hit — press Check for Egg' : 'none — needs Guardian + Partner and a 256-step check hit (FireRed: steps & 0xFF == 0xFF)')}</div>
             {guardian && daycarePartner && !daycareEgg && (
-              <button className="game-button mt-1" onClick={() => {
+              <button className="game-button min-h-[48px] mt-1" onClick={() => {
                 if (!daycareEggReady(daycareSteps, true)) { setLog('No egg check hit yet — walk until daycare steps hit a 256 multiple.'); return; }
                 const g = party.find(p => p.id === guardian!.creatureId);
                 const q = party.find(p => p.id === daycarePartner!.creatureId);
@@ -737,7 +737,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
               }}>Check for Egg</button>
             )}
             {daycareEgg && daycareSteps - daycareEgg.createdAtSteps >= 256 && (
-              <button className="game-button mt-1" onClick={() => {
+              <button className="game-button min-h-[48px] mt-1" onClick={() => {
                 const baby = createMochii(daycareEgg!.speciesId, 5);
                 if (!baby) { setLog('Hatch failed: species not found.'); return; }
                 addMochii(baby);
@@ -755,7 +755,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
               return (
                 <div className="mt-2">
                   <div className="text-sm text-slate-200">Retrieve preview: Lv {before} → Lv {preview.level} ({preview.level - before} levels) • Cost {cost} CR • Wallet {wallet} CR</div>
-                  <button className="game-button mt-1" onClick={() => {
+                  <button className="game-button min-h-[48px] mt-1" onClick={() => {
                     const st = useGameStore.getState();
                     const i = st.party.findIndex(p => p.id === guardian!.creatureId);
                     if (i < 0) { setLog('Retrieve failed: Guardian not in party.'); return; }
