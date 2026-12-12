@@ -405,3 +405,17 @@ body {
   border-radius: 18px;
   box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.35), 0 0 20px rgba(250, 204, 21, 0.35), 0 8px 24px rgba(0, 0, 0, 0.45);
 }
+
+/* Phone input zoom guard (2026-12-12): iOS Safari auto-zooms the page
+ * when a focused text field's font-size is under 16px, shifting the
+ * game screen mid-entry (Dex search, cheat entry, MochiiMind chat,
+ * editor fields: 70 form controls across 54 tsx files, none with a
+ * 16px floor). Floor text-entry controls at 16px on phone widths
+ * only; desktop layout and non-text controls are untouched. */
+@media (max-width: 640px) {
+  input:not([type="range"]):not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="file"]),
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
