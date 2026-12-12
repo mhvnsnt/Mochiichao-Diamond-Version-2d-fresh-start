@@ -69,7 +69,7 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
     <div className="game-screen flex flex-col p-4 sm:p-6 items-center bg-[#0b1526] overflow-y-auto">
       <div className="w-full max-w-lg flex justify-between items-center mb-4">
         <h2 className="game-title text-2xl">Ring Capture</h2>
-        <button onClick={onBack} className="game-button px-4 py-2">Close</button>
+        <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Close</button>
       </div>
       <div className="game-panel p-6 w-full max-w-lg text-center">
         <div className="flex justify-center mb-2">

@@ -63,7 +63,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]" data-menu-skin={skin?.id} style={menuSkinVars(skin)}>
       <div className="flex justify-between items-center mb-4 shrink-0">
         <h2 className="game-title text-2xl">Your Team</h2>
-        <button onClick={onBack} className="game-button px-4 py-2">Close</button>
+        <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Close</button>
       </div>
 
       {/* Message line while choosing (v2): not just a header. */}
@@ -187,15 +187,15 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
                 {currentVariant ? variantLabel(currentVariant) : 'No variant set — same species, no new ID.'}
               </div>
               <div className="flex flex-wrap gap-2 mt-2">
-                <select value={variantSector} onChange={e => setVariantSector(e.target.value)} className="game-button px-2 py-1 text-sm">
+                <select value={variantSector} onChange={e => setVariantSector(e.target.value)} className="game-button px-2 py-1 text-sm min-h-[48px]">
                   {MAINFRAME_SECTORS.map(s => <option key={s} value={s}>{s}</option>)}
                 </select>
-                <select value={variantElement} onChange={e => setVariantElement(e.target.value)} className="game-button px-2 py-1 text-sm">
+                <select value={variantElement} onChange={e => setVariantElement(e.target.value)} className="game-button px-2 py-1 text-sm min-h-[48px]">
                   {TRUE_ELEMENTS.map(t => <option key={t} value={t}>{t}</option>)}
                 </select>
                 <button
                   onClick={() => { if (current && isTrueElement(variantElement)) setVariants(v => ({ ...v, [current.id]: { speciesId: current.speciesId, sector: variantSector, trueElement: variantElement } })); }}
-                  className="game-button px-3 py-1 text-sm"
+                  className="game-button px-3 py-1 text-sm min-h-[48px]"
                 >
                   Set Variant
                 </button>

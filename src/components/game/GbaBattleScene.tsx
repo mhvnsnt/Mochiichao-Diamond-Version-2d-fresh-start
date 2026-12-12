@@ -220,19 +220,19 @@ export default function GbaBattleScene(props: Props) {
               {menu === 'fight' && showCommands && (
                 <div className="grid grid-cols-2 gap-x-6 gap-y-1">
                   {moves.map((m, i) => { const r = resolveMove(m); return (
-                    <button key={m} onMouseEnter={() => setMoveCur(i)} onClick={() => { onAction({ type: 'move', move: m }); setMenu('cmd'); }} className="gba-text text-left font-bold uppercase whitespace-nowrap overflow-hidden text-ellipsis" style={{ fontSize: 'clamp(13px,2.4vh,19px)' }}>{moveCur === i ? '► ' : '\u00a0\u00a0 '}{r?.display || m}</button>
+                    <button key={m} onMouseEnter={() => setMoveCur(i)} onClick={() => { onAction({ type: 'move', move: m }); setMenu('cmd'); }} className="gba-text text-left font-bold uppercase whitespace-nowrap overflow-hidden text-ellipsis min-h-[48px]" style={{ fontSize: 'clamp(13px,2.4vh,19px)' }}>{moveCur === i ? '► ' : '\u00a0\u00a0 '}{r?.display || m}</button>
                   ); })}
                 </div>
               )}
               {bs.phase === 'over' && (
-                <button onClick={onFinish} className="gba-text text-right text-[16px] font-black animate-pulse">▼</button>
+                <button onClick={onFinish} className="gba-text text-right text-[16px] font-black animate-pulse min-h-[48px] min-w-[48px]">▼</button>
               )}
             </div>
           </div>
           {showCommands && menu === 'cmd' && (
             <div className="gba-box m-1 p-2 grid grid-cols-2 gap-x-4 content-center min-h-0 min-w-0 shrink-0" style={{ width: portrait ? 'auto' : '38%' }}>
               {cmds.map((c, i) => (
-                <button key={c} onMouseEnter={() => setCur(i)} onClick={() => pickCmd(i)} className="gba-text text-left font-black py-0.5 whitespace-nowrap" style={{ fontSize: 'clamp(14px,2.6vh,20px)' }}>{cur === i ? '► ' : '\u00a0\u00a0 '}{c}</button>
+                <button key={c} onMouseEnter={() => setCur(i)} onClick={() => pickCmd(i)} className="gba-text text-left font-black py-0.5 whitespace-nowrap min-h-[48px]" style={{ fontSize: 'clamp(14px,2.6vh,20px)' }}>{cur === i ? '► ' : '\u00a0\u00a0 '}{c}</button>
               ))}
             </div>
           )}
@@ -245,8 +245,8 @@ export default function GbaBattleScene(props: Props) {
           )}
           {showCommands && menu === 'bag' && (
             <div className="gba-box m-1 p-2 flex flex-col justify-center gap-1 min-h-0 overflow-hidden" style={{ width: portrait ? 'auto' : '38%' }}>
-              <button onMouseEnter={() => setBagCur(0)} className="gba-text text-left font-black" style={{ fontSize: 'clamp(13px,2.2vh,18px)', opacity: bs.canCatch ? 1 : 0.45 }} onClick={() => { if (bs.canCatch) onAction({ type: 'catch' }); setMenu('cmd'); }}>{bagCur === 0 ? '► ' : '\u00a0\u00a0 '}LUIGI CUBE ×{cubes}</button>
-              <button onMouseEnter={() => setBagCur(1)} className="gba-text text-left font-black" style={{ fontSize: 'clamp(13px,2.2vh,18px)' }} onClick={() => { onAction({ type: 'item', item: 'mend_patch' }); setMenu('cmd'); setBagCur(0); }}>{bagCur === 1 ? '► ' : '\u00a0\u00a0 '}MEND PATCH ×{patches}</button>
+              <button onMouseEnter={() => setBagCur(0)} className="gba-text text-left font-black min-h-[48px]" style={{ fontSize: 'clamp(13px,2.2vh,18px)', opacity: bs.canCatch ? 1 : 0.45 }} onClick={() => { if (bs.canCatch) onAction({ type: 'catch' }); setMenu('cmd'); }}>{bagCur === 0 ? '► ' : '\u00a0\u00a0 '}LUIGI CUBE ×{cubes}</button>
+              <button onMouseEnter={() => setBagCur(1)} className="gba-text text-left font-black min-h-[48px]" style={{ fontSize: 'clamp(13px,2.2vh,18px)' }} onClick={() => { onAction({ type: 'item', item: 'mend_patch' }); setMenu('cmd'); setBagCur(0); }}>{bagCur === 1 ? '► ' : '\u00a0\u00a0 '}MEND PATCH ×{patches}</button>
               <div className="flex items-center justify-between gap-2">
                 <div className="gba-text opacity-70" style={{ fontSize: 'clamp(10px,1.6vh,12px)' }}>{bs.canCatch ? 'A: use' : "Can't catch a trainer's Mochiichao!"}</div>
                 <BackBtn active={bagCur === 2} onClick={() => { setMenu('cmd'); setBagCur(0); }} />
@@ -262,7 +262,7 @@ export default function GbaBattleScene(props: Props) {
 /** Pokemon B2-style on-screen Back button (Esc / X / Backspace do the same). */
 function BackBtn({ onClick, active }: { onClick: () => void; active?: boolean }) {
   return (
-    <button onClick={onClick} aria-label="Back" className="font-black rounded-full px-3 py-1 shrink-0"
+    <button onClick={onClick} aria-label="Back" className="font-black rounded-full px-3 py-1 shrink-0 min-h-[48px]"
       style={{ fontSize: 'clamp(11px,1.8vh,14px)', color: '#fff', background: active ? '#d03c3c' : '#5a6478', border: '2px solid #fff', boxShadow: '0 2px 0 #0006' }}>
       ◄ BACK (X)
     </button>
