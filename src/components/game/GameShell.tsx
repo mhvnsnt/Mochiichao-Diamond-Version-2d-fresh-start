@@ -202,6 +202,33 @@ export function PauseMenu({ onClose, onRoster, onShop, onSaveLoad, onQuitToTitle
     }));
   const safeSelected = Math.min(selected, items.length - 1);
 
+  // Playtest 2026-12-12: the pause menu ignored arrows/WASD — only
+  // Tab moved the cursor, Tab also reached HUD buttons behind the
+  // panel, and focus could disagree with the help line (Enter then
+  // opened a different entry). Pokemon start menus move on the
+  // D-pad and confirm on A; here arrows/WASD move, Enter/Z confirms
+  // the highlighted row. Escape/X close is WorldEngine's (PR #481).
+  React.useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      if (items.length === 0) return;
+      if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+        e.preventDefault();
+        if (!e.repeat) playCue('ui.cursor');
+        setSelected((safeSelected + 1) % items.length);
+      } else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+        e.preventDefault();
+        if (!e.repeat) playCue('ui.cursor');
+        setSelected((safeSelected - 1 + items.length) % items.length);
+      } else if ((e.key === 'Enter' || e.key === 'z' || e.key === 'Z') && !e.repeat) {
+        e.preventDefault();
+        playCue('ui.confirm');
+        items[safeSelected]?.action();
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  });
+
   return (
     <div className="absolute inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" style={pausePlacementStyle}>
       <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: dnVariant.tint }} />

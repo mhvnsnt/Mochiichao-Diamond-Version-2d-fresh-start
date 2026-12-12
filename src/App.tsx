@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGameStore } from './store/gameStore';
 
 // Views — full-screen game screens, no terminal frame, no fixed box.
@@ -27,6 +27,24 @@ export default function App() {
   const [view, setView] = useState<ViewState>('WORLD');
   const [battleEnemyId, setBattleEnemyId] = useState<string | null>(null);
   const [isMindOpen, setIsMindOpen] = useState(false);
+
+  // Playtest 2026-12-12: pause sub-screens (Team/Shop/Bag/PC/Dex)
+  // ignored Escape/X, so a keyboard player could not back out —
+  // only clicking Close/Quit worked. Pokemon menus back out on B;
+  // here Escape/X is B (same as pause itself, PR #481). Typing in
+  // a field (e.g. Dex search) must never trigger the back-out.
+  useEffect(() => {
+    if (!['ROSTER', 'SHOP', 'BAG', 'PC', 'DEX'].includes(view)) return;
+    const handler = (e: KeyboardEvent) => {
+      if (e.repeat || (e.key !== 'Escape' && e.key !== 'x' && e.key !== 'X')) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      e.preventDefault();
+      setView('WORLD');
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [view]);
 
   if (!introCompleted) {
     return (
