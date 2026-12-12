@@ -442,3 +442,26 @@ button,
   -webkit-user-select: none;
   user-select: none;
 }
+
+/* Accessibility floor (2026-12-12): src/index.css had no
+ * prefers-reduced-motion handling and no :focus-visible ring
+ * (0/1 global stylesheet each), so players who ask their OS for
+ * reduced motion still got every Tailwind animate-* loop, and
+ * keyboard players tabbing through menus had no visible focus.
+ * Reduced motion collapses CSS animation/transition timing only;
+ * game logic timers are untouched. Focus ring is keyboard-only
+ * (:focus-visible), so mouse/touch visuals do not change. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+:focus-visible {
+  outline: 3px solid #fde047;
+  outline-offset: 2px;
+}
