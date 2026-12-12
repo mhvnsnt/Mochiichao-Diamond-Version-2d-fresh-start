@@ -86,7 +86,7 @@ function NamePad({ title, slot, value, setValue, confirmLabel, onConfirm, note }
         <StdWindow className="p-4 w-full">
           <div className="grid grid-cols-13 gap-2">
             {letters.map(l => (
-              <button key={l} onClick={() => value.length < 10 && setValue(value + l)} className="game-button h-10 font-bold text-lg">
+              <button key={l} onClick={() => value.length < 10 && setValue(value + l)} className="game-button h-12 font-bold text-lg">
                 {l}
               </button>
             ))}

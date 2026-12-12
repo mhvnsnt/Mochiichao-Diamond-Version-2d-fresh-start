@@ -194,7 +194,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
       {rangerMaxHp > 0 && rangerHp < rangerMaxHp && (
         <div className="game-panel px-4 py-2 mb-4 text-white shrink-0 flex items-center justify-between gap-3">
           <span>{playerName} (Ranger): {rangerHp}/{rangerMaxHp} HP{rangerHp <= 0 ? ' — DOWN' : ''}</span>
-          <button onClick={healRangerWithPatch} className="game-button px-3 py-1.5 min-h-[40px]" disabled={(inventory['mend_patch'] || 0) <= 0}>
+          <button onClick={healRangerWithPatch} className="game-button px-3 py-1.5 min-h-[48px]" disabled={(inventory['mend_patch'] || 0) <= 0}>
             Use Mend Patch ({inventory['mend_patch'] || 0})
           </button>
         </div>

@@ -105,7 +105,7 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
                     </div>
                     <button
                        onClick={() => { playCue('ui.cursor'); setSelectedSave(save); setViewing("CONFIRM_LOAD"); }}
-                       className="bg-slate-800 hover:bg-yellow-400 hover:text-black text-xs font-bold text-teal-100 px-4 py-2 border border-slate-600 rounded opacity-50 group-hover:opacity-100 transition-all"
+                       className="bg-slate-800 hover:bg-yellow-400 hover:text-black text-xs font-bold text-teal-100 px-4 py-2 min-h-[48px] border border-slate-600 rounded opacity-100 sm:opacity-50 sm:group-hover:opacity-100 transition-all"
                     >
                       LOAD
                     </button>

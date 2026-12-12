@@ -70,8 +70,8 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
               <div className="text-white font-bold text-sm">Slot {n}</div>
               <div className="text-xs text-slate-400 mb-2">{states[n - 1] ? new Date(states[n - 1]!).toLocaleString() : 'Empty'}</div>
               <div className="flex gap-2">
-                <button onClick={() => saveState(n)} className="game-button px-2 py-1 text-xs flex-1">Save</button>
-                <button onClick={() => loadState(n)} className="game-button px-2 py-1 text-xs flex-1">Load</button>
+                <button onClick={() => saveState(n)} className="game-button px-2 py-1 text-xs flex-1 min-h-[48px]">Save</button>
+                <button onClick={() => loadState(n)} className="game-button px-2 py-1 text-xs flex-1 min-h-[48px]">Load</button>
               </div>
             </div>
           ))}
