@@ -41,7 +41,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         <div className="game-panel p-6 text-center max-w-md">
           <div className="font-bold text-white text-xl mb-2">Arena Mode needs a partner</div>
           <div className="text-slate-300 text-sm mb-4">Visit Prof. Aeon's Lab and choose a starter first.</div>
-          <button onClick={onBack} className="game-button px-4 py-2">Back</button>
+          <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Back</button>
         </div>
       </div>
     );
@@ -106,7 +106,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     <div className="game-screen flex flex-col bg-[#0b1526] overflow-hidden">
       <div className="flex justify-between items-center p-4 shrink-0">
         <h2 className="game-title text-xl">Arena Mode — Doubles</h2>
-        <button onClick={onBack} className="game-button px-4 py-2">Leave Arena</button>
+        <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Leave Arena</button>
       </div>
       <div className="flex-1 relative flex flex-col justify-between px-4 py-2 min-h-0">
         <div className="flex justify-center gap-8">{slot(fighters[2], 2, false)}{slot(fighters[3], 3, true)}</div>
@@ -118,7 +118,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         </div>
         <div className="p-3 grid grid-cols-2 gap-2 w-full sm:w-[46%]">
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
-            <button key={i} disabled={over || fighters[0].hp <= 0} onClick={() => doMove(mId)} className="game-button px-3 py-2 text-left">
+            <button key={i} disabled={over || fighters[0].hp <= 0} onClick={() => doMove(mId)} className="game-button px-3 py-2 text-left min-h-[48px]">
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
             </button>
           ))}
