@@ -313,16 +313,16 @@ export default function IntroVideoPlayer({
         )}
       </div>
       <div className="absolute bottom-4 left-0 right-0 z-10 text-center pointer-events-none">
-        <div className="text-gray-400 text-[10px] tracking-widest">
+        <div className="text-gray-400 text-[11px] tracking-widest">
           INTRO — {preset.name} ({source === 'saved' ? 'saved preset' : 'locked default'}) · SCENE {sceneIndex + 1} / {preset.scenes.length} · {scene.name} · {scene.background} · {scene.particle} · ANY KEY SKIPS
         </div>
         {scene.background === 'painted' && (
-          <div className="text-yellow-300 text-[10px] mt-1">Painted background: GAP — no painted art yet, slate fallback shown.</div>
+          <div className="text-yellow-300 text-[11px] mt-1">Painted background: GAP — no painted art yet, slate fallback shown.</div>
         )}
         {gapCreatures.length > 0 && (
-          <div className="text-yellow-300 text-[10px] mt-1">Creature cutout GAP (no fake art): {gapCreatures.join(', ')} — only Yogiferno has a clean cutout.</div>
+          <div className="text-yellow-300 text-[11px] mt-1">Creature cutout GAP (no fake art): {gapCreatures.join(', ')} — only Yogiferno has a clean cutout.</div>
         )}
-        <div className="text-gray-500 text-[10px] mt-1">
+        <div className="text-gray-500 text-[11px] mt-1">
           Music: official intro track (wired){scene.music ? ` — scene slot "${scene.music}" is a label only, no separate file` : ''} · Total {total.toFixed(1)}s
         </div>
       </div>

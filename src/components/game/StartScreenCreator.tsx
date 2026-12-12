@@ -271,10 +271,10 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
           <div className="relative w-full mx-auto overflow-hidden rounded bg-[#0b1226]" style={{ aspectRatio: '1200 / 1500', maxHeight: 420 }}>
             {/* Background slot: biome colour wash, or GAP for painted. */}
             <div className="absolute inset-0" style={{ background: biome ? `linear-gradient(${biome.sky2}, ${biome.sky})` : '#1e293b' }} />
-            <div className="absolute top-2 left-2 text-[10px] text-white/80 bg-black/50 px-2 py-1 rounded">
+            <div className="absolute top-2 left-2 text-[11px] text-white/80 bg-black/50 px-2 py-1 rounded">
               BACKGROUND: {preset.background === 'painted' ? 'PAINTED — GAP (not shipped)' : `${preset.background.toUpperCase()} biome`}
             </div>
-            <div className="absolute top-8 left-2 text-[10px] text-white/80 bg-black/50 px-2 py-1 rounded">
+            <div className="absolute top-8 left-2 text-[11px] text-white/80 bg-black/50 px-2 py-1 rounded">
               PARTICLES: {preset.particles.toUpperCase()}
             </div>
             {/* Logo slot: phi 900 wide, centre (600, 450). */}
@@ -295,7 +295,7 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
             <div className="absolute border-2 border-dashed border-fuchsia-300 bg-black/40 flex flex-col items-center justify-center px-2 text-center"
               style={{ width: pct(556, 1200), left: pct(600 - 278, 1200), top: pct(990, 1500), height: 110 }}>
               <span className="text-fuchsia-100 font-bold text-sm">{preset.creature.toUpperCase()}</span>
-              <span className="text-white/80 text-[10px] mt-1">
+              <span className="text-white/80 text-[11px] mt-1">
                 {artGap ? 'Creature cutout: GAP — clean cutout not shipped yet (never fake art)' : 'Creature cutout: Yogiferno clean cutout (shipped)'}
               </span>
             </div>

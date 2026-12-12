@@ -942,7 +942,7 @@ export default function TitleScene({
           PRESS ANY KEY
         </div>
       )}
-      <div className="text-center text-[10px] text-gray-500 mt-1">
+      <div className="text-center text-[11px] text-gray-500 mt-1">
         {caption || `${bLabel(biome)} — ${TITLE_BIOMES[biome].backgroundImage ? 'Painted background + Pixi' : 'Pixi'} scene: drifting background, foreground frame, weather, card effect (${TITLE_CARD_EFFECTS[biome].kind}), figure${figureName ? ` + ${figureName} action (${CREATURE_ACTIONS[figureName]?.action ?? 'walk'})` : ''}, fire trail (where wired) + title systems: FireRed spawner, HeartGold flash, Ruby shine, Black 2 camera/blur, Platinum fades.`}
         {figureUrl ? '' : ' Figure: GAP — no figure shipped for this biome screen yet.'}
       </div>
