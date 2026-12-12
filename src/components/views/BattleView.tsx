@@ -828,7 +828,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                     onClick={() => { playCue('ui.confirm'); handlePlayerMove(mId); }}
                     onMouseEnter={() => { if (i !== selectedMove) playCue('ui.cursor'); setSelectedMove(i); }}
                     onFocus={() => { if (i !== selectedMove) playCue('ui.cursor'); setSelectedMove(i); }}
-                    className={`game-button text-left px-3 py-2 disabled:opacity-50${battleMenuLayout.arrangement === 'bottom-screen-touch-2x2' ? ' min-h-[56px]' : ''} ${i === selectedMove ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}
+                    className={`game-button text-left px-3 py-2 disabled:opacity-50${battleMenuLayout.arrangement === 'bottom-screen-touch-2x2' ? ' min-h-[56px]' : ' min-h-[48px]'} ${i === selectedMove ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}
                     style={{ borderColor: color }}
                   >
                     <span className="font-bold text-white block truncate">{mv ? mv.name : '-'}</span>
@@ -838,10 +838,10 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   </button>
                 );
               })}
-              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleCatch} className="game-button text-indigo-200">
+              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleCatch} className="game-button text-indigo-200 min-h-[48px]">
                 Luigi Cube ({inventory['luigi_cube'] || 0})
               </button>
-              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleRun} className="game-button text-red-200">
+              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleRun} className="game-button text-red-200 min-h-[48px]">
                 Flee
               </button>
             </div>
@@ -859,7 +859,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   <div className="text-white font-bold text-xs truncate">{fusedAttacker.nickname}</div>
                   <div className="text-[11px] text-slate-300">Fusion form · ATK {fusedAttacker.stats.atk} · lasts this battle</div>
                 </div>
-                <button onClick={() => { pushLog(`Data Revert split ${playerActive.nickname} and ${fusionPartner.nickname} back!`); setFusedPartnerIdx(null); }} className="game-button px-2 py-1 text-xs shrink-0">Split (Data Revert)</button>
+                <button onClick={() => { pushLog(`Data Revert split ${playerActive.nickname} and ${fusionPartner.nickname} back!`); setFusedPartnerIdx(null); }} className="game-button px-2 py-1 text-xs shrink-0 min-h-[48px]">Split (Data Revert)</button>
               </div>
             ) : (
               (() => {
@@ -868,7 +868,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   <button
                     disabled={bState !== 'PLAYER_TURN'}
                     onClick={() => { setFusedPartnerIdx(partnerIdx); pushLog(`${playerActive.nickname} fused with ${party[partnerIdx].nickname}! Data Fusion — one battle only.`); }}
-                    className="game-button mt-2 w-full px-3 py-2 text-sm text-purple-200"
+                    className="game-button mt-2 w-full px-3 py-2 text-sm text-purple-200 min-h-[48px]"
                   >
                     Fuse with {party[partnerIdx].nickname} (Data Fusion)
                   </button>
