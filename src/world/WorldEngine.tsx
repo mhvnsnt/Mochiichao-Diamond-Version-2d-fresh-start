@@ -1947,6 +1947,18 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      if (screen === "overworld" && pauseOpen) {
+        // Playtest 2026-12-12: Esc opened pause but could not close
+        // it (this branch re-set pauseOpen(true)), and field keys
+        // still acted under the menu. Pokemon field menus close on
+        // B/Start; here Escape / X is B, so it closes pause, and
+        // every other field key is ignored while pause is open.
+        if (e.key === "Escape" || e.key === "x" || e.key === "X") {
+          e.preventDefault();
+          if (!e.repeat) { playCue('ui.cancel'); setPauseOpen(false); }
+        }
+        return;
+      }
       if (screen === "overworld") {
         // Sequence build: keyboard holds route through heldDir,
         // exactly like the touch D-pad (pointer down = one step +
@@ -2054,7 +2066,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [screen, move, dialog, playerPos, playerDir, battleState, buttonMode, battleMenu, doModeSwap, doEngage, doDistract]);
+  }, [screen, pauseOpen, move, dialog, playerPos, playerDir, battleState, buttonMode, battleMenu, doModeSwap, doEngage, doDistract]);
 
   const interact = () => {
     let dx = 0, dy = 0;
