@@ -241,11 +241,21 @@ export default function TitleStartScreen({
             ✦ DIAMOND VERSION ✦
           </div>
           {/* PRESS ANY KEY text removed 2026-10-27 per Mars: preset title screens already say PRESS START (video); key/click advance unchanged. */}
+          {/* Preset-only deviation from the locked copy (playtest
+              2026-12-12): the locked studio slot (left 322, top 944,
+              556x556) sits under the old press line at y=927, but
+              preset videos bake PRESS START at the very bottom,
+              inside that slot — the logo artwork covered it (only
+              "TART" readable at 1920x959). On preset screens the
+              studio logo shrinks to 300x300 centred in the empty
+              slot between the subtitle (ends y=772) and the video's
+              PRESS START, so both stay readable. The locked
+              default title in IntroSequence is untouched. */}
           <img
             src={heavensentLogo}
             alt="M Heavensent Studios"
             className="absolute object-contain"
-            style={{ left: 322, top: 944, width: 556, height: 556 }}
+            style={{ left: 450, top: 800, width: 300, height: 300 }}
             onError={(e) => { (e.target as HTMLImageElement).style.display = 'none'; }}
           />
         </LockedStage>
