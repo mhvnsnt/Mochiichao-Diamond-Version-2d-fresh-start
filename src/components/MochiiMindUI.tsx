@@ -32,7 +32,7 @@ export default function MochiiMindUI({ isOpen, onClose }: { isOpen: boolean, onC
     <div className="fixed inset-y-0 right-0 w-80 bg-slate-950 border-l border-teal-900 shadow-2xl flex flex-col z-50 transform transition-transform text-sm">
       <div className="bg-slate-900 border-b border-teal-900 p-4 flex justify-between items-center">
         <h2 className="text-teal-400 font-bold uppercase tracking-wider">MochiiMind Uplink</h2>
-        <button onClick={onClose} className="text-teal-500 hover:text-white transition-colors">
+        <button onClick={onClose} className="text-teal-500 hover:text-white transition-colors min-h-[48px] min-w-[48px]">
           [X]
         </button>
       </div>
@@ -59,14 +59,14 @@ export default function MochiiMindUI({ isOpen, onClose }: { isOpen: boolean, onC
         <div className="flex bg-slate-950 border border-slate-700 rounded overflow-hidden focus-within:border-teal-500 transition-colors">
           <input
             type="text"
-            className="flex-1 bg-transparent px-3 py-2 focus:outline-none"
+            className="flex-1 bg-transparent px-3 py-2 focus:outline-none min-h-[48px]"
             placeholder="Query the Mind..."
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => { if (e.key === 'Enter') handleSend(); }}
           />
           <button 
-            className="bg-slate-800 hover:bg-slate-700 px-4 font-bold text-teal-500 uppercase tracking-widest disabled:opacity-50 transition-colors"
+            className="bg-slate-800 hover:bg-slate-700 px-4 font-bold text-teal-500 uppercase tracking-widest disabled:opacity-50 transition-colors min-h-[48px]"
             onClick={handleSend}
             disabled={isLoading || !input.trim()}
           >

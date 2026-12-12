@@ -134,7 +134,7 @@ export default function CheatCodesPanel() {
           className="flex-1 bg-black/60 border border-white/20 rounded-lg px-3 py-2 text-white outline-none"
           style={{ fontFamily: DIALOGUE_FONT, fontSize: '16px' }}
         />
-        <button onClick={run} className="game-button px-4 py-2 font-bold">Run</button>
+        <button onClick={run} className="game-button px-4 py-2 font-bold min-h-[48px]">Run</button>
       </div>
 
       {/* Feedback — the screen's message box, dialogue treatment. */}
