@@ -3675,7 +3675,7 @@ const finishDialog = () => {
             widths the panel padding tightens so the grid buttons keep
             usable width, and every flex child carries min-w-0 so long
             names/log lines truncate instead of flooding the row. */}
-        <div className="h-48 bg-black border-t-4 border-teal-500 flex z-30 shrink-0">
+        <div className="h-56 sm:h-48 bg-black border-t-4 border-teal-500 flex z-30 shrink-0">
           {/* LOG TRAY — during the payoff this tray is the battle's
               message window (PRESENTATION-SPEC.md §1): it carries
               the payoff's current line, the way the source prints
@@ -3717,7 +3717,7 @@ const finishDialog = () => {
                      )
                    })}
                  </div>
-                 <div className="flex gap-1.5 sm:gap-2 h-10 mt-2 shrink-0">
+                 <div className="flex gap-1.5 sm:gap-2 h-12 mt-2 shrink-0">
                    {bs.canCatch && (
                      <button
                        onClick={() => doBattleAction({ type: 'catch' })}
@@ -3736,7 +3736,7 @@ const finishDialog = () => {
                  {/* Fix 2: BAG / PARTY submenu entries. Opening one
                      never consumes the turn; each submenu has its
                      own BACK button (and Escape / X) back here. */}
-                 <div className="flex gap-1.5 sm:gap-2 h-9 shrink-0">
+                 <div className="flex gap-1.5 sm:gap-2 h-12 shrink-0">
                    <button
                      onClick={() => { playCue('ui.cursor'); setBattleMenu("bag"); }}
                      className="flex-1 min-w-0 truncate bg-amber-950/40 hover:bg-amber-900 border border-amber-700 text-amber-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1"
@@ -3755,7 +3755,7 @@ const finishDialog = () => {
                <div className="flex flex-col h-full gap-2">
                  <div className="flex items-center justify-between shrink-0">
                    <span className="font-bold text-amber-300 tracking-widest text-sm">BAG</span>
-                   <button onClick={() => { playCue('ui.cancel'); setBattleMenu("main"); }} className="bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5">◄ BACK</button>
+                   <button onClick={() => { playCue('ui.cancel'); setBattleMenu("main"); }} className="bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px]">◄ BACK</button>
                  </div>
                  {(() => {
                    const mendCount = inventory?.["mend_patch"] || 0;
@@ -3782,7 +3782,7 @@ const finishDialog = () => {
                <div className="flex flex-col h-full gap-2">
                  <div className="flex items-center justify-between shrink-0">
                    <span className="font-bold text-amber-300 tracking-widest text-sm">USE ON WHOM?</span>
-                   <button onClick={() => { playCue('ui.cancel'); setBattleMenu("bag"); }} className="bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5">◄ BACK</button>
+                   <button onClick={() => { playCue('ui.cancel'); setBattleMenu("bag"); }} className="bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px]">◄ BACK</button>
                  </div>
                  <div className="flex-1 min-h-0 overflow-y-auto flex flex-col gap-2">
                    {playerTeam.map((m: any, i: number) => {
@@ -3801,7 +3801,7 @@ const finishDialog = () => {
                <div className="flex flex-col h-full gap-2">
                  <div className="flex items-center justify-between shrink-0">
                    <span className="font-bold text-indigo-300 tracking-widest text-sm">PARTY</span>
-                   <button onClick={() => { playCue('ui.cancel'); setBattleMenu("main"); }} className="bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5">◄ BACK</button>
+                   <button onClick={() => { playCue('ui.cancel'); setBattleMenu("main"); }} className="bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px]">◄ BACK</button>
                  </div>
                  <div className="flex-1 min-h-0 overflow-y-auto flex flex-col gap-2">
                    {playerTeam.map((m: any, i: number) => {
