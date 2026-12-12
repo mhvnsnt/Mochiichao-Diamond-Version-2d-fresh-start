@@ -3945,8 +3945,13 @@ const finishDialog = () => {
         </div>
       )}
 
-      {/* MOBILE CONTROLS — D-pad bottom-left, fully on-screen */}
-      <div
+      {/* MOBILE CONTROLS — D-pad bottom-left, fully on-screen.
+          Playtest 2026-12-12: during dialogue the pad (z-40) sat
+          half-hidden under the message window (z-50) and movement
+          is locked anyway, so hide it while screen === "dialog"
+          (same treatment as A/B on choice dialogues below). It
+          returns unchanged in the overworld. */}
+      {screen !== "dialog" && (<div
         className="absolute left-3 z-40 flex flex-col gap-1 select-none"
         style={{ bottom: 'max(1rem, env(safe-area-inset-bottom))', left: 'max(0.75rem, env(safe-area-inset-left))', touchAction: 'none' }}
       >
@@ -3983,7 +3988,7 @@ const finishDialog = () => {
             className="w-14 h-14 bg-black/70 border-2 border-teal-400/60 rounded-b-lg active:bg-teal-500/50 text-teal-300 flex items-center justify-center text-xl"
           >▼</button>
         </div>
-      </div>
+      </div>)}
 
       {/* v5 interact prompt: when the facing tile holds an NPC, a
           door, or a signpost, show a tappable prompt (mobile has no
@@ -4053,7 +4058,7 @@ const finishDialog = () => {
             else setPauseOpen(true);
           }}
           style={{ touchAction: 'none', fontFamily: PINNED_SUBTITLE_FONT }}
-          className="w-16 h-16 rounded-full bg-red-900/60 border-b-4 border-red-500/70 text-red-100 flex items-center justify-center font-black text-2xl active:border-b-0 active:translate-y-1 transition-all"
+          className={`w-16 h-16 rounded-full bg-red-900/60 border-b-4 border-red-500/70 text-red-100 flex items-center justify-center font-black text-2xl active:border-b-0 active:translate-y-1 transition-all ${screen === 'dialog' ? 'hidden' : ''}`}
         >
           B
         </button>
