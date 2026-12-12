@@ -502,7 +502,13 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
                       className="absolute flex items-center justify-center text-teal-300 font-bold drop-shadow-lg"
                       style={{ left: 322, top: 698, width: 556, height: 74, fontSize: 44, letterSpacing: 4, animation: 'title-slide-up 0.6s ease-out 0.4s both', fontFamily: PINNED_SUBTITLE_FONT }}
                     >
-                      ✦ DIAMOND VERSION ✦
+                      {/* Playtest 2026-12-12: the ✦ glyph is missing from the pinned
+                subtitle font stack and rendered as tofu boxes. Inline SVG
+                4-point stars keep the same look on every platform. Keep
+                this identical in IntroSequence + TitleStartScreen. */}
+            <svg aria-hidden="true" viewBox="0 0 24 24" style={{ width: 26, height: 26, flexShrink: 0, margin: '0 10px' }}><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z" fill="currentColor" /></svg>
+            <span>DIAMOND VERSION</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" style={{ width: 26, height: 26, flexShrink: 0, margin: '0 10px' }}><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z" fill="currentColor" /></svg>
                     </div>
                     {/* PRESS ANY KEY text removed 2026-10-27 per Mars: title screens already say PRESS START; key/click advance unchanged. */}
                     <img
