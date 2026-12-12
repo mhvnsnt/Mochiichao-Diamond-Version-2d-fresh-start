@@ -1498,11 +1498,24 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     }
     const buf = trailRef.current;
     const head = buf[0];
-    if (!head || head.x !== playerPos.x || head.y !== playerPos.y) {
+    if (!head) {
+      // Seed on load / map entry: the follower stands one tile
+      // behind the player's facing immediately, instead of only
+      // appearing after the first step (playtest 2026-12-12:
+      // follower invisible at spawn on Route 1.0, appeared after
+      // moving south). The seeded tile is replaced by the real
+      // trail as soon as the player steps.
+      const behind = playerDir === "up" ? { x: playerPos.x, y: playerPos.y + 1 }
+        : playerDir === "left" ? { x: playerPos.x + 1, y: playerPos.y }
+        : playerDir === "right" ? { x: playerPos.x - 1, y: playerPos.y }
+        : { x: playerPos.x, y: playerPos.y - 1 };
+      buf.unshift(behind);
+      buf.unshift({ x: playerPos.x, y: playerPos.y });
+    } else if (head.x !== playerPos.x || head.y !== playerPos.y) {
       buf.unshift({ x: playerPos.x, y: playerPos.y });
       if (buf.length > 8) buf.pop();
     }
-  }, [playerPos, currentMap]);
+  }, [playerPos, currentMap, playerDir]);
   const followerLead = party.find((m: any) => (m.currentHp ?? m.hp) > 0) || party[0];
   // Buffer depth from the config: the follower appears once the
   // buffer holds follower.trail.minBufferedSteps positions and
