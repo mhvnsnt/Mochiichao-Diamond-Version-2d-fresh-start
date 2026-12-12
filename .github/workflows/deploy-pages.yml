@@ -1,0 +1,55 @@
+name: deploy-pages
+# Publish the playable build to GitHub Pages on every merge to main.
+# Why: this repo has no gh-pages branch and no Pages site configured
+# (verified 2026-12-12: GET /pages and GET /branches/gh-pages both 404,
+# live URL 404), so the game link Mars shares does not load. The old
+# local publish flow (dist-only orphan gh-pages commit) also cannot run
+# from the workspace right now (home disk quota exceeded on clone).
+# This workflow is the standard producer route: GitHub builds from main
+# and deploys; boot-sounds/ and quickest-2026-ways/ live in public/ so
+# Vite copies them into dist on every build (preserved in every publish).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      NODE_OPTIONS: --max-old-space-size=6144
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install (lockfile)
+        run: npm ci
+      - name: Production build for Pages base path
+        run: npx vite build --base=/Mochiichao-Diamond-Version-2d-fresh-start/
+      - name: Verify preserved pages are in dist
+        run: |
+          test -f dist/index.html
+          test -f dist/boot-sounds/index.html
+          test -f dist/boot-sounds/boot-sound-option-b-rising-arpeggio.wav
+          test -f dist/quickest-2026-ways/index.html
+          ls dist/assets | head
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
