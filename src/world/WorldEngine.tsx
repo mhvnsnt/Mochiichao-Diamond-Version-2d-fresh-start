@@ -793,7 +793,14 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
   // Opening pause/menu drops any held direction (2026-12-12 Dex-close
   // encounter): closing the menu must not resume a stale hold; moving
   // again takes a fresh press, like the confirm-key rule above.
-  useEffect(() => { if (pauseOpen || menuOpen) setHeldDir(null); }, [pauseOpen, menuOpen]);
+  // Playtest 2026-12-12 (movement-lock isolation): the same stale hold
+  // survived dialogue/battle/transition screens, so closing the
+  // water-edge dialogue immediately re-stepped east and reopened it
+  // with no input, reading as locked movement. Any non-overworld
+  // screen (or a transition) drops the hold too.
+  useEffect(() => {
+    if (pauseOpen || menuOpen || screen !== "overworld" || isTransitioning) setHeldDir(null);
+  }, [pauseOpen, menuOpen, screen, isTransitioning]);
 
   // ── NPC MOVEMENT, PRODUCER SIDE (PR #130 seam consumer) ──
   // FireRed template (PR #130 research): each map object event
