@@ -52,7 +52,10 @@ import {
  *      a preset title can never trap the game.
  *
  * TitleScene's own host is a 180px strip (its locked shape, kept
- * here): the strip is anchored to the bottom of the host, below
+ * here): while the video shows, the strip is raised just enough
+ * for the walking figure to clear the video's baked-in PRESS
+ * START (measured band in the Layer 1 comment below); otherwise
+ * it is anchored to the bottom of the host, below
  * the LockedStage poster on portrait phones, so it does not cover
  * the logo/subtitle/press slots; on taller/wider hosts it sits
  * behind the overlay (layer 2), which always wins. Its descriptive
@@ -203,8 +206,33 @@ export default function TitleStartScreen({
           onError={() => setVideoFailed(true)}
         />
       )}
-      {/* Layer 1: TitleScene canvas strip, anchored bottom. */}
-      <div className="absolute inset-x-0 bottom-0 z-10">
+      {/* Layer 1: TitleScene canvas strip. While the preset video
+          shows, the strip is raised so the walking figure + shadow
+          clear the video's baked-in PRESS START: measured on the
+          shipped 1280x720 preset videos (2026-12-12), the prompt
+          occupies y658-683, i.e. its top is 62/720 = 8.61% of the
+          displayed video height above the video's bottom edge.
+          object-contain centres the video, so the prompt top sits
+          (hostH - videoH)/2 + 8.61% of videoH above the host
+          bottom, where videoH = min(100dvh, 56.25vw). The strip's
+          shadow rides 22px above the strip bottom (TitleScene
+          groundY = H-34, shadow at groundY+12), so offsetting the
+          strip by promptTop - 10px puts the shadow 12px clear of
+          the prompt. Capped at 12dvh: on portrait phones the
+          letterboxed video sits far above the strip, which already
+          clears the prompt from below, so no large raise is wanted.
+          Playtest 2026-12-12: at bottom-0 the figure crossed in
+          front of PRESS START and covered letters. On video
+          failure there is no baked prompt, so the strip returns
+          to the host bottom exactly as before. */}
+      <div
+        className="absolute inset-x-0 z-10"
+        style={{
+          bottom: showVideo
+            ? 'max(0px, min(calc(max(0px, (100dvh - 56.25vw) / 2) + min(100dvh, 56.25vw) * 0.0861 - 10px), 12dvh))'
+            : 0,
+        }}
+      >
         <TitleScene
           biome={preset.biome}
           figureUrl={preset.figureUrl}
