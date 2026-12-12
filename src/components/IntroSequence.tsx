@@ -75,16 +75,16 @@ function NamePad({ title, slot, value, setValue, confirmLabel, onConfirm, note }
           </StdWindow>
         )}
         <div className="text-white text-xl font-bold tracking-widest mb-8">{title}</div>
-        <div className="flex gap-8 mb-8 items-end">
+        <div className="flex flex-wrap justify-center gap-4 sm:gap-8 mb-8 items-end">
           <HumanPortrait slot={slot} view="front" size={72} />
-          <StdWindow className="p-4 min-w-[300px]">
+          <StdWindow className="p-4 w-[min(300px,80vw)] sm:w-auto sm:min-w-[300px]">
             <div className="text-white text-3xl font-bold tracking-widest h-10 w-full text-center border-b-2 border-dashed border-teal-500/50">
               {value}
             </div>
           </StdWindow>
         </div>
         <StdWindow className="p-4 w-full">
-          <div className="grid grid-cols-13 gap-2">
+          <div className="grid grid-cols-8 sm:grid-cols-13 gap-1.5 sm:gap-2">
             {letters.map(l => (
               <button key={l} onClick={() => value.length < 10 && setValue(value + l)} className="game-button h-12 font-bold text-lg">
                 {l}
