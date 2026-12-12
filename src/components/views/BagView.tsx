@@ -157,6 +157,42 @@ export default function BagView({ onBack }: { onBack: () => void }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [confirmToss, current]);
 
+  // Keyboard cursor (Pokemon bag shape, same as Dex #486 / Team
+  // #487): ArrowUp/ArrowDown and W/S move the item cursor through
+  // the visible rows with wrap; the detail panel follows because
+  // it already reads `selected`. Held off while the Toss confirm
+  // or the Mend Patch picker is open, so those prompts keep their
+  // own keys. Mouse hover/click selection is unchanged.
+  const bagEntriesKey = entries.map((e) => e.id).join(',');
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      if (!down && !up) return;
+      if (confirmToss || mendSelect) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const visiblePockets = bagSideTabs && !bagFlatList
+        ? [sidePocket && pockets.includes(sidePocket) ? sidePocket : pockets[0]]
+        : pockets;
+      const visibleIdx = entries
+        .map((entry, i) => (visiblePockets.includes(entry.pocket) ? i : -1))
+        .filter((i) => i >= 0);
+      if (visibleIdx.length === 0) return;
+      e.preventDefault();
+      const pos = visibleIdx.indexOf(Math.min(selected, entries.length - 1));
+      const nextPos = ((pos < 0 ? 0 : pos) + (down ? 1 : -1) + visibleIdx.length) % visibleIdx.length;
+      const next = visibleIdx[nextPos];
+      selectEntry(next, entries[next].pocket);
+      requestAnimationFrame(() => {
+        document.querySelector(`[data-bag-idx="${next}"]`)?.scrollIntoView({ block: 'nearest' });
+      });
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selected, confirmToss, mendSelect, bagEntriesKey, sidePocket, bagSideTabs, bagFlatList]);
+
   // Audit-plan Mend Patch selection (Pokemon bag flow shape):
   // the player CHOOSES which damaged, non-fainted member to heal.
   // 50 HP, clamped to maxHp, hp + currentHp in sync, fainted NOT
@@ -220,6 +256,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
                     return (
                       <button
                         key={entry.id}
+                        data-bag-idx={i}
                         onClick={() => selectEntry(i, pocket)}
                         onMouseEnter={() => selectEntry(i, pocket)}
                         onFocus={() => selectEntry(i, pocket)}
