@@ -313,7 +313,9 @@ export default function BagView({ onBack }: { onBack: () => void }) {
                 }} className="game-button px-3 py-2 text-sm min-h-[48px]">Toss</button>
                 <button onClick={() => { playCue('ui.cancel'); onBack(); }} className="game-button px-3 py-2 text-sm min-h-[48px]">Quit</button>
               </div>
-              <p className="text-xs text-slate-400 mt-2">Mend Patch restores 50 HP to a party member you choose.</p>
+              {current.id === 'mend_patch' && (
+                <p className="text-xs text-slate-400 mt-2">Mend Patch restores 50 HP to a party member you choose.</p>
+              )}
             </div>
           )}
           <MenuHelpLine text={current ? `${current.name} — ${current.desc}` : 'Select an item.'} />
