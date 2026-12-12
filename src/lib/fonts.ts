@@ -145,6 +145,14 @@ export function applyFontRoles(roles: FontRoles): void {
       const opt = fontById(M1_SHOW_ALL ? id : roles.dialogueFont);
       document.documentElement.style.setProperty(v, `'${opt.family}', "Trebuchet MS", "Segoe UI", system-ui, sans-serif`);
     }
+    // Playtest 2026-12-12: 01 Digitall's space glyph advance is
+    // 0.039em (measured in 01-digitall.ttf; 'A' is 0.682em), so
+    // word spacing collapses everywhere that font is used
+    // ("CHOOSEASAVETOCONTINUE..."). Compensate with word-spacing
+    // only while 01 Digitall is the effective font; every other
+    // font keeps its own spacing (Yagiza space is 0.5em).
+    const effective = fontById(M1_SHOW_ALL ? roles.mainFont : roles.dialogueFont);
+    document.documentElement.style.setProperty('--game-word-spacing', effective.id === '01-digitall' ? '0.28em' : 'normal');
   } catch {
     // Non-DOM environment (tests): choices are still saved by the caller.
   }

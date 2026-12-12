@@ -164,6 +164,10 @@ body {
    * Settings Font row. Default is the pre-existing stack (locked
    * main-menu look) until Mars locks a new font. */
   font-family: var(--game-font, "Trebuchet MS", "Segoe UI", system-ui, sans-serif);
+  /* Set by applyFontRoles (src/lib/fonts.ts): compensates fonts
+   * whose space glyph is near-zero width (01 Digitall, 0.039em)
+   * so words do not run together. Normal for all other fonts. */
+  word-spacing: var(--game-word-spacing, normal);
   -webkit-tap-highlight-color: transparent;
 }
 
