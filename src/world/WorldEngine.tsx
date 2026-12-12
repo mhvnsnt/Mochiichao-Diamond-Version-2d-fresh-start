@@ -1652,14 +1652,25 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     // arrive is the Arceus legibility lesson — a population scattered
     // across a whole map reads as an empty world.
     const here = (useGameStore.getState() as any).playerPos || { x: 0, y: 0 };
-    const near = [...grassTiles].sort((a, b) =>
+    const sorted = [...grassTiles].sort((a, b) =>
       (Math.abs(a.x - here.x) + Math.abs(a.y - here.y)) - (Math.abs(b.x - here.x) + Math.abs(b.y - here.y)));
+    // Never spawn on or beside the player (playtest 2026-12-12: a save
+    // loaded straight into a wild battle). The nearest grass tile can
+    // be the player's own tile, and the contact tick then fires a
+    // battle before any input. Keep spawns at least 3 tiles away so
+    // the player sees the roamer and chooses the encounter; on a map
+    // with no such tile, fall back to any tile that is not the
+    // player's own.
+    const dist = (t: { x: number; y: number }) => Math.abs(t.x - here.x) + Math.abs(t.y - here.y);
+    const near = sorted.filter((t) => dist(t) >= 3);
+    const spawnTiles = near.length > 0 ? near : sorted.filter((t) => dist(t) >= 1);
     const temperaments = ["docile", "timid", "curious", "bold", "aggressive"] as const;
     const spawned: Roamer[] = [];
     const max = Math.min((encounterModesConfig as any).roamers?.maxPerMap ?? 3, pool.length);
     for (let i = 0; i < max; i++) {
       const entry: any = pool[i % pool.length];
-      const spot = near[Math.min(i * 3, near.length - 1)] || near[0];
+      const spot = spawnTiles[Math.min(i * 3, spawnTiles.length - 1)] || spawnTiles[0];
+      if (!spot) break;
       const r = createRoamer(entry.id, entry.level || 3, spot, {
         temperament: temperaments[i % temperaments.length],
         hp: entry.hp || undefined,
