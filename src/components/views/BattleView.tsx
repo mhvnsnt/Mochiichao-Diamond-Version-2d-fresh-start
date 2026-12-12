@@ -838,10 +838,10 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   </button>
                 );
               })}
-              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleCatch} className="game-button text-indigo-200 min-h-[48px]">
+              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleCatch} className="game-button text-indigo-200 min-h-[48px] disabled:opacity-50">
                 Luigi Cube ({inventory['luigi_cube'] || 0})
               </button>
-              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleRun} className="game-button text-red-200 min-h-[48px]">
+              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleRun} className="game-button text-red-200 min-h-[48px] disabled:opacity-50">
                 Flee
               </button>
             </div>
@@ -868,7 +868,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   <button
                     disabled={bState !== 'PLAYER_TURN'}
                     onClick={() => { setFusedPartnerIdx(partnerIdx); pushLog(`${playerActive.nickname} fused with ${party[partnerIdx].nickname}! Data Fusion — one battle only.`); }}
-                    className="game-button mt-2 w-full px-3 py-2 text-sm text-purple-200 min-h-[48px]"
+                    className="game-button mt-2 w-full px-3 py-2 text-sm text-purple-200 min-h-[48px] disabled:opacity-50"
                   >
                     Fuse with {party[partnerIdx].nickname} (Data Fusion)
                   </button>
