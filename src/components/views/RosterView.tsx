@@ -157,7 +157,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
                 </button>
                 {contextOpen && (
                   <div className="game-panel p-3 mt-2 flex flex-wrap gap-2" role="menu">
-                    <button className="game-button px-3 py-2 text-sm min-h-[48px]" onClick={() => { setContextOpen(false); setContextMessage(`Summary: ${current.nickname} — Lv. ${current.level} · ${species?.name || current.speciesId}.`); }}>Summary</button>
+                    <button className="game-button px-3 py-2 text-sm min-h-[48px]" onClick={() => { setContextOpen(false); setContextMessage(`Summary: ${current.nickname || species?.name || 'Mochiichao'} — Lv. ${current.level} · ${species?.name || current.speciesId}.`); }}>Summary</button>
                     <button
                       className="game-button px-3 py-2 text-sm min-h-[48px]"
                       disabled={selected === 0}
@@ -170,7 +170,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
                           return { party: next };
                         });
                         setContextOpen(false);
-                        setContextMessage(`${current.nickname} moved to the front of the team.`);
+                        setContextMessage(`${current.nickname || species?.name || 'Mochiichao'} moved to the front of the team.`);
                       }}
                     >
                       Switch
@@ -230,7 +230,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
 
       {current && (
         <div className="shrink-0 mt-4">
-          <MenuHelpLine text={`${current.nickname} — Lv. ${current.level} · ${species?.name || ''} · HP ${Math.ceil(current.hp)}/${current.maxHp}`} />
+          <MenuHelpLine text={`${current.nickname || species?.name || 'Mochiichao'} — Lv. ${current.level} · ${species?.name || ''} · HP ${Math.ceil(current.hp)}/${current.maxHp}`} />
         </div>
       )}
 
