@@ -3,7 +3,7 @@
 // CI runs the ACTIVE tests here against a local `vite preview` of the
 // PR head (see .github/workflows/ci-playwright.yml, which sets
 // MOCHIICHAO_BASE_URL to the preview). Nothing here targets the live
-// site: no live site exists (Pages is not enabled on this repo).
+// site (Pages live since PR #434, 2026-12-12).
 // Run locally the same way:
 //   npx vite build --base=./ && npx vite preview --port 4173
 //   MOCHIICHAO_BASE_URL=http://localhost:4173/ npm run test:e2e:gates
@@ -18,12 +18,10 @@
 // earlier title/overflow gates honest.
 //
 // Grounding (all verified against main c87be1a7, PRs #418/#419):
-// - index.html <title> is "My Google AI Studio App" (repo template
-//   title, unchanged); no code anywhere sets document.title (GitHub
-//   code search: 0 hits). The old /Mochiichao|react/i title regex
-//   was wrong against the real build and is corrected here — the
-//   brand text is asserted on screen ("DIAMOND VERSION"), not in
-//   the <title>.
+// - index.html <title> is "Mochiichao: Diamond Version" (fixed
+//   2026-12-12; it was the repo template title "My Google AI Studio
+//   App" until the Pages-restore playtest flagged it). Brand text is
+//   also asserted on screen ("DIAMOND VERSION") below.
 // - IntroSequence: BOOT auto-advances after 2.5s to TITLE (M1_SHOW_ALL
 //   is false without ?all); any key/click on TITLE fades (350ms) to
 //   MAIN_MENU, which shows NEW GAME + SETTINGS on a fresh profile
@@ -57,9 +55,7 @@ const BASE = process.env.MOCHIICHAO_BASE_URL || "http://localhost:3000/";
 
 test("title page loads", async ({ page }) => {
   await page.goto(BASE);
-  // <title> is the repo template title (index.html); the brand is
-  // asserted on screen in the test below, not in the <title>.
-  await expect(page).toHaveTitle("My Google AI Studio App");
+  await expect(page).toHaveTitle("Mochiichao: Diamond Version");
   await expect(page.locator("#root")).not.toBeEmpty();
 });
 
