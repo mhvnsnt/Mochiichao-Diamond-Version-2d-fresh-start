@@ -1039,6 +1039,16 @@ export default function PixiWorldCanvas({
     // walk-frame cycle as creature NPCs: step phases show the
     // frames-dir frame for its travel direction, stand phases the
     // sheet cell. Depth-sorted with everything else by tile row.
+    // Scale (playtest 2026-12-12): creature cells are drawn fuller
+    // than human cells -- measured alpha bounds, Mochii world front
+    // fills 62/64 of its cell width while the player walk figure
+    // fills 31/64 -- so at the old 1.2-tile cell the follower read
+    // about twice as wide as the player and perched on their head
+    // one tile behind. 0.95 tile puts the follower figure at about
+    // 0.92 tile wide / 0.85 tile tall against the player's 0.63 /
+    // 1.28: a round creature beside a taller human, HGSS-follower
+    // proportions. Creature NPC (1.25) and wild (1.1) scales are
+    // separate queue items, untouched here.
     if (follower) {
       drawables.push({
         y: follower.y,
@@ -1056,7 +1066,7 @@ export default function PixiWorldCanvas({
             }
             sp.anchor.set(0.5, 1);
             sp.position.set(cx, cy + tile * 0.5);
-            sp.width = tile * 1.2; sp.height = tile * 1.2;
+            sp.width = tile * 0.95; sp.height = tile * 0.95;
             parent.addChild(sp);
             return;
           }
@@ -1073,7 +1083,7 @@ export default function PixiWorldCanvas({
             }
             sp.anchor.set(0.5, 1);
             sp.position.set(cx, cy + tile * 0.5);
-            sp.width = tile * 1.2; sp.height = tile * 1.2;
+            sp.width = tile * 0.95; sp.height = tile * 0.95;
             sp.scale.x = Math.abs(sp.scale.x) * (follower.dir === 'left' ? -1 : 1);
             parent.addChild(sp);
           } else {
