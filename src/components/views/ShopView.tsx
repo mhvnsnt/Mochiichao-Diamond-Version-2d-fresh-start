@@ -132,6 +132,36 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [confirm]);
 
+  // Keyboard cursor (Pokemon mart shape, same as Dex #486 / Team
+  // #487 / Bag #488): ArrowUp/ArrowDown and W/S move the item
+  // cursor through the buy/sell list with wrap; the detail panel
+  // follows because it already reads `selected`. Held off while
+  // the buy/sell confirm is open, so that prompt keeps its Y/N
+  // keys. Click/focus selection is unchanged; hover still never
+  // selects (2026-10-27 playtest note above).
+  const shopListLength = mode === 'buy' ? SHOP_ITEMS.length : mode === 'sell' ? sellable.length : 0;
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      if (!down && !up) return;
+      if (confirm || shopListLength === 0) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      e.preventDefault();
+      const pos = Math.min(selected, shopListLength - 1);
+      const next = (pos + (down ? 1 : -1) + shopListLength) % shopListLength;
+      if (next !== selected) playCue('ui.cursor');
+      setSelected(next);
+      requestAnimationFrame(() => {
+        document.querySelector(`[data-shop-idx="${next}"]`)?.scrollIntoView({ block: 'nearest' });
+      });
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selected, confirm, mode, shopListLength]);
+
   const doConfirm = () => {
     if (!confirm) return;
     // Sound (2026-10-29): a completed transaction rings the
@@ -191,6 +221,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
             {SHOP_ITEMS.map((item, i) => (
               <button
                 key={item.id}
+                data-shop-idx={i}
                 onClick={() => { if (i !== selected) playCue('ui.cursor'); setSelected(i); }}
                 onFocus={() => setSelected(i)}
                 className={`game-panel p-3 flex items-center gap-3 text-left min-h-[48px] ${i === selected ? 'ring-2 ring-yellow-300' : 'opacity-80'}`}
@@ -234,6 +265,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
                 {sellable.map((item, i) => (
                   <button
                     key={item.id}
+                    data-shop-idx={i}
                     onClick={() => { if (i !== selected) playCue('ui.cursor'); setSelected(i); }}
                     onFocus={() => setSelected(i)}
                     className={`game-panel p-3 flex items-center gap-3 text-left min-h-[48px] ${i === selected ? 'ring-2 ring-yellow-300' : 'opacity-80'}`}
