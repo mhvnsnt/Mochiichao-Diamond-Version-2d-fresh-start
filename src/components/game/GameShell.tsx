@@ -232,9 +232,9 @@ export function WorldHud({ mapName, timeLabel, goalLabel, onMenu, onRoster }: { 
     >
       <div className="game-panel px-3 py-2 pointer-events-auto">
         <div className="font-bold text-white text-sm leading-tight">{mapName}</div>
-        {timeLabel && <div className="text-[11px] text-slate-300">{timeLabel}</div>}
-        <div className="text-[11px] text-slate-300">{party.length === 0 ? 'No partner yet' : `${party.length} in team`}</div>
-        {goalLabel && <div className="text-[11px] text-yellow-300 font-bold">{goalLabel}</div>}
+        {timeLabel && <div className="text-xs text-slate-300">{timeLabel}</div>}
+        <div className="text-xs text-slate-300">{party.length === 0 ? 'No partner yet' : `${party.length} in team`}</div>
+        {goalLabel && <div className="text-xs text-yellow-300 font-bold">{goalLabel}</div>}
       </div>
       <div className="flex gap-2 pointer-events-auto items-start">
         <div className="game-panel px-3 py-2 hidden sm:flex items-center gap-2">
@@ -242,9 +242,9 @@ export function WorldHud({ mapName, timeLabel, goalLabel, onMenu, onRoster }: { 
             <div key={m.id}><CreaturePortrait speciesId={m.speciesId} view="front" size={28} /></div>
           ))}
         </div>
-        <div className="game-panel px-3 py-2 font-bold text-yellow-300 text-sm">{wallet} CR</div>
-        <button onClick={onRoster} className="game-button px-3 py-2 text-sm">Team</button>
-        <button onClick={onMenu} className="game-button px-3 py-2 text-sm">Menu</button>
+        <div className="game-panel px-3 py-2 font-bold text-yellow-300 text-sm min-h-[48px] flex items-center">{wallet} CR</div>
+        <button onClick={onRoster} className="game-button px-3 py-2 text-sm min-h-[48px]">Team</button>
+        <button onClick={onMenu} className="game-button px-3 py-2 text-sm min-h-[48px]">Menu</button>
       </div>
     </div>
   );
