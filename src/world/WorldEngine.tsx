@@ -3675,7 +3675,7 @@ const finishDialog = () => {
             widths the panel padding tightens so the grid buttons keep
             usable width, and every flex child carries min-w-0 so long
             names/log lines truncate instead of flooding the row. */}
-        <div className="h-56 sm:h-48 bg-black border-t-4 border-teal-500 flex z-30 shrink-0">
+        <div className="h-60 bg-black border-t-4 border-teal-500 flex z-30 shrink-0">
           {/* LOG TRAY — during the payoff this tray is the battle's
               message window (PRESENTATION-SPEC.md §1): it carries
               the payoff's current line, the way the source prints
@@ -3717,7 +3717,7 @@ const finishDialog = () => {
                      )
                    })}
                  </div>
-                 <div className="flex gap-1.5 sm:gap-2 h-12 mt-2 shrink-0">
+                 <div className="flex gap-1.5 sm:gap-2 h-12 shrink-0">
                    {bs.canCatch && (
                      <button
                        onClick={() => doBattleAction({ type: 'catch' })}
