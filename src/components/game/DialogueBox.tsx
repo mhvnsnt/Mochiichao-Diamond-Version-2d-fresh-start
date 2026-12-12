@@ -288,6 +288,14 @@ export default function DialogueBox({ lines, speakerName, speakerSlot, choice, o
       accent={dnVariant.vars['--menu-daynight-accent']}
       style={{
         position: 'absolute', left: '0.75rem', right: '0.75rem', zIndex: 50,
+        // Playtest 2026-12-12: on a 1920px desktop the message
+        // window stretched the full ~1896px for two lines of text.
+        // The Pokemon message window spans its (handheld) screen;
+        // on a wide display the same window is capped and centred
+        // so line length stays readable. Below the cap (phone,
+        // small windows) nothing changes: left/right insets still
+        // govern, and auto margins only absorb the excess.
+        maxWidth: '880px', marginLeft: 'auto', marginRight: 'auto',
         padding: '16px', cursor: 'pointer',
         // Persona framing sits the box above the bottom letterbox
         // bar; the default bottom is unchanged.
