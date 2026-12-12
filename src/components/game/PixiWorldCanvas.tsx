@@ -957,6 +957,12 @@ export default function PixiWorldCanvas({
             // whole-sprite bob/tilt trick is NOT used. Species with
             // sheet-only walk sets keep the sheet cell — named as a
             // gap in docs/SEQUENCE-PLAN.md, never faked.
+            // Scale 0.95 tile, same as the follower (PR #453):
+            // creature cells are drawn fuller than human cells
+            // (Mochii front fills 62/64 of cell width vs player
+            // 31/64), so the old 1.25-tile cell made creature NPCs
+            // read about twice as wide as the player. Human NPCs
+            // keep 1.25 (narrow human cells, like the player).
             const frameDir = npc.facing === 'up' ? 'up' : npc.facing === 'left' ? 'left' : npc.facing === 'right' ? 'right' : 'down';
             const frameUrl = npc.creatureId ? readyUrl(creatureWalkFrameUrl(npc.creatureId, frameDir, animTick % 4)) : null;
             if (frameUrl) {
@@ -969,7 +975,7 @@ export default function PixiWorldCanvas({
               }
               sp.anchor.set(0.5, 1);
               sp.position.set(cx, cy + tile * 0.5);
-              sp.width = tile * 1.25; sp.height = tile * 1.25;
+              sp.width = tile * 0.95; sp.height = tile * 0.95;
               parent.addChild(sp);
             } else {
               const wc = worldCell(def, 'front')!;
@@ -982,7 +988,7 @@ export default function PixiWorldCanvas({
               }
               sp.anchor.set(0.5, 1);
               sp.position.set(cx, cy + tile * 0.5);
-              sp.width = tile * 1.25; sp.height = tile * 1.25;
+              sp.width = tile * 0.95; sp.height = tile * 0.95;
               parent.addChild(sp);
             }
           } else {
@@ -1047,8 +1053,9 @@ export default function PixiWorldCanvas({
     // one tile behind. 0.95 tile puts the follower figure at about
     // 0.92 tile wide / 0.85 tile tall against the player's 0.63 /
     // 1.28: a round creature beside a taller human, HGSS-follower
-    // proportions. Creature NPC (1.25) and wild (1.1) scales are
-    // separate queue items, untouched here.
+    // proportions. Creature NPCs use the same 0.95 tile (same
+    // full-cell art, same dwarfing defect); wilds (1.1) are a
+    // separate queue item, untouched here.
     if (follower) {
       drawables.push({
         y: follower.y,
