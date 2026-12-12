@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import { SPECIES_DB } from '../../lib/species';
 import { MOVES_DB } from '../../lib/moves';
@@ -32,6 +32,25 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
   const [contextOpen, setContextOpen] = useState(false);
   const [contextMessage, setContextMessage] = useState<string | null>(null);
   const selectSlot = (i: number) => { lastSelectedSlot = i; setSelected(i); setContextOpen(false); };
+  // Playtest 2026-12-12: Team was the last pause sub-screen with no
+  // keyboard cursor (pause PR #483, Dex PR #486). Pokemon party menus
+  // move the cursor with the D-pad; arrows/WASD do the same here,
+  // wrapping, through the same selectSlot path as a click. Typing in
+  // the variant selects is left alone.
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const down = e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 's' || e.key === 'S' || e.key === 'd' || e.key === 'D';
+      const up = e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'w' || e.key === 'W' || e.key === 'a' || e.key === 'A';
+      if (!down && !up) return;
+      const el = e.target as HTMLElement | null;
+      if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable)) return;
+      if (party.length === 0) return;
+      e.preventDefault();
+      selectSlot((selected + (down ? 1 : -1) + party.length) % party.length);
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [selected, party.length]);
   const current = party[Math.min(selected, Math.max(0, party.length - 1))];
   const species = current ? SPECIES_DB[current.speciesId] : undefined;
   const pct = current && current.maxHp ? Math.max(0, (current.hp / current.maxHp) * 100) : 0;
@@ -69,6 +88,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
       {/* Message line while choosing (v2): not just a header. */}
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
         {contextMessage || 'Choose a Mochiichao.'}
+        <div className="text-xs text-slate-400 mt-1">Arrows / WASD move - Esc / X back</div>
       </div>
 
       {party.length === 0 ? (
