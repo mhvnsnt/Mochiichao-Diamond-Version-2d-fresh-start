@@ -17,6 +17,7 @@ import DialogueBox from "../components/game/DialogueBox";
 import InkDialogueBox from "../components/game/InkDialogueBox";
 import { createInkSession, type InkSession } from "../lib/inkStory";
 import { isConfirmKey } from "../lib/buttonMode";
+import { PINNED_SUBTITLE_FONT } from "../lib/fonts";
 import { slotForNpc } from "../lib/humanSheets";
 import { personaPresentationForNpc } from "../lib/personaDialogue";
 import { applyMusic, playHealJingle, playVictoryJingle } from "../lib/musicPlacement";
@@ -4015,7 +4016,16 @@ const finishDialog = () => {
             className="absolute left-1/2 -translate-x-1/2 z-40 px-5 py-3 font-bold tracking-widest game-button min-h-[48px]"
             style={{ bottom: 'max(6.5rem, calc(env(safe-area-inset-bottom) + 6.5rem))' }}
           >
-            A — {label}
+            {/* Playtest 2026-12-12: in the player's chosen display
+                font the standalone key letter renders as a rounded
+                arch (lambda-like, no crossbar), so "A —" is only
+                readable from context. Key letters are functional
+                glyphs, not display text: pin just the key letter
+                to the readable stack (same pin as the DIAMOND
+                VERSION subtitle); the label keeps the chosen
+                font. Same pin on the round A/B buttons below,
+                where B read like a 3. */}
+            <span style={{ fontFamily: PINNED_SUBTITLE_FONT }}>A</span> — {label}
           </button>
         );
       })()}
@@ -4042,7 +4052,7 @@ const finishDialog = () => {
             else if (screen === 'menu' || screen === 'save_menu') setScreen("overworld");
             else setPauseOpen(true);
           }}
-          style={{ touchAction: 'none' }}
+          style={{ touchAction: 'none', fontFamily: PINNED_SUBTITLE_FONT }}
           className="w-16 h-16 rounded-full bg-red-900/60 border-b-4 border-red-500/70 text-red-100 flex items-center justify-center font-black text-2xl active:border-b-0 active:translate-y-1 transition-all"
         >
           B
@@ -4052,7 +4062,7 @@ const finishDialog = () => {
             if (screen === 'overworld') interact();
             else if (screen === 'dialog') dialogAdvanceRef.current?.();
           }}
-          style={{ touchAction: 'none' }}
+          style={{ touchAction: 'none', fontFamily: PINNED_SUBTITLE_FONT }}
           className="w-16 h-16 rounded-full bg-teal-900/60 border-b-4 border-teal-400/70 text-teal-100 flex items-center justify-center font-black text-2xl active:border-b-0 active:translate-y-1 transition-all"
         >
           A
