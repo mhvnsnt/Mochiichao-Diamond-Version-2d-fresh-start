@@ -271,7 +271,12 @@ export const ROUTE_1: any = {
     { x:12, y:12, text:"TRAINER TIP:\nTap Mochiichao in the wild to encounter them!" }
   ],
   exits: [
-    ...buildEdgeExits(13, 17, 39, "sector0", 1, "down"),
+    // South edge funnels into Boot Harbor's gate corridor (x=15):
+    // sector0 y=1 is building at x=13 and wall at x=14/16/17, path
+    // only at x=15, so same-x entry landed the player on the lab
+    // roof / in the tree column with south blocked (playtest
+    // 2026-12-12). Every south exit tile enters at (15,1).
+    ...[13, 14, 15, 16, 17].map((x) => ({ x, y: 39, to: "sector0", enterAt: { x: 15, y: 1 }, dir: "down" })),
     ...buildEdgeExits(13, 17, 0, "binary_fields", 33, "up")
   ],
   doors: [],
