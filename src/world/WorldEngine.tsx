@@ -3998,16 +3998,22 @@ const finishDialog = () => {
         const npc = npcAt(fx, fy);
         const door = mapData.doors?.find((d: any) => d.x === fx && d.y === fy);
         const sign = mapData.signs?.find((s: any) => s.x === fx && s.y === fy);
-        // S8 slice 4: the follower prompt rides the same A button —
-        // adjacent follower, no NPC/door/sign facing, ranger mode.
-        const followerAdjacent = !!(follower && controlMode !== "creature" && Math.abs(follower.x - playerPos.x) + Math.abs(follower.y - playerPos.y) === 1);
-        const label = npc ? `Talk to ${npc.name}` : door ? (isDoorOpen(door.condition, badges) ? `Enter ${door.label || "door"}` : `Sealed: ${door.label || "door"}`) : sign ? "Read sign" : followerAdjacent ? `Talk to ${battleMonName(followerLead)}` : null;
+        // S8 slice 4: the follower prompt rides the same A button.
+        // Playtest 2026-12-12: gating on mere adjacency left the
+        // "Talk to <follower>" pill on screen almost permanently
+        // (the follower trails one tile behind), overlaying the
+        // top frame. Gate the PROMPT on facing the follower, like
+        // NPC/door/sign above; interact() itself still allows
+        // talking to an adjacent follower from any direction
+        // (HGSS behaviour), so A-press talk is unchanged.
+        const followerFaced = !!(follower && controlMode !== "creature" && follower.x === fx && follower.y === fy);
+        const label = npc ? `Talk to ${npc.name}` : door ? (isDoorOpen(door.condition, badges) ? `Enter ${door.label || "door"}` : `Sealed: ${door.label || "door"}`) : sign ? "Read sign" : followerFaced ? `Talk to ${battleMonName(followerLead)}` : null;
         if (!label) return null;
         return (
           <button
             onClick={() => interact()}
             className="absolute left-1/2 -translate-x-1/2 z-40 px-5 py-3 font-bold tracking-widest game-button min-h-[48px]"
-            style={{ top: 'max(5.5rem, calc(env(safe-area-inset-top) + 5.5rem))' }}
+            style={{ bottom: 'max(6.5rem, calc(env(safe-area-inset-bottom) + 6.5rem))' }}
           >
             A — {label}
           </button>
