@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import { SPECIES_FOLDER } from '../../lib/creatureAnimation';
 import { getSheetDef } from '../../lib/spriteSheets';
@@ -84,6 +84,7 @@ function DexRowButton({ row, isSelected, onSelect, statusOf, creatureName, portr
     return (
       <button
         key={`slot-${row.num}`}
+        data-dex-num={row.num}
         onClick={onSelect}
         aria-label={`#${pad(row.num)} undiscovered slot`}
         className={`game-panel p-3 flex items-center gap-3 text-left shrink-0 min-h-[48px] ${isSelected ? 'ring-2' : 'opacity-80'}`}
@@ -102,6 +103,7 @@ function DexRowButton({ row, isSelected, onSelect, statusOf, creatureName, portr
   return (
     <button
       key={row.speciesId}
+      data-dex-num={row.num}
       onClick={onSelect}
       aria-label={discovered ? `#${pad(row.num)} ${creatureName(row.speciesId)}` : `#${pad(row.num)} undiscovered`}
       className={`game-panel p-3 flex items-center gap-3 text-left shrink-0 min-h-[48px] ${isSelected ? 'ring-2' : 'opacity-80'}`}
@@ -475,6 +477,35 @@ export default function DexView({ onBack }: { onBack: () => void }) {
     return rows;
   })();
 
+  // Keyboard cursor (2026-12-12): the pause menu gained arrows/WASD
+  // (PR #483) and B-back-out (PR #483/#485), but the Dex list itself
+  // was mouse/touch only. Pokemon dex lists are D-pad driven: Up/Down
+  // (or W/S) move the ► cursor through the visible rows, wrapping at
+  // the ends like the pause menu, and the selected row scrolls into
+  // view. Typing in the Gen 2 search field never moves the cursor.
+  useEffect(() => {
+    const visibleRows = dexCfg.look === 'gen2' ? gen2Rows : ROWS;
+    const handler = (e: KeyboardEvent) => {
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      if (!down && !up) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (visibleRows.length === 0) return;
+      e.preventDefault();
+      const idx = visibleRows.findIndex((r) => r.num === selectedNum);
+      const next = visibleRows[(idx + (down ? 1 : -1) + visibleRows.length) % visibleRows.length];
+      setSelectedNum(next.num);
+      setGen1Side('DATA');
+      setGen2Page(1);
+      requestAnimationFrame(() => {
+        document.querySelector(`[data-dex-num="${next.num}"]`)?.scrollIntoView({ block: 'nearest' });
+      });
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [selectedNum, dexCfg.look, gen2Rows]);
+
   const dexShell = (lookLabel: string, middle: React.ReactNode) => (
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]">
       <div className="flex justify-between items-center mb-4 shrink-0">
@@ -484,6 +515,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
       <div className="text-slate-400 text-xs mb-2">{lookLabel}</div>
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
         Discovered {discoveredCount} / {ROSTER_COUNT} · Unfilled slots {SLOT_COUNT} (#047–#146)
+        <div className="text-xs text-slate-400 mt-1">Arrows / W S move - Esc / X back</div>
       </div>
       {middle}
       {cryMsg && <div className="text-teal-300 text-sm font-bold py-2">{cryMsg}</div>}
@@ -618,6 +650,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
 
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
         Discovered {discoveredCount} / {ROSTER_COUNT} · Unfilled slots {SLOT_COUNT} (#047–#146)
+        <div className="text-xs text-slate-400 mt-1">Arrows / W S move - Esc / X back</div>
       </div>
 
       <div className="flex flex-col md:flex-row gap-4 flex-1 min-h-0">
