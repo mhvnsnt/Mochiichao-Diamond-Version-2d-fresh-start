@@ -479,7 +479,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]">
       <div className="flex justify-between items-center mb-4 shrink-0">
         <h2 className="game-title text-2xl">Mochiichao Dex</h2>
-        <button onClick={onBack} className="game-button px-4 py-2">Close</button>
+        <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Close</button>
       </div>
       <div className="text-slate-400 text-xs mb-2">{lookLabel}</div>
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
@@ -531,15 +531,15 @@ export default function DexView({ onBack }: { onBack: () => void }) {
                 ) : (
                   <p className="text-slate-400 leading-relaxed mt-3">Unfilled slot — no creature is recorded here yet.</p>
                 )}
-                <button onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 mt-4">BACK TO DATA</button>
+                <button onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 mt-4 min-h-[48px]">BACK TO DATA</button>
               </div>
             )}
           </div>
           <div className="flex flex-col gap-2 shrink-0">
-            <button onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2">DATA</button>
-            <button onClick={playSelectedCry} className="game-button px-4 py-2">CRY</button>
-            <button onClick={() => setGen1Side('AREA')} className="game-button px-4 py-2">AREA</button>
-            <button onClick={onBack} className="game-button px-4 py-2">QUIT</button>
+            <button onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 min-h-[48px]">DATA</button>
+            <button onClick={playSelectedCry} className="game-button px-4 py-2 min-h-[48px]">CRY</button>
+            <button onClick={() => setGen1Side('AREA')} className="game-button px-4 py-2 min-h-[48px]">AREA</button>
+            <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">QUIT</button>
           </div>
         </div>
       </div>
@@ -594,9 +594,9 @@ export default function DexView({ onBack }: { onBack: () => void }) {
             </div>
           )}
           <div className="flex gap-2 mt-4 flex-wrap">
-            <button onClick={() => setGen2Page((p) => (p === 1 ? 2 : 1))} className="game-button px-4 py-2">PAGE ({gen2Page}/2)</button>
-            <button onClick={() => setCryMsg(selected.kind === 'creature' ? dexAreaMessage(selected.speciesId, selectedStatus) : 'Unfilled slot.')} className="game-button px-4 py-2">AREA</button>
-            <button onClick={playSelectedCry} className="game-button px-4 py-2">CRY</button>
+            <button onClick={() => setGen2Page((p) => (p === 1 ? 2 : 1))} className="game-button px-4 py-2 min-h-[48px]">PAGE ({gen2Page}/2)</button>
+            <button onClick={() => setCryMsg(selected.kind === 'creature' ? dexAreaMessage(selected.speciesId, selectedStatus) : 'Unfilled slot.')} className="game-button px-4 py-2 min-h-[48px]">AREA</button>
+            <button onClick={playSelectedCry} className="game-button px-4 py-2 min-h-[48px]">CRY</button>
           </div>
         </div>
       </div>
@@ -613,7 +613,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]">
       <div className="flex justify-between items-center mb-4 shrink-0">
         <h2 className="game-title text-2xl">Mochiichao Dex</h2>
-        <button onClick={onBack} className="game-button px-4 py-2">Close</button>
+        <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Close</button>
       </div>
 
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
@@ -729,7 +729,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
               {selected.kind === 'creature' && selectedStatus !== 'undiscovered' && (
                 <div className="mt-4">
                   {cryUrl ? (
-                    <button onClick={playCry} className="game-button px-4 py-2" aria-label={`Play ${selectedName} cry`}>
+                    <button onClick={playCry} className="game-button px-4 py-2 min-h-[48px]" aria-label={`Play ${selectedName} cry`}>
                       ▶ Play cry
                     </button>
                   ) : (

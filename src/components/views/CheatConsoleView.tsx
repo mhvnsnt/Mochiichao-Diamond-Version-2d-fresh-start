@@ -48,7 +48,7 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-y-auto bg-[#0b1526]">
       <div className="flex justify-between items-center mb-4">
         <h2 className="game-title text-2xl">Cheat Console</h2>
-        <button onClick={onBack} className="game-button px-4 py-2">Close</button>
+        <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Close</button>
       </div>
       <div className="text-sm text-slate-300 mb-3 max-w-2xl w-full mx-auto">
         Lustre: {gameState.shiny ? 'ON' : 'OFF'} · Noclip: {gameState.noclip ? 'ON' : 'OFF'} · Fast-forward: {gameState.fastForward ? 'ON' : 'OFF'}
