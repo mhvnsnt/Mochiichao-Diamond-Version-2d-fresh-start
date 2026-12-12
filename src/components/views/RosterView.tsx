@@ -90,7 +90,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
                 >
                   <CreaturePortrait speciesId={mochii.speciesId} view="front" size={56} />
                   <div className="min-w-0 flex-1">
-                    <div className="font-bold text-white truncate">{i === selected ? '► ' : ''}{mochii.nickname}</div>
+                    <div className="font-bold text-white truncate">{i === selected ? '► ' : ''}{mochii.nickname || sp?.name || 'Mochiichao'}</div>
                     <div className="text-xs text-slate-400">Lv. {mochii.level} · {sp?.name}{mochii.status ? ` · ${mochii.status}` : ''}</div>
                     <div className="h-2 bg-black/70 rounded-full overflow-hidden mt-1 border border-white/20">
                       <div className="h-full" style={{ width: `${p}%`, background: p > 50 ? '#4caf50' : p > 20 ? '#ff9800' : '#f44336' }} />
@@ -111,7 +111,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
                 <CreaturePortrait speciesId={current.speciesId} view="front" size={128} />
                 <div className="flex-1 min-w-[180px]">
                   <div className="font-black text-2xl text-white">
-                    {current.nickname}
+                    {current.nickname || species?.name || 'Mochiichao'}
                     {current.status && <span className="ml-2 bg-purple-900 text-purple-200 text-xs px-2 py-0.5 rounded align-middle">{current.status}</span>}
                   </div>
                   <div className="text-slate-300 text-sm mt-1">Lv. {current.level} · {species?.name || current.speciesId}</div>
@@ -134,9 +134,9 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
               <div className="grid grid-cols-3 gap-2 mt-4 text-sm">
                 <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">ATK</div><div className="text-white font-bold">{statVal(current, 'atk', 'atk')}</div></div>
                 <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">DEF</div><div className="text-white font-bold">{statVal(current, 'def', 'def')}</div></div>
-                <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">SPD</div><div className="text-white font-bold">{statVal(current, 'spe', 'spd')}</div></div>
-                <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">SPA</div><div className="text-white font-bold">{statVal(current, 'spa')}</div></div>
-                <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">SPD</div><div className="text-white font-bold">{statVal(current, 'spd')}</div></div>
+                <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">SPE</div><div className="text-white font-bold">{statVal(current, 'spe', 'spd')}</div></div>
+                <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">SP. ATK</div><div className="text-white font-bold">{statVal(current, 'spa')}</div></div>
+                <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">SP. DEF</div><div className="text-white font-bold">{statVal(current, 'spd')}</div></div>
                 <div className="bg-black/40 rounded-lg p-2"><div className="text-slate-400 text-[11px]">EXP</div><div className="text-white font-bold">{current.experience ?? '—'}</div></div>
               </div>
               {/* Slot context menu (v2): a menu, NOT a new screen. Summary
