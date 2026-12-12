@@ -27,7 +27,11 @@ export function MenuList({ items, selected, onSelect, gapPx }: {
         <button
           key={item.label}
           onClick={() => { playCue('ui.confirm'); item.action(); }}
-          onMouseEnter={() => { if (i !== selected) playCue('ui.cursor'); onSelect(i); }}
+          // Playtest 2026-12-12: hover on mouse-enter let the list
+          // scrolling under a stationary mouse steal the keyboard
+          // cursor. Select on actual mouse movement only, so
+          // keyboard navigation (PR #483) keeps the cursor.
+          onMouseMove={() => { if (i !== selected) { playCue('ui.cursor'); onSelect(i); } }}
           onFocus={() => { if (i !== selected) playCue('ui.cursor'); onSelect(i); }}
           className={`game-button px-4 py-2.5 min-h-[48px] font-bold text-left flex items-center gap-2 ${
             i === selected ? 'ring-2 ring-yellow-300 brightness-125' : 'opacity-90'
