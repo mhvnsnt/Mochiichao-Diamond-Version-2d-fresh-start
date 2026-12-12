@@ -393,10 +393,10 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
             <canvas ref={exportCanvasRef} width={INTRO_EXPORT_WIDTH} height={INTRO_EXPORT_HEIGHT}
               className="w-full rounded border border-white/30 bg-black" />
             <div className="flex flex-wrap gap-2 mt-3">
-              <button onClick={startExport} disabled={recording} className="game-button px-3 py-2 font-bold min-h-[44px] text-sm">● RECORD VIDEO ({duration.toFixed(1)}s)</button>
-              {recording && <button onClick={cancelExport} className="game-button px-3 py-2 font-bold min-h-[44px] text-sm">CANCEL RECORDING</button>}
-              {exportBlob && <button onClick={downloadExport} className="game-button px-3 py-2 font-bold min-h-[44px] text-sm">DOWNLOAD VIDEO ↓</button>}
-              <button onClick={() => { if (!recording) setExportMode(false); }} disabled={recording} className="game-button px-3 py-2 font-bold min-h-[44px] text-sm">BACK TO EDITOR</button>
+              <button onClick={startExport} disabled={recording} className="game-button px-3 py-2 font-bold min-h-[48px] text-sm">● RECORD VIDEO ({duration.toFixed(1)}s)</button>
+              {recording && <button onClick={cancelExport} className="game-button px-3 py-2 font-bold min-h-[48px] text-sm">CANCEL RECORDING</button>}
+              {exportBlob && <button onClick={downloadExport} className="game-button px-3 py-2 font-bold min-h-[48px] text-sm">DOWNLOAD VIDEO ↓</button>}
+              <button onClick={() => { if (!recording) setExportMode(false); }} disabled={recording} className="game-button px-3 py-2 font-bold min-h-[48px] text-sm">BACK TO EDITOR</button>
             </div>
             <div className="mt-2">
               <div className="w-full h-3 bg-white/10 rounded overflow-hidden">
@@ -436,8 +436,8 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
     borderColor: '#ffffff',
     boxShadow: '0 0 0 2px #22d3ee55, 0 6px 24px rgba(0,0,0,0.45)',
   };
-  const num = 'w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]';
-  const btn = 'game-button px-3 py-2 font-bold min-h-[44px] text-sm';
+  const num = 'w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]';
+  const btn = 'game-button px-3 py-2 font-bold min-h-[48px] text-sm';
 
   return (
     <div className="game-screen bg-[#050810] flex flex-col items-center relative overflow-hidden p-4">
@@ -461,7 +461,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
           <div className="flex flex-wrap gap-2 mb-2">
             {preset.scenes.map((s, i) => (
               <button key={s.id} onClick={() => setSceneIndex(i)}
-                className={`px-3 py-2 rounded font-bold text-sm min-h-[44px] ${i === sceneIndex ? 'bg-yellow-300 text-black ring-2 ring-white' : 'bg-white/10 text-white'}`}>
+                className={`px-3 py-2 rounded font-bold text-sm min-h-[48px] ${i === sceneIndex ? 'bg-yellow-300 text-black ring-2 ring-white' : 'bg-white/10 text-white'}`}>
                 {i + 1}. {s.name}
               </button>
             ))}
@@ -544,7 +544,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
               </div>
             ))}
             <div className="flex flex-wrap gap-2 mt-2">
-              <select value={newKeyframeTarget} onChange={e => setNewKeyframeTarget(e.target.value as IntroVideoKeyframeTarget)} className="bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+              <select value={newKeyframeTarget} onChange={e => setNewKeyframeTarget(e.target.value as IntroVideoKeyframeTarget)} className="bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 <option value="position">position</option>
                 <option value="scale">scale</option>
                 <option value="opacity">opacity</option>
@@ -566,7 +566,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
               <label className="text-xs text-slate-300 block mb-1">Background — 8 biomes + painted</label>
               <select value={scene.background}
                 onChange={e => patchScene({ background: e.target.value as IntroVideoBackground })}
-                className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+                className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 {INTRO_VIDEO_BIOMES.map(b => <option key={b.id} value={b.id}>{b.label}</option>)}
                 <option value="painted">Painted background — GAP (Title Backgrounds lane, not yet delivered)</option>
               </select>
@@ -576,7 +576,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
               <label className="text-xs text-slate-300 block mb-1">Particles</label>
               <select value={scene.particle}
                 onChange={e => patchScene({ particle: e.target.value as IntroVideoParticle })}
-                className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+                className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 {INTRO_VIDEO_PARTICLES.map(p => <option key={p.id} value={p.id}>{p.glyph} {p.label}</option>)}
               </select>
             </div>
@@ -589,7 +589,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
               <label className="text-xs text-slate-300 block mb-1">Transition (into next scene)</label>
               <select value={scene.transition}
                 onChange={e => patchScene({ transition: e.target.value as IntroVideoTransition })}
-                className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+                className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 {INTRO_VIDEO_TRANSITIONS.map(t => <option key={t.id} value={t.id}>{t.label}</option>)}
               </select>
             </div>
@@ -600,7 +600,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
             <div className="flex flex-wrap gap-2">
               {INTRO_VIDEO_CREATURES.map(c => (
                 <button key={c} onClick={() => toggleCreature(c)}
-                  className={`px-2 py-2 rounded text-xs font-bold min-h-[44px] ${scene.creatures.includes(c) ? 'bg-yellow-300 text-black' : 'bg-white/10 text-white'}`}>
+                  className={`px-2 py-2 rounded text-xs font-bold min-h-[48px] ${scene.creatures.includes(c) ? 'bg-yellow-300 text-black' : 'bg-white/10 text-white'}`}>
                   {scene.creatures.includes(c) ? '✓ ' : ''}{c} {INTRO_VIDEO_CUTOUT_STATUS[c] === 'ready' ? '✓ cutout' : '· GAP'}
                 </button>
               ))}
@@ -623,7 +623,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
               <label className="text-xs text-slate-300 block mb-1">Logo text</label>
               <input value={scene.text.logo} onChange={e => patchScene({ text: { ...scene.text, logo: e.target.value } })} className={num} />
               <label className="text-xs text-slate-300 block mt-2 mb-1">Logo font (font row, NOT a Pokemon font)</label>
-              <select value={scene.text.logoFontId} onChange={e => patchScene({ text: { ...scene.text, logoFontId: e.target.value } })} className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+              <select value={scene.text.logoFontId} onChange={e => patchScene({ text: { ...scene.text, logoFontId: e.target.value } })} className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 {FONT_OPTIONS.map(f => <option key={f.id} value={f.id}>{f.label} ({f.status})</option>)}
               </select>
             </div>
@@ -636,7 +636,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
               <label className="text-xs text-slate-300 block mb-1">Dialogue text</label>
               <input value={scene.text.dialogue} onChange={e => patchScene({ text: { ...scene.text, dialogue: e.target.value } })} className={num} />
               <label className="text-xs text-slate-300 block mt-2 mb-1">Dialogue font (font row, NOT a Pokemon font)</label>
-              <select value={scene.text.dialogueFontId} onChange={e => patchScene({ text: { ...scene.text, dialogueFontId: e.target.value } })} className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+              <select value={scene.text.dialogueFontId} onChange={e => patchScene({ text: { ...scene.text, dialogueFontId: e.target.value } })} className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 {FONT_OPTIONS.map(f => <option key={f.id} value={f.id}>{f.label} ({f.status})</option>)}
               </select>
             </div>
@@ -698,7 +698,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
           <div className="flex flex-wrap gap-2 items-end mt-3">
             <div className="flex-1 min-w-[200px]">
               <label className="text-xs text-slate-300 block mb-1">Load preset (replaces the working intro; locked default stays available)</label>
-              <select value={loadName} onChange={e => loadPresetByName(e.target.value)} className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[44px]">
+              <select value={loadName} onChange={e => loadPresetByName(e.target.value)} className="w-full bg-black/40 border border-white/30 rounded px-2 py-2 text-white min-h-[48px]">
                 {savedPresets.map(p => <option key={p.name} value={p.name}>{p.name}{p.locked ? ' (LOCKED)' : ''} — {p.scenes.length} scene(s)</option>)}
               </select>
             </div>

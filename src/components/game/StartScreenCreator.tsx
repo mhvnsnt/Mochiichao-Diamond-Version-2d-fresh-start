@@ -374,7 +374,7 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
             <div className="flex flex-wrap gap-2">
               {presets.map(p => (
                 <button key={p.name} onClick={() => loadPreset(p.name)}
-                  className={`px-3 py-2 rounded border text-sm font-bold min-h-[44px] ${p.name === preset.name ? 'bg-yellow-300/20 border-yellow-300 text-yellow-200' : 'bg-black/40 border-white/30 text-white'}`}>
+                  className={`px-3 py-2 rounded border text-sm font-bold min-h-[48px] ${p.name === preset.name ? 'bg-yellow-300/20 border-yellow-300 text-yellow-200' : 'bg-black/40 border-white/30 text-white'}`}>
                   {p.name}
                 </button>
               ))}
@@ -405,9 +405,9 @@ function CreatorRow({ label, value, note, onLeft, onRight }: {
       <div className="flex justify-between items-baseline gap-2">
         <span className="font-bold tracking-widest text-white text-sm">{label}</span>
         <span className="flex items-center gap-2">
-          <button onClick={onLeft} aria-label={`Previous ${label}`} className="px-2 py-1 rounded bg-white/10 text-white font-bold min-h-[36px] min-w-[36px]">◄</button>
+          <button onClick={onLeft} aria-label={`Previous ${label}`} className="px-2 py-1 rounded bg-white/10 text-white font-bold min-h-[48px] min-w-[48px]">◄</button>
           <span className="text-yellow-300 font-bold text-sm text-right min-w-[110px]">{value}</span>
-          <button onClick={onRight} aria-label={`Next ${label}`} className="px-2 py-1 rounded bg-white/10 text-white font-bold min-h-[36px] min-w-[36px]">►</button>
+          <button onClick={onRight} aria-label={`Next ${label}`} className="px-2 py-1 rounded bg-white/10 text-white font-bold min-h-[48px] min-w-[48px]">►</button>
         </span>
       </div>
       {note && <div className="text-xs text-slate-400">{note}</div>}
