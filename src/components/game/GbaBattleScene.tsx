@@ -157,7 +157,7 @@ export default function GbaBattleScene(props: Props) {
   const playerFainted = playerHp <= 0;
 
   return (
-    <div className="w-screen h-[100dvh] flex items-center justify-center bg-black select-none">
+    <div className="w-[100dvw] h-[100dvh] flex items-center justify-center bg-black select-none">
       <style>{`
         .gba-box{background:#f8f8e0;border:3px solid #384850;box-shadow:inset 0 0 0 2px #a8b8a0, 0 3px 0 rgba(0,0,0,.35)}
         .gba-text{color:#383838;text-shadow:2px 2px 0 #d0d0c0;font-family:var(--dialogue-font,"Trebuchet MS",system-ui,sans-serif)}
@@ -174,7 +174,7 @@ export default function GbaBattleScene(props: Props) {
         @keyframes gbaBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
         @keyframes gbaBoxIn{from{transform:translateX(var(--from))}to{transform:translateX(0)}}
       `}</style>
-      <div className="relative overflow-hidden" style={{ width: '100vw', height: '100dvh', background: t.sky, imageRendering: 'pixelated' }}>
+      <div className="relative overflow-hidden" style={{ width: '100dvw', height: '100dvh', background: t.sky, imageRendering: 'pixelated' }}>
         {/* far platform + enemy */}
         <div className="absolute" style={{ right: '4%', top: portrait ? '30%' : '30%', width: portrait ? '56%' : '40%', height: '12%', background: t.far, animation: 'gbaEnemyIn 900ms ease-out' }} />
         <div className="absolute flex items-end justify-center" style={{ right: portrait ? '6%' : '13%', top: portrait ? '12%' : '4%', width: portrait ? '50%' : '28%', height: portrait ? '26%' : '36%', animation: 'gbaEnemyIn 900ms ease-out' }}>
