@@ -1604,6 +1604,13 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
   const [roamers, setRoamers] = useState<Roamer[]>([]);
   const [companionPos, setCompanionPos] = useState<{ x: number; y: number } | null>(null);
   const roamersRef = React.useRef<Roamer[]>([]);
+  // Contact grace after spawn (playtest 2026-12-12): PR #478 keeps
+  // spawns 3+ tiles away, but a curious roamer still approaches an
+  // idle player and can make contact seconds after a save loads,
+  // before any input. For 5s after spawn a roamer may approach but
+  // not step onto the player's tile, so the encounter is seen and
+  // chosen, never sprung on load.
+  const roamerGraceUntilRef = React.useRef(0);
   const companionHoldRef = React.useRef<{ x: number; y: number } | null>(null);
   // ── Ranger defence state (ranger-defense package) ──────────────
   // The pool itself lives in the STORE (persists, heals, damages
@@ -1680,6 +1687,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     }
     roamersRef.current = spawned;
     setRoamers(spawned);
+    roamerGraceUntilRef.current = Date.now() + 5000;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentMap]);
 
@@ -1757,7 +1765,10 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
         // Keep roamers on walkable ground: never step onto a wall tile.
         const t = mapData.tiles?.[stepped.pos.y]?.[stepped.pos.x];
         const ok = t !== undefined && t !== 1 && t !== 4 && t !== 2;
-        const kept = ok ? stepped : { ...stepped, pos: r.pos };
+        let kept = ok ? stepped : { ...stepped, pos: r.pos };
+        if (kept.pos.x === pp.x && kept.pos.y === pp.y && Date.now() < roamerGraceUntilRef.current) {
+          kept = { ...kept, pos: r.pos };
+        }
         if (kept.state !== "down" && kept.pos.x === pp.x && kept.pos.y === pp.y) contact = kept;
         return kept;
       });
