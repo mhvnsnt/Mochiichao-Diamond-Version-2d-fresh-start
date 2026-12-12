@@ -1531,6 +1531,23 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
         moving: true,
       }
     : null;
+  // Follower talk-prompt idle gate (playtest 2026-12-12): the prompt
+  // used to require FACING the follower tile, but this mover has no
+  // turn-in-place -- pressing toward the follower steps onto its
+  // tile and the trail swaps it behind the player, so the facing
+  // condition could never hold and the pill never appeared (talk
+  // worked only blind, via A). Pure adjacency was tried before and
+  // left the pill up almost permanently. Middle ground: adjacency
+  // (the same trigger interact() uses) plus 2s standing still, so
+  // the pill surfaces when the player stops next to their follower
+  // and stays out of the way while walking.
+  const [followerPromptIdle, setFollowerPromptIdle] = useState(false);
+  useEffect(() => {
+    setFollowerPromptIdle(false);
+    if (screen !== "overworld") return;
+    const t = setTimeout(() => setFollowerPromptIdle(true), 2000);
+    return () => clearTimeout(t);
+  }, [playerPos, playerDir, screen]);
 
   // ── FOLLOWER MOOD, HOST SIDE (gap-fill S8 slice 2) ──────────────
   // The follower's mood lives on the lead's individual record (slice 1);
@@ -4030,15 +4047,19 @@ const finishDialog = () => {
         const door = mapData.doors?.find((d: any) => d.x === fx && d.y === fy);
         const sign = mapData.signs?.find((s: any) => s.x === fx && s.y === fy);
         // S8 slice 4: the follower prompt rides the same A button.
-        // Playtest 2026-12-12: gating on mere adjacency left the
-        // "Talk to <follower>" pill on screen almost permanently
-        // (the follower trails one tile behind), overlaying the
-        // top frame. Gate the PROMPT on facing the follower, like
-        // NPC/door/sign above; interact() itself still allows
-        // talking to an adjacent follower from any direction
-        // (HGSS behaviour), so A-press talk is unchanged.
-        const followerFaced = !!(follower && controlMode !== "creature" && follower.x === fx && follower.y === fy);
-        const label = npc ? `Talk to ${npc.name}` : door ? (isDoorOpen(door.condition, badges) ? `Enter ${door.label || "door"}` : `Sealed: ${door.label || "door"}`) : sign ? "Read sign" : followerFaced ? `Talk to ${battleMonName(followerLead)}` : null;
+        // Playtest 2026-12-12 (live, main 2531264f): the previous
+        // facing gate made this pill unreachable -- there is no
+        // turn-in-place, so pressing toward the follower steps onto
+        // its tile and it swaps behind the player; the pill never
+        // appeared in any direction and talk was blind-A only.
+        // Adjacency alone left it up almost permanently. Gate on
+        // adjacency (interact()'s own trigger, HGSS behaviour) plus
+        // 2s idle (followerPromptIdle above): it appears when the
+        // player stops beside their follower, never while walking,
+        // and NPC/door/sign prompts still outrank it.
+        const followerAdjacent = !!(follower && controlMode !== "creature" && followerPromptIdle
+          && Math.abs(follower.x - playerPos.x) + Math.abs(follower.y - playerPos.y) === 1);
+        const label = npc ? `Talk to ${npc.name}` : door ? (isDoorOpen(door.condition, badges) ? `Enter ${door.label || "door"}` : `Sealed: ${door.label || "door"}`) : sign ? "Read sign" : followerAdjacent ? `Talk to ${battleMonName(followerLead)}` : null;
         if (!label) return null;
         return (
           <button
