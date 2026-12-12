@@ -155,6 +155,44 @@ export default function PcView({ onBack }: { onBack: () => void }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [confirm]);
 
+  // Keyboard cursor (Pokemon PC box shape, same series as Dex
+  // #486 / Team #487 / Bag #488 / Shop #489): arrows and WASD move
+  // the slot cursor through the current box — Left/Right (A/D) by
+  // one slot with wrap, Up/Down (W/S) by one grid row, wrapping
+  // top<->bottom in the same column. Column count follows the
+  // rendered grid (list mode 1, editor override, else the sm 5-col
+  // grid). Held off while the deposit/withdraw/release confirm is
+  // open, so that prompt keeps its Y/N keys, and while a form
+  // field (wallpaper select/upload) has focus. Click/hover/focus
+  // selection is unchanged.
+  const pcColumns = pcListMode ? 1 : (pcMenuLayout.overrides.gridColumns || 5);
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const len = boxCreatures.length;
+      if (confirm || len === 0) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const pos = Math.min(selected, len - 1);
+      let next: number | null = null;
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') next = (pos + 1) % len;
+      else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') next = (pos - 1 + len) % len;
+      else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') next = pos + pcColumns < len ? pos + pcColumns : pos % pcColumns;
+      else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+        if (pos - pcColumns >= 0) next = pos - pcColumns;
+        else { const col = pos % pcColumns; next = col + pcColumns * Math.floor((len - 1 - col) / pcColumns); }
+      }
+      if (next === null) return;
+      e.preventDefault();
+      selectSlot(next);
+      requestAnimationFrame(() => {
+        document.querySelector(`[data-pc-idx="${next}"]`)?.scrollIntoView({ block: 'nearest' });
+      });
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox]);
+
   return (
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]" data-menu-skin={skin?.id} data-menu-layout={pcMenuLayout.entryId} style={menuSkinVars(skin)}>
       <div className="flex justify-between items-center mb-4 shrink-0">
@@ -209,6 +247,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
               {boxCreatures.map((m, i) => (
                 <button
                   key={m.id}
+                  data-pc-idx={i}
                   onClick={() => selectSlot(i)}
                   onMouseEnter={() => selectSlot(i)}
                   onFocus={() => selectSlot(i)}
