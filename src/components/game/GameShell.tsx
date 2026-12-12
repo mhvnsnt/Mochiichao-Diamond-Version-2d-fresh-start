@@ -64,9 +64,9 @@ function AnnouncementsSection() {
     <div className="mt-4">
       <div className="font-bold text-white text-sm">Announcements</div>
       {shown.length === 0 ? (
-        <div className="text-xs text-slate-400 mt-1">{today === null ? 'No announcements yet.' : 'No announcements today.'}</div>
+        <div className="text-sm text-slate-100 mt-1 [text-shadow:0_1px_2px_rgba(0,0,0,0.65)]">{today === null ? 'No announcements yet.' : 'No announcements today.'}</div>
       ) : (
-        <div className="text-sm text-slate-300 mt-1 space-y-1">
+        <div className="text-sm text-slate-100 mt-1 space-y-1 [text-shadow:0_1px_2px_rgba(0,0,0,0.65)]">
           {shown.map((ann) => (
             <div key={ann.id}>{ann.text}</div>
           ))}
@@ -75,7 +75,7 @@ function AnnouncementsSection() {
       {earlier.length > 0 && (
         <div className="mt-3">
           <div className="font-bold text-white text-xs">Earlier</div>
-          <div className="text-sm text-slate-300 mt-1 space-y-1">
+          <div className="text-sm text-slate-100 mt-1 space-y-1 [text-shadow:0_1px_2px_rgba(0,0,0,0.65)]">
             {earlier.map((ann) => (
               <div key={ann.id}>{ann.text}</div>
             ))}
@@ -85,7 +85,7 @@ function AnnouncementsSection() {
       {upcoming.length > 0 && (
         <div className="mt-3">
           <div className="font-bold text-white text-xs">Upcoming</div>
-          <div className="text-sm text-slate-300 mt-1 space-y-1">
+          <div className="text-sm text-slate-100 mt-1 space-y-1 [text-shadow:0_1px_2px_rgba(0,0,0,0.65)]">
             {upcoming.map((ann) => (
               <div key={ann.id}>{ann.text}</div>
             ))}

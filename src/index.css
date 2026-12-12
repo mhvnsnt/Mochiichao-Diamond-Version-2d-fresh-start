@@ -283,6 +283,8 @@ body {
   border: 2px solid rgba(255, 255, 255, 0.85);
   border-radius: 18px;
   box-shadow: 0 3px 0 rgba(0, 0, 0, 0.45), 0 0 14px rgba(34, 211, 238, 0.35);
+  letter-spacing: 0.04em;
+  word-spacing: 0.18em;
 }
 
 /* Y2K help line: dark glass, white border, cyan glow. */
