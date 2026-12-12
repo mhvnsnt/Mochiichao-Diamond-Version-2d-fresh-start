@@ -3995,7 +3995,7 @@ const finishDialog = () => {
           returns unchanged in the overworld. */}
       {screen !== "dialog" && (<div
         className="absolute left-3 z-40 flex flex-col gap-1 select-none"
-        style={{ bottom: 'max(1rem, env(safe-area-inset-bottom))', left: 'max(0.75rem, env(safe-area-inset-left))', touchAction: 'none' }}
+        style={{ bottom: 'max(1.5rem, calc(env(safe-area-inset-bottom) + 0.5rem))', left: 'max(1.25rem, calc(env(safe-area-inset-left) + 0.5rem))', touchAction: 'none' }}
       >
         <div className="flex justify-center">
           <button
@@ -4095,7 +4095,7 @@ const finishDialog = () => {
           DialogueBox Y/N keyboard shortcut (below) covers keys. */}
       {!(screen === "dialog" && dialog?.isChoice) && (<div
         className="absolute right-3 z-[70] flex gap-3 items-end select-none"
-        style={{ bottom: 'max(1rem, env(safe-area-inset-bottom))', right: 'max(0.75rem, env(safe-area-inset-right))', touchAction: 'none' }}
+        style={{ bottom: 'max(1.5rem, calc(env(safe-area-inset-bottom) + 0.5rem))', right: 'max(1.25rem, calc(env(safe-area-inset-right) + 0.5rem))', touchAction: 'none' }}
       >
         <button
           onClick={() => {

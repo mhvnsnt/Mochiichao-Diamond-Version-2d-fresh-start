@@ -207,10 +207,10 @@ export function PauseMenu({ onClose, onRoster, onShop, onSaveLoad, onQuitToTitle
       <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: dnVariant.tint }} />
       <UiPanel slot={UI_ART.pause_menu_panel} className="pause-y2k-panel relative w-full max-w-sm p-6 flex flex-col gap-3 max-h-[92dvh] overflow-y-auto" data-menu-layout={pauseMenuLayout.entryId} style={{ ...dayNightMenuVarStyle(dnVariant), maxWidth: pauseCfg.panelMaxW, gap: pauseCfg.gap }}>
         {pauseCfg.sparkles && (<>
-          <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 left-3 text-pink-300 text-lg">✦</span>
-          <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 right-3 text-yellow-300 text-lg">♥</span>
-          <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-2 left-3 text-cyan-200 text-base">★</span>
-          <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-2 right-3 text-pink-300 text-base">✦</span>
+          <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 left-3 text-pink-300"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 right-3 text-yellow-300"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+          <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-2 left-3 text-cyan-200"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 6.8L12 17.3 5.8 21l1.4-6.8L2 9.4l7-.8z"/></svg></span>
+          <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-2 right-3 text-pink-300"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
         </>)}
         <h2 className="game-title text-2xl text-center mb-2">{pauseCfg.title}</h2>
         <MenuList items={items} selected={safeSelected} onSelect={setSelected} gapPx={pauseMenuLayout.overrides.rowSpacing} />
