@@ -284,7 +284,7 @@ export function useDayNight(tickMs = 1000) {
   return { gameHour: state.hour, phase, tint: DAY_TINT[phase], ambient: DAY_AMBIENT[phase], state };
 }
 
-export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any, setBattleEnemy?: any }) {
+export default function WorldEngine({ setView, setBattleEnemy, startWithPause, onPauseRestored }: { setView?: any, setBattleEnemy?: any, startWithPause?: boolean, onPauseRestored?: () => void }) {
   const gameState = useGameStore(s => s); // We need the whole state to save
   const { saveSlot, currentMap } = gameState;
   const party = useGameStore(s => s.party);
@@ -748,7 +748,11 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
     return false;
   };
   const [menuOpen, setMenuOpen] = useState(false);
-  const [pauseOpen, setPauseOpen] = useState(false);
+  // Returning from a pause sub-screen reopens pause (App holds the
+  // one-shot flag across the unmount); consumed immediately so a
+  // later remount (e.g. after battle) does not reopen it.
+  const [pauseOpen, setPauseOpen] = useState(!!startWithPause);
+  useEffect(() => { if (startWithPause && onPauseRestored) onPauseRestored(); }, []);
   const [menuTab, setMenuTab] = useState("team");
   const [notification, setNotification] = useState<any>(null);
   const [introStep, setIntroStep] = useState(0);
