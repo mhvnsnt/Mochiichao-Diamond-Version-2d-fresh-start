@@ -3199,7 +3199,7 @@ const finishDialog = () => {
   // --------------------------------------------------------
   if (screen === "title") {
     return (
-      <div className="w-screen h-[100dvh] bg-black flex flex-col items-center justify-center overflow-hidden relative select-none">
+      <div className="w-[100dvw] h-[100dvh] bg-black flex flex-col items-center justify-center overflow-hidden relative select-none">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_60%,_rgba(0,0,0,0.8)_100%)] z-10 pointer-events-none" />
         <div className="absolute inset-0 bg-[linear-gradient(rgba(0,255,150,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(0,255,150,0.05)_1px,transparent_1px)] bg-[size:40px_40px] animate-[gridscroll_8s_linear_infinite]" />
         
@@ -3230,7 +3230,7 @@ const finishDialog = () => {
     const line = lines[introStep];
 
     return (
-      <div className="w-screen h-[100dvh] bg-slate-950 flex flex-col items-center justify-center text-white p-4">
+      <div className="w-[100dvw] h-[100dvh] bg-slate-950 flex flex-col items-center justify-center text-white p-4">
         <div className="max-w-2xl text-center">
           {!line.isStarter && !line.isName && (
             <div className="animate-fade-in">
@@ -3295,7 +3295,7 @@ const finishDialog = () => {
   // --------------------------------------------------------
   if (screen === "menu") {
     return (
-      <div className="w-screen h-[100dvh] bg-slate-950 flex text-white">
+      <div className="w-[100dvw] h-[100dvh] bg-slate-950 flex text-white">
         {/* Sidebar */}
         <div className="w-40 bg-black border-r-2 border-teal-500 flex flex-col py-6 items-stretch">
           <div className="text-teal-500 text-[11px] tracking-[0.3em] px-4 pb-4 border-b border-slate-800 mb-2">MOCHIIMIND</div>
