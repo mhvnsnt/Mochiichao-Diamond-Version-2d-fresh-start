@@ -33,6 +33,20 @@ const ITEM_DETAILS: Record<string, { name: string; desc: string; pocket: string 
   [DATA_CARD_ID]: { name: 'Data Card', desc: 'Stores a captured creature\u2019s data. Swap it at the PC.', pocket: 'Storage' },
 };
 
+// Playtest 2026-12-12: the two corner sparkles were the text glyph
+// U+2726, which the player's chosen display font does not carry -
+// both rendered as empty tofu boxes on the live Bag screen (the
+// heart and star corners, U+2665/U+2605, render fine and stay as
+// text). Draw the sparkle as inline SVG instead, same 4-point
+// shape, colour, size and corner positions; font-independent.
+function CornerSparkle({ className }: { className: string }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className={`pointer-events-none select-none absolute w-[18px] h-[18px] ${className}`}>
+      <path d="M12 0c1.2 6.8 5.2 10.8 12 12-6.8 1.2-10.8 5.2-12 12-1.2-6.8-5.2-10.8-12-12C6.8 10.8 10.8 6.8 12 0z" />
+    </svg>
+  );
+}
+
 function ItemIcon({ id }: { id: string }) {
   const slot = ITEM_ICONS[id];
   if (slot?.assetUrl) return <img src={slot.assetUrl} alt="" className="w-8 h-8 shrink-0" />;
@@ -168,10 +182,10 @@ export default function BagView({ onBack }: { onBack: () => void }) {
   // non-interactive) and sit in the screen's padding corners.
   return (
     <div className="bag-y2k game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]" data-menu-layout={bagMenuLayout.entryId}>
-      <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 left-3 text-lime-200 text-lg">✦</span>
+      <CornerSparkle className="top-2 left-3 text-lime-200" />
       <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 right-3 text-yellow-300 text-lg">♥</span>
       <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-2 left-3 text-emerald-200 text-base">★</span>
-      <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-2 right-3 text-lime-300 text-base">✦</span>
+      <CornerSparkle className="bottom-2 right-3 text-lime-300" />
       <div className="flex justify-between items-center mb-4 shrink-0">
         <h2 className="game-title text-2xl">Bag</h2>
         <button onClick={() => { playCue('ui.cancel'); onBack(); }} className="game-button px-4 py-2 min-h-[48px]">Close</button>
