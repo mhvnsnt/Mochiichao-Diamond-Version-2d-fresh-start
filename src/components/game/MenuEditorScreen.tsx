@@ -647,12 +647,12 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
           <span className="font-black tracking-widest text-white text-sm">☰ {panelTitle(p.id)}</span>
           <span className="flex gap-1">
             <button
-              className="px-2 py-1 text-white font-bold min-h-[32px]"
+              className="px-2 py-1 text-white font-bold min-h-[48px] min-w-[48px]"
               onClick={(e) => { e.stopPropagation(); setPanels((ps) => ps.map((x) => (x.id === p.id ? { ...x, minimized: !x.minimized } : x))); }}
               aria-label={p.minimized ? "Restore panel" : "Minimize panel"}
             >{p.minimized ? "▢" : "—"}</button>
             <button
-              className="px-2 py-1 text-white font-bold min-h-[32px]"
+              className="px-2 py-1 text-white font-bold min-h-[48px] min-w-[48px]"
               onClick={(e) => { e.stopPropagation(); closePanel(p.id); }}
               aria-label="Close panel"
             >✕</button>
@@ -665,7 +665,7 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
                 value={filter}
                 onChange={(e) => setFilter(e.target.value)}
                 placeholder="Find a section… (title, cloud, pause…)"
-                className="w-full bg-black/40 border border-white/30 rounded px-3 py-2 text-white min-h-[44px] mb-2"
+                className="w-full bg-black/40 border border-white/30 rounded px-3 py-2 text-white min-h-[48px] mb-2"
               />
             )}
             {rows.map((row, i) => (
@@ -765,7 +765,7 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
             <button
               key={p.id}
               onClick={() => { setPanels((ps) => ps.map((x) => (x.id === p.id ? { ...x, minimized: false } : x))); setActivePanel(p.id); }}
-              className="px-3 py-2 rounded bg-[#16233a] border border-white/50 text-white text-xs font-bold min-h-[44px]"
+              className="px-3 py-2 rounded bg-[#16233a] border border-white/50 text-white text-xs font-bold min-h-[48px]"
             >▢ {panelTitle(p.id)}</button>
           ))}
         </div>

@@ -245,12 +245,12 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
             {transport === 'playing'
-              ? <button className="game-button" onClick={stopAll}>■ STOP</button>
-              : <button className="game-button" onClick={() => void play()} disabled={channels.length === 0 || transport === 'loading'}>{transport === 'loading' ? 'LOADING…' : '▶ PLAY'}</button>}
-            <button className="game-button" onClick={newProject}>NEW (empty project)</button>
-            <button className="game-button" onClick={loadDefault}>LOAD DEFAULT</button>
-            <button className="game-button" onClick={() => setWinPos(null)}>DOCK</button>
-            <button className="game-button" onClick={onBack}>◄ BACK TO SETTINGS</button>
+              ? <button className="game-button min-h-[48px]" onClick={stopAll}>■ STOP</button>
+              : <button className="game-button min-h-[48px]" onClick={() => void play()} disabled={channels.length === 0 || transport === 'loading'}>{transport === 'loading' ? 'LOADING…' : '▶ PLAY'}</button>}
+            <button className="game-button min-h-[48px]" onClick={newProject}>NEW (empty project)</button>
+            <button className="game-button min-h-[48px]" onClick={loadDefault}>LOAD DEFAULT</button>
+            <button className="game-button min-h-[48px]" onClick={() => setWinPos(null)}>DOCK</button>
+            <button className="game-button min-h-[48px]" onClick={onBack}>◄ BACK TO SETTINGS</button>
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
@@ -258,7 +258,7 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
               <input type="range" min={0} max={1.5} step={0.01} value={masterGain} onChange={(e) => setMasterGain(Number(e.target.value))} style={{ marginLeft: '0.5rem' }} />
               {' '}{Math.round(masterGain * 100)}%
             </label>
-            <button className="game-button" onClick={() => setMasterMuted((m) => !m)}>{masterMuted ? 'UNMUTE MASTER' : 'MUTE MASTER'}</button>
+            <button className="game-button min-h-[48px]" onClick={() => setMasterMuted((m) => !m)}>{masterMuted ? 'UNMUTE MASTER' : 'MUTE MASTER'}</button>
             {transport === 'error' && <span style={{ color: '#ef4444' }}>Playback error: {loadError}</span>}
             {loadError && transport !== 'error' && <span style={{ color: '#ef4444' }}>{loadError}</span>}
           </div>
@@ -277,7 +277,7 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
                 <StdWindow key={ch.stem.id} selected={ch.solo} style={{ minWidth: '170px', flex: '0 0 auto' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
                     <strong>{ch.stem.label}</strong>
-                    <button className="game-button" onClick={() => deleteChannel(ch.stem.id)} title={`Delete ${ch.stem.label} from this project (file is kept)`}>✕ DELETE</button>
+                    <button className="game-button min-h-[48px]" onClick={() => deleteChannel(ch.stem.id)} title={`Delete ${ch.stem.label} from this project (file is kept)`}>✕ DELETE</button>
                   </div>
                   <div style={{ fontSize: '0.8rem', opacity: 0.8 }}>{ch.stem.kind === 'vocal' ? 'Vocal layer' : 'Title v3 stem'} • {MIXER_LOOP_SECONDS}s loop</div>
                   <label style={{ display: 'block', marginTop: '0.5rem' }}>VOL {Math.round(ch.gain * 100)}%
@@ -287,8 +287,8 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
                     <input type="range" min={-1} max={1} step={0.01} value={ch.pan} onChange={(e) => patchChannel(ch.stem.id, { pan: Number(e.target.value) })} style={{ width: '100%' }} />
                   </label>
                   <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.5rem' }}>
-                    <button className="game-button" onClick={() => patchChannel(ch.stem.id, { muted: !ch.muted })}>{ch.muted ? 'UNMUTE' : 'MUTE'}</button>
-                    <button className="game-button" onClick={() => patchChannel(ch.stem.id, { solo: !ch.solo })}>{ch.solo ? 'UNSOLO' : 'SOLO'}</button>
+                    <button className="game-button min-h-[48px]" onClick={() => patchChannel(ch.stem.id, { muted: !ch.muted })}>{ch.muted ? 'UNMUTE' : 'MUTE'}</button>
+                    <button className="game-button min-h-[48px]" onClick={() => patchChannel(ch.stem.id, { solo: !ch.solo })}>{ch.solo ? 'UNSOLO' : 'SOLO'}</button>
                   </div>
                 </StdWindow>
               ))}

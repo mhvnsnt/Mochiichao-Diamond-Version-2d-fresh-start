@@ -27,14 +27,14 @@ export default function SpriteGenerator() {
         type="text" 
         value={promptDesc}
         onChange={(e) => setPromptDesc(e.target.value)}
-        className="w-full bg-slate-950 border border-slate-800 text-teal-50 px-3 py-2 rounded focus:outline-none focus:border-teal-500 transition-colors"
+        className="w-full bg-slate-950 border border-slate-800 text-teal-50 px-3 py-2 rounded focus:outline-none focus:border-teal-500 transition-colors min-h-[48px]"
         placeholder="e.g. fire breathing turtle"
       />
 
       <button 
         onClick={handleGenerate} 
         disabled={isForgin}
-        className="bg-slate-800 hover:bg-slate-700 text-teal-400 font-bold py-2 rounded transition-colors disabled:opacity-50 uppercase tracking-wider text-sm"
+        className="bg-slate-800 hover:bg-slate-700 text-teal-400 font-bold py-2 rounded transition-colors disabled:opacity-50 uppercase tracking-wider text-sm min-h-[48px]"
       >
         {isForgin ? "Connecting to Grid..." : "Forge Sprite"}
       </button>
