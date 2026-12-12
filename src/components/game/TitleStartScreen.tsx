@@ -31,7 +31,10 @@ import {
  *      never black: if the video fails to load AND the Pixi canvas
  *      fails, the painting is still there behind everything.
  *   0. video (when it loads) — autoplay, loop, muted, playsInline,
- *      object-cover, full host. Only the selected preset's video
+ *      object-contain, full host (contain, not cover: the preset
+ *      video has PRESS START baked in, and cover cropped it off
+ *      the bottom on wide hosts — playtest 2026-12-12; the painted
+ *      background layer fills the bars). Only the selected preset's video
  *      chunk is lazy-loaded (titleStartScreens.ts loaders).
  *   1. TitleScene canvas — biome drift/weather/figure/effects.
  *      hideBackground=true while the video plays, so the video
@@ -192,7 +195,7 @@ export default function TitleStartScreen({
         <video
           key={preset.id}
           src={videoUrl}
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-contain"
           autoPlay
           loop
           muted
