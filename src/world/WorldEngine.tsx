@@ -1904,9 +1904,18 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
             if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") { move(1, 0); setHeldDir({ dx: 1, dy: 0 }); }
           }
         }
+        // Playtest 2026-12-12: holding confirm (Enter/Space) through
+        // the end of a dialogue closed it, then OS auto-repeat
+        // keydowns landed here in the overworld and interact()
+        // immediately re-opened the same dialogue, so the pages
+        // looped and never stayed closed (clicking the on-screen A,
+        // which does not repeat, closed cleanly). Movement keys
+        // above already ignore auto-repeat; confirm does too, so
+        // talking again takes a fresh press, as in the decomps'
+        // new-press field input.
         if (isConfirmKey(e, buttonMode)) {
           e.preventDefault();
-          interact();
+          if (!e.repeat) interact();
         }
         if (e.key === "Escape" || e.key === "x") {
           e.preventDefault();
@@ -1964,7 +1973,10 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
         // player could never leave the banner.
         if (isConfirmKey(e, buttonMode)) {
           e.preventDefault();
-          finishBattleEnd();
+          // Same auto-repeat guard as overworld confirm above: a
+          // held confirm must not carry through the banner into an
+          // overworld interact.
+          if (!e.repeat) finishBattleEnd();
         }
       } else if (screen === "dialog") {
         // v4: Enter/Space advance is handled inside DialogueBox
