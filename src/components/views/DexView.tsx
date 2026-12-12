@@ -569,7 +569,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
                 value={gen2Search}
                 onChange={(e) => setGen2Search(e.target.value)}
                 placeholder="Number or name…"
-                className="w-full bg-black/40 border border-white/30 rounded px-2 py-1 text-white mt-2 min-h-[40px]"
+                className="w-full bg-black/40 border border-white/30 rounded px-2 py-1 text-white mt-2 min-h-[48px]"
               />
             </div>
           </div>
