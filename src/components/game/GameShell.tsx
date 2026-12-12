@@ -232,8 +232,8 @@ export function WorldHud({ mapName, timeLabel, goalLabel, onMenu, onRoster }: { 
     >
       <div className="game-panel px-3 py-2 pointer-events-auto">
         <div className="font-bold text-white text-sm leading-tight">{mapName}</div>
-        {timeLabel && <div className="text-xs text-slate-300">{timeLabel}</div>}
-        <div className="text-xs text-slate-300">{party.length === 0 ? 'No partner yet' : `${party.length} in team`}</div>
+        {timeLabel && <div className="text-xs text-slate-100 font-semibold">{timeLabel}</div>}
+        <div className="text-xs text-slate-100 font-semibold">{party.length === 0 ? 'No partner yet' : `${party.length} in team`}</div>
         {goalLabel && <div className="text-xs text-yellow-300 font-bold">{goalLabel}</div>}
       </div>
       <div className="flex gap-2 pointer-events-auto items-start">
