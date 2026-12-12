@@ -242,6 +242,7 @@ export function PauseMenu({ onClose, onRoster, onShop, onSaveLoad, onQuitToTitle
         <h2 className="game-title text-2xl text-center mb-2">{pauseCfg.title}</h2>
         <MenuList items={items} selected={safeSelected} onSelect={setSelected} gapPx={pauseMenuLayout.overrides.rowSpacing} />
         {pauseMenuLayout.overrides.helpBar !== false && <MenuHelpLine text={items[safeSelected]?.help || ''} />}
+        <div className="text-center text-xs text-slate-200" role="note">Arrows / W S move - Enter / Z select - Esc / X back</div>
         <AnnouncementsSection />
       </UiPanel>
     </div>
