@@ -706,7 +706,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
             <div className="bg-black/70 overflow-hidden mt-1 border border-white/20" style={{ height: hbStyle.height, borderRadius: hbStyle.radius }}>
               <div className="h-full transition-all duration-300" style={{ width: `${playerPct}%`, backgroundColor: hpColor(playerPct), backgroundImage: hbStyle.segmented ? 'repeating-linear-gradient(90deg, transparent 0 8px, rgba(0,0,0,0.35) 8px 10px)' : undefined }} />
             <div className="flex items-center gap-2 mt-1">
-              <span className="text-[9px] font-bold text-sky-300 tracking-widest">EXP</span>
+              <span className="text-[11px] font-bold text-sky-300 tracking-widest">EXP</span>
               <div className="flex-1 bg-black/70 overflow-hidden border border-white/20" style={{ height: 4, borderRadius: 2 }}>
                 <div className="h-full transition-all duration-300" style={{ width: `${playerExpFrac * 100}%`, backgroundColor: '#38b6ff' }} />
               </div>

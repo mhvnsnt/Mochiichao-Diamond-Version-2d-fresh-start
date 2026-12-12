@@ -3279,7 +3279,7 @@ const finishDialog = () => {
                     <div className="mb-4 flex justify-center group-hover:scale-110 transition-transform"><CreaturePortrait speciesId={s.id} view="front" size={72} /></div>
                     <div style={{ color: s.color }} className="font-black text-lg tracking-wider mb-1">{s.name}</div>
                     <div className="text-slate-400 text-xs mb-2">{s.type} Type</div>
-                    <div className="text-slate-500 text-[10px] leading-relaxed">{s.desc.substring(0, 60)}...</div>
+                    <div className="text-slate-500 text-[11px] leading-relaxed">{s.desc.substring(0, 60)}...</div>
                   </button>
                 ))}
               </div>
@@ -3298,7 +3298,7 @@ const finishDialog = () => {
       <div className="w-screen h-[100dvh] bg-slate-950 flex text-white">
         {/* Sidebar */}
         <div className="w-40 bg-black border-r-2 border-teal-500 flex flex-col py-6 items-stretch">
-          <div className="text-teal-500 text-[10px] tracking-[0.3em] px-4 pb-4 border-b border-slate-800 mb-2">MOCHIIMIND</div>
+          <div className="text-teal-500 text-[11px] tracking-[0.3em] px-4 pb-4 border-b border-slate-800 mb-2">MOCHIIMIND</div>
           {["team", "dex", "badges", "save"].map(t => (
             <button 
               key={t} onClick={() => setMenuTab(t)}
@@ -3348,13 +3348,13 @@ const finishDialog = () => {
                         <span className="text-white font-bold text-lg">{m.name}</span>
                         <span className="text-slate-400 text-xs tracking-wider">Lv.{m.level}</span>
                       </div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest mb-3" style={{ color: tc }}>{m.type} TYPE</div>
+                      <div className="text-[11px] uppercase font-bold tracking-widest mb-3" style={{ color: tc }}>{m.type} TYPE</div>
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="text-slate-500 text-[10px]">HP</span>
+                        <span className="text-slate-500 text-[11px]">HP</span>
                         <div className="flex-1 bg-slate-950 rounded-full h-2 overflow-hidden">
                           <div className="h-full rounded-full transition-all" style={{ width: `${hpPct}%`, background: hpPct > 50 ? "#4caf50" : hpPct > 20 ? "#ff9800" : "#f44336" }} />
                         </div>
-                        <span className="text-slate-400 text-[10px] w-8 text-right">{hp}/{m.maxHp}</span>
+                        <span className="text-slate-400 text-[11px] w-8 text-right">{hp}/{m.maxHp}</span>
                       </div>
                     </div>
                   </div>
@@ -3375,7 +3375,7 @@ const finishDialog = () => {
                     <div key={m.id} className="bg-slate-900 border rounded-lg p-3 text-center" style={{ borderColor: `${tc}44` }}>
                       <div className="mb-2 flex justify-center"><CreaturePortrait speciesId={m.speciesId || m.id} view="front" size={48} /></div>
                       <div className="text-white text-sm font-bold tracking-wide">{m.name}</div>
-                      <div className="text-[10px] uppercase mt-1" style={{ color: tc }}>{m.type}</div>
+                      <div className="text-[11px] uppercase mt-1" style={{ color: tc }}>{m.type}</div>
                     </div>
                   )
                 })}
@@ -3602,7 +3602,7 @@ const finishDialog = () => {
                    <h3 className="font-bold tracking-wide sm:tracking-wider text-[13px] sm:text-base truncate min-w-0">{enemy.name || enemy.nickname || SPECIES_DB[enemy.speciesId || enemy.id]?.name}</h3>
                    <span className="text-slate-400 text-xs shrink-0">Lv.{enemy.level}</span>
                  </div>
-                 <div className="text-[10px] tracking-widest uppercase mb-2" style={{ color: typeColor }}>{enemy.type || SPECIES_DB[enemy.speciesId || enemy.id]?.types[0]} TYPE</div>
+                 <div className="text-[11px] tracking-widest uppercase mb-2" style={{ color: typeColor }}>{enemy.type || SPECIES_DB[enemy.speciesId || enemy.id]?.types[0]} TYPE</div>
                  <div className="h-2 bg-slate-800 rounded-full overflow-hidden">
                    <div className="h-full transition-all duration-500" style={{ width: `${enemyHpPct}%`, background: hpColor(enemyHpPct) }} />
                  </div>
@@ -3635,7 +3635,7 @@ const finishDialog = () => {
                      (PRESENTATION-SPEC.md §2); the payoff sweep
                      animates this gauge, in this box. */}
                  <div className="flex items-center gap-2 mt-1.5">
-                   <span className="text-[9px] font-bold text-sky-300 tracking-widest">EXP</span>
+                   <span className="text-[11px] font-bold text-sky-300 tracking-widest">EXP</span>
                    <div className="flex-1 h-1.5 bg-slate-800 rounded-full overflow-hidden">
                      <div className="h-full" style={{ width: `${databoxExpFrac * 100}%`, background: "#38b6ff" }} />
                    </div>
@@ -3712,7 +3712,7 @@ const finishDialog = () => {
                          className="bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded text-left p-2 transition-colors flex flex-col justify-center min-w-0"
                        >
                           <span className="font-bold text-white text-[12px] sm:text-[13px] leading-tight w-full line-clamp-2">{mDisplay}</span>
-                          <span className="text-[10px] mt-1 truncate w-full" style={{ color: TYPE_COLORS[mType] || "#888" }}>{mType} | PWR {mPower || '-'}</span>
+                          <span className="text-[11px] mt-1 truncate w-full" style={{ color: TYPE_COLORS[mType] || "#888" }}>{mType} | PWR {mPower || '-'}</span>
                        </button>
                      )
                    })}
@@ -3768,7 +3768,7 @@ const finishDialog = () => {
                          className="bg-slate-900 hover:bg-slate-800 disabled:opacity-40 border border-amber-700/60 rounded text-left p-2 flex flex-col justify-center min-w-0"
                        >
                          <span className="font-bold text-white text-[13px] leading-tight">Mend Patch ×{mendCount}</span>
-                         <span className="text-[10px] mt-1 text-slate-400">Restores 50 HP to one partner</span>
+                         <span className="text-[11px] mt-1 text-slate-400">Restores 50 HP to one partner</span>
                        </button>
                        <div className="text-[11px] text-slate-400 leading-snug">
                          {mendCount <= 0 ? "No Mend Patches left — the MochiiPlex clerk sells them." : damaged.length === 0 ? "No partner needs healing right now." : "Pick the partner to heal. Using an item uses your turn."}

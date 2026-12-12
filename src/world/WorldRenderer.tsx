@@ -89,7 +89,7 @@ export function renderTile({ tile, vx, vy, viewH, TILE_SIZE, isPlayer, npc, isNi
          }}>
            {sprite}
          </span>
-         <div style={{ position:"absolute", bottom:-2, color:"rgba(0,220,255,0.7)", fontSize:10, lineHeight:1 }}>
+         <div style={{ position:"absolute", bottom:-2, color:"rgba(0,220,255,0.7)", fontSize:11, lineHeight:1 }}>
            {{ "down":"▼", "up":"▲", "left":"◄", "right":"►" }[playerDir as string]}
          </div>
       </div>

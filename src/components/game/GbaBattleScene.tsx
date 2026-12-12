@@ -49,7 +49,7 @@ function HpBar({ cur, max }: { cur: number; max: number }) {
   const col = pct > 50 ? '#58d858' : pct > 20 ? '#f8c800' : '#f84040';
   return (
     <div className="flex items-center gap-1">
-      <span className="text-[10px] font-black px-1 rounded-sm" style={{ background: '#404040', color: '#f8b000', lineHeight: '12px' }}>HP</span>
+      <span className="text-[11px] font-black px-1 rounded-sm" style={{ background: '#404040', color: '#f8b000', lineHeight: '12px' }}>HP</span>
       <div className="flex-1 h-[8px] rounded-sm" style={{ background: '#484848', border: '2px solid #303030' }}>
         <div className="h-full" style={{ width: `${pct}%`, background: col, transition: 'width 700ms linear, background 300ms', boxShadow: 'inset 0 -2px 0 rgba(0,0,0,0.2)' }} />
       </div>
@@ -72,7 +72,7 @@ function InfoBox({ mon, showNumbers, side }: { mon: any; showNumbers: boolean; s
       {showNumbers && <div className="gba-text text-right font-black text-[15px] leading-tight mt-0.5">{cur}/ {max}</div>}
       {showNumbers && (
         <div className="flex items-center gap-1 mt-0.5">
-          <span className="text-[9px] font-black" style={{ color: '#4060c0' }}>EXP</span>
+          <span className="text-[11px] font-black" style={{ color: '#4060c0' }}>EXP</span>
           <div className="flex-1 h-[4px]" style={{ background: '#303030' }}><div className="h-full" style={{ width: `${xpPct}%`, background: '#40c8f8', transition: 'width 600ms' }} /></div>
         </div>
       )}
