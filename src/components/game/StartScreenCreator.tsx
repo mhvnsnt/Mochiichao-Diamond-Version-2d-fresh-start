@@ -93,14 +93,20 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
     return () => clearTimeout(timer);
   }, []);
 
-  // B: BACK (Escape / b) returns to Menu Creator. Arrow/Enter keys
-  // are handled by the row buttons; this screen adds no global
+  // B: BACK (Escape / X / b) returns to Menu Creator. Arrow/Enter
+  // keys are handled by the row buttons; this screen adds no global
   // cursor handling so it cannot fight SettingsScreen's handler.
   // In export mode B/Escape returns to the editor, never out of
-  // the creator mid-recording.
+  // the creator mid-recording. Typing in the preset-name field is
+  // never hijacked (creator-screen audit 2026-12-13: typing 'b'
+  // in the name used to exit the screen; Escape there just blurs,
+  // same as Sound/Music Creator).
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' || e.key.toLowerCase() === 'b') {
+      const el = e.target as HTMLElement | null;
+      const typing = !!el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable);
+      if (typing) { if (e.key === 'Escape') el?.blur(); return; }
+      if (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') {
         e.preventDefault();
         if (exportMode) { if (!recording) setExportMode(false); return; }
         onBack();
