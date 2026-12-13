@@ -563,7 +563,11 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
       const tag = (document.activeElement?.tagName || "").toLowerCase();
-      if (tag === "input" || tag === "textarea") return; // typing targets exempt
+      const typing = tag === "input" || tag === "textarea" || tag === "select" || !!(document.activeElement as HTMLElement | null)?.isContentEditable;
+      if (typing) { // fields own their keys (filter/row inputs): Escape just blurs, same guard as Settings/creators (PRs #546/#547)
+        if (e.key === "Escape") { e.preventDefault(); (document.activeElement as HTMLElement).blur(); }
+        return;
+      }
       const rows = rowsFor(activePanel);
       const cur = rows[Math.min(cursor, Math.max(0, rows.length - 1))];
       if (e.key === "ArrowUp") { e.preventDefault(); setCursor((c) => (c - 1 + rows.length) % rows.length); }
@@ -571,7 +575,7 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
       else if (e.key === "ArrowLeft") { e.preventDefault(); cur?.onLeft?.(); }
       else if (e.key === "ArrowRight") { e.preventDefault(); cur?.onRight?.(); }
       else if (e.key === "Enter") { e.preventDefault(); if (cur?.onSelect) cur.onSelect(); else cur?.onRight?.(); }
-      else if (e.key === "Escape" || e.key.toLowerCase() === "b") {
+      else if (e.key === "Escape" || e.key.toLowerCase() === "b" || e.key.toLowerCase() === "x") { // X = B parity, same as every other screen
         e.preventDefault();
         if (activePanel === "EDITOR") saveAndBack();
         else closePanel(activePanel);
@@ -756,7 +760,7 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
         <MenuStagePreview cfg={draft} onOpenPanels={() => openPanel("PANELS")} />
         {busy && <div className="text-center text-teal-300 text-sm font-bold py-2">{busy}</div>}
         {savedMsg && <div className="text-center text-teal-300 text-sm font-bold py-2">{savedMsg}</div>}
-        <div className="text-center text-slate-300 text-xs py-1">A: SELECT · LEFT/RIGHT: CHANGE · B: CLOSE PANEL (EDITOR panel: SAVE + BACK)</div>
+        <div className="text-center text-slate-300 text-xs py-1">A: SELECT · LEFT/RIGHT: CHANGE · B/X: CLOSE PANEL (EDITOR panel: SAVE + BACK)</div>
       </div>
       {panels.filter((p) => !p.minimized).map(renderPanel)}
       {minimized.length > 0 && (
