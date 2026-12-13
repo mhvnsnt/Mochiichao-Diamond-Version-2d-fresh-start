@@ -69,6 +69,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     if (moveIdx >= 0) setFighters(fs => { const next = [...fs]; const pp = [...next[0].pp]; pp[moveIdx] = Math.max(0, (pp[moveIdx] ?? 0) - 1); next[0] = { ...next[0], pp }; return next; });
     const move = MOVES_DB[moveId];
     const dmg = move ? Math.max(1, Math.floor(move.bp / 2) + 5) : 5;
+    // Accuracy counts like Pokemon: a move below 100 can miss (the
+    // Arena used to always hit, so Hydro Surge acc 80 / Inferno Wave
+    // acc 85 / Leaf Blast acc 95 never missed here). acc <= 0 is the
+    // never-miss encoding in the move pool. PP is still spent on a
+    // miss, and the enemy still gets its reply.
+    const hit = !move || move.acc <= 0 || move.acc >= 100 || Math.random() * 100 < move.acc;
+    const effDmg = hit ? dmg : 0;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
     if (targetIdx === -1) return;
     setActing(0);
@@ -76,15 +83,15 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     schedule(() => {
       setFighters(fs => {
         const next = [...fs];
-        next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - dmg) };
+        next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - effDmg) };
         return next;
       });
-      setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} took ${dmg} damage!`]);
+      setLog(l => [...l.slice(-8), hit ? `${fighters[targetIdx].name} took ${effDmg} damage!` : `${fighters[0].name}'s attack missed!`]);
       // Turn lock: acting stays set until the enemy reply resolves
       // (Pokemon turn order). Clearing it here let move spam during
       // the reply window queue extra player turns.
       const remaining = fighters.filter((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0).length;
-      if (remaining === 0 && fighters[targetIdx].hp - dmg <= 0) {
+      if (remaining === 0 && fighters[targetIdx].hp - effDmg <= 0) {
         setLog(l => [...l.slice(-8), 'Arena victory! +100 CR.']);
         gainWallet(100);
         setActing(null);
@@ -92,8 +99,8 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       } else {
         // Enemy replies with a basic hit. A fainted enemy never replies:
         // its living partner answers instead (Pokemon faint order).
-        const replyIdx = fighters[targetIdx].hp - dmg > 0 ? targetIdx : fighters.findIndex((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0);
-        if (fighters[targetIdx].hp - dmg <= 0) {
+        const replyIdx = fighters[targetIdx].hp - effDmg > 0 ? targetIdx : fighters.findIndex((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0);
+        if (fighters[targetIdx].hp - effDmg <= 0) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
         }
         if (replyIdx === -1) { setActing(null); return; }
@@ -245,7 +252,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
             <button key={i} disabled={over || acting !== null || fighters[0].hp <= 0 || (fighters[0].pp[i] ?? 0) <= 0} onClick={() => doMove(mId)} onMouseEnter={() => { if (!over && acting === null && fighters[0].hp > 0) setSelectedMove(i); }} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove && !over && acting === null && fighters[0].hp > 0 ? 'ring-2 ring-yellow-300' : ''}`}>
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
-              {MOVES_DB[mId] && <span className="block text-[11px] text-slate-300 truncate">{MOVES_DB[mId].type} • {MOVES_DB[mId].cat} • Pow {MOVES_DB[mId].bp > 0 ? MOVES_DB[mId].bp : '—'} • PP {fighters[0].pp[i] ?? 0}/{MOVES_DB[mId].pp}</span>}
+              {MOVES_DB[mId] && <span className="block text-[11px] text-slate-300 truncate">{MOVES_DB[mId].type} • {MOVES_DB[mId].cat} • Pow {MOVES_DB[mId].bp > 0 ? MOVES_DB[mId].bp : '—'} • Acc {MOVES_DB[mId].acc > 0 ? MOVES_DB[mId].acc : '—'} • PP {fighters[0].pp[i] ?? 0}/{MOVES_DB[mId].pp}</span>}
             </button>
           ))}
         </div>
