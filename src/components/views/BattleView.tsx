@@ -166,6 +166,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
   // before this batch — this is its first, PLAYER_TURN only.
   const buttonMode = useGameStore(s => s.settings.buttonMode);
   const [switchOptions, setSwitchOptions] = useState<Array<{ idx: number; m: MochiiInstance }> | null>(null);
+  const [switchCursor, setSwitchCursor] = useState(0);
   const pendingRef = useRef<{ damage: number; text: string; attacker: 'player' | 'enemy'; moveId: string; damageFraction: number; isCrit: boolean; typeMultiplier: number } | null>(null);
   const logRef = useRef<HTMLDivElement>(null);
   // Resolver wiring (PR #107 -> live BattleView): one resolveTurn call per
@@ -451,6 +452,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
         .filter(o => o.m.hp > 0);
       if (battleStyle === 'SHIFT' && aliveOpts.length > 0) {
         pushLog('Choose your next Mochiichao!');
+        setSwitchCursor(0);
         setSwitchOptions(aliveOpts);
         setBState('SWITCH_CHOICE');
         return;
@@ -650,6 +652,41 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
     return () => window.removeEventListener('keydown', handler);
   }, [bState, switchOptions, buttonMode, selectedMove, playerActive]);
 
+  // Switch-choice keyboard (the NEED noted above, same cursor
+  // series as Dex #486 / Team #487 / Bag #488 / Shop #489 /
+  // PC #490 / move grid #491): when SHIFT style offers the
+  // replacement list it was click-only, so a keyboard player
+  // whose creature fainted was stuck. Arrows/WASD cycle the
+  // cursor with wrap; confirm (Enter/Space, L in L_EQUALS_A)
+  // sends the highlighted creature through the exact click
+  // action. No cancel: Pokemon's forced switch has no B exit
+  // either, and none is invented here.
+  useEffect(() => {
+    if (!switchOptions || switchOptions.length === 0) return;
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const fwd = e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'd' || e.key === 'D' || e.key === 's' || e.key === 'S';
+      const back = e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'a' || e.key === 'A' || e.key === 'w' || e.key === 'W';
+      if (fwd || back) {
+        e.preventDefault();
+        playCue('ui.cursor');
+        setSwitchCursor(c => ((Math.min(c, switchOptions.length - 1) + (fwd ? 1 : -1)) % switchOptions.length + switchOptions.length) % switchOptions.length);
+        return;
+      }
+      if (isConfirmKey(e, buttonMode)) {
+        e.preventDefault();
+        if (e.repeat) return;
+        const o = switchOptions[Math.min(switchCursor, switchOptions.length - 1)];
+        if (!o) return;
+        pushLog(`Go! ${o.m.nickname}!`); playCue('battle.switch'); void playCry(o.m.speciesId); resetPlayerCarried(o.idx); setActiveIdx(o.idx); setSwitchOptions(null); setBState('PLAYER_TURN');
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [switchOptions, switchCursor, buttonMode]);
+
   useEffect(() => {
     if (bState === 'ENEMY_TURN' && enemy && playerActive) {
       const t = setTimeout(() => {
@@ -794,8 +831,8 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
           <div className="mx-3 mt-2 game-panel p-3">
             <div className="text-white font-bold text-sm mb-2">Choose your next Mochiichao! (BATTLE STYLE: SHIFT)</div>
             <div className="flex flex-wrap gap-2">
-              {switchOptions.map(o => (
-                <button key={o.idx} onClick={() => { pushLog(`Go! ${o.m.nickname}!`); playCue('battle.switch'); void playCry(o.m.speciesId); resetPlayerCarried(o.idx); setActiveIdx(o.idx); setSwitchOptions(null); setBState('PLAYER_TURN'); }} className="game-button px-3 py-2 text-sm font-bold min-h-[48px]">
+              {switchOptions.map((o, i) => (
+                <button key={o.idx} onClick={() => { pushLog(`Go! ${o.m.nickname}!`); playCue('battle.switch'); void playCry(o.m.speciesId); resetPlayerCarried(o.idx); setActiveIdx(o.idx); setSwitchOptions(null); setBState('PLAYER_TURN'); }} onMouseMove={() => { if (i !== switchCursor) { playCue('ui.cursor'); setSwitchCursor(i); } }} className={`game-button px-3 py-2 text-sm font-bold min-h-[48px] ${i === switchCursor ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}>
                   {o.m.nickname} (Lv.{o.m.level}, {Math.ceil(o.m.hp)}/{o.m.maxHp} HP)
                 </button>
               ))}
