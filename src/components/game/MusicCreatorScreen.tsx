@@ -82,10 +82,10 @@ export default function MusicCreatorScreen({ onBack }: { onBack: () => void }) {
       const typing = !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
       if (typing) { if (e.key === "Escape") el?.blur(); return; }
       const tracks = spec.tracks.length;
-      if (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B") {
+      if (!e.repeat && (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B")) { // held back fires once, no cascade underneath
         e.preventDefault(); stop(); onBack(); return;
       }
-      if (e.key === "p" || e.key === "P") { e.preventDefault(); if (playing) stop(); else play(); return; }
+      if ((e.key === "p" || e.key === "P") && !e.repeat) { // held play/pause toggle fires once e.preventDefault(); if (playing) stop(); else play(); return; }
       if (e.key === "q" || e.key === "Q") { e.preventDefault(); setBar((bar - 1 + spec.bars) % spec.bars); return; }
       if (e.key === "e" || e.key === "E") { e.preventDefault(); setBar((bar + 1) % spec.bars); return; }
       const right = e.key === "ArrowRight" || e.key === "d" || e.key === "D";

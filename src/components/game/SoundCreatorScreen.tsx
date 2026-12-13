@@ -36,7 +36,7 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
       const el = e.target as HTMLElement | null;
       const typing = !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
       if (typing) { if (e.key === "Escape") el?.blur(); return; }
-      if (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B") {
+      if (!e.repeat && (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B")) { // held back fires once, no cascade to the screen underneath
         e.preventDefault(); onBack();
       }
     };

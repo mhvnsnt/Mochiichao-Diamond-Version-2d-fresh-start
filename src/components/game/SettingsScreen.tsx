@@ -590,7 +590,7 @@ export default function SettingsScreen({ onBack, onViewTitle }: { onBack: () => 
       else if (e.key === 'ArrowLeft') { e.preventDefault(); rows[safeCursor]?.onLeft(); }
       else if (e.key === 'ArrowRight') { e.preventDefault(); rows[safeCursor]?.onRight(); }
       else if (isConfirmKey(e, draft.buttonMode) && !e.repeat) { e.preventDefault(); const r = rows[safeCursor]; if (r?.onSelect) r.onSelect(); else r?.onRight(); } // held confirm fires once (PRs #551/#552 pattern): holding Enter must not cycle the row value / re-open screens on key-repeat
-      else if (e.key === 'Escape' || ((e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') && !isTypingTarget(e))) { // B-button parity: X backs out like Escape/B on every other screen (PRs #481-#496); B/X ignored while typing (preset-name input)
+      else if (!e.repeat && (e.key === 'Escape' || ((e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') && !isTypingTarget(e)))) { // held back fires once (#551-#555 pattern): repeats must not cascade subscreen -> SETTINGS -> save-and-back // B-button parity: X backs out like Escape/B on every other screen (PRs #481-#496); B/X ignored while typing (preset-name input)
         e.preventDefault();
         if (screen === 'SETTINGS') saveAndBack();
         else if (screen === 'MENU_CREATOR') setScreen('SETTINGS');
