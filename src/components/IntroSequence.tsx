@@ -158,6 +158,13 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
   // occupied slot (pendingOverwriteSlot) before starting over.
   const [saveSlotsMode, setSaveSlotsMode] = useState<'CONTINUE' | 'NEW_GAME'>('CONTINUE');
   const [pendingOverwriteSlot, setPendingOverwriteSlot] = useState<number | null>(null);
+  // Overwrite-confirm keyboard cursors (playtest 2026-12-13: both
+  // NEW GAME confirms were mouse-only — the main-menu one only
+  // cancelled on Escape/B, the slot one had no keys at all, so a
+  // keyboard player was stuck). Safe defaults: "No, go back" (1)
+  // and "Cancel" (2), same pattern as SaveMenu confirm-load #534.
+  const [overwriteCursor, setOverwriteCursor] = useState(1);
+  const [slotOverwriteCursor, setSlotOverwriteCursor] = useState(2);
   const settings = useGameStore(s => s.settings);
   const frameColor = frameAccent(settings.frame);
   const cursorGlyph = settings.cursorShape === 'DIAMOND' ? '◆' : settings.cursorShape === 'STAR' ? '✦' : settings.cursorShape === 'RING' ? '◎' : '►';
@@ -234,8 +241,14 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
     const itemCount = hasSaves ? 3 : 2;
     const handler = (e: KeyboardEvent) => {
       if (showOverwriteConfirm) {
-        if (e.key === 'Escape' || e.key.toLowerCase() === 'b') {
-          setShowOverwriteConfirm(false);
+        const k = e.key.toLowerCase();
+        if (e.key === 'Escape' || k === 'b' || k === 'x') {
+          e.preventDefault(); playUiBack(); setShowOverwriteConfirm(false);
+        } else if (['arrowleft', 'arrowright', 'arrowup', 'arrowdown', 'a', 'd', 'w', 's'].includes(k)) {
+          e.preventDefault(); playUiMove(); setOverwriteCursor(c => (c === 0 ? 1 : 0));
+        } else if ((e.key === 'Enter' || e.key === ' ' || k === 'z') && !e.repeat) {
+          e.preventDefault(); playUiConfirm(); setShowOverwriteConfirm(false);
+          if (overwriteCursor === 0) setPhase("SAVE_SLOTS");
         }
         return;
       }
@@ -249,14 +262,14 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
         const keys = hasSaves ? ['CONTINUE', 'NEW GAME', 'SETTINGS'] : ['NEW GAME', 'SETTINGS'];
         const key = keys[Math.min(mainSelected, keys.length - 1)];
         if (key === 'CONTINUE') { setSaveSlotsMode('CONTINUE'); setPhase("SAVE_SLOTS"); }
-        else if (key === 'NEW GAME') { setSaveSlotsMode('NEW_GAME'); if (hasSaves) setShowOverwriteConfirm(true); else setPhase("SAVE_SLOTS"); }
+        else if (key === 'NEW GAME') { setSaveSlotsMode('NEW_GAME'); if (hasSaves) { setOverwriteCursor(1); setShowOverwriteConfirm(true); } else setPhase("SAVE_SLOTS"); }
         else if (key === 'SETTINGS') setPhase("SETTINGS");
       }
       else if (e.key === 'Escape' || e.key.toLowerCase() === 'b') { playUiBack(); setPhase("TITLE"); }
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [phase, mainSelected, slots, showOverwriteConfirm, settings.buttonMode]);
+  }, [phase, mainSelected, slots, showOverwriteConfirm, overwriteCursor, settings.buttonMode]);
 
   // Boot / intro / title advance: any key or click skips to the next
   // phase (Pokemon any-key skip). Boot hold time is an implementation
@@ -355,6 +368,28 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
     window.addEventListener("keydown", h);
     return () => window.removeEventListener("keydown", h);
   }, [phase, pendingOverwriteSlot, slotCursor]);
+
+  // Slot overwrite confirm keyboard: Up/Down (W/S) cycle the three
+  // choices, Enter/Space/Z activates, Escape/X cancels. Cursor
+  // opens on Cancel (safe default). Click/hover unchanged.
+  useEffect(() => {
+    if (phase !== "SAVE_SLOTS" || pendingOverwriteSlot === null) return;
+    const h = (e: KeyboardEvent) => {
+      const k = e.key.toLowerCase();
+      if (e.key === 'Escape' || k === 'x') { e.preventDefault(); playUiBack(); setPendingOverwriteSlot(null); }
+      else if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || k === 's' || k === 'd') { e.preventDefault(); playUiMove(); setSlotOverwriteCursor(c => (c + 1) % 3); }
+      else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || k === 'w' || k === 'a') { e.preventDefault(); playUiMove(); setSlotOverwriteCursor(c => (c + 2) % 3); }
+      else if ((e.key === 'Enter' || e.key === ' ' || k === 'z') && !e.repeat) {
+        e.preventDefault(); playUiConfirm();
+        const slot = pendingOverwriteSlot;
+        if (slotOverwriteCursor === 0) { setPendingOverwriteSlot(null); setAutosaveHeldForSlot(slot); setSelectedSlot(slot); setPhase("PROF_INTRO_1"); }
+        else if (slotOverwriteCursor === 1) { const file = getSaves(slot).sort((a, b) => b.timestamp - a.timestamp)[0]; setPendingOverwriteSlot(null); if (file) { loadState(file.data); onEnterWorld(); } }
+        else setPendingOverwriteSlot(null);
+      }
+    };
+    window.addEventListener("keydown", h);
+    return () => window.removeEventListener("keydown", h);
+  }, [phase, pendingOverwriteSlot, slotOverwriteCursor]);
 
   useEffect(() => {
     if (phase === "BOOT" || phase === "INTRO" || phase === "TITLE") {
@@ -683,7 +718,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
         // and a save is only replaced when the player later saves over
         // a slot in-game (SaveMenu). No second save system was built.
         setSaveSlotsMode('NEW_GAME');
-        if (hasSaves) setShowOverwriteConfirm(true);
+        if (hasSaves) { setOverwriteCursor(1); setShowOverwriteConfirm(true); }
         else setPhase("SAVE_SLOTS");
       } else if (key === 'SETTINGS') {
         // Title/press/settings wiring: SETTINGS now opens the real
@@ -942,8 +977,8 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
               <div className="text-white font-bold text-lg mb-2">Start a new game?</div>
               <p className="text-sm text-slate-400 mb-4">You already have a save. Starting over will not erase it here — it is only replaced if you later save over a slot. Continue to save slots?</p>
               <div className="flex gap-2">
-                <button onClick={() => { setShowOverwriteConfirm(false); setPhase("SAVE_SLOTS"); }} className="game-button px-4 py-2 font-bold min-h-[48px] flex-1">Yes, continue</button>
-                <button onClick={() => setShowOverwriteConfirm(false)} className="game-button px-4 py-2 font-bold min-h-[48px] flex-1">No, go back</button>
+                <button onMouseEnter={() => setOverwriteCursor(0)} onClick={() => { setShowOverwriteConfirm(false); setPhase("SAVE_SLOTS"); }} className={`game-button px-4 py-2 font-bold min-h-[48px] flex-1 ${overwriteCursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}>{overwriteCursor === 0 ? '► ' : ''}Yes, continue</button>
+                <button onMouseEnter={() => setOverwriteCursor(1)} onClick={() => setShowOverwriteConfirm(false)} className={`game-button px-4 py-2 font-bold min-h-[48px] flex-1 ${overwriteCursor === 1 ? 'ring-2 ring-yellow-300' : ''}`}>{overwriteCursor === 1 ? '► ' : ''}No, go back</button>
               </div>
             </div>
           </div>
@@ -966,6 +1001,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
       const isNewGameOccupied = saveSlotsMode === 'NEW_GAME' && !!save;
                   if (save) {
                     if (isNewGameOccupied) {
+                      setSlotOverwriteCursor(2);
                       setPendingOverwriteSlot(slot);
                       return;
                     }
@@ -1029,9 +1065,9 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
                 This starts the Prof intro and starter pick for a new game in this slot. The old save is NOT erased here — autosaves for this slot are held until you save manually, and it is only replaced if you later save over this slot in-game.
               </p>
               <div className="flex flex-col gap-2">
-                <button onClick={() => { const s = pendingOverwriteSlot; setPendingOverwriteSlot(null); setAutosaveHeldForSlot(s); setSelectedSlot(s); setPhase("PROF_INTRO_1"); }} className="game-button px-4 py-2 font-bold min-h-[48px]">Start new game here</button>
-                <button onClick={() => { const file = getSaves(pendingOverwriteSlot).sort((a,b)=>b.timestamp-a.timestamp)[0]; setPendingOverwriteSlot(null); if (file) { loadState(file.data); onEnterWorld(); } }} className="game-button px-4 py-2 font-bold min-h-[48px]">Load this save instead</button>
-                <button onClick={() => setPendingOverwriteSlot(null)} className="game-button px-4 py-2 font-bold min-h-[48px]">Cancel</button>
+                <button onMouseEnter={() => setSlotOverwriteCursor(0)} onClick={() => { const s = pendingOverwriteSlot; setPendingOverwriteSlot(null); setAutosaveHeldForSlot(s); setSelectedSlot(s); setPhase("PROF_INTRO_1"); }} className={`game-button px-4 py-2 font-bold min-h-[48px] ${slotOverwriteCursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}>{slotOverwriteCursor === 0 ? '► ' : ''}Start new game here</button>
+                <button onMouseEnter={() => setSlotOverwriteCursor(1)} onClick={() => { const file = getSaves(pendingOverwriteSlot).sort((a,b)=>b.timestamp-a.timestamp)[0]; setPendingOverwriteSlot(null); if (file) { loadState(file.data); onEnterWorld(); } }} className={`game-button px-4 py-2 font-bold min-h-[48px] ${slotOverwriteCursor === 1 ? 'ring-2 ring-yellow-300' : ''}`}>{slotOverwriteCursor === 1 ? '► ' : ''}Load this save instead</button>
+                <button onMouseEnter={() => setSlotOverwriteCursor(2)} onClick={() => setPendingOverwriteSlot(null)} className={`game-button px-4 py-2 font-bold min-h-[48px] ${slotOverwriteCursor === 2 ? 'ring-2 ring-yellow-300' : ''}`}>{slotOverwriteCursor === 2 ? '► ' : ''}Cancel</button>
               </div>
             </div>
           </div>
