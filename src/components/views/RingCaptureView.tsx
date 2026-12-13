@@ -65,6 +65,12 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
       if (isHoldKey(e.key)) {
         e.preventDefault();
         if (!e.repeat) startHold();
+      } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+        e.preventDefault();
+        if (!e.repeat) cycleTarget(1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+        e.preventDefault();
+        if (!e.repeat) cycleTarget(-1);
       } else if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
         e.preventDefault();
         if (!e.repeat) { endHold(false); onBack(); }
@@ -93,6 +99,18 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
     }
   };
 
+  // Target select (queued 2026-12-12): the target only advanced
+  // after a catch, so there was no way to choose who to ring.
+  // Left/Right (A/D) or the Prev/Next buttons cycle the pool with
+  // wrap; switching resets loops/breaks/progress so a fresh target
+  // starts a fresh score. Held off while a ring is being drawn.
+  const cycleTarget = (dir: 1 | -1) => {
+    if (holding) return;
+    setTargetIdx(i => (i + dir + TARGETS.length) % TARGETS.length);
+    setLoops(0); setBreaks(0); setProgress(0);
+    setMessage('Hold the ring to draw loops. Fill it before it breaks!');
+  };
+
   return (
     <div className="game-screen flex flex-col p-4 sm:p-6 items-center bg-[#0b1526] overflow-y-auto">
       <div className="w-full max-w-lg flex justify-between items-center mb-4">
@@ -103,7 +121,11 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
         <div className="flex justify-center mb-2">
           <CreaturePortrait speciesId={targetId} view="front" size={128} showName />
         </div>
-        <div className="text-slate-300 text-sm">Target: {SPECIES_DB[targetId].name} · Lv. 5 · Loops: {loops} · Breaks: {breaks}</div>
+        <div className="text-slate-300 text-sm">Target {(targetIdx % TARGETS.length) + 1}/{TARGETS.length}: {SPECIES_DB[targetId].name} · Lv. 5 · Loops: {loops} · Breaks: {breaks}</div>
+        <div className="flex gap-2 mt-3">
+          <button onClick={() => cycleTarget(-1)} disabled={holding} className="game-button flex-1 px-3 py-2 min-h-[48px] text-sm" aria-label="Previous target">◄ Prev target</button>
+          <button onClick={() => cycleTarget(1)} disabled={holding} className="game-button flex-1 px-3 py-2 min-h-[48px] text-sm" aria-label="Next target">Next target ►</button>
+        </div>
         <div className="h-4 bg-black/70 rounded-full overflow-hidden mt-4 border border-white/20">
           <div className="h-full bg-teal-400 transition-all" style={{ width: `${progress}%` }} />
         </div>
@@ -118,7 +140,7 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
           {holding ? 'DRAWING RING…' : 'HOLD TO DRAW RING'}
         </button>
         <div className="mt-4 text-sm text-slate-200 min-h-[3rem]">{message}</div>
-        <div className="text-xs text-slate-400 mt-2">Hold the button — or hold Space / Enter / Z — to fill the ring. Esc / X closes.</div>
+        <div className="text-xs text-slate-400 mt-2">Hold the button — or hold Space / Enter / Z — to fill the ring. Left/Right (A/D) picks the target. Esc / X closes.</div>
       </div>
     </div>
   );
