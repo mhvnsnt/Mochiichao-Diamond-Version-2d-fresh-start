@@ -137,7 +137,10 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
       if (exportMode) return;
-      if (isEditableTarget(e)) return;
+      // Escape in a field just blurs (same as Start Screen / Sound /
+      // Music Creator); every other key stays with the field, so
+      // typing 'b'/'x' never exits and arrows keep editing.
+      if (isEditableTarget(e)) { if (e.key === 'Escape') (e.target as HTMLElement | null)?.blur(); return; }
       if (playing) {
         e.preventDefault();
         setPlaying(false);
