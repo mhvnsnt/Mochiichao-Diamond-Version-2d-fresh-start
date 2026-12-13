@@ -91,12 +91,33 @@ test.skip("reduced-motion title freezes canvas motion (needs live CDP / reduced-
   await page.goto(BASE);
 });
 
-test.skip("phone viewport has no horizontal overflow (needs 390x844 live run)", async ({ page }) => {
-  // TODO (parent playtest): set viewport 390x844, load the title, and assert
-  // document scrollWidth <= 390 and the RESET TITLE button is inside the
-  // viewport. Proven 2026-10-27 via VM CDP against the local dist build;
-  // this spec makes it a live gate.
+test("phone viewport has no horizontal overflow", async ({ page }, testInfo) => {
+  // Phone project only (playwright.config.ts: Pixel 7, 390x844).
+  // Un-skipped 2026-12-12: no horizontal overflow was proven
+  // 2026-10-27 via VM CDP against the local dist build, the RESET
+  // TITLE button's aria-label is verified in TitleStartScreen.tsx
+  // ("Reset title screen to locked default"), and ci-playwright
+  // already runs this spec on the phone project — this turns the
+  // manual phone-size check into a repeatable gate. The desktop
+  // project skips it: 390px assertions do not apply at 1280x720.
+  test.skip(testInfo.project.name !== "phone", "phone project only (390x844)");
   await page.goto(BASE);
+  await expect(page.getByText("DIAMOND VERSION")).toBeVisible();
+  const widths = await page.evaluate(() => ({
+    scrollWidth: document.documentElement.scrollWidth,
+    innerWidth: window.innerWidth,
+  }));
+  expect(widths.scrollWidth).toBeLessThanOrEqual(widths.innerWidth);
+  const reset = page.getByRole("button", {
+    name: "Reset title screen to locked default",
+  });
+  await expect(reset).toBeVisible();
+  const box = await reset.boundingBox();
+  expect(box).not.toBeNull();
+  if (box) {
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.x + box.width).toBeLessThanOrEqual(390);
+  }
 });
 
 test.skip("truck start: Mom's Ink dialogue plays the mom_truck knot (needs live walk-through)", async ({ page }) => {
