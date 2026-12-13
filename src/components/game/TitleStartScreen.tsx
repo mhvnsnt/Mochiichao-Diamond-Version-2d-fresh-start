@@ -149,6 +149,10 @@ export default function TitleStartScreen({
     const handler = (e: KeyboardEvent) => {
       // Never hijack browser shortcuts (Ctrl+R refresh, etc.).
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      // Held-key guard (repeat audit 2026-12-13): repeat events from
+      // a key held into the title must not advance or re-fire the
+      // R reset; only a fresh press counts.
+      if (e.repeat) return;
       if (e.key.toLowerCase() === 'r') {
         e.preventDefault();
         e.stopImmediatePropagation();

@@ -83,7 +83,10 @@ export default function IntroVideoPlayer({
       doneRef.current = true;
       onDoneRef.current();
     };
-    const keyHandler = () => finish();
+    // Held-key guard (repeat audit 2026-12-13): a key held from the
+    // press that opened this player must not skip it via repeat
+    // events; only a fresh press skips, same as the other screens.
+    const keyHandler = (e: KeyboardEvent) => { if (!e.repeat) finish(); };
     const mouseHandler = () => finish();
     window.addEventListener('keydown', keyHandler);
     window.addEventListener('mousedown', mouseHandler);
