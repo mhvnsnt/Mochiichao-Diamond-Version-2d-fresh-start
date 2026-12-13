@@ -223,6 +223,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
             <button key={i} disabled={over || acting !== null || fighters[0].hp <= 0} onClick={() => doMove(mId)} onMouseEnter={() => { if (!over && acting === null && fighters[0].hp > 0) setSelectedMove(i); }} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove && !over && acting === null && fighters[0].hp > 0 ? 'ring-2 ring-yellow-300' : ''}`}>
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
+              {MOVES_DB[mId] && <span className="block text-[11px] text-slate-300 truncate">{MOVES_DB[mId].type} • {MOVES_DB[mId].cat} • Pow {MOVES_DB[mId].bp > 0 ? MOVES_DB[mId].bp : '—'} • PP {MOVES_DB[mId].pp}</span>}
             </button>
           ))}
         </div>
