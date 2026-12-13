@@ -42,6 +42,28 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
   useEffect(() => { applyMusic({ screen: 'garden', mapId: '', battleKind: null }); }, []);
   const party = useGameStore(s => s.party);
   const [selected, setSelected] = useState(0);
+  // Keyboard selection, same pattern as pause/Battle/Arena (PRs
+  // #483/#491/#493): arrows/WASD cycle the party list with wrap
+  // (the list is a column on desktop and a row on phone, so both
+  // axes step by one); Escape/X closes. Mouse hover and focus
+  // still select. Typing targets are never hijacked.
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      const key = e.key.toLowerCase();
+      if (key === 'escape' || key === 'x') { e.preventDefault(); onBack(); return; }
+      if (party.length === 0) return;
+      const step = key === 'arrowdown' || key === 's' || key === 'arrowright' || key === 'd' ? 1
+        : key === 'arrowup' || key === 'w' || key === 'arrowleft' || key === 'a' ? -1 : 0;
+      if (step !== 0) {
+        e.preventDefault();
+        setSelected(sel => (sel + step + party.length) % party.length);
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [party.length, onBack]);
   // Pass 3: Garden records are shared store state, not local state —
   // Creature Mode reads the same record for the +9%-capped battle bonus,
   // and SaveMenu saves it with the game. GardenView behaviour is unchanged.
@@ -122,6 +144,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
         <h2 className="game-title text-2xl">Mainframe Gardens</h2>
         <button onClick={onBack} className="game-button min-h-[48px] px-4 py-2">Close</button>
       </div>
+      <div className="text-xs text-slate-400 mb-3 shrink-0">Keyboard: arrows / WASD choose a Mochiichao · Esc/X close</div>
       {party.length === 0 ? (
         <div className="game-panel p-6 text-center text-slate-300">No partner yet. Garden records start once you have a Mochiichao.</div>
       ) : (
