@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   BUILTIN_SOUNDS, SOUND_SLOTS, loadCreatorSave, persistCreatorSave,
   playChirp, playJingle, chirpToWav, validateChirp,
@@ -26,6 +26,23 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
   const [note, setNote] = useState("Saved sounds live in this browser (localStorage). Export a chirp as WAV to keep it outside the game.");
 
   const update = (next: CreatorSave) => { setSave(next); persistCreatorSave(next); };
+
+  // B-button parity (creator-screen audit 2026-12-13): Settings
+  // hands this screen its own keys, but it had none, so Escape
+  // did nothing and Back was mouse-only. Escape/X/B backs out;
+  // typing in a field is never hijacked (Escape there just blurs).
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement | null;
+      const typing = !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
+      if (typing) { if (e.key === "Escape") el?.blur(); return; }
+      if (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B") {
+        e.preventDefault(); onBack();
+      }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, [onBack]);
 
   const playFile = (file: string) => {
     try { const a = new Audio(file); void a.play(); } catch { /* blocked before gesture: ignore */ }
@@ -175,6 +192,7 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
       <p style={{ color: "#fff" }}>Send-out effects: {sealEffectsForSendOut(save.capsule).join(" · ") || "none"}</p>
 
       <p style={{ color: "#888", maxWidth: 640 }}>{note}</p>
+      <p style={{ color: "#888", maxWidth: 640 }}>Keyboard: Esc/X/B back to Settings · Tab through slots and fields</p>
       <button onClick={onBack} style={{ marginTop: 16, padding: "8px 24px" }}>◄ BACK TO SETTINGS</button>
     </div>
   );

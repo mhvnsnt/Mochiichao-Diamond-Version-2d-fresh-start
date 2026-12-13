@@ -1,4 +1,4 @@
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import {
   DEFAULT_MUSIC_SPEC, musicStepCount, validateMusic, playMusicStep, NOTE_FREQ,
   type MusicSpec, type MusicInstrument,
@@ -22,6 +22,13 @@ export default function MusicCreatorScreen({ onBack }: { onBack: () => void }) {
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
   const ctxRef = useRef<AudioContext | null>(null);
   const [note, setNote] = useState("Default project is the title shape: G major, 112 BPM, 16 bars. Tap a step to cycle a note, then Play.");
+  // Keyboard cursor over the step grid (creator-screen audit
+  // 2026-12-13): Settings hands this screen its own keys, but it
+  // had none, so Escape did nothing and every step was mouse-only.
+  // D-pad shape: arrows/WASD move the ring, Enter/Z cycles the
+  // note, Q/E flip bars (shoulder parity), P plays/stops,
+  // Escape/X/B backs out. Typing in a field is never hijacked.
+  const [cursor, setCursor] = useState({ track: 0, step: 0 });
 
   const steps = musicStepCount(spec);
   const barSteps = spec.stepsPerBar;
@@ -69,6 +76,41 @@ export default function MusicCreatorScreen({ onBack }: { onBack: () => void }) {
     URL.revokeObjectURL(url);
   };
 
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement | null;
+      const typing = !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
+      if (typing) { if (e.key === "Escape") el?.blur(); return; }
+      const tracks = spec.tracks.length;
+      if (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B") {
+        e.preventDefault(); stop(); onBack(); return;
+      }
+      if (e.key === "p" || e.key === "P") { e.preventDefault(); if (playing) stop(); else play(); return; }
+      if (e.key === "q" || e.key === "Q") { e.preventDefault(); setBar((bar - 1 + spec.bars) % spec.bars); return; }
+      if (e.key === "e" || e.key === "E") { e.preventDefault(); setBar((bar + 1) % spec.bars); return; }
+      const right = e.key === "ArrowRight" || e.key === "d" || e.key === "D";
+      const left = e.key === "ArrowLeft" || e.key === "a" || e.key === "A";
+      const down = e.key === "ArrowDown" || e.key === "s" || e.key === "S";
+      const up = e.key === "ArrowUp" || e.key === "w" || e.key === "W";
+      if (right || left || down || up) {
+        if (e.repeat) return;
+        e.preventDefault();
+        setCursor((c) => ({
+          track: Math.min(tracks - 1, Math.max(0, c.track + (down ? 1 : up ? -1 : 0))),
+          step: (c.step + (right ? 1 : left ? -1 : 0) + barSteps) % barSteps,
+        }));
+        return;
+      }
+      if ((e.key === "z" || e.key === "Z" || e.key === "Enter") && el?.tagName !== "BUTTON") {
+        if (e.repeat) return;
+        e.preventDefault(); cycleStep(cursor.track, bar * barSteps + cursor.step);
+      }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [spec, bar, cursor, playing]);
+
   const instrumentNote = (inst: MusicInstrument) => {
     if (inst === "vocal") return "Vocal track: use your mic in the Sound Creator (Chatter). This sequencer plays the note as a synth stand-in until a vocal take is assigned.";
     if (inst === "8bit") return "8-bit synth: square wave, the Pokemon way.";
@@ -111,7 +153,7 @@ export default function MusicCreatorScreen({ onBack }: { onBack: () => void }) {
               const idx = bar * barSteps + s;
               const val = track.steps[idx];
               return (
-                <button key={s} onClick={() => cycleStep(ti, idx)} style={{ flex: 1, background: val ? "#2a6a2a" : "#222", color: "#fff", padding: "8px 0" }}>
+                <button key={s} onClick={() => { setCursor({ track: ti, step: s }); cycleStep(ti, idx); }} onMouseEnter={() => setCursor({ track: ti, step: s })} style={{ flex: 1, background: val ? "#2a6a2a" : "#222", color: "#fff", padding: "8px 0", outline: cursor.track === ti && cursor.step === s ? "2px solid #facc15" : undefined, outlineOffset: -2 }}>
                   {val ?? "·"}
                 </button>
               );
@@ -121,6 +163,7 @@ export default function MusicCreatorScreen({ onBack }: { onBack: () => void }) {
       ))}
       <p style={{ color: "#888", maxWidth: 640 }}>{note}</p>
       <p style={{ color: "#888", maxWidth: 640 }}>Scale notes available: {Object.keys(NOTE_FREQ).join(", ")} (full list in the creator logic).</p>
+      <p style={{ color: "#888", maxWidth: 640 }}>Keyboard: arrows / WASD move the step ring · Enter/Z cycle note · Q/E bar · P play/stop · Esc/X/B back</p>
       <button onClick={() => { stop(); onBack(); }} style={{ marginTop: 16, padding: "8px 24px" }}>◄ BACK TO SETTINGS</button>
     </div>
   );
