@@ -64,10 +64,13 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
       if (e.key === 'y' || e.key === 'Y') { e.preventDefault(); e.stopPropagation(); if (!e.repeat) handleLoad(); }
       else if (e.key === 'n' || e.key === 'N' || e.key === 'Escape' || e.key === 'x' || e.key === 'X' || e.key === 'Backspace') {
         e.preventDefault(); e.stopPropagation();
-        playCue('ui.cancel'); setViewing("LIST");
+        // Held cancel steps back once; repeats stay swallowed here
+        // instead of leaking into the list/world handlers below.
+        if (!e.repeat) { playCue('ui.cancel'); setViewing("LIST"); }
       } else if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'a', 'A', 'd', 'D', 'w', 'W', 's', 'S'].includes(e.key)) {
         e.preventDefault(); e.stopPropagation();
-        setConfirmCursor(c => { const next = c === 0 ? 1 : 0; playCue('ui.cursor'); return next; });
+        // Held direction toggles CANCEL/LOAD once, not flip-flop.
+        if (!e.repeat) setConfirmCursor(c => { const next = c === 0 ? 1 : 0; playCue('ui.cursor'); return next; });
       } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
         e.preventDefault(); e.stopPropagation();
         if (e.repeat) return;
@@ -103,6 +106,9 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
         });
       } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
         e.preventDefault(); e.stopPropagation();
+        // Held confirm fires once: repeats on CREATE NEW SAVE used
+        // to write a fresh save on every auto-repeat tick.
+        if (e.repeat) return;
         const pos = Math.min(cursor, count - 1);
         if (pos === 0) handleSave();
         else { playCue('ui.cursor'); setSelectedSave(saves[pos - 1]); setConfirmCursor(0); setViewing("CONFIRM_LOAD"); }
