@@ -16,7 +16,7 @@ import { MOVES_DB } from '../../lib/moves';
  * their canon stats/types are not set yet. They are not in the roster
  * and this does not set their canon.
  */
-interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; isPlayer: boolean }
+interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; isPlayer: boolean; empty?: boolean }
 
 export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
@@ -34,7 +34,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const back = front === p0 ? p1 : p0;
     return [
       { name: front ? front.nickname : 'No partner', speciesId: front?.speciesId || '001', level: front?.level || 5, hp: front?.hp || 0, maxHp: front?.maxHp || 1, moves: front?.moves || [], isPlayer: true },
-      { name: back ? back.nickname : 'No second', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], isPlayer: true },
+      { name: back ? back.nickname : 'Empty slot', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], isPlayer: true, empty: !back },
       { name: 'Dorowani', speciesId: '147', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], isPlayer: false },
       { name: 'Gabu', speciesId: '148', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], isPlayer: false },
     ];
@@ -179,6 +179,17 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   }
 
   const slot = (f: Fighter, i: number, big: boolean) => {
+    // Party of one: the second doubles slot is honestly empty (Pokemon
+    // doubles shows no creature there) instead of a fake species-001
+    // droplet with a 0/1 HP plate (playtest 2026-12-13).
+    if (f.empty) {
+      return (
+        <div key={i} className="flex flex-col items-center opacity-60">
+          <div className="rounded-full border-2 border-dashed border-white/30 flex items-center justify-center text-slate-400 text-xs" style={{ width: big ? 128 : 104, height: big ? 128 : 104 }}>Empty slot</div>
+          <div className="game-panel px-3 py-1.5 mt-1 w-44 sm:w-52 text-center text-slate-400 text-sm">No second creature</div>
+        </div>
+      );
+    }
     const pct = Math.max(0, (f.hp / f.maxHp) * 100);
     return (
       <div key={i} className={`flex flex-col items-center ${acting === i ? 'scale-110 z-10' : ''} transition-transform`}>
