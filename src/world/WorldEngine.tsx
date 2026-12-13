@@ -366,6 +366,13 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
   // as the main cursor — arrows/WASD step the list, Enter/Z
   // confirm, Escape/X still backs out. BACK is the last row.
   const [battleSubCursor, setBattleSubCursor] = useState(0);
+  // Evolution prompt cursor (0 = confirm, 1 = cancel): the prompt
+  // was button-only, so a keyboard-only player whose creature
+  // levelled into an evolution was stuck behind it. Arrows/WASD
+  // step, Enter/Z confirm the highlighted choice, Escape/X is
+  // the B-button cancel when the prompt allows cancelling.
+  const [evoCursor, setEvoCursor] = useState(0);
+  const evoOpenedAtRef = React.useRef(0);
   // Opening-input guard (playtest 2026-12-13): the walk key that
   // triggered the encounter leaked one step into the battle menu
   // (opened on PARTY from a single ArrowLeft). Steps/confirms are
@@ -3409,6 +3416,48 @@ const finishDialog = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [screen, battleState, battleMenu, battleSubCursor, buttonMode, playerTeam, inventory]);
 
+  // Evolution prompt keyboard (see evoCursor above). The cursor
+  // resets to confirm and a 600ms opening guard stamps when the
+  // prompt first shows, so the confirm press that advanced the
+  // payoff cannot leak through and answer it unseen.
+  useEffect(() => {
+    if (!evolutionPrompt) return;
+    setEvoCursor(0);
+    evoOpenedAtRef.current = Date.now();
+  }, [evolutionPrompt]);
+  useEffect(() => {
+    if (!evolutionPrompt) return;
+    const options: Array<() => void> = [evolutionPrompt.onConfirm, ...(evolutionPrompt.canCancel ? [evolutionPrompt.onCancel] : [])];
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (Date.now() - evoOpenedAtRef.current < 600) return;
+      if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
+        e.preventDefault();
+        if (!e.repeat && evolutionPrompt.canCancel) { playCue('ui.cancel'); evolutionPrompt.onCancel(); }
+        return;
+      }
+      let step: number | null = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'd' || e.key === 'D' || e.key === 's' || e.key === 'S') step = 1;
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'a' || e.key === 'A' || e.key === 'w' || e.key === 'W') step = -1;
+      if (step !== null) {
+        e.preventDefault();
+        if (e.repeat) return;
+        playCue('ui.cursor');
+        setEvoCursor(c => ((Math.min(c, options.length - 1) + step) % options.length + options.length) % options.length);
+        return;
+      }
+      if (isConfirmKey(e, buttonMode) || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault();
+        if (e.repeat) return;
+        options[Math.min(evoCursor, options.length - 1)]?.();
+      }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [evolutionPrompt, evoCursor, buttonMode]);
+
   // --------------------------------------------------------
   // RENDER: TITLE OR INTRO
   // --------------------------------------------------------
@@ -3771,16 +3820,16 @@ const finishDialog = () => {
         {/* Gap-fill S6 step 7: the live-path evolution prompt.
             It sits between the payoff and the victory tail: the
             payoff's continuation (victory banner / overworld) does
-            not run until the player answers. Button-only — no key
-            handler branch advances it, so it cannot be skipped. */}
+            not run until the player answers. Keyboard cursor
+            (evoCursor) answers it too; nothing skips it. */}
         {evolutionPrompt && (
           <div className="absolute inset-0 z-50 bg-black/80 flex flex-col items-center justify-center gap-4">
             <div className="text-3xl font-black tracking-wide text-yellow-300 text-center px-6">{evolutionPrompt.promptTitle}</div>
             <div className="text-slate-200 text-sm tracking-wide text-center px-6">{evolutionPrompt.promptBody}</div>
             <div className="flex gap-3">
-              <button onClick={evolutionPrompt.onConfirm} className="game-button px-8 py-3 font-bold min-h-[48px]">{evolutionPrompt.confirmLabel}</button>
+              <button onClick={evolutionPrompt.onConfirm} onMouseMove={() => setEvoCursor(0)} className={`game-button px-8 py-3 font-bold min-h-[48px] ${evoCursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}>{evoCursor === 0 ? '► ' : ''}{evolutionPrompt.confirmLabel}</button>
               {evolutionPrompt.canCancel && (
-                <button onClick={evolutionPrompt.onCancel} className="game-button px-8 py-3 font-bold min-h-[48px]">{evolutionPrompt.cancelLabel}</button>
+                <button onClick={evolutionPrompt.onCancel} onMouseMove={() => setEvoCursor(1)} className={`game-button px-8 py-3 font-bold min-h-[48px] ${evoCursor === 1 ? 'ring-2 ring-yellow-300' : ''}`}>{evoCursor === 1 ? '► ' : ''}{evolutionPrompt.cancelLabel}</button>
               )}
             </div>
           </div>

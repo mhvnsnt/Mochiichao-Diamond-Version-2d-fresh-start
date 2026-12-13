@@ -105,6 +105,12 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
   // meets a safe-chain rule; the victory tail waits behind it until the
   // player confirms or cancels. Null the rest of the time.
   const [evolutionPrompt, setEvolutionPrompt] = useState<MidFightEvolutionPrompt | null>(null);
+  // Evolution prompt cursor (0 = confirm, 1 = cancel): the prompt
+  // was button-only, so a keyboard-only player was stuck behind
+  // it. Arrows/WASD step, Enter/Z confirm, Escape/X cancels when
+  // the prompt allows it (same shape as the world battle prompt).
+  const [evoCursor, setEvoCursor] = useState(0);
+  const evoOpenedAtRef = useRef(0);
   // Selected move (hover/focus, not a turn action): its PP + TYPE stay
   // visible in a dedicated line, as in the decomp move-menu windows.
   const [selectedMove, setSelectedMove] = useState(0);
@@ -694,6 +700,46 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [switchOptions, switchCursor, buttonMode]);
 
+  // Evolution prompt keyboard (see evoCursor above): cursor
+  // resets to confirm with a 600ms opening guard when the prompt
+  // first shows, so a held confirm cannot answer it unseen.
+  useEffect(() => {
+    if (!evolutionPrompt || bState !== 'EVOLUTION') return;
+    setEvoCursor(0);
+    evoOpenedAtRef.current = Date.now();
+  }, [evolutionPrompt, bState]);
+  useEffect(() => {
+    if (!evolutionPrompt || bState !== 'EVOLUTION') return;
+    const options: Array<() => void> = [evolutionPrompt.onConfirm, ...(evolutionPrompt.canCancel ? [evolutionPrompt.onCancel] : [])];
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (Date.now() - evoOpenedAtRef.current < 600) return;
+      if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
+        e.preventDefault();
+        if (!e.repeat && evolutionPrompt.canCancel) { playCue('ui.cancel'); evolutionPrompt.onCancel(); }
+        return;
+      }
+      const fwd = e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'd' || e.key === 'D' || e.key === 's' || e.key === 'S';
+      const back = e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'a' || e.key === 'A' || e.key === 'w' || e.key === 'W';
+      if (fwd || back) {
+        e.preventDefault();
+        if (e.repeat) return;
+        playCue('ui.cursor');
+        setEvoCursor(c => ((Math.min(c, options.length - 1) + (fwd ? 1 : -1)) % options.length + options.length) % options.length);
+        return;
+      }
+      if (isConfirmKey(e, buttonMode) || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault();
+        if (e.repeat) return;
+        options[Math.min(evoCursor, options.length - 1)]?.();
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [evolutionPrompt, bState, evoCursor, buttonMode]);
+
   useEffect(() => {
     if (bState === 'ENEMY_TURN' && enemy && playerActive) {
       const t = setTimeout(() => {
@@ -875,9 +921,9 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                 <div className="text-white font-bold">{evolutionPrompt.promptTitle}</div>
                 <div className="text-sm text-slate-200">{evolutionPrompt.promptBody}</div>
                 <div className="flex gap-2 mt-2">
-                  <button onClick={evolutionPrompt.onConfirm} className="game-button px-3 py-2 text-sm font-bold min-h-[48px]">{evolutionPrompt.confirmLabel}</button>
+                  <button onClick={evolutionPrompt.onConfirm} onMouseMove={() => setEvoCursor(0)} className={`game-button px-3 py-2 text-sm font-bold min-h-[48px] ${evoCursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}>{evoCursor === 0 ? '► ' : ''}{evolutionPrompt.confirmLabel}</button>
                   {evolutionPrompt.canCancel && (
-                    <button onClick={evolutionPrompt.onCancel} className="game-button px-3 py-2 text-sm min-h-[48px]">{evolutionPrompt.cancelLabel}</button>
+                    <button onClick={evolutionPrompt.onCancel} onMouseMove={() => setEvoCursor(1)} className={`game-button px-3 py-2 text-sm min-h-[48px] ${evoCursor === 1 ? 'ring-2 ring-yellow-300' : ''}`}>{evoCursor === 1 ? '► ' : ''}{evolutionPrompt.cancelLabel}</button>
                   )}
                 </div>
               </div>
