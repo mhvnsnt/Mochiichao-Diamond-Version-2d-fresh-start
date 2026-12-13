@@ -68,6 +68,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
   const deedLedger = useGameStore(s => s.deedLedger);
   const bandPrice = (cost: number) => shopBuyPrice(cost, deedLedger);
   const [mode, setMode] = useState<'menu' | 'buy' | 'sell'>('menu');
+  const [menuCursor, setMenuCursor] = useState(0);
   // Selection changes on click / keyboard focus ONLY. Hover selection
   // was removed after the 2026-10-27 live playtest: moving the mouse
   // down to the Buy button crossed intervening rows, and the last
@@ -142,12 +143,38 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
   const shopListLength = mode === 'buy' ? SHOP_ITEMS.length : mode === 'sell' ? sellable.length : 0;
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
-      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
-      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
-      if (!down && !up) return;
-      if (confirm || shopListLength === 0) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // B from buy/sell returns to the Buy/Sell/Quit menu (Pokemon
+      // mart shape), not straight out of the shop. Capture phase +
+      // stopPropagation so App's pause back-out does not also fire.
+      // In menu mode Escape/X falls through to App (back to pause,
+      // the Quit equivalent). Confirm open: Y/N keys own the prompt.
+      if ((e.key === 'Escape' || e.key === 'x' || e.key === 'X') && mode !== 'menu' && !confirm) {
+        e.preventDefault(); e.stopPropagation();
+        playCue('ui.cancel'); setMode('menu');
+        return;
+      }
+      if (confirm) return;
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      // Buy/Sell/Quit menu cursor: arrows/W/S cycle the three rows,
+      // Enter/Space/Z confirms the row under the cursor.
+      if (mode === 'menu') {
+        if (down || up) {
+          e.preventDefault();
+          const next = (menuCursor + (down ? 1 : -1) + 3) % 3;
+          if (next !== menuCursor) playCue('ui.cursor');
+          setMenuCursor(next);
+        } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+          e.preventDefault();
+          if (menuCursor === 2) { playCue('ui.cancel'); onBack(); }
+          else { playCue('ui.confirm'); setMode(menuCursor === 0 ? 'buy' : 'sell'); setSelected(0); }
+        }
+        return;
+      }
+      if (!down && !up) return;
+      if (shopListLength === 0) return;
       e.preventDefault();
       const pos = Math.min(selected, shopListLength - 1);
       const next = (pos + (down ? 1 : -1) + shopListLength) % shopListLength;
@@ -157,10 +184,10 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
         document.querySelector(`[data-shop-idx="${next}"]`)?.scrollIntoView({ block: 'nearest' });
       });
     };
-    window.addEventListener('keydown', handler);
-    return () => window.removeEventListener('keydown', handler);
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected, confirm, mode, shopListLength]);
+  }, [selected, confirm, mode, shopListLength, menuCursor]);
 
   const doConfirm = () => {
     if (!confirm) return;
@@ -203,9 +230,9 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
 
       {mode === 'menu' && (
         <div className="flex flex-col gap-3 max-w-md">
-          <button onClick={() => { playCue('ui.confirm'); setMode('buy'); setSelected(0); }} className="game-button px-4 py-3 text-left font-bold min-h-[48px]">► Buy</button>
-          <button onClick={() => { playCue('ui.confirm'); setMode('sell'); setSelected(0); }} className="game-button px-4 py-3 text-left font-bold min-h-[48px]">► Sell</button>
-          <button onClick={() => { playCue('ui.cancel'); onBack(); }} className="game-button px-4 py-3 text-left font-bold min-h-[48px]">► Quit</button>
+          <button onClick={() => { playCue('ui.confirm'); setMenuCursor(0); setMode('buy'); setSelected(0); }} className={`game-button px-4 py-3 text-left font-bold min-h-[48px] ${menuCursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}>► Buy</button>
+          <button onClick={() => { playCue('ui.confirm'); setMenuCursor(1); setMode('sell'); setSelected(0); }} className={`game-button px-4 py-3 text-left font-bold min-h-[48px] ${menuCursor === 1 ? 'ring-2 ring-yellow-300' : ''}`}>► Sell</button>
+          <button onClick={() => { playCue('ui.cancel'); onBack(); }} className={`game-button px-4 py-3 text-left font-bold min-h-[48px] ${menuCursor === 2 ? 'ring-2 ring-yellow-300' : ''}`}>► Quit</button>
           <MenuHelpLine text="Buy items, sell items from your bag, or leave the shop." />
         </div>
       )}
