@@ -51,11 +51,14 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         return next;
       });
       setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} took ${dmg} damage!`]);
-      setActing(null);
+      // Turn lock: acting stays set until the enemy reply resolves
+      // (Pokemon turn order). Clearing it here let move spam during
+      // the reply window queue extra player turns.
       const remaining = fighters.filter((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0).length;
       if (remaining === 0 && fighters[targetIdx].hp - dmg <= 0) {
         setLog(l => [...l.slice(-8), 'Arena victory! +100 CR.']);
         gainWallet(100);
+        setActing(null);
         setOver(true);
       } else {
         // Enemy replies with a basic hit. A fainted enemy never replies:
@@ -64,7 +67,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         if (fighters[targetIdx].hp - dmg <= 0) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
         }
-        if (replyIdx === -1) return;
+        if (replyIdx === -1) { setActing(null); return; }
         setTimeout(() => {
           setActing(replyIdx);
           setLog(l => [...l.slice(-8), `${fighters[replyIdx].name} used Tackle!`]);
