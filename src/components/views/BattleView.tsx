@@ -616,6 +616,27 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
     const handler = (e: KeyboardEvent) => {
       const moveCount = playerActive?.moves?.length ?? 0;
       if (moveCount === 0) return;
+      // Arrows/WASD move the move cursor (same keyboard-cursor
+      // series as Dex #486 / Team #487 / Bag #488 / Shop #489 /
+      // PC #490): the move grid is 2x2, so Left/Right (A/D) step
+      // by one and Up/Down (W/S) step by one row, wrapping within
+      // the shown moves. Q/E shoulders and Enter/Space confirm
+      // below are unchanged; hover/focus selection is unchanged.
+      const shown = Math.min(moveCount, 4);
+      const t = e.target as HTMLElement | null;
+      if (!(t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable))) {
+        let step: number | null = null;
+        if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') step = 1;
+        else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') step = -1;
+        else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') step = 2;
+        else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') step = -2;
+        if (step !== null) {
+          e.preventDefault();
+          playCue('ui.cursor');
+          setSelectedMove(sv => ((Math.min(sv, shown - 1) + step) % shown + shown) % shown);
+          return;
+        }
+      }
       const shoulder = shoulderKey(e, buttonMode);
       if (shoulder === 'L') { e.preventDefault(); playCue('ui.cursor'); setSelectedMove(s => (s - 1 + moveCount) % moveCount); return; }
       if (shoulder === 'R') { e.preventDefault(); playCue('ui.cursor'); setSelectedMove(s => (s + 1) % moveCount); return; }
