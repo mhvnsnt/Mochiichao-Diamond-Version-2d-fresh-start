@@ -502,10 +502,13 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
       if (k === 't') { e.preventDefault(); if (!e.repeat) cycleTape(); return; }
       if (k === 'v') { e.preventDefault(); if (!e.repeat) toggleGuardian(); return; }
       if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(k)) e.preventDefault();
-      if (k === 'tab') { e.preventDefault(); doSwitch(); return; }
-      if (k === ' ') { doDodge(); return; }
-      if (k === 'q') { doHop(); return; }
-      if (k >= '1' && k <= '4') { attackTarget(Number(k) - 1); return; }
+      // Discrete actions fire once per press, same as C/G/R/T/V above:
+      // a held Tab/Space/Q/1-4 must not re-fire when its cooldown ends
+      // (hop has no cooldown at all, so held Q chained hops).
+      if (k === 'tab') { e.preventDefault(); if (!e.repeat) doSwitch(); return; }
+      if (k === ' ') { if (!e.repeat) doDodge(); return; }
+      if (k === 'q') { if (!e.repeat) doHop(); return; }
+      if (k >= '1' && k <= '4') { if (!e.repeat) attackTarget(Number(k) - 1); return; }
       keysRef.current.add(k);
     };
     const up = (e: KeyboardEvent) => { keysRef.current.delete(e.key.toLowerCase()); };
