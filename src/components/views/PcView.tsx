@@ -212,7 +212,8 @@ export default function PcView({ onBack }: { onBack: () => void }) {
       // was still mouse-only, since arrows only moved the box
       // cursor). Held off in form fields by the guard above.
       if (e.key === 'Tab') {
-        e.preventDefault(); playCue('ui.cursor'); setPartyFocus(v => !v);
+        // Held Tab switches panes once, not flip-flop (repeat audit).
+        e.preventDefault(); if (!e.repeat) { playCue('ui.cursor'); setPartyFocus(v => !v); }
         return;
       }
       // Party focus, or an empty box (nothing for the box cursor

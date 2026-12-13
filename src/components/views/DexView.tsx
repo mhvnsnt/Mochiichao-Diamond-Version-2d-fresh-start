@@ -503,7 +503,8 @@ export default function DexView({ onBack }: { onBack: () => void }) {
         // normal focus movement.
         if (document.querySelectorAll('[data-dex-action]:not([disabled])').length === 0) return;
         e.preventDefault();
-        setActionFocus((v) => !v);
+        // Held Tab switches panes once, not flip-flop (repeat audit).
+        if (!e.repeat) setActionFocus((v) => !v);
         return;
       }
       if (actionFocus) {

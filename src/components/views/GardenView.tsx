@@ -63,12 +63,15 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
       const key = e.key.toLowerCase();
-      if (key === 'escape') { e.preventDefault(); onBack(); return; }
+      // Held back keys fire once: a held X would step back from
+      // the actions then close the Garden, a held Escape could
+      // close the screen underneath (repeat audit 2026-12-13).
+      if (key === 'escape') { e.preventDefault(); if (!e.repeat) onBack(); return; }
       if (party.length === 0) return;
-      if (key === 'tab') { e.preventDefault(); setActionFocus(v => !v); return; }
+      if (key === 'tab') { e.preventDefault(); if (!e.repeat) setActionFocus(v => !v); return; }
       if (key === 'x') {
         e.preventDefault();
-        if (actionFocus) setActionFocus(false); else onBack();
+        if (!e.repeat) { if (actionFocus) setActionFocus(false); else onBack(); }
         return;
       }
       const step = key === 'arrowdown' || key === 's' || key === 'arrowright' || key === 'd' ? 1
