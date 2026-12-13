@@ -394,6 +394,12 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
   useEffect(() => {
     const down = (e: KeyboardEvent) => {
       const k = e.key.toLowerCase();
+      // Keyboard parity (same B-button pattern as pause/Battle/
+      // Arena/Garden/Cheat, PRs #481/#491/#493/#494/#495):
+      // Escape/X exits Creature Mode. X was unbound here, and the
+      // only exits were the Back / Exit buttons (mouse/touch), so
+      // a keyboard player could enter but not leave.
+      if (k === 'escape' || k === 'x') { e.preventDefault(); if (!e.repeat) onBack(); return; }
       if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(k)) e.preventDefault();
       if (k === 'tab') { e.preventDefault(); doSwitch(); return; }
       if (k === ' ') { doDodge(); return; }
@@ -406,7 +412,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keyup', up);
     return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir]);
+  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack]);
 
   // 50ms game tick (pass 3): smooth player movement + smooth wild glide
   // + stamina (drain 8/s sprinting, refill 12/s at rest) + UI clock.
