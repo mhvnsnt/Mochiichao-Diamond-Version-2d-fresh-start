@@ -18,10 +18,12 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: false
+  # Newer main supersedes a stuck older deploy (2026-12-13: upload-pages-artifact hung 25+ min on a superseded build, blocking the queue; PAT cannot cancel runs).
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       NODE_OPTIONS: --max-old-space-size=6144
     steps:
@@ -47,6 +49,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
