@@ -156,6 +156,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
   useEffect(() => {
     if (!confirmToss) return;
     const handler = (e: KeyboardEvent) => {
+      if (e.repeat) return; // held Y/N must not answer twice (repeat audit 2026-12-13)
       if (isYesKey(e)) doTossYes();
       else if (isNoKey(e)) { playCue('ui.cancel'); setConfirmToss(false); }
     };
@@ -274,7 +275,9 @@ export default function BagView({ onBack }: { onBack: () => void }) {
         setActionIdx(i => (i + (right ? 1 : -1) + 3) % 3);
         return;
       }
-      if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+      // Held confirm must not leak into the Mend picker / Toss
+      // prompt it just opened (repeat audit 2026-12-13, #527 shape).
+      if (!e.repeat && (e.key === 'Enter' || e.key === 'z' || e.key === 'Z')) {
         e.preventDefault(); e.stopPropagation();
         if (actionIdx === 0) useCurrent();
         else if (actionIdx === 1) tossCurrent();
@@ -334,7 +337,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
       if (down || up) {
         e.preventDefault(); e.stopPropagation(); playCue('ui.cursor');
         setMendIdx(i => (Math.min(i, total - 1) + (down ? 1 : -1) + total) % total);
-      } else if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+      } else if (!e.repeat && (e.key === 'Enter' || e.key === 'z' || e.key === 'Z')) {
         e.preventDefault(); e.stopPropagation();
         if (mendIdx < options.length) healMember(options[mendIdx]);
         else { playCue('ui.cancel'); setMendSelect(false); }

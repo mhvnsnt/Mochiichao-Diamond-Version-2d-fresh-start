@@ -79,7 +79,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
         if (step !== 0) {
           e.preventDefault();
           setActionIdx(i => (i + step + actions.length) % actions.length);
-        } else if (key === 'enter' || key === 'z') {
+        } else if (!e.repeat && (key === 'enter' || key === 'z')) { // held confirm fires once (repeat audit 2026-12-13)
           e.preventDefault();
           actions[Math.min(actionIdx, actions.length - 1)].click();
         }

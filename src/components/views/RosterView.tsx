@@ -86,12 +86,14 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
           setContextIdx(rows[(at + (down ? 1 : -1) + rows.length) % rows.length]);
           return;
         }
-        if (e.key === 'z' || e.key === 'Z' || (e.key === 'Enter' && el?.tagName !== 'BUTTON')) {
+        if (!e.repeat && (e.key === 'z' || e.key === 'Z' || (e.key === 'Enter' && el?.tagName !== 'BUTTON'))) {
           e.preventDefault(); activateContext(contextIdx); return;
         }
         return;
       }
-      if (e.key === 'z' || e.key === 'Z' || (e.key === 'Enter' && el?.tagName !== 'BUTTON')) {
+      // Held confirm opens the menu once; repeats must not pick
+      // Summary/Switch inside it (repeat audit 2026-12-13).
+      if (!e.repeat && (e.key === 'z' || e.key === 'Z' || (e.key === 'Enter' && el?.tagName !== 'BUTTON'))) {
         e.preventDefault(); setContextIdx(0); setContextOpen(true); return;
       }
       if (!down && !up) return;
