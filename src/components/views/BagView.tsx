@@ -304,7 +304,11 @@ export default function BagView({ onBack }: { onBack: () => void }) {
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       const dir = (e.key === 'e' || e.key === 'E') ? 1 : (e.key === 'q' || e.key === 'Q') ? -1 : 0;
       if (!dir) return;
-      e.preventDefault(); e.stopPropagation(); playCue('ui.cursor');
+      // Held Q/E switches pocket once, not spin (repeat audit
+      // 2026-12-13; PC Q/E #570 shape).
+      e.preventDefault(); e.stopPropagation();
+      if (e.repeat) return;
+      playCue('ui.cursor');
       const cur = bagSideTabs
         ? (sidePocket && pockets.includes(sidePocket) ? sidePocket : pockets[0])
         : (entries[selected]?.pocket ?? pockets[0]);
