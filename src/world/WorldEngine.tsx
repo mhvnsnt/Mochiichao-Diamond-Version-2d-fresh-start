@@ -355,6 +355,13 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
   // Fix 2 submenu state lives next to battleState: the battle key
   // handler (B button) references it long before doBattleAction.
   const [battleMenu, setBattleMenu] = useState<"main" | "bag" | "mend" | "party">("main");
+  // Main battle command cursor (playtest 2026-12-13: the world
+  // battle main panel — moves / Luigi Cube / Flee / Bag / Party —
+  // had no arrow cursor at all, only Tab focus; PR #524 wired the
+  // separate BattleView grid, not this one). Index into moves,
+  // then Cube (wild only), Flee, Bag, Party: one cursor over the
+  // whole command panel, the Pokemon battle menu shape.
+  const [battleCursor, setBattleCursor] = useState(0);
   // v5.1: pending end-of-battle cleanup, run ONLY when the player
   // advances past the win/lose banner. Before v5.1 the "over" phase
   // auto-advanced on a 2000-2500ms timer, so a playtest that did not
@@ -3257,6 +3264,47 @@ const finishDialog = () => {
     notify(`${starter.name} chose you!`, starter.color);
   };
 
+  // Main battle command keyboard (see battleCursor above):
+  // arrows/WASD move the cursor (Left/Right step one, Up/Down
+  // step a row of two, wrapping), Enter/Space/Z confirm through
+  // the same doBattleAction / submenu opens the buttons call.
+  // Submenus keep their B-button back-out; their own cursors are
+  // the next step in this series.
+  useEffect(() => {
+    if (screen !== "battle" || battleState?.phase !== "menu" || battleMenu !== "main") return;
+    const moves: string[] = battleState.player?.moves || [];
+    const options: Array<() => void> = [
+      ...moves.map((mName: string) => () => doBattleAction({ type: 'move', move: mName })),
+      ...(battleState.canCatch ? [() => doBattleAction({ type: 'catch' })] : []),
+      () => doBattleAction({ type: 'run' }),
+      () => { playCue('ui.cursor'); setBattleMenu("bag"); },
+      () => { playCue('ui.cursor'); setBattleMenu("party"); },
+    ];
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      let step: number | null = null;
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') step = 1;
+      else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') step = -1;
+      else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') step = 2;
+      else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') step = -2;
+      if (step !== null) {
+        e.preventDefault();
+        playCue('ui.cursor');
+        setBattleCursor(c => ((Math.min(c, options.length - 1) + step) % options.length + options.length) % options.length);
+        return;
+      }
+      if (isConfirmKey(e, buttonMode) || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault();
+        if (e.repeat) return;
+        options[Math.min(battleCursor, options.length - 1)]?.();
+      }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [screen, battleState, battleMenu, battleCursor, buttonMode]);
+
   // --------------------------------------------------------
   // RENDER: TITLE OR INTRO
   // --------------------------------------------------------
@@ -3488,6 +3536,11 @@ const finishDialog = () => {
     const bs = battleState;
     const enemy = bs.type === "wild" ? bs.wild : bs.trainerTeam[bs.trainerTeamIdx];
     const player = bs.player;
+    const battleMoveCount = (player.moves || []).length;
+    const battleCatchIdx = battleMoveCount;
+    const battleRunIdx = battleMoveCount + (bs.canCatch ? 1 : 0);
+    const battleBagIdx = battleRunIdx + 1;
+    const battlePartyIdx = battleBagIdx + 1;
     const playerHpPct = Math.max(0, (player.currentHp / player.maxHp) * 100);
     const enemyHpPct = Math.max(0, (enemy.currentHp / enemy.maxHp) * 100);
     const hpColor = (pct: number) => pct > 50 ? "#4caf50" : pct > 20 ? "#ff9800" : "#f44336";
@@ -3760,7 +3813,7 @@ const finishDialog = () => {
              {battleMenu === "main" && (
                <div className="flex flex-col h-full gap-2">
                  <div className="grid grid-cols-2 gap-1.5 sm:gap-2 flex-1 min-w-0">
-                   {(player.moves || []).map((mName: string) => {
+                   {(player.moves || []).map((mName: string, mi: number) => {
                      // v4 bridge: party moves are moveIds — display the
                      // resolved name/type/power, not the raw id.
                      const mDef = GAME_DATA.moves[mName as keyof typeof GAME_DATA.moves];
@@ -3772,9 +3825,10 @@ const finishDialog = () => {
                        <button
                          key={mName}
                          onClick={() => doBattleAction({ type: 'move', move: mName })}
-                         className="bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded text-left p-2 transition-colors flex flex-col justify-center min-w-0"
+                         onMouseEnter={() => { if (mi !== battleCursor) playCue('ui.cursor'); setBattleCursor(mi); }}
+                         className={`bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded text-left p-2 transition-colors flex flex-col justify-center min-w-0 ${mi === battleCursor ? 'ring-2 ring-yellow-300' : ''}`}
                        >
-                          <span className="font-bold text-white text-[12px] sm:text-[13px] leading-tight w-full line-clamp-2">{mDisplay}</span>
+                          <span className="font-bold text-white text-[12px] sm:text-[13px] leading-tight w-full line-clamp-2">{mi === battleCursor ? '► ' : ''}{mDisplay}</span>
                           <span className="text-[11px] mt-1 truncate w-full" style={{ color: TYPE_COLORS[mType] || "#888" }}>{mType} | PWR {mPower || '-'}</span>
                        </button>
                      )
@@ -3784,16 +3838,18 @@ const finishDialog = () => {
                    {bs.canCatch && (
                      <button
                        onClick={() => doBattleAction({ type: 'catch' })}
-                       className="flex-1 min-w-0 truncate bg-teal-950/40 hover:bg-teal-900 border border-teal-700 text-teal-400 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1"
+                       onMouseEnter={() => { if (battleCatchIdx !== battleCursor) playCue('ui.cursor'); setBattleCursor(battleCatchIdx); }}
+                       className={`flex-1 min-w-0 truncate bg-teal-950/40 hover:bg-teal-900 border border-teal-700 text-teal-400 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battleCatchIdx ? 'ring-2 ring-yellow-300' : ''}`}
                      >
-                       LUIGI CUBE
+                       {battleCursor === battleCatchIdx ? '► ' : ''}LUIGI CUBE
                      </button>
                    )}
                    <button
                      onClick={() => doBattleAction({ type: 'run' })}
-                     className="flex-1 min-w-0 truncate bg-red-950/40 hover:bg-red-900 border border-red-800 text-red-400 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1"
+                     onMouseEnter={() => { if (battleRunIdx !== battleCursor) playCue('ui.cursor'); setBattleCursor(battleRunIdx); }}
+                     className={`flex-1 min-w-0 truncate bg-red-950/40 hover:bg-red-900 border border-red-800 text-red-400 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battleRunIdx ? 'ring-2 ring-yellow-300' : ''}`}
                    >
-                     FLEE
+                     {battleCursor === battleRunIdx ? '► ' : ''}FLEE
                    </button>
                  </div>
                  {/* Fix 2: BAG / PARTY submenu entries. Opening one
@@ -3802,15 +3858,17 @@ const finishDialog = () => {
                  <div className="flex gap-1.5 sm:gap-2 h-12 shrink-0">
                    <button
                      onClick={() => { playCue('ui.cursor'); setBattleMenu("bag"); }}
-                     className="flex-1 min-w-0 truncate bg-amber-950/40 hover:bg-amber-900 border border-amber-700 text-amber-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1"
+                     onMouseEnter={() => { if (battleBagIdx !== battleCursor) playCue('ui.cursor'); setBattleCursor(battleBagIdx); }}
+                     className={`flex-1 min-w-0 truncate bg-amber-950/40 hover:bg-amber-900 border border-amber-700 text-amber-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battleBagIdx ? 'ring-2 ring-yellow-300' : ''}`}
                    >
-                     BAG
+                     {battleCursor === battleBagIdx ? '► ' : ''}BAG
                    </button>
                    <button
                      onClick={() => { playCue('ui.cursor'); setBattleMenu("party"); }}
-                     className="flex-1 min-w-0 truncate bg-indigo-950/40 hover:bg-indigo-900 border border-indigo-700 text-indigo-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1"
+                     onMouseEnter={() => { if (battlePartyIdx !== battleCursor) playCue('ui.cursor'); setBattleCursor(battlePartyIdx); }}
+                     className={`flex-1 min-w-0 truncate bg-indigo-950/40 hover:bg-indigo-900 border border-indigo-700 text-indigo-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battlePartyIdx ? 'ring-2 ring-yellow-300' : ''}`}
                    >
-                     PARTY
+                     {battleCursor === battlePartyIdx ? '► ' : ''}PARTY
                    </button>
                  </div>
                </div>
