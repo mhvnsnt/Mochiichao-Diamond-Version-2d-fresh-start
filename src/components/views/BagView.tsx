@@ -285,6 +285,33 @@ export default function BagView({ onBack }: { onBack: () => void }) {
     return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [actionIdx, confirmToss, mendSelect, current, party]);
+  // Bag pocket-tab keyboard (audit 2026-12-13): with side tabs
+  // showing, the pocket buttons were mouse/Tab-only — Left/Right
+  // already move the Use/Toss/Quit cursor, so Q/E cycle pockets
+  // (Pokemon bag L/R pocket shape, moved off the taken keys).
+  // Switching restores that pocket's remembered cursor, or lands
+  // on its first item so `current` never points into another
+  // pocket. Held off while a prompt is open; typing never hijacked.
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      if (confirmToss || mendSelect) return;
+      if (!bagSideTabs || bagFlatList || pockets.length < 2) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const dir = (e.key === 'e' || e.key === 'E') ? 1 : (e.key === 'q' || e.key === 'Q') ? -1 : 0;
+      if (!dir) return;
+      e.preventDefault(); e.stopPropagation(); playCue('ui.cursor');
+      const cur = sidePocket && pockets.includes(sidePocket) ? sidePocket : pockets[0];
+      const next = pockets[(pockets.indexOf(cur) + dir + pockets.length) % pockets.length];
+      setSidePocket(next);
+      const saved = pocketCursors[next];
+      if (saved !== undefined && entries[saved]?.pocket === next) setSelected(saved);
+      else { const first = entries.findIndex(en => en.pocket === next); if (first >= 0) setSelected(first); }
+    };
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [confirmToss, mendSelect, bagSideTabs, bagFlatList, sidePocket, pocketCursors, pockets.join(','), entries.map(en => en.id).join(',')]);
   // Mend picker keyboard (playtest queue 2026-12-13): the picker
   // was mouse-only — arrows did nothing and Enter could re-fire a
   // focused button. Pokemon party-picker shape: Up/Down (W/S) move
@@ -398,7 +425,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
               )}
             </div>
           )}
-          <MenuHelpLine text={current ? `${current.name} — ${current.desc} Arrows/W S choose item, Left/Right choose Use/Toss/Quit, Enter/Z confirm.` : 'Select an item.'} />
+          <MenuHelpLine text={current ? `${current.name} — ${current.desc} Arrows/W S choose item, Left/Right choose Use/Toss/Quit, Enter/Z confirm.${bagSideTabs && !bagFlatList && pockets.length > 1 ? ' Q/E switch pocket.' : ''}` : 'Select an item.'} />
         </div>
       )}
       {mendSelect && (
