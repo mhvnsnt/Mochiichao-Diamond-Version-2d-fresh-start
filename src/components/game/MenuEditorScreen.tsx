@@ -57,6 +57,7 @@ interface RowDef {
   onLeft?: () => void;
   onRight?: () => void;
   onSelect?: () => void;
+  repeatOk?: boolean; // numeric nudge rows only: held Left/Right keeps stepping a clamped value
   inputKind?: "text" | "color";
   inputValue?: string;
   onInput?: (v: string) => void;
@@ -253,6 +254,7 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
   const fontLabel = (id: string) => fontById(id).label;
 
   const nudge = (get: number, setFn: (v: number) => void, step: number, lo: number, hi: number) => ({
+    repeatOk: true,
     onLeft: () => setFn(clampNum(get - step, lo, hi)),
     onRight: () => setFn(clampNum(get + step, lo, hi)),
   });
@@ -572,8 +574,8 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
       const cur = rows[Math.min(cursor, Math.max(0, rows.length - 1))];
       if (e.key === "ArrowUp") { e.preventDefault(); setCursor((c) => (c - 1 + rows.length) % rows.length); }
       else if (e.key === "ArrowDown") { e.preventDefault(); setCursor((c) => (c + 1) % rows.length); }
-      else if (e.key === "ArrowLeft") { e.preventDefault(); cur?.onLeft?.(); }
-      else if (e.key === "ArrowRight") { e.preventDefault(); cur?.onRight?.(); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); if (!e.repeat || cur?.repeatOk) cur?.onLeft?.(); } // held Left/Right fires once except numeric nudge rows: repeats must not re-run SAVE/DISCARD/DELETE/EXPORT-download rows or flip-flop toggles
+      else if (e.key === "ArrowRight") { e.preventDefault(); if (!e.repeat || cur?.repeatOk) cur?.onRight?.(); }
       else if (e.key === "Enter" && !e.repeat) { e.preventDefault(); if (cur?.onSelect) cur.onSelect(); else cur?.onRight?.(); } // held confirm fires once: repeats must not re-run SAVE/DELETE/EXPORT/save+back rows
       else if (!e.repeat && (e.key === "Escape" || e.key.toLowerCase() === "b" || e.key.toLowerCase() === "x")) { // held back fires once: repeats must not close panel then editor // X = B parity, same as every other screen
         e.preventDefault();
