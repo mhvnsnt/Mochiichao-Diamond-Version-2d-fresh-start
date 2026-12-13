@@ -168,7 +168,7 @@ export default function CheatCodesPanel({ keyboardActive = true }: { keyboardAct
         <input
           value={code}
           onChange={e => setCode(e.target.value)}
-          onKeyDown={e => { if (e.key === 'Enter') run(); }}
+          onKeyDown={e => { if (e.key === 'Enter' && !e.repeat) run(); }} // held Enter: run clears the field, so a repeat would run '' and overwrite the success message with Unknown code (repeat audit 2026-12-13)
           placeholder="INFINITE MONEY"
           aria-label="Cheat code"
           className="flex-1 bg-black/60 border border-white/20 rounded-lg px-3 py-2 text-white outline-none"
