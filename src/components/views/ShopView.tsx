@@ -161,13 +161,18 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
       // Buy/Sell/Quit menu cursor: arrows/W/S cycle the three rows,
       // Enter/Space/Z confirms the row under the cursor.
       if (mode === 'menu') {
+        // Stop propagation: this handler is capture-phase, and the
+        // confirm key that activates Quit must not leak into the
+        // pause/world handlers that mount on the way back out
+        // (playtest 2026-12-12: Quit by Enter/Z left a black screen,
+        // while Escape out of the menu worked).
         if (down || up) {
-          e.preventDefault();
+          e.preventDefault(); e.stopPropagation();
           const next = (menuCursor + (down ? 1 : -1) + 3) % 3;
           if (next !== menuCursor) playCue('ui.cursor');
           setMenuCursor(next);
         } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
-          e.preventDefault();
+          e.preventDefault(); e.stopPropagation();
           if (menuCursor === 2) { playCue('ui.cancel'); onBack(); }
           else { playCue('ui.confirm'); setMode(menuCursor === 0 ? 'buy' : 'sell'); setSelected(0); }
         }
