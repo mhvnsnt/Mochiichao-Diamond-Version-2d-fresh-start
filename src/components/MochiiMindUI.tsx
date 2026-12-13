@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { MochiiMindService } from '../services/MochiiMindService';
 import { useGameStore } from '../store/gameStore';
 
@@ -6,7 +6,16 @@ export default function MochiiMindUI({ isOpen, onClose }: { isOpen: boolean, onC
   const [messages, setMessages] = useState<{role: 'user' | 'mind', text: string}[]>([]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
   const dex = useGameStore(s => s.dex);
+
+  // Keyboard audit 2026-12-13: opening the panel left focus on
+  // the game, so typed queries went nowhere until a mouse click
+  // into the field. Focus the query field on open; Escape in
+  // the field closes the panel (App also handles Escape).
+  useEffect(() => {
+    if (isOpen) inputRef.current?.focus();
+  }, [isOpen]);
   const currentMap = useGameStore(s => s.currentMap);
 
   if (!isOpen) return null;
@@ -58,12 +67,13 @@ export default function MochiiMindUI({ isOpen, onClose }: { isOpen: boolean, onC
       <div className="p-4 bg-slate-900 border-t border-teal-900 text-slate-300">
         <div className="flex bg-slate-950 border border-slate-700 rounded overflow-hidden focus-within:border-teal-500 transition-colors">
           <input
+            ref={inputRef}
             type="text"
             className="flex-1 bg-transparent px-3 py-2 focus:outline-none min-h-[48px]"
             placeholder="Query the Mind..."
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            onKeyDown={(e) => { if (e.key === 'Enter') handleSend(); }}
+            onKeyDown={(e) => { if (e.key === 'Enter') handleSend(); if (e.key === 'Escape') onClose(); }}
           />
           <button 
             className="bg-slate-800 hover:bg-slate-700 px-4 font-bold text-teal-500 uppercase tracking-widest disabled:opacity-50 transition-colors min-h-[48px]"
