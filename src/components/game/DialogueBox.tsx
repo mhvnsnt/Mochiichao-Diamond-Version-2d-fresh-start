@@ -202,6 +202,10 @@ export default function DialogueBox({ lines, speakerName, speakerSlot, choice, o
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      // Held confirm must fire once: repeats would page through
+      // dialogue unread and answer YES/multichoice by default
+      // (repeat audit 2026-12-13, #551 shape).
+      if (e.repeat) return;
       // v5.2: a choice dialogue must be keyboard-selectable too.
       // Before v5.2 Enter/Space called advance(), which returns
       // early for choice dialogues ("must click YES / NO"), so
