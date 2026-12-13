@@ -76,6 +76,7 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
   const [exportMime, setExportMime] = useState<string | null>(null);
   const [exportBlob, setExportBlob] = useState<Blob | null>(null);
   const [recording, setRecording] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
   const exportCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const recordingRef = useRef<CanvasRecording | null>(null);
 
@@ -93,9 +94,9 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
     return () => clearTimeout(timer);
   }, []);
 
-  // B: BACK (Escape / X / b) returns to Menu Creator. Arrow/Enter
-  // keys are handled by the row buttons; this screen adds no global
-  // cursor handling so it cannot fight SettingsScreen's handler.
+  // B: BACK (Escape / X / b) returns to Menu Creator. Arrows cycle
+  // focus and Z presses the focused button (Sound Creator parity,
+  // 2026-12-13; the row buttons never handled arrows themselves).
   // In export mode B/Escape returns to the editor, never out of
   // the creator mid-recording. Typing in the preset-name field is
   // never hijacked (creator-screen audit 2026-12-13: typing 'b'
@@ -106,6 +107,23 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
       const el = e.target as HTMLElement | null;
       const typing = !!el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable);
       if (typing) { if (e.key === 'Escape') el?.blur(); return; }
+      // Game controls (2026-12-13, Sound Creator parity): arrows move
+      // focus between this screen's buttons/fields (Tab also works),
+      // Z presses the focused button like Enter. Fields keep their
+      // own keys above, so range/number/text editing is untouched.
+      if (e.key.startsWith('Arrow')) {
+        const items = Array.from(rootRef.current?.querySelectorAll('button:not(:disabled), select, input, textarea') ?? []) as HTMLElement[];
+        if (!items.length) return;
+        e.preventDefault();
+        const i = items.indexOf(document.activeElement as HTMLElement);
+        const fwd = e.key === 'ArrowDown' || e.key === 'ArrowRight';
+        const next = i < 0 ? (fwd ? 0 : items.length - 1) : (i + (fwd ? 1 : -1) + items.length) % items.length;
+        items[next].focus();
+        return;
+      }
+      if (!e.repeat && (e.key === 'z' || e.key === 'Z') && (e.target as HTMLElement | null)?.tagName === 'BUTTON') {
+        e.preventDefault(); (e.target as HTMLButtonElement).click(); return;
+      }
       if (!e.repeat && (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x')) { // held back fires once: repeats must not leave export mode then the creator
         e.preventDefault();
         if (exportMode) { if (!recording) setExportMode(false); return; }
@@ -264,7 +282,7 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
   }
 
   return (
-    <div className="game-screen bg-[#050810] flex flex-col items-center justify-center relative overflow-hidden p-4">
+    <div ref={rootRef} className="game-screen bg-[#050810] flex flex-col items-center justify-center relative overflow-hidden p-4">
       <div className="absolute inset-0 bg-[url('https://transparenttextures.com/patterns/stardust.png')] opacity-20"></div>
       <div className="relative z-10 w-full max-w-lg flex flex-col gap-3 max-h-full overflow-y-auto">
         <StdWindow className="p-4 text-center">
