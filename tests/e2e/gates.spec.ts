@@ -111,6 +111,7 @@ test("phone viewport has no horizontal overflow", async ({ page }, testInfo) => 
     scrollWidth: document.documentElement.scrollWidth,
     innerWidth: window.innerWidth,
   }));
+  expect(widths.innerWidth).toBe(390);
   expect(widths.scrollWidth).toBeLessThanOrEqual(widths.innerWidth);
   const logo = page.getByAltText("MOCHIICHAO");
   await expect(logo).toBeVisible();
