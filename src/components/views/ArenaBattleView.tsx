@@ -140,6 +140,11 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       // underneath and close it too. Same for held cursor arrows.
       if (key === 'escape' || key === 'x') { e.preventDefault(); if (!e.repeat) onBack(); return; }
       if (over && (key === 'enter' || key === 'z') && !e.repeat) { e.preventDefault(); onBack(); return; }
+      // Cursor is inert once move choice is closed (battle over, turn
+      // resolving, front fainted): the buttons are disabled then, so
+      // the highlight must not keep moving behind them (playtest
+      // 2026-12-13: arrows still moved it after defeat).
+      const cursorOpen = !over && acting === null && fighters[0].hp > 0;
       const moveCount = Math.min(4, fighters[0].moves.length);
       if (moveCount === 0) return;
       const step = key === 'arrowleft' || key === 'a' ? -1
@@ -148,10 +153,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         : key === 'arrowdown' || key === 's' ? 2 : 0;
       if (step !== 0) {
         e.preventDefault();
-        if (!e.repeat) setSelectedMove(sel => (sel + step + moveCount) % moveCount);
+        if (cursorOpen && !e.repeat) setSelectedMove(sel => (sel + step + moveCount) % moveCount);
         return;
       }
-      if ((key === 'enter' || key === 'z') && !e.repeat && !over && fighters[0].hp > 0) {
+      if ((key === 'enter' || key === 'z') && !e.repeat && cursorOpen) {
         e.preventDefault();
         const moveId = fighters[0].moves[selectedMove];
         if (moveId) doMove(moveId);
@@ -205,7 +210,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         </div>
         <div className="p-3 grid grid-cols-2 gap-2 w-full sm:w-[46%]">
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
-            <button key={i} disabled={over || fighters[0].hp <= 0} onClick={() => doMove(mId)} onMouseEnter={() => setSelectedMove(i)} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove ? 'ring-2 ring-yellow-300' : ''}`}>
+            <button key={i} disabled={over || acting !== null || fighters[0].hp <= 0} onClick={() => doMove(mId)} onMouseEnter={() => { if (!over && acting === null && fighters[0].hp > 0) setSelectedMove(i); }} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove && !over && acting === null && fighters[0].hp > 0 ? 'ring-2 ring-yellow-300' : ''}`}>
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
             </button>
           ))}
