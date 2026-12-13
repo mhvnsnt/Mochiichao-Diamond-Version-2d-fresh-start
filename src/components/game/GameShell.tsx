@@ -97,6 +97,14 @@ function AnnouncementsSection() {
   );
 }
 
+// Playtest 2026-12-12: returning from a pause sub-screen reset
+// the pause cursor to Team (index 0), so backing out of e.g.
+// Gardens lost your place. Menu cursor memory: the last pause
+// row stays selected across unmount/remount for the session
+// (sub-screen return and reopening pause alike). safeSelected
+// below clamps it if the visible row count ever shrinks.
+let rememberedPauseCursor = 0;
+
 /** In-game pause menu (X / Esc / Menu button). Real game buttons, no brackets. */
 export function PauseMenu({ onClose, onRoster, onShop, onSaveLoad, onQuitToTitle, onNavigate }: {
   onClose: () => void;
@@ -116,7 +124,8 @@ export function PauseMenu({ onClose, onRoster, onShop, onSaveLoad, onQuitToTitle
     return () => { playCue('menu.close'); };
   }, []);
   const [saved, setSaved] = React.useState(false);
-  const [selected, setSelected] = React.useState(0);
+  const [selected, setSelectedState] = React.useState(rememberedPauseCursor);
+  const setSelected = (i: number) => { rememberedPauseCursor = i; setSelectedState(i); };
   // Day/night variants wiring (spec, stacked on PR #153): the
   // resolved variant is read ONCE per pause render from the same
   // Settings storage the DAY/NIGHT rows write. The vars ride on
