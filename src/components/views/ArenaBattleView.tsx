@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import CreaturePortrait from '../game/CreaturePortrait';
 import { MOVES_DB } from '../../lib/moves';
@@ -35,6 +35,14 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const [log, setLog] = useState<string[]>(['Arena Mode — doubles layout. Choose a move for your front creature.']);
   const [over, setOver] = useState(false);
   const [selectedMove, setSelectedMove] = useState(0);
+  // Turn timers are tracked and cleared on unmount: leaving mid-turn
+  // (Escape/X during the reply window) used to let the pending
+  // timeouts resolve anyway, so the +100 CR victory reward could
+  // land after exit — and be farmed by re-entering. Pokemon battles
+  // end when you leave; nothing resolves off-screen.
+  const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const schedule = (fn: () => void, ms: number) => { timers.current.push(setTimeout(fn, ms)); };
+  useEffect(() => () => { timers.current.forEach(clearTimeout); timers.current = []; }, []);
 
   const doMove = (moveId: string) => {
     if (over || acting !== null || fighters[0].hp <= 0) return;
@@ -44,7 +52,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     if (targetIdx === -1) return;
     setActing(0);
     setLog(l => [...l.slice(-8), `${fighters[0].name} used ${move?.name || moveId}!`]);
-    setTimeout(() => {
+    schedule(() => {
       setFighters(fs => {
         const next = [...fs];
         next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - dmg) };
@@ -68,10 +76,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
         }
         if (replyIdx === -1) { setActing(null); return; }
-        setTimeout(() => {
+        schedule(() => {
           setActing(replyIdx);
           setLog(l => [...l.slice(-8), `${fighters[replyIdx].name} used Tackle!`]);
-          setTimeout(() => {
+          schedule(() => {
             const newHp = Math.max(0, fighters[0].hp - 8);
             setActing(null);
             if (newHp > 0) {
