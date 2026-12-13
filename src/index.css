@@ -225,6 +225,12 @@ body {
 .game-button:hover { filter: brightness(1.2); }
 .game-button:active { transform: translateY(2px); box-shadow: none; }
 .game-button:disabled { opacity: 0.5; cursor: not-allowed; }
+/* Keyboard-cursor highlight: Tailwind's ring-* utilities live in a
+   cascade layer, so this unlayered .game-button box-shadow above
+   overrides the ring shadow and the yellow cursor never rendered
+   (Arena/Battle move grids, playtest 2026-12-12). An outline is not
+   overridden by box-shadow, so the selected move is visible again. */
+.game-button.ring-yellow-300 { outline: 3px solid #fde047; outline-offset: 2px; }
 
 .game-title {
   font-weight: 900;
