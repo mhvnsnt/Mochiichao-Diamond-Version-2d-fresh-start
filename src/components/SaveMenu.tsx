@@ -36,6 +36,9 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
   // CONFIRM_LOAD Y/N prompt). Arrows/W/S move with wrap,
   // Enter/Space/Z confirms the row under the cursor.
   const [cursor, setCursor] = useState(0);
+  // Confirm-load cursor: 0 = CANCEL (safe default for a destructive
+  // load), 1 = LOAD GAME. Same YesNo shape as DialogueBox.
+  const [confirmCursor, setConfirmCursor] = useState(0);
 
   useEffect(() => {
     setSaves(getSaves(slotId));
@@ -48,13 +51,33 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
   useEffect(() => {
     if (viewing !== "CONFIRM_LOAD") return;
     const handler = (e: KeyboardEvent) => {
-      if (e.key === 'y' || e.key === 'Y') handleLoad();
-      else if (e.key === 'n' || e.key === 'N') { playCue('ui.cancel'); setViewing("LIST"); }
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Capture phase + stopPropagation: Escape/X here cancels the
+      // confirm back to the list; it must not also reach the
+      // WorldEngine save_menu handler, which would close the whole
+      // menu to pause. Arrows/A/D/W/S move the cursor between
+      // CANCEL and LOAD GAME, Enter/Space/Z presses the highlighted
+      // button, Y/N still answer directly. Held-key repeats never
+      // confirm twice.
+      if (e.key === 'y' || e.key === 'Y') { e.preventDefault(); e.stopPropagation(); if (!e.repeat) handleLoad(); }
+      else if (e.key === 'n' || e.key === 'N' || e.key === 'Escape' || e.key === 'x' || e.key === 'X' || e.key === 'Backspace') {
+        e.preventDefault(); e.stopPropagation();
+        playCue('ui.cancel'); setViewing("LIST");
+      } else if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'a', 'A', 'd', 'D', 'w', 'W', 's', 'S'].includes(e.key)) {
+        e.preventDefault(); e.stopPropagation();
+        setConfirmCursor(c => { const next = c === 0 ? 1 : 0; playCue('ui.cursor'); return next; });
+      } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        if (e.repeat) return;
+        if (confirmCursor === 1) handleLoad();
+        else { playCue('ui.cancel'); setViewing("LIST"); }
+      }
     };
-    window.addEventListener('keydown', handler);
-    return () => window.removeEventListener('keydown', handler);
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [viewing, selectedSave]);
+  }, [viewing, selectedSave, confirmCursor]);
 
   useEffect(() => {
     if (viewing !== "LIST") return;
@@ -80,7 +103,7 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
         e.preventDefault(); e.stopPropagation();
         const pos = Math.min(cursor, count - 1);
         if (pos === 0) handleSave();
-        else { playCue('ui.cursor'); setSelectedSave(saves[pos - 1]); setViewing("CONFIRM_LOAD"); }
+        else { playCue('ui.cursor'); setSelectedSave(saves[pos - 1]); setConfirmCursor(0); setViewing("CONFIRM_LOAD"); }
       }
     };
     window.addEventListener('keydown', handler, true);
@@ -142,7 +165,7 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
                       </div>
                     </div>
                     <button
-                       onClick={() => { playCue('ui.cursor'); setCursor(i + 1); setSelectedSave(save); setViewing("CONFIRM_LOAD"); }}
+                       onClick={() => { playCue('ui.cursor'); setCursor(i + 1); setSelectedSave(save); setConfirmCursor(0); setViewing("CONFIRM_LOAD"); }}
                        className="bg-slate-800 hover:bg-yellow-400 hover:text-black text-xs font-bold text-teal-100 px-4 py-2 min-h-[48px] border border-slate-600 rounded opacity-100 sm:opacity-50 sm:group-hover:opacity-100 transition-all"
                     >
                       LOAD
@@ -158,8 +181,8 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
               <div className="text-red-400 font-bold text-xl mb-4 animate-pulse">WARNING</div>
               <div className="text-white mb-8">Loading this save will overwrite current unsaved progress. Are you sure?</div>
               <div className="flex gap-4 justify-center">
-                 <button onClick={() => { playCue('ui.cancel'); setViewing("LIST"); }} className={`bg-slate-800 hover:bg-slate-700 text-white px-8 py-3 rounded font-bold tracking-widest border border-slate-600${saveMenuLayout.entryId === 'gen4.save' ? ' px-10 py-4 text-lg' : ''}`}>CANCEL</button>
-                 <button onClick={handleLoad} className={`bg-red-900/50 hover:bg-red-800/80 text-red-100 border border-red-500 px-8 py-3 rounded font-bold tracking-widest${saveMenuLayout.entryId === 'gen4.save' ? ' px-10 py-4 text-lg' : ''}`}>LOAD GAME</button>
+                 <button onMouseEnter={() => setConfirmCursor(0)} onClick={() => { playCue('ui.cancel'); setViewing("LIST"); }} className={`bg-slate-800 hover:bg-slate-700 text-white px-8 py-3 rounded font-bold tracking-widest border border-slate-600${saveMenuLayout.entryId === 'gen4.save' ? ' px-10 py-4 text-lg' : ''}${confirmCursor === 0 ? ' ring-2 ring-yellow-300' : ''}`}>{confirmCursor === 0 ? '► ' : ''}CANCEL</button>
+                 <button onMouseEnter={() => setConfirmCursor(1)} onClick={handleLoad} className={`bg-red-900/50 hover:bg-red-800/80 text-red-100 border border-red-500 px-8 py-3 rounded font-bold tracking-widest${saveMenuLayout.entryId === 'gen4.save' ? ' px-10 py-4 text-lg' : ''}${confirmCursor === 1 ? ' ring-2 ring-yellow-300' : ''}`}>{confirmCursor === 1 ? '► ' : ''}LOAD GAME</button>
               </div>
            </div>
          )}
