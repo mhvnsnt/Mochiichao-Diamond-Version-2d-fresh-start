@@ -199,7 +199,7 @@ export default function MenuLayoutLiveEditors() {
   const refresh: () => void = () => { setVersion((v) => v + 1); };
   const preset = loadPreset();
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+    <div data-native-confirm style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
       <div style={{ fontWeight: 900, color: '#fff', fontSize: 16 }}>Menu Layouts — swappable by generation</div>
       <div style={{ color: '#cbd5e1', fontSize: 13 }}>
         Default is gen5 (Black 2, most recent gen) for every menu. A per-menu pick beats the global preset;

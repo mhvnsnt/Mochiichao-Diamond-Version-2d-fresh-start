@@ -579,6 +579,11 @@ export default function SettingsScreen({ onBack, onViewTitle }: { onBack: () => 
   useEffect(() => { setCursor(0); }, [screen, menuPage]);
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      if (isTypingTarget(e)) { // Menu Layout editors + preset-name field own their keys: arrows must reach the focused select/number input, Escape just blurs (same guard as the creator screens, PR #546) instead of save-and-back
+        if (e.key === 'Escape') { e.preventDefault(); (e.target as HTMLElement).blur(); }
+        return;
+      }
+      if ((e.key === 'Enter' || e.key === ' ') && (e.target as HTMLElement)?.closest?.('[data-native-confirm]')) return; // focused non-row button (layout Reset/Delete, SAVE + BACK) activates natively, not the cursor row
       if (screen === 'INTRO_VIDEO_CREATOR' || screen === 'START_SCREEN_CREATOR' || screen === 'MUSIC_MIXER' || screen === 'SOUND_CREATOR' || screen === 'MUSIC_CREATOR' || screen === 'MENU_EDITOR' || screen === 'CHEAT_CODES') return; // creator screens own their keys (any-key-skips + B: BACK); the mixer owns its own keys (Esc / B: BACK); CHEAT_CODES owns its keys because its text input must receive every keystroke, 'b' included — its Back button is the exit
       if (e.key === 'ArrowUp') { e.preventDefault(); setCursor(c => (c - 1 + rows.length) % rows.length); }
       else if (e.key === 'ArrowDown') { e.preventDefault(); setCursor(c => (c + 1) % rows.length); }
@@ -783,7 +788,7 @@ export default function SettingsScreen({ onBack, onViewTitle }: { onBack: () => 
         <StdWindow style={panelStyle} className="px-3 py-2 text-sm text-slate-200 text-center">
           A: SELECT &nbsp; LEFT/RIGHT: CHANGE &nbsp; B: BACK
         </StdWindow>
-        <button onClick={saveAndBack} className="game-button px-4 py-3 font-bold min-h-[48px]" style={{ fontFamily: 'var(--bold-font, "Trebuchet MS", sans-serif)' }}>SAVE + BACK TO MAIN MENU</button>
+        <button data-native-confirm onClick={saveAndBack} className="game-button px-4 py-3 font-bold min-h-[48px]" style={{ fontFamily: 'var(--bold-font, "Trebuchet MS", sans-serif)' }}>SAVE + BACK TO MAIN MENU</button>
       </div>
     </div>
   );
