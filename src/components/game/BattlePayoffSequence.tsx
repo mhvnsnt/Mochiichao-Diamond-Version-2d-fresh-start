@@ -321,6 +321,9 @@ export function useBattlePayoffSequence(
   useEffect(() => {
     if (instant || !plan) return;
     const handler = (e: KeyboardEvent) => {
+      // Held confirm must fire once: repeats would skip the stat
+      // and money pages unread (repeat audit 2026-12-13).
+      if (e.repeat) return;
       if (isConfirmKey(e, buttonMode)) {
         e.preventDefault();
         advanceRef.current();

@@ -73,7 +73,7 @@ export default function MochiiMindUI({ isOpen, onClose }: { isOpen: boolean, onC
             placeholder="Query the Mind..."
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            onKeyDown={(e) => { if (e.key === 'Enter') handleSend(); if (e.key === 'Escape') onClose(); }}
+            onKeyDown={(e) => { if (e.key === 'Enter' && !e.repeat) handleSend(); if (e.key === 'Escape') onClose(); }}
           />
           <button 
             className="bg-slate-800 hover:bg-slate-700 px-4 font-bold text-teal-500 uppercase tracking-widest disabled:opacity-50 transition-colors min-h-[48px]"

@@ -129,6 +129,9 @@ export default function GbaBattleScene(props: Props) {
       if (s.bs.phase !== 'menu' || s.intro < 2) return;
       const dir = (k === 'ArrowLeft' || k === 'a') ? [-1, 0] : (k === 'ArrowRight' || k === 'd') ? [1, 0] : (k === 'ArrowUp' || k === 'w') ? [0, -1] : (k === 'ArrowDown' || k === 's') ? [0, 1] : null;
       if (dir || A || B) { e.preventDefault(); e.stopPropagation(); }
+      // Held A must fire once: repeats would re-pick moves / catch /
+      // Mend Patch (repeat audit 2026-12-13, #551 shape).
+      if (e.repeat) return;
       const grid = (i: number, n: number) => { const x = i % 2, y = Math.floor(i / 2); const nx = Math.max(0, Math.min(1, x + dir![0])), ny = Math.max(0, Math.min(1, y + dir![1])); const j = ny * 2 + nx; return j < n ? j : i; };
       if (s.menu === 'cmd') {
         if (dir) setCur(grid(s.cur, 4));
