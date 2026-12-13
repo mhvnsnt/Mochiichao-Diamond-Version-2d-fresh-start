@@ -42,20 +42,49 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
   useEffect(() => { applyMusic({ screen: 'garden', mapId: '', battleKind: null }); }, []);
   const party = useGameStore(s => s.party);
   const [selected, setSelected] = useState(0);
+  // Action cursor: Tab switches the keyboard between the party
+  // list and the Garden action buttons (Data-Fruit, farm, cocoon,
+  // race/spar, breeding, quests, places) — those were mouse-only.
+  // Same two-pane cursor shape as the PC box/party Tab (#515).
+  const [actionFocus, setActionFocus] = useState(false);
+  const [actionIdx, setActionIdx] = useState(0);
   // Keyboard selection, same pattern as pause/Battle/Arena (PRs
   // #483/#491/#493): arrows/WASD cycle the party list with wrap
   // (the list is a column on desktop and a row on phone, so both
-  // axes step by one); Escape/X closes. Mouse hover and focus
-  // still select. Typing targets are never hijacked.
+  // axes step by one); Escape closes, X closes from the party
+  // list and steps back from the actions. Tab switches to the
+  // Garden action buttons: arrows/WASD cycle every enabled
+  // action in reading order with wrap, Enter/Z activates the
+  // cursored one — the same click the mouse makes, no new
+  // effects. Mouse hover and focus still select. Typing targets
+  // are never hijacked.
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
       const key = e.key.toLowerCase();
-      if (key === 'escape' || key === 'x') { e.preventDefault(); onBack(); return; }
+      if (key === 'escape') { e.preventDefault(); onBack(); return; }
       if (party.length === 0) return;
+      if (key === 'tab') { e.preventDefault(); setActionFocus(v => !v); return; }
+      if (key === 'x') {
+        e.preventDefault();
+        if (actionFocus) setActionFocus(false); else onBack();
+        return;
+      }
       const step = key === 'arrowdown' || key === 's' || key === 'arrowright' || key === 'd' ? 1
         : key === 'arrowup' || key === 'w' || key === 'arrowleft' || key === 'a' ? -1 : 0;
+      if (actionFocus) {
+        const actions = document.querySelectorAll<HTMLButtonElement>('[data-garden-action]:not([disabled])');
+        if (actions.length === 0) return;
+        if (step !== 0) {
+          e.preventDefault();
+          setActionIdx(i => (i + step + actions.length) % actions.length);
+        } else if (key === 'enter' || key === 'z') {
+          e.preventDefault();
+          actions[Math.min(actionIdx, actions.length - 1)].click();
+        }
+        return;
+      }
       if (step !== 0) {
         e.preventDefault();
         setSelected(sel => (sel + step + party.length) % party.length);
@@ -63,7 +92,21 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
-  }, [party.length, onBack]);
+  }, [party.length, onBack, actionFocus, actionIdx]);
+  // Paint the action cursor: ring on the cursored enabled action
+  // button, scrolled into view. DOM order is reading order, so
+  // dynamic rows (farm plots, quests, places) need no index math
+  // in the JSX. Re-runs when the note/party changes reshape rows.
+  const [noteTick, setNoteTick] = useState(0);
+  useEffect(() => { setNoteTick(t => t + 1); }, [selected]);
+  useEffect(() => {
+    const actions = document.querySelectorAll<HTMLButtonElement>('[data-garden-action]:not([disabled])');
+    actions.forEach(b => b.classList.remove('ring-2', 'ring-yellow-300'));
+    if (!actionFocus || actions.length === 0) return;
+    const cur = actions[Math.min(actionIdx, actions.length - 1)];
+    cur.classList.add('ring-2', 'ring-yellow-300');
+    cur.scrollIntoView({ block: 'nearest' });
+  }, [actionFocus, actionIdx, noteTick]);
   // Pass 3: Garden records are shared store state, not local state —
   // Creature Mode reads the same record for the +9%-capped battle bonus,
   // and SaveMenu saves it with the game. GardenView behaviour is unchanged.
@@ -144,7 +187,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
         <h2 className="game-title text-2xl">Mainframe Gardens</h2>
         <button onClick={onBack} className="game-button min-h-[48px] px-4 py-2">Close</button>
       </div>
-      <div className="text-xs text-slate-400 mb-3 shrink-0">Keyboard: arrows / WASD choose a Mochiichao · Esc/X close</div>
+      <div className="text-xs text-slate-400 mb-3 shrink-0">{actionFocus ? 'Keyboard: arrows / WASD choose a Garden action · Enter/Z use it · Tab back to party · X back · Esc close' : 'Keyboard: arrows / WASD choose a Mochiichao · Tab to Garden actions · Esc/X close'}</div>
       {party.length === 0 ? (
         <div className="game-panel p-6 text-center text-slate-300">No partner yet. Garden records start once you have a Mochiichao.</div>
       ) : (
@@ -185,14 +228,14 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
               </div>
               <h3 className="text-white font-bold mt-4 mb-2">Data-Fruit</h3>
               <div className="flex flex-wrap gap-2">
-                <button onClick={() => feed({ dive: 10 }, 'Aqua Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Aqua Fruit +Dive</button>
-                <button onClick={() => feed({ glide: 10 }, 'Aero Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Aero Fruit +Glide</button>
-                <button onClick={() => feed({ sprint: 10 }, 'Swift Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Swift Fruit +Sprint</button>
-                <button onClick={() => feed({ might: 10 }, 'Chrome Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Chrome Fruit +Might</button>
-                <button onClick={() => feed({ endurance: 10 }, 'Earth Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Earth Fruit +Endurance</button>
+                <button data-garden-action onClick={() => feed({ dive: 10 }, 'Aqua Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Aqua Fruit +Dive</button>
+                <button data-garden-action onClick={() => feed({ glide: 10 }, 'Aero Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Aero Fruit +Glide</button>
+                <button data-garden-action onClick={() => feed({ sprint: 10 }, 'Swift Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Swift Fruit +Sprint</button>
+                <button data-garden-action onClick={() => feed({ might: 10 }, 'Chrome Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Chrome Fruit +Might</button>
+                <button data-garden-action onClick={() => feed({ endurance: 10 }, 'Earth Fruit')} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Earth Fruit +Endurance</button>
               </div>
               <div className="flex flex-wrap gap-2 mt-3">
-                <button
+                <button data-garden-action
                   onClick={() => {
                     const cand = branchEvolution(rec, [{ targetSpeciesId: SPECIES_DB[current.speciesId]?.evolution?.targetId || '', minBond: 50 }]);
                     setNote(cand ? `Branch Evolution is ready for ${current.nickname}!` : 'No Branch Evolution ready yet.');
@@ -201,7 +244,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
                 >
                   Check Branch Evolution
                 </button>
-                <button
+                <button data-garden-action
                   onClick={() => {
                     const reverted = dataRevert(rec);
                     setGardenRecord(current.id, reverted);
@@ -211,7 +254,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
                 >
                   Data Revert
                 </button>
-                <button
+                <button data-garden-action
                   onClick={() => {
                     const errs = mochiLinkValidate(current.speciesId, current.speciesId, party.map(p => p.speciesId), current.speciesId);
                     setNote(errs.length ? `Mochi Link: ${errs.join(' ')}` : 'Mochi Link: both sides offer a creature.');
@@ -226,7 +269,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
             <h3 className="text-white font-bold mt-4 mb-2">Farm Plots (3 plots, ready after 7 minutes)</h3>
             <div className="flex flex-wrap gap-2">
               {rec.farm.map(p => (
-                <button key={p.id} onClick={() => {
+                <button data-garden-action key={p.id} onClick={() => {
                   if (!p.seed) { setGardenRecord(current.id, plantPlot(rec, p.id, 'Aqua Fruit', nowFor())); setNote(`${p.id} planted with Aqua Fruit.`); }
                   else { const now = nowFor(); const r = harvestPlot(rec, p.id, now); if (r.fruit) { setGardenRecord(current.id, r.rec); setNote(`Harvested ${r.fruit} from ${p.id}.`); } else setNote(`${p.id} not ready yet (ready at ${p.readyAt}, now ${now}).`); }
                 }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">{p.id}: {p.seed || 'empty'}</button>
@@ -234,25 +277,25 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
               {worldClock ? (
                 <span className="text-xs text-slate-400 self-center">Garden time follows the world clock{gardenNow ? ` (now ${gardenNow})` : ''}.</span>
               ) : (
-                <button onClick={() => { setGardenMinutes(gardenMinutes + 7); setNote('Garden time +7 minutes.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Advance Garden Time +7</button>
+                <button data-garden-action onClick={() => { setGardenMinutes(gardenMinutes + 7); setNote('Garden time +7 minutes.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Advance Garden Time +7</button>
               )}
             </div>
             <h3 className="text-white font-bold mt-4 mb-2">Data Cocoon / Data Rebirth</h3>
             <div className="flex flex-wrap gap-2">
-              <button onClick={() => { const n = enterCocoon(rec, nowFor()); setGardenRecord(current.id, n); setNote(n.cocoon ? `Entered Data Cocoon, emerges at ${n.cocoon.endsAt}.` : 'No cocoon: needs Garden Form I (150 total) or II (300).'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Enter Cocoon</button>
-              <button onClick={() => { const n = tickCocoon(rec, nowFor()); setGardenRecord(current.id, n); setNote(n.cocoon ? 'Cocoon still active.' : 'Cocoon complete (or none active).'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Check Cocoon</button>
-              <button onClick={() => { if (rec.bond > 50) { const n = dataRebirth(rec); setGardenRecord(current.id, n); setNote('Data Rebirth: stats halved, parts kept, Rebirth Egg created.'); } else setNote('Data Rebirth needs Bond >50 — Last-Chance window instead.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Data Rebirth (Bond &gt;50)</button>
+              <button data-garden-action onClick={() => { const n = enterCocoon(rec, nowFor()); setGardenRecord(current.id, n); setNote(n.cocoon ? `Entered Data Cocoon, emerges at ${n.cocoon.endsAt}.` : 'No cocoon: needs Garden Form I (150 total) or II (300).'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Enter Cocoon</button>
+              <button data-garden-action onClick={() => { const n = tickCocoon(rec, nowFor()); setGardenRecord(current.id, n); setNote(n.cocoon ? 'Cocoon still active.' : 'Cocoon complete (or none active).'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Check Cocoon</button>
+              <button data-garden-action onClick={() => { if (rec.bond > 50) { const n = dataRebirth(rec); setGardenRecord(current.id, n); setNote('Data Rebirth: stats halved, parts kept, Rebirth Egg created.'); } else setNote('Data Rebirth needs Bond >50 — Last-Chance window instead.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Data Rebirth (Bond &gt;50)</button>
             </div>
             <div className="text-xs text-slate-400 mt-1">Cocoon: {rec.cocoon ? `active, ends ${rec.cocoon.endsAt}` : 'none'} · Rebirths: {rec.rebirths} · Mythic: {rec.mythic ? 'yes' : 'no'} · Egg: {rec.egg ? rec.egg.speciesId : 'none'}</div>
             <h3 className="text-white font-bold mt-4 mb-2">Race Track / Sparring Ring</h3>
             <div className="flex flex-wrap gap-2">
-              <button onClick={() => { const rival = party.length > 1 ? garden[party[1].id]?.garden || ZERO : ZERO; const r = runRace(rec.garden, rival); if (r === 'A') setGardenRecord(current.id, { ...rec, raceWins: rec.raceWins + 1 }); setNote(r === 'A' ? 'Race won! Sprint + Glide beat the rival, Endurance held the fade.' : r === 'B' ? 'Race lost — train Sprint/Glide or Endurance.' : 'Race tied.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Run Race</button>
-              <button onClick={() => { const rival = party.length > 1 ? garden[party[1].id]?.garden || ZERO : ZERO; const r = runSpar(rec.garden, rival); if (r === 'A') setGardenRecord(current.id, { ...rec, sparWins: rec.sparWins + 1 }); setNote(r === 'A' ? 'Spar won! Might + Endurance + Sprint + dodge held.' : r === 'B' ? 'Spar lost — train Might/Endurance.' : 'Spar tied.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Run Spar</button>
+              <button data-garden-action onClick={() => { const rival = party.length > 1 ? garden[party[1].id]?.garden || ZERO : ZERO; const r = runRace(rec.garden, rival); if (r === 'A') setGardenRecord(current.id, { ...rec, raceWins: rec.raceWins + 1 }); setNote(r === 'A' ? 'Race won! Sprint + Glide beat the rival, Endurance held the fade.' : r === 'B' ? 'Race lost — train Sprint/Glide or Endurance.' : 'Race tied.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Run Race</button>
+              <button data-garden-action onClick={() => { const rival = party.length > 1 ? garden[party[1].id]?.garden || ZERO : ZERO; const r = runSpar(rec.garden, rival); if (r === 'A') setGardenRecord(current.id, { ...rec, sparWins: rec.sparWins + 1 }); setNote(r === 'A' ? 'Spar won! Might + Endurance + Sprint + dodge held.' : r === 'B' ? 'Spar lost — train Might/Endurance.' : 'Spar tied.'); }} className="game-button min-h-[48px] px-3 py-1.5 text-sm">Run Spar</button>
             </div>
             <div className="text-xs text-slate-400 mt-1">Race wins: {rec.raceWins} · Spar wins: {rec.sparWins}</div>
             <h3 className="text-white font-bold mt-4 mb-2">Bonding Season / Breeding</h3>
             <div className="flex flex-wrap gap-2">
-              <button onClick={() => {
+              <button data-garden-action onClick={() => {
                 if (party.length < 2) { setNote('Breeding needs a second party creature.'); return; }
                 const other = upgradeGardenRecord(garden[party[1].id], party[1].speciesId, party[1].id.length);
                 const egg = createBreedingEgg(rec, other, null, 50);
@@ -271,7 +314,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
                     <div className="font-bold text-white text-sm">{q.title} <span className="text-slate-400 font-normal">— {q.giver}</span></div>
                     <div className="text-xs text-slate-400 mt-1">{q.text} Reward (placeholder — not Mars canon): Bond +{q.bondReward}, {q.gardenStat} +{q.gardenReward}.</div>
                   </div>
-                  <button
+                  <button data-garden-action
                     disabled={!current || !!completedQuests[q.id]}
                     onClick={() => completeQuest(q.id)}
                     className="game-button min-h-[48px] px-3 py-1.5 text-sm shrink-0 disabled:opacity-40"
@@ -284,7 +327,7 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
             <h3 className="text-white font-bold mt-4 mb-2">Garden places</h3>
             <div className="flex flex-wrap gap-2">
               {places.map(p => (
-                <button key={p.name} onClick={() => setPlace(p.text)} className="game-button min-h-[48px] px-3 py-2 text-sm">{p.name}</button>
+                <button data-garden-action key={p.name} onClick={() => setPlace(p.text)} className="game-button min-h-[48px] px-3 py-2 text-sm">{p.name}</button>
               ))}
             </div>
             {place && <div className="game-panel p-4 mt-3 text-sm text-slate-200">{place}</div>}
