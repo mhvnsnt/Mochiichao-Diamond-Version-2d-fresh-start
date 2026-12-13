@@ -77,9 +77,12 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
       // back-to-pause from also firing while the menu is open.
       if (contextOpen) {
         if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
-          e.preventDefault(); e.stopPropagation(); setContextOpen(false); return;
+          // Held B closes the menu once; repeats stay swallowed here
+          // so they cannot cascade into App's back-to-pause.
+          e.preventDefault(); e.stopPropagation(); if (!e.repeat) setContextOpen(false); return;
         }
         if (down || up) {
+          if (e.repeat) { e.preventDefault(); return; } // held D-pad moves one menu row
           e.preventDefault();
           const rows = selected === 0 ? [0, 2] : [0, 1, 2];
           const at = Math.max(0, rows.indexOf(contextIdx));
@@ -97,6 +100,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
         e.preventDefault(); setContextIdx(0); setContextOpen(true); return;
       }
       if (!down && !up) return;
+      if (e.repeat) { e.preventDefault(); return; } // held D-pad moves one party slot, not a spin
       e.preventDefault();
       selectSlot((selected + (down ? 1 : -1) + party.length) % party.length);
     };

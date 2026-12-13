@@ -204,8 +204,8 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
       if (el?.tagName === 'INPUT' && e.key.startsWith('Arrow')) return;
       const ch = channels[Math.min(selIdx, Math.max(0, channels.length - 1))];
       if (k === 'p' && !e.repeat) { e.preventDefault(); if (transport === 'playing') stopAll(); else void play(); }
-      else if ((e.key === 'ArrowRight' || k === 'd') && channels.length) { e.preventDefault(); setSelIdx((i) => (i + 1) % channels.length); }
-      else if ((e.key === 'ArrowLeft' || k === 'a') && channels.length) { e.preventDefault(); setSelIdx((i) => (i - 1 + channels.length) % channels.length); }
+      else if ((e.key === 'ArrowRight' || k === 'd') && channels.length) { e.preventDefault(); if (!e.repeat) setSelIdx((i) => (i + 1) % channels.length); } // held D-pad chooses one channel; volume/pan/master keep repeat as slider nudges
+      else if ((e.key === 'ArrowLeft' || k === 'a') && channels.length) { e.preventDefault(); if (!e.repeat) setSelIdx((i) => (i - 1 + channels.length) % channels.length); }
       else if ((e.key === 'ArrowUp' || k === 'w') && ch) { e.preventDefault(); patchChannel(ch.stem.id, { gain: Math.min(1.5, Math.round((ch.gain + 0.05) * 100) / 100) }); }
       else if ((e.key === 'ArrowDown' || k === 's') && ch) { e.preventDefault(); patchChannel(ch.stem.id, { gain: Math.max(0, Math.round((ch.gain - 0.05) * 100) / 100) }); }
       else if (k === 'q' && ch) { e.preventDefault(); patchChannel(ch.stem.id, { pan: Math.max(-1, Math.round((ch.pan - 0.1) * 100) / 100) }); }
