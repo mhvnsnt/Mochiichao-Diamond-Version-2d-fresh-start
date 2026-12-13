@@ -205,7 +205,8 @@ export default function PcView({ onBack }: { onBack: () => void }) {
       const len = boxCreatures.length;
       if (confirm) return;
       const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Escape in a field just blurs (#548/#549 pattern); second Escape backs out.
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) { if (e.key === 'Escape') t.blur(); return; }
       // Tab switches the keyboard cursor between box and party
       // (playtest queue 2026-12-13: with a non-empty box Deposit
       // was still mouse-only, since arrows only moved the box

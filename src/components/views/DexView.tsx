@@ -493,7 +493,9 @@ export default function DexView({ onBack }: { onBack: () => void }) {
     const visibleRows = dexCfg.look === 'gen2' ? gen2Rows : ROWS;
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Escape in the search field just blurs (creator-screen pattern
+      // #548/#549); a second Escape then backs out via App.
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) { if (e.key === 'Escape') t.blur(); return; }
       const key = e.key.toLowerCase();
       if (key === 'tab') {
         // Only claim Tab when this look actually has side buttons;
