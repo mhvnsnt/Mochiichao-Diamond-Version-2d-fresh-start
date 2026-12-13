@@ -373,6 +373,7 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
   // battle-intro input lock the decomp games get from their
   // intro animation.
   const battleSeenRef = React.useRef(false);
+  const battleMenuStampedRef = React.useRef(false);
   const battleMenuOpenedAtRef = React.useRef(0);
   // v5.1: pending end-of-battle cleanup, run ONLY when the player
   // advances past the win/lose banner. Before v5.1 the "over" phase
@@ -3027,9 +3028,18 @@ const finishDialog = () => {
     // fleeing, the next battle opened with the cursor still on
     // FLEE). Within a battle it is remembered across turns, the
     // way the decomp battle menu remembers the fight cursor.
-    if (!battleState) { setBattleCursor(0); battleSeenRef.current = false; }
+    if (!battleState) { setBattleCursor(0); battleSeenRef.current = false; battleMenuStampedRef.current = false; }
     else if (!battleSeenRef.current) {
       battleSeenRef.current = true;
+      setBattleCursor(0);
+      setBattleSubCursor(0);
+    }
+    // Stamp/reset when the menu phase first shows, not when the
+    // battle state is created: the intro runs between the two,
+    // and a guard stamped at creation expired before the menu
+    // appeared (playtest 2026-12-13, opened on BAG).
+    if (battleState?.phase === "menu" && !battleMenuStampedRef.current) {
+      battleMenuStampedRef.current = true;
       setBattleCursor(0);
       setBattleSubCursor(0);
       battleMenuOpenedAtRef.current = Date.now();
@@ -3306,7 +3316,7 @@ const finishDialog = () => {
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
-      if (Date.now() - battleMenuOpenedAtRef.current < 400) return;
+      if (Date.now() - battleMenuOpenedAtRef.current < 600) return;
       let step: number | null = null;
       if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') step = 1;
       else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') step = -1;
@@ -3360,7 +3370,7 @@ const finishDialog = () => {
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
-      if (Date.now() - battleMenuOpenedAtRef.current < 400) return;
+      if (Date.now() - battleMenuOpenedAtRef.current < 600) return;
       let step: number | null = null;
       if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 's' || e.key === 'S' || e.key === 'd' || e.key === 'D') step = 1;
       else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'w' || e.key === 'W' || e.key === 'a' || e.key === 'A') step = -1;
