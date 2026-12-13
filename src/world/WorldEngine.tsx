@@ -2073,7 +2073,11 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
         // SaveMenu has no text input, so X cannot conflict.
         if (e.key === "Escape" || e.key === "x" || e.key === "X") {
           playCue('ui.cancel');
+          // Save/Load is opened from the pause menu, so B backs
+          // out one level to pause, not to the overworld
+          // (playtest 2026-12-12, same rule as App sub-screens).
           setScreen("overworld");
+          setPauseOpen(true);
         }
       } else if (screen === "menu") {
         if (e.key === "Escape" || e.key === "x" || e.key === " ") { setScreen("overworld"); }
@@ -4186,7 +4190,7 @@ const finishDialog = () => {
       )}
 
       {screen === "save_menu" && (
-        <SaveMenu onClose={() => setScreen("overworld")} />
+        <SaveMenu onClose={() => { setScreen("overworld"); setPauseOpen(true); }} />
       )}
 
       <div className={`absolute inset-0 bg-black z-[60] transition-opacity duration-300 pointer-events-none ${isTransitioning ? 'opacity-100' : 'opacity-0'}`} />
