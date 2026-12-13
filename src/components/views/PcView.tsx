@@ -216,6 +216,20 @@ export default function PcView({ onBack }: { onBack: () => void }) {
         e.preventDefault(); if (!e.repeat) { playCue('ui.cursor'); setPartyFocus(v => !v); }
         return;
       }
+      // Q/E switch boxes (Pokemon PC L/R box shape; Bag Q/E pocket
+      // precedent): the Box buttons were mouse-only, so with more
+      // than one box a keyboard player could never reach box 2+.
+      // Held Q/E switches once, not spin through boxes (#568 shape).
+      // Works from either pane; selectBox restores that box's
+      // remembered cursor. Held off in form fields by the guard above.
+      if (e.key === 'q' || e.key === 'Q' || e.key === 'e' || e.key === 'E') {
+        e.preventDefault();
+        if (!e.repeat && boxCount > 1) {
+          const dir = (e.key === 'e' || e.key === 'E') ? 1 : -1;
+          selectBox((safeBox + dir + boxCount) % boxCount);
+        }
+        return;
+      }
       // Party focus, or an empty box (nothing for the box cursor
       // to move through): arrows/WASD cycle the party cursor and
       // Enter/Z opens that member's Deposit confirm. The deposit
@@ -262,7 +276,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox, party, partyIdx, partyFocus]);
+  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox, boxCount, party, partyIdx, partyFocus]);
 
   return (
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]" data-menu-skin={skin?.id} data-menu-layout={pcMenuLayout.entryId} style={menuSkinVars(skin)}>
@@ -379,7 +393,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
       </div>
 
       <div className="shrink-0 mt-3">
-        <MenuHelpLine text={partyFocus && party.length > 0 ? 'Team focus — arrows choose a team member, Enter/Z deposits it here, Tab returns to the box.' : selectedCreature ? `${selectedCreature.nickname} — Box ${safeBox + 1}, slot ${selected + 1}. Arrows move, Enter/Z withdraws to your team; Tab switches to your team to deposit.` : party.length > 0 ? 'Box empty — arrows choose a team member, Enter/Z deposits it here.' : 'Select a box, then a slot.'} />
+        <MenuHelpLine text={partyFocus && party.length > 0 ? 'Team focus — arrows choose a team member, Enter/Z deposits it here, Tab returns to the box.' : selectedCreature ? `${selectedCreature.nickname} — Box ${safeBox + 1}, slot ${selected + 1}. Arrows move, Enter/Z withdraws to your team; Q/E switch box; Tab switches to your team to deposit.` : party.length > 0 ? 'Box empty — arrows choose a team member, Enter/Z deposits it here.' : 'Select a box, then a slot.'} />
       </div>
 
       {confirm && (
