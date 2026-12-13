@@ -3295,6 +3295,11 @@ const finishDialog = () => {
       else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') step = -2;
       if (step !== null) {
         e.preventDefault();
+        // Ignore auto-repeat: the held walk key that triggered the
+        // encounter kept repeating into the battle menu and moved
+        // the opening cursor off the first move (playtest
+        // 2026-12-13). One press, one cursor step.
+        if (e.repeat) return;
         playCue('ui.cursor');
         setBattleCursor(c => ((Math.min(c, options.length - 1) + step) % options.length + options.length) % options.length);
         return;
