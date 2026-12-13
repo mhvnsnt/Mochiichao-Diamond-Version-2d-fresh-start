@@ -87,6 +87,10 @@ export default function BagView({ onBack }: { onBack: () => void }) {
       : `Used Mend Patch. ${playerName} restored to ${healed}/${rangerMaxHp} HP.`);
   };
   const [selected, setSelected] = useState(0);
+  // Keyboard cursor for the item actions row: 0 Use, 1 Toss,
+  // 2 Quit. Give stays disabled (no held-item system), so the
+  // cursor skips it, like a Pokemon bag menu skipping a greyed row.
+  const [actionIdx, setActionIdx] = useState(0);
   // Menu-layout live wiring: gen1.bag is a flat list (no pockets in
   // that gen), later gens group by pocket. Pocket-tab position and
   // per-pocket cursor come from the editor overrides; per-pocket
@@ -211,6 +215,72 @@ export default function BagView({ onBack }: { onBack: () => void }) {
     setMendSelect(false);
   };
 
+  // Item actions, shared by the buttons and the keyboard cursor
+  // below so both paths run identical guards/effects.
+  const useCurrent = () => {
+    if (!current) return;
+    if (current.virtual) {
+      const boots = recordFor('sprint_boots');
+      if (boots) setMessage(keepsakeDesc(boots, keepsakeLog));
+      return;
+    }
+    if (!current.identified) {
+      setMessage("You can't tell what it is yet. Prof. Aeon's Lab in Boot Harbor could say.");
+      return;
+    }
+    if (current.id === 'mend_patch') {
+      const damaged = mendDamaged();
+      if (damaged.length === 0) {
+        playCue('ui.error');
+        setMessage(party.length === 0 ? 'You have no Mochiichao yet.' : party.every(m => mendCur(m) <= 0) ? 'Mend Patch cannot revive a fainted Mochiichao.' : 'No Mochiichao needs healing right now.');
+        return;
+      }
+      if (damaged.length === 1) { healMember(damaged[0].i); return; }
+      setMendSelect(true);
+      return;
+    }
+    if (useItem(current.id)) { playCue('item.use'); setMessage(`Used ${current.name}.`); }
+    else playCue('ui.error');
+  };
+  const tossCurrent = () => {
+    if (!current) return;
+    playCue('ui.confirm');
+    if (current.virtual || current.unique || !current.identified) {
+      setMessage("That one's not something you throw away.");
+      return;
+    }
+    setConfirmToss(true);
+  };
+  // Bag action keyboard (playtest queue 2026-12-13): Up/Down moved
+  // the item cursor, but Use/Toss/Quit were mouse/Tab-only and
+  // Enter/Z did nothing. Pokemon bag shape: Left/Right (A/D) move
+  // across the action row, A (Enter/Z) confirms. Held off while
+  // the Toss confirm or Mend Patch picker is open (their own keys),
+  // and typing targets are never hijacked. Capture phase +
+  // stopPropagation stops a focused button double-firing on Enter.
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      if (confirmToss || mendSelect || !current) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const right = e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D';
+      const left = e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A';
+      if (right || left) {
+        e.preventDefault(); e.stopPropagation(); playCue('ui.cursor');
+        setActionIdx(i => (i + (right ? 1 : -1) + 3) % 3);
+        return;
+      }
+      if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        if (actionIdx === 0) useCurrent();
+        else if (actionIdx === 1) tossCurrent();
+        else { playCue('ui.cancel'); onBack(); }
+      }
+    };
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [actionIdx, confirmToss, mendSelect, current, party]);
   // Bag Y2K skin ONLY (per-menu skins 2/8): .bag-y2k (index.css) gives
   // this screen the Y2K skin — glossy green gradient, white border,
   // glow, star/heart accents. Pocket order, inputs, and behaviour are
@@ -282,80 +352,17 @@ export default function BagView({ onBack }: { onBack: () => void }) {
                 </div>
               </div>
               <div className="flex flex-wrap gap-2 mt-3">
-                <button
-                  onClick={() => {
-                    // Item meaning S-IM1 guards: a keepsake row is
-                    // for looking at, not using up; an unidentified
-                    // find can't be used — you don't know what it
-                    // is yet, and the bag says where to learn.
-                    if (current.virtual) {
-                      const boots = recordFor('sprint_boots');
-                      if (boots) setMessage(keepsakeDesc(boots, keepsakeLog));
-                      return;
-                    }
-                    if (!current.identified) {
-                      setMessage("You can't tell what it is yet. Prof. Aeon's Lab in Boot Harbor could say.");
-                      return;
-                    }
-                    // v5.2: Mend Patch actually restores 50 HP (its
-                    // existing description) to the first party member
-                    // that is damaged but not fainted, clamped to
-                    // maxHp, with hp and currentHp kept in sync
-                    // (v5.1 HP-sync rule). Fainted members are NOT
-                    // revived by a Mend Patch, and nothing is
-                    // consumed when nobody needs healing or only
-                    // fainted members remain. Other items keep the
-                    // old count-only behaviour and say so.
-                    if (current.id === 'mend_patch') {
-                      // Audit-plan selection: choose the target.
-                      // Fainted members are skipped (cur > 0
-                      // required). A party with only fainted
-                      // members is unreachable in the overworld
-                      // (full loss triggers blackout), so the
-                      // only-fainted refusal message below
-                      // remains untested in live play — stated
-                      // plainly, not claimed as verified. (Old
-                      // blackout 30% heal note removed: audit-plan
-                      // blackout no longer heals at all — see
-                      // WorldEngine blackout rule.)
-                      const damaged = mendDamaged();
-                      if (damaged.length === 0) {
-                        playCue('ui.error');
-                        setMessage(party.length === 0 ? 'You have no Mochiichao yet.' : party.every(m => mendCur(m) <= 0) ? 'Mend Patch cannot revive a fainted Mochiichao.' : 'No Mochiichao needs healing right now.');
-                        return;
-                      }
-                      if (damaged.length === 1) { healMember(damaged[0].i); return; }
-                      setMendSelect(true);
-                      return;
-                    }
-                    if (useItem(current.id)) { playCue('item.use'); setMessage(`Used ${current.name}.`); }
-                    else playCue('ui.error');
-                  }}
-                  className="game-button px-3 py-2 text-sm min-h-[48px]"
-                >
-                  Use
-                </button>
+                <button onClick={useCurrent} onMouseEnter={() => setActionIdx(0)} className={`game-button px-3 py-2 text-sm min-h-[48px] ${actionIdx === 0 ? 'ring-2 ring-yellow-300' : ''}`}>{actionIdx === 0 ? '► ' : ''}Use</button>
                 <button className="game-button px-3 py-2 text-sm min-h-[48px] opacity-60" disabled>Give</button>
-                <button onClick={() => {
-                  playCue('ui.confirm');
-                  // Item meaning S-IM1: key-item discipline —
-                  // uniques, keepsakes, and unidentified finds are
-                  // not tossable. A question is not rubbish, and a
-                  // one-of-one is not either.
-                  if (current.virtual || current.unique || !current.identified) {
-                    setMessage("That one's not something you throw away.");
-                    return;
-                  }
-                  setConfirmToss(true);
-                }} className="game-button px-3 py-2 text-sm min-h-[48px]">Toss</button>
-                <button onClick={() => { playCue('ui.cancel'); onBack(); }} className="game-button px-3 py-2 text-sm min-h-[48px]">Quit</button>
+                <button onClick={tossCurrent} onMouseEnter={() => setActionIdx(1)} className={`game-button px-3 py-2 text-sm min-h-[48px] ${actionIdx === 1 ? 'ring-2 ring-yellow-300' : ''}`}>{actionIdx === 1 ? '► ' : ''}Toss</button>
+                <button onClick={() => { playCue('ui.cancel'); onBack(); }} onMouseEnter={() => setActionIdx(2)} className={`game-button px-3 py-2 text-sm min-h-[48px] ${actionIdx === 2 ? 'ring-2 ring-yellow-300' : ''}`}>{actionIdx === 2 ? '► ' : ''}Quit</button>
               </div>
               {current.id === 'mend_patch' && (
                 <p className="text-xs text-slate-400 mt-2">Mend Patch restores 50 HP to a party member you choose.</p>
               )}
             </div>
           )}
-          <MenuHelpLine text={current ? `${current.name} — ${current.desc}` : 'Select an item.'} />
+          <MenuHelpLine text={current ? `${current.name} — ${current.desc} Arrows/W S choose item, Left/Right choose Use/Toss/Quit, Enter/Z confirm.` : 'Select an item.'} />
         </div>
       )}
       {mendSelect && (
