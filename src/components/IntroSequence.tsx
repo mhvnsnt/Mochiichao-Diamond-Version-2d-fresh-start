@@ -256,7 +256,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
       else if (e.key === 'ArrowDown') { e.preventDefault(); playUiMove(); setMainSelected(s => (s + 1) % itemCount); }
       else if (shoulderKey(e, settings.buttonMode) === 'L') { e.preventDefault(); playUiMove(); setMainSelected(s => (s - 1 + itemCount) % itemCount); }
       else if (shoulderKey(e, settings.buttonMode) === 'R') { e.preventDefault(); playUiMove(); setMainSelected(s => (s + 1) % itemCount); }
-      else if (isConfirmKey(e, settings.buttonMode) && !e.repeat) { // held confirm fires once (PRs #551/#552 pattern): a held Enter from the title must not also pick CONTINUE/NEW GAME/SETTINGS
+      else if ((isConfirmKey(e, settings.buttonMode) || (e.key.toLowerCase() === 'z' && !e.ctrlKey && !e.metaKey && !e.altKey)) && !e.repeat) { // Z confirms here like every sibling screen (overwrite, gender, save slots); playtest 2026-12-13 found Z dead on CONTINUE while Enter worked. Held confirm fires once (PRs #551/#552 pattern): a held Enter/Z from the title must not also pick CONTINUE/NEW GAME/SETTINGS
         e.preventDefault();
         playUiConfirm();
         const keys = hasSaves ? ['CONTINUE', 'NEW GAME', 'SETTINGS'] : ['NEW GAME', 'SETTINGS'];
