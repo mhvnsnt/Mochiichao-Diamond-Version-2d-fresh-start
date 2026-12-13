@@ -21,11 +21,20 @@ export function MenuList({ items, selected, onSelect, gapPx }: {
   onSelect: (index: number) => void;
   gapPx?: number;
 }) {
+  // Playtest 2026-12-12: the pause menu has 14 entries and only ~12
+  // fit on screen; wrapping ArrowUp from Team to Back to Game (or
+  // stepping down to it) left the cursor highlight off-screen with
+  // no visible cursor. Keep the selected row scrolled into view.
+  const selectedRef = React.useRef<HTMLButtonElement | null>(null);
+  React.useEffect(() => {
+    selectedRef.current?.scrollIntoView({ block: 'nearest' });
+  }, [selected]);
   return (
     <div className="flex flex-col" style={{ gap: `${gapPx ?? 15}px` }}>
       {items.map((item, i) => (
         <button
           key={item.label}
+          ref={i === selected ? selectedRef : undefined}
           onClick={() => { playCue('ui.confirm'); item.action(); }}
           // Playtest 2026-12-12: hover on mouse-enter let the list
           // scrolling under a stationary mouse steal the keyboard
