@@ -215,7 +215,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
   const [walkStep, setWalkStep] = useState(0);
   const [dir, setDir] = useState('down');
   const [activeIdx, setActiveIdx] = useState(0);
-  const [log, setLog] = useState('Hold WASD to move, Shift to sprint, 1–4 moves, Space dodge (250ms), Q hop, Tab switch. Wild creatures are on the map.');
+  const [log, setLog] = useState('Hold WASD to move, Shift to sprint, 1–4 moves, Space dodge (250ms), Q hop, Tab switch, C catch, G Garden/Daycare. Wild creatures are on the map.');
   const [stamina, setStamina] = useState(100);
   const [dodging, setDodging] = useState(false);
   const [hopping, setHopping] = useState(false);
@@ -399,7 +399,17 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
       // Escape/X exits Creature Mode. X was unbound here, and the
       // only exits were the Back / Exit buttons (mouse/touch), so
       // a keyboard player could enter but not leave.
+      // Garden/Daycare is a dedicated full screen over Creature Mode:
+      // B (Escape/X) or G closes it first, one level, instead of
+      // exiting Creature Mode entirely; other keys do not act behind it.
+      if (showGarden) {
+        if (k === 'escape' || k === 'x' || k === 'g') { e.preventDefault(); if (!e.repeat) setShowGarden(false); }
+        return;
+      }
       if (k === 'escape' || k === 'x') { e.preventDefault(); if (!e.repeat) onBack(); return; }
+      // Catch and Garden/Daycare were mouse/touch-only buttons.
+      if (k === 'c') { e.preventDefault(); if (!e.repeat) catchTarget(); return; }
+      if (k === 'g') { e.preventDefault(); if (!e.repeat) setShowGarden(true); return; }
       if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(k)) e.preventDefault();
       if (k === 'tab') { e.preventDefault(); doSwitch(); return; }
       if (k === ' ') { doDodge(); return; }
@@ -412,7 +422,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keyup', up);
     return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack]);
+  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack, showGarden]);
 
   // 50ms game tick (pass 3): smooth player movement + smooth wild glide
   // + stamina (drain 8/s sprinting, refill 12/s at rest) + UI clock.
@@ -602,7 +612,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           <div className="text-[11px] text-slate-300">Wilds alive: {aliveWilds.length}/5 {target ? `• Target: ${target.nickname} ${target.hp}/${target.maxHp} HP (${target.temperament})${target.telegraph ? ' — ATTACK INCOMING, DODGE!' : ''}` : ''}</div>
         </div>
         <div className="flex gap-2">
-          <button onClick={() => setShowGarden(true)} className="game-button min-h-[48px] px-3 py-2 text-sm">Garden / Daycare</button>
+          <button onClick={() => setShowGarden(true)} className="game-button min-h-[48px] px-3 py-2 text-sm">Garden / Daycare (G)</button>
           <button onClick={onBack} className="game-button min-h-[48px] px-3 py-2 text-sm">Exit Creature Mode</button>
         </div>
       </div>
@@ -622,7 +632,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           <button onClick={doDodge} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Dodge (Space)</button>
           <button onClick={doHop} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Hop (Q)</button>
           <button onClick={doSwitch} disabled={switchRemaining > 0} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1 disabled:opacity-50">Tag-Switch (Tab){switchRemaining > 0 ? ` (${Math.ceil(switchRemaining / 1000)}s)` : ''}</button>
-          <button onClick={catchTarget} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Catch (Luigi Cube)</button>
+          <button onClick={catchTarget} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Catch (C)</button>
         </div>
         <div className="mt-3">
           <div className="text-white font-bold text-sm mb-1">Wild creatures (tap to target)</div>
