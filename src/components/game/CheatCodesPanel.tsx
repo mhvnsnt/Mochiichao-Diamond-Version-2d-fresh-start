@@ -125,7 +125,7 @@ export default function CheatCodesPanel({ keyboardActive = true }: { keyboardAct
         requestAnimationFrame(() => {
           document.querySelector(`[data-cheat-code="${next.code}"]`)?.scrollIntoView({ block: 'nearest' });
         });
-      } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+      } else if (!e.repeat && (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z')) { // held confirm must not fill-then-run (repeat audit 2026-12-13)
         e.preventDefault(); e.stopPropagation();
         if (code === selected.code) run(); else pick(selected);
       }

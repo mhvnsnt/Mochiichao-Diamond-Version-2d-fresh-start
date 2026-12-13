@@ -125,6 +125,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
   useEffect(() => {
     if (!confirm) return;
     const handler = (e: KeyboardEvent) => {
+      if (e.repeat) return; // held Y/N must not answer twice (repeat audit 2026-12-13)
       if (isYesKey(e)) doConfirm();
       else if (isNoKey(e)) { playCue('ui.cancel'); setConfirm(null); }
     };
@@ -171,7 +172,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
           const next = (menuCursor + (down ? 1 : -1) + 3) % 3;
           if (next !== menuCursor) playCue('ui.cursor');
           setMenuCursor(next);
-        } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+        } else if (!e.repeat && (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z')) { // held confirm once (repeat audit 2026-12-13)
           e.preventDefault(); e.stopPropagation();
           if (menuCursor === 2) { playCue('ui.cancel'); onBack(); }
           else { playCue('ui.confirm'); setMode(menuCursor === 0 ? 'buy' : 'sell'); setSelected(0); }
@@ -185,7 +186,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
       // button's affordability guard (error cue, no confirm); an
       // empty sell list does nothing. Capture + stopPropagation so
       // a focused row button does not also fire.
-      if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+      if (!e.repeat && (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z')) {
         e.preventDefault(); e.stopPropagation();
         if (mode === 'buy') {
           const price = bandPrice(buySelected.cost);
