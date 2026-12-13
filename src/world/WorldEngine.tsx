@@ -2075,18 +2075,25 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
           e.preventDefault();
           if (!e.repeat) interact();
         }
+        // Held-key audit 2026-12-13: pause-open had no repeat
+        // guard, so holding Escape/X to close pause re-opened it
+        // on the first auto-repeat tick (close branch guards
+        // repeat; this branch did not). F5/F9 and the PMD keys
+        // below likewise re-fired on every repeat tick: held G
+        // spun the companion command, held T flip-flopped the
+        // control mode, held F5 quicksaved over and over.
         if (e.key === "Escape" || e.key === "x") {
           e.preventDefault();
-          setPauseOpen(true);
+          if (!e.repeat) setPauseOpen(true);
         }
-        if (e.key === "F5") {
+        if (e.key === "F5" && !e.repeat) {
           e.preventDefault();
           setAutosaveHeldForSlot(null);
           saveGame(saveSlot, 'manual', `QUICKSAVE - ${FULL_WORLD[currentMap]?.name || currentMap}`, useGameStore.getState());
           playCue('ui.save');
           notify("Game Quicksaved", "#88ccff");
         }
-        if (e.key === "F9") {
+        if (e.key === "F9" && !e.repeat) {
           e.preventDefault();
           const autoSaves = getSaves(saveSlot).filter(s => s.type === 'auto');
           if (autoSaves.length > 0) {
@@ -2096,15 +2103,15 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
         }
         // PMD-mode keys (bindings are DATA — encounter-modes.json;
         // swapControl is the owner's slot, default KeyT).
-        if (e.code === (cmBindings.swapControl?.code || "KeyT")) {
+        if (e.code === (cmBindings.swapControl?.code || "KeyT") && !e.repeat) {
           e.preventDefault();
           doModeSwap();
         }
-        if (e.code === (cmBindings.engage?.code || "KeyF")) {
+        if (e.code === (cmBindings.engage?.code || "KeyF") && !e.repeat) {
           e.preventDefault();
           doEngage();
         }
-        if (e.code === (cmBindings.companionCommand?.code || "KeyG")) {
+        if (e.code === (cmBindings.companionCommand?.code || "KeyG") && !e.repeat) {
           e.preventDefault();
           setCompanionCommand((c) => {
             const n = nextCompanionCommand(c);
@@ -2112,7 +2119,7 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
             return n;
           });
         }
-        if (e.code === (cmBindings.distract?.code || "KeyH")) {
+        if (e.code === (cmBindings.distract?.code || "KeyH") && !e.repeat) {
           e.preventDefault();
           doDistract();
         }
