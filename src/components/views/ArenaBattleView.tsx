@@ -21,19 +21,31 @@ interface Fighter { name: string; speciesId: string; level: number; hp: number; 
 export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
   const gainWallet = useGameStore(s => s.gainWallet);
-  const [fighters, setFighters] = useState<Fighter[]>(() => {
+  // A fainted front creature with a living partner used to soft-lock
+  // the Arena: move buttons disabled, no swap, no message — only
+  // Escape out. Pokemon sends the next living partner out first, so
+  // the living partner takes the front slot at entry. If both player
+  // creatures are fainted, the battle starts already over with the
+  // defeat message (Enter/Z/Escape leaves, same as a normal defeat).
+  const initialFighters: Fighter[] = (() => {
     const p0 = party[0];
     const p1 = party[1];
+    const front = p0 && p0.hp > 0 ? p0 : (p1 && p1.hp > 0 ? p1 : p0);
+    const back = front === p0 ? p1 : p0;
     return [
-      { name: p0 ? p0.nickname : 'No partner', speciesId: p0?.speciesId || '001', level: p0?.level || 5, hp: p0?.hp || 0, maxHp: p0?.maxHp || 1, moves: p0?.moves || [], isPlayer: true },
-      { name: p1 ? p1.nickname : 'No second', speciesId: p1?.speciesId || '001', level: p1?.level || 5, hp: p1?.hp || 0, maxHp: p1?.maxHp || 1, moves: p1?.moves || [], isPlayer: true },
+      { name: front ? front.nickname : 'No partner', speciesId: front?.speciesId || '001', level: front?.level || 5, hp: front?.hp || 0, maxHp: front?.maxHp || 1, moves: front?.moves || [], isPlayer: true },
+      { name: back ? back.nickname : 'No second', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], isPlayer: true },
       { name: 'Dorowani', speciesId: '147', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], isPlayer: false },
       { name: 'Gabu', speciesId: '148', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], isPlayer: false },
     ];
-  });
+  })();
+  const bothFainted = party.length > 0 && initialFighters[0].hp <= 0 && initialFighters[1].hp <= 0;
+  const [fighters, setFighters] = useState<Fighter[]>(initialFighters);
   const [acting, setActing] = useState<number | null>(null);
-  const [log, setLog] = useState<string[]>(['Arena Mode — doubles layout. Choose a move for your front creature.']);
-  const [over, setOver] = useState(false);
+  const [log, setLog] = useState<string[]>(bothFainted
+    ? ['Your creatures are in no shape to battle. Heal up first, then come back. Press Leave Arena (or Escape/X) to head back.']
+    : ['Arena Mode — doubles layout. Choose a move for your front creature.']);
+  const [over, setOver] = useState(bothFainted);
   const [selectedMove, setSelectedMove] = useState(0);
   // Turn timers are tracked and cleared on unmount: leaving mid-turn
   // (Escape/X during the reply window) used to let the pending
