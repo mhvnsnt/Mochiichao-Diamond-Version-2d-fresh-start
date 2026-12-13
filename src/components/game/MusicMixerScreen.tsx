@@ -53,6 +53,7 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
   const [masterMuted, setMasterMuted] = useState(false);
   // Draggable window position: null = docked (centred). Mars asked for
   // draggable FL-style windows; drag the gold header to move it.
+  const [selIdx, setSelIdx] = useState(0);
   const [winPos, setWinPos] = useState<{ x: number; y: number } | null>(null);
   const dragRef = useRef<{ startX: number; startY: number; origX: number; origY: number } | null>(null);
   const winRef = useRef<HTMLDivElement | null>(null);
@@ -113,17 +114,6 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
     if (masterRef.current) masterRef.current.gain.value = masterMuted ? 0 : masterGain;
   }, [masterGain, masterMuted]);
 
-  // Escape / B exits the mixer (Settings owns no keys while it is open).
-  useEffect(() => {
-    const handler = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' || e.key.toLowerCase() === 'b') {
-        e.preventDefault();
-        onBack();
-      }
-    };
-    window.addEventListener('keydown', handler);
-    return () => window.removeEventListener('keydown', handler);
-  }, [onBack]);
 
   const play = useCallback(async () => {
     if (channelsRef.current.length === 0) return;
@@ -197,6 +187,34 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
     setProjectName(DEFAULT_PROJECT_NAME);
     setLoadError('');
   };
+
+  // Keyboard (Pokemon menu shape: cursor + A/B; Settings owns no keys
+  // while the mixer is open): P play/stop, Left/Right (A/D) choose
+  // channel, Up/Down (W/S) selected volume, Q/E pan, M mute, L solo,
+  // [ ] master volume, Esc/X/B back. A focused slider keeps its
+  // native arrow keys.
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const el = document.activeElement as HTMLElement | null;
+      const k = e.key.toLowerCase();
+      if (e.key === 'Escape' || k === 'x' || k === 'b') { e.preventDefault(); onBack(); return; }
+      if (el?.tagName === 'INPUT' && e.key.startsWith('Arrow')) return;
+      const ch = channels[Math.min(selIdx, Math.max(0, channels.length - 1))];
+      if (k === 'p' && !e.repeat) { e.preventDefault(); if (transport === 'playing') stopAll(); else void play(); }
+      else if ((e.key === 'ArrowRight' || k === 'd') && channels.length) { e.preventDefault(); setSelIdx((i) => (i + 1) % channels.length); }
+      else if ((e.key === 'ArrowLeft' || k === 'a') && channels.length) { e.preventDefault(); setSelIdx((i) => (i - 1 + channels.length) % channels.length); }
+      else if ((e.key === 'ArrowUp' || k === 'w') && ch) { e.preventDefault(); patchChannel(ch.stem.id, { gain: Math.min(1.5, Math.round((ch.gain + 0.05) * 100) / 100) }); }
+      else if ((e.key === 'ArrowDown' || k === 's') && ch) { e.preventDefault(); patchChannel(ch.stem.id, { gain: Math.max(0, Math.round((ch.gain - 0.05) * 100) / 100) }); }
+      else if (k === 'q' && ch) { e.preventDefault(); patchChannel(ch.stem.id, { pan: Math.max(-1, Math.round((ch.pan - 0.1) * 100) / 100) }); }
+      else if (k === 'e' && ch) { e.preventDefault(); patchChannel(ch.stem.id, { pan: Math.min(1, Math.round((ch.pan + 0.1) * 100) / 100) }); }
+      else if (k === 'm' && ch && !e.repeat) { e.preventDefault(); patchChannel(ch.stem.id, { muted: !ch.muted }); }
+      else if (k === 'l' && ch && !e.repeat) { e.preventDefault(); patchChannel(ch.stem.id, { solo: !ch.solo }); }
+      else if (e.key === '[') { e.preventDefault(); setMasterGain((g) => Math.max(0, Math.round((g - 0.05) * 100) / 100)); }
+      else if (e.key === ']') { e.preventDefault(); setMasterGain((g) => Math.min(1.5, Math.round((g + 0.05) * 100) / 100)); }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  });
 
   const onHeaderPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     const el = winRef.current;
@@ -273,10 +291,10 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
             </StdWindow>
           ) : (
             <div style={{ display: 'flex', gap: '0.75rem', overflowX: 'auto', paddingBottom: '0.5rem' }}>
-              {channels.map((ch) => (
-                <StdWindow key={ch.stem.id} selected={ch.solo} style={{ minWidth: '170px', flex: '0 0 auto' }}>
+              {channels.map((ch, i) => (
+                <StdWindow key={ch.stem.id} selected={ch.solo} style={{ minWidth: '170px', flex: '0 0 auto', boxShadow: i === Math.min(selIdx, channels.length - 1) ? '0 0 0 2px #fde047' : undefined }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
-                    <strong>{ch.stem.label}</strong>
+                    <strong>{i === Math.min(selIdx, channels.length - 1) ? '► ' : ''}{ch.stem.label}</strong>
                     <button className="game-button min-h-[48px]" onClick={() => deleteChannel(ch.stem.id)} title={`Delete ${ch.stem.label} from this project (file is kept)`}>✕ DELETE</button>
                   </div>
                   <div style={{ fontSize: '0.8rem', opacity: 0.8 }}>{ch.stem.kind === 'vocal' ? 'Vocal layer' : 'Title v3 stem'} • {MIXER_LOOP_SECONDS}s loop</div>
@@ -298,7 +316,7 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
           <p style={{ fontSize: '0.85rem', opacity: 0.85, marginBottom: 0 }}>
             Help: PLAY loops all stems in sync (all 41.143 s). MUTE silences one channel;
             SOLO silences everything except soloed channels. Sliders work live while playing.
-            Back (or Esc / B) stops playback and returns to Settings.
+            Keyboard: P play/stop, Left/Right choose channel, Up/Down volume, Q/E pan, M mute, L solo, [ ] master volume. Back (or Esc / X / B) stops playback and returns to Settings.
           </p>
         </StdWindow>
       </div>
