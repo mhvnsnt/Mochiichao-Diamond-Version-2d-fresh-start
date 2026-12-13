@@ -86,15 +86,15 @@ export default function MusicCreatorScreen({ onBack }: { onBack: () => void }) {
         e.preventDefault(); stop(); onBack(); return;
       }
       if ((e.key === "p" || e.key === "P") && !e.repeat) { e.preventDefault(); if (playing) stop(); else play(); return; } // held play/pause toggle fires once
-      if (e.key === "q" || e.key === "Q") { e.preventDefault(); setBar((bar - 1 + spec.bars) % spec.bars); return; }
-      if (e.key === "e" || e.key === "E") { e.preventDefault(); setBar((bar + 1) % spec.bars); return; }
+      if (!e.repeat && (e.key === "q" || e.key === "Q")) { e.preventDefault(); setBar((bar - 1 + spec.bars) % spec.bars); return; } // held shoulder flips one bar, not a spin through all of them
+      if (!e.repeat && (e.key === "e" || e.key === "E")) { e.preventDefault(); setBar((bar + 1) % spec.bars); return; }
       const right = e.key === "ArrowRight" || e.key === "d" || e.key === "D";
       const left = e.key === "ArrowLeft" || e.key === "a" || e.key === "A";
       const down = e.key === "ArrowDown" || e.key === "s" || e.key === "S";
       const up = e.key === "ArrowUp" || e.key === "w" || e.key === "W";
       if (right || left || down || up) {
+        e.preventDefault(); // held D-pad: cursor moves once, repeats must not scroll the screen
         if (e.repeat) return;
-        e.preventDefault();
         setCursor((c) => ({
           track: Math.min(tracks - 1, Math.max(0, c.track + (down ? 1 : up ? -1 : 0))),
           step: (c.step + (right ? 1 : left ? -1 : 0) + barSteps) % barSteps,
