@@ -94,12 +94,16 @@ test.skip("reduced-motion title freezes canvas motion (needs live CDP / reduced-
 test("phone viewport has no horizontal overflow", async ({ page }, testInfo) => {
   // Phone project only (playwright.config.ts: Pixel 7, 390x844).
   // Un-skipped 2026-12-12: no horizontal overflow was proven
-  // 2026-10-27 via VM CDP against the local dist build, the RESET
-  // TITLE button's aria-label is verified in TitleStartScreen.tsx
-  // ("Reset title screen to locked default"), and ci-playwright
-  // already runs this spec on the phone project — this turns the
-  // manual phone-size check into a repeatable gate. The desktop
-  // project skips it: 390px assertions do not apply at 1280x720.
+  // 2026-10-27 via VM CDP against the local dist build, and
+  // ci-playwright already runs this spec on the phone project —
+  // this turns the manual phone-size check into a repeatable
+  // gate. The desktop project skips it: 390px assertions do not
+  // apply at 1280x720. First CI run (PR #504): the overflow
+  // assertion passed, but the RESET TITLE button does not exist
+  // on a fresh profile (locked default title; RESET is preset-
+  // only in TitleStartScreen.tsx), so the in-viewport element
+  // check uses the MOCHIICHAO logo image, present on both the
+  // locked default and preset title paths.
   test.skip(testInfo.project.name !== "phone", "phone project only (390x844)");
   await page.goto(BASE);
   await expect(page.getByText("DIAMOND VERSION")).toBeVisible();
@@ -108,11 +112,9 @@ test("phone viewport has no horizontal overflow", async ({ page }, testInfo) => 
     innerWidth: window.innerWidth,
   }));
   expect(widths.scrollWidth).toBeLessThanOrEqual(widths.innerWidth);
-  const reset = page.getByRole("button", {
-    name: "Reset title screen to locked default",
-  });
-  await expect(reset).toBeVisible();
-  const box = await reset.boundingBox();
+  const logo = page.getByAltText("MOCHIICHAO");
+  await expect(logo).toBeVisible();
+  const box = await logo.boundingBox();
   expect(box).not.toBeNull();
   if (box) {
     expect(box.x).toBeGreaterThanOrEqual(0);
