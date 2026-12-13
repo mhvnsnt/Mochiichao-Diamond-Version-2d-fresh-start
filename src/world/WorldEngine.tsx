@@ -618,6 +618,10 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
   const lwBeatRef = React.useRef(0);
   const lwBattleRef = React.useRef<{ eventId: string; winOutcome: string; loseOutcome: string } | null>(null);
   const [lwChoice, setLwChoice] = useState<{ eventId: string; choices: { id: string; label: string; battle?: boolean }[] } | null>(null);
+  // Witnessed-event choices were mouse/touch-only buttons: a
+  // keyboard player could read the scene but never pick an outcome.
+  // Same cursor pattern as the other menus (ring + marker, wrap).
+  const [lwCursor, setLwCursor] = useState(0);
   // Stub-kill S-3: runtime tile changes from performed techniques
   // (smashed rocks, cut trees, pushed boulders), keyed
   // "mapId:x,y" -> tile id. Presentation + collision both read the
@@ -750,6 +754,28 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
     setDialog({ lines: [res.outcome.label] });
     setScreen("dialog");
   };
+  useEffect(() => {
+    if (!lwChoice) return;
+    const handler = (e: KeyboardEvent) => {
+      const n = lwChoice.choices.length;
+      if (n === 0) return;
+      if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+        if (e.repeat) return;
+        e.preventDefault(); playCue('ui.cursor');
+        setLwCursor(c => (c + 1) % n);
+      } else if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+        if (e.repeat) return;
+        e.preventDefault(); playCue('ui.cursor');
+        setLwCursor(c => (c - 1 + n) % n);
+      } else if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+        if (e.repeat) return;
+        e.preventDefault();
+        resolveLwChoice(lwChoice.choices[Math.min(lwCursor, n - 1)].id);
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [lwChoice, lwCursor]);
   // Stranger-arc triggers the engine can establish: talking to (or
   // returning to) the stage's NPC, and standing on the stage's tile.
   // The fisher arc's battle-win stage names an event
@@ -2369,6 +2395,7 @@ const finishDialog = () => {
         if (pair && (o.id === pair.win || o.id === pair.lose)) continue;
         choices.push({ id: o.id, label: LW_CHOICE_LABELS[o.id] ?? o.id });
       }
+      setLwCursor(0);
       setLwChoice({ eventId: ev.id, choices });
       return;
     }
@@ -4268,15 +4295,17 @@ const finishDialog = () => {
           text stays in the data where it belongs. */}
       {lwChoice && (
         <div className="absolute inset-x-0 bottom-24 z-50 flex flex-col items-center gap-2 px-4">
-          {lwChoice.choices.map((c) => (
+          {lwChoice.choices.map((c, i) => (
             <button
               key={c.id}
-              className="game-button w-full max-w-md px-6 py-2 font-bold min-h-[48px]"
+              className={`game-button w-full max-w-md px-6 py-2 font-bold min-h-[48px] ${i === lwCursor ? 'ring-2 ring-yellow-300' : ''}`}
               onClick={() => resolveLwChoice(c.id)}
+              onMouseMove={() => setLwCursor(i)}
             >
-              {c.label}
+              {i === lwCursor ? '► ' : ''}{c.label}
             </button>
           ))}
+          <div className="text-center text-xs text-slate-200" role="note">Arrows / W S choose - Enter / Z confirm</div>
         </div>
       )}
 
