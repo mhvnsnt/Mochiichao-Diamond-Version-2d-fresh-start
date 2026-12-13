@@ -37,7 +37,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const [selectedMove, setSelectedMove] = useState(0);
 
   const doMove = (moveId: string) => {
-    if (over || acting !== null) return;
+    if (over || acting !== null || fighters[0].hp <= 0) return;
     const move = MOVES_DB[moveId];
     const dmg = move ? Math.max(1, Math.floor(move.bp / 2) + 5) : 5;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
@@ -58,17 +58,45 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         gainWallet(100);
         setOver(true);
       } else {
-        // Enemy front replies with a basic hit.
+        // Enemy replies with a basic hit. A fainted enemy never replies:
+        // its living partner answers instead (Pokemon faint order).
+        const replyIdx = fighters[targetIdx].hp - dmg > 0 ? targetIdx : fighters.findIndex((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0);
+        if (fighters[targetIdx].hp - dmg <= 0) {
+          setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
+        }
+        if (replyIdx === -1) return;
         setTimeout(() => {
-          setActing(targetIdx);
-          setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} used Tackle!`]);
+          setActing(replyIdx);
+          setLog(l => [...l.slice(-8), `${fighters[replyIdx].name} used Tackle!`]);
           setTimeout(() => {
-            setFighters(fs => {
-              const next = [...fs];
-              next[0] = { ...next[0], hp: Math.max(0, next[0].hp - 8) };
-              return next;
-            });
+            const newHp = Math.max(0, fighters[0].hp - 8);
             setActing(null);
+            if (newHp > 0) {
+              setFighters(fs => {
+                const next = [...fs];
+                next[0] = { ...next[0], hp: newHp };
+                return next;
+              });
+            } else if (fighters[1].hp > 0) {
+              // Front fainted, partner still standing: partner steps up
+              // to the front slot, fainted creature drops to the back.
+              setLog(l => [...l.slice(-8), `${fighters[0].name} fainted!`, `${fighters[1].name}, you're up!`]);
+              setSelectedMove(0);
+              setFighters(fs => {
+                const next = [...fs];
+                next[0] = { ...fs[1] };
+                next[1] = { ...fs[0], hp: 0 };
+                return next;
+              });
+            } else {
+              setLog(l => [...l.slice(-8), `${fighters[0].name} fainted!`, 'Arena defeat. Press Leave Arena (or Escape/X) to head back.']);
+              setFighters(fs => {
+                const next = [...fs];
+                next[0] = { ...next[0], hp: 0 };
+                return next;
+              });
+              setOver(true);
+            }
           }, 500);
         }, 700);
       }
@@ -86,6 +114,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         return;
       }
       if (key === 'escape' || key === 'x') { e.preventDefault(); onBack(); return; }
+      if (over && (key === 'enter' || key === 'z') && !e.repeat) { e.preventDefault(); onBack(); return; }
       const moveCount = Math.min(4, fighters[0].moves.length);
       if (moveCount === 0) return;
       const step = key === 'arrowleft' || key === 'a' ? -1
