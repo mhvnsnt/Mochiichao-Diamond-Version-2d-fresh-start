@@ -37,6 +37,34 @@ export default function App() {
   const backToPause = () => { setReturnToPause(true); setView('WORLD'); };
   const [isMindOpen, setIsMindOpen] = useState(false);
 
+  // Keyboard audit 2026-12-13: the MochiiMind toggle (?all only)
+  // was mouse-only and Escape did not close the panel, so a
+  // keyboard player could neither open nor close it. M toggles
+  // it (no game binding uses M; typing in a field never toggles),
+  // and Escape while open closes only the panel — capture phase
+  // so the same press does not also toggle the pause menu under it.
+  useEffect(() => {
+    if (!M1_SHOW_ALL || !introCompleted) return;
+    const handler = (e: KeyboardEvent) => {
+      if (e.repeat) return;
+      const t = e.target as HTMLElement | null;
+      const typing = !!(t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable));
+      if (e.key === 'Escape' && isMindOpen) {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsMindOpen(false);
+        return;
+      }
+      if (typing) return;
+      if (e.key === 'm' || e.key === 'M') {
+        e.preventDefault();
+        setIsMindOpen(open => !open);
+      }
+    };
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+  }, [isMindOpen, introCompleted]);
+
   // Playtest 2026-12-12: pause sub-screens (Team/Shop/Bag/PC/Dex)
   // ignored Escape/X, so a keyboard player could not back out —
   // only clicking Close/Quit worked. Pokemon menus back out on B;
@@ -88,9 +116,9 @@ export default function App() {
         onClick={() => setIsMindOpen(!isMindOpen)}
         className="game-button fixed right-4 z-[100] px-3 py-2 text-sm font-bold"
         style={{ top: '4.5rem' }}
-        title="Open MochiiMind"
+        title="Open MochiiMind (M)"
       >
-        MochiiMind
+        MochiiMind (M)
       </button>
       <div className="z-[101]">
         <MochiiMindUI isOpen={isMindOpen} onClose={() => setIsMindOpen(false)} />
