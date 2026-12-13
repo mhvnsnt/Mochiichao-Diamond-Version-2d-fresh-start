@@ -11,7 +11,7 @@ import { restoreLockedV32Snapshot, isLockedV32SnapshotActive } from '../../lib/l
 import { getStyleProfile } from '../../lib/styleProfiles';
 import { FONT_OPTIONS, fontById, applyFontRoles } from '../../lib/fonts';
 import { setSoundMode, playUiPreview } from '../../lib/audioRouting';
-import { isConfirmKey, shoulderKey, buttonModeNote } from '../../lib/buttonMode';
+import { isConfirmKey, shoulderKey, buttonModeNote, isTypingTarget } from '../../lib/buttonMode';
 import {
   MENU_SKIN_MENUS, MENU_SKIN_FLAVOURS, loadMenuSkinChoices, setMenuSkin,
   type MenuSkinMenu, type MenuSkinChoices,
@@ -585,7 +585,7 @@ export default function SettingsScreen({ onBack, onViewTitle }: { onBack: () => 
       else if (e.key === 'ArrowLeft') { e.preventDefault(); rows[safeCursor]?.onLeft(); }
       else if (e.key === 'ArrowRight') { e.preventDefault(); rows[safeCursor]?.onRight(); }
       else if (isConfirmKey(e, draft.buttonMode)) { e.preventDefault(); const r = rows[safeCursor]; if (r?.onSelect) r.onSelect(); else r?.onRight(); }
-      else if (e.key === 'Escape' || e.key.toLowerCase() === 'b') {
+      else if (e.key === 'Escape' || ((e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') && !isTypingTarget(e))) { // B-button parity: X backs out like Escape/B on every other screen (PRs #481-#496); B/X ignored while typing (preset-name input)
         e.preventDefault();
         if (screen === 'SETTINGS') saveAndBack();
         else if (screen === 'MENU_CREATOR') setScreen('SETTINGS');
