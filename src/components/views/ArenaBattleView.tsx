@@ -110,10 +110,12 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const handler = (e: KeyboardEvent) => {
       const key = e.key.toLowerCase();
       if (party.length === 0) {
-        if (['escape', 'x', 'enter', 'z'].includes(key)) { e.preventDefault(); onBack(); }
+        if (['escape', 'x', 'enter', 'z'].includes(key)) { e.preventDefault(); if (!e.repeat) onBack(); }
         return;
       }
-      if (key === 'escape' || key === 'x') { e.preventDefault(); onBack(); return; }
+      // Held Escape/X fires once: repeats would land on the screen
+      // underneath and close it too. Same for held cursor arrows.
+      if (key === 'escape' || key === 'x') { e.preventDefault(); if (!e.repeat) onBack(); return; }
       if (over && (key === 'enter' || key === 'z') && !e.repeat) { e.preventDefault(); onBack(); return; }
       const moveCount = Math.min(4, fighters[0].moves.length);
       if (moveCount === 0) return;
@@ -123,7 +125,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         : key === 'arrowdown' || key === 's' ? 2 : 0;
       if (step !== 0) {
         e.preventDefault();
-        setSelectedMove(sel => (sel + step + moveCount) % moveCount);
+        if (!e.repeat) setSelectedMove(sel => (sel + step + moveCount) % moveCount);
         return;
       }
       if ((key === 'enter' || key === 'z') && !e.repeat && !over && fighters[0].hp > 0) {
