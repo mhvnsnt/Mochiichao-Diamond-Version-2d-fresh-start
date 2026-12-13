@@ -147,7 +147,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
         setSkippedMsg('Preview skipped (any key) — press PLAY to resume.');
         return;
       }
-      if (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') { // X = B parity, same as every other screen
+      if (!e.repeat && (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x')) { // held back fires once: first press stops preview, repeats must not then exit // X = B parity, same as every other screen
         e.preventDefault();
         onBack();
       }

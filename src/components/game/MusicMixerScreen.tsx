@@ -200,7 +200,7 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
       // Escape on a focused slider just blurs (#548/#549 pattern);
       // a second Escape (or X/B) backs out.
       if (e.key === 'Escape' && el?.tagName === 'INPUT') { el.blur(); return; }
-      if (e.key === 'Escape' || k === 'x' || k === 'b') { e.preventDefault(); onBack(); return; }
+      if (!e.repeat && (e.key === 'Escape' || k === 'x' || k === 'b')) { e.preventDefault(); onBack(); return; } // held back fires once, no cascade underneath
       if (el?.tagName === 'INPUT' && e.key.startsWith('Arrow')) return;
       const ch = channels[Math.min(selIdx, Math.max(0, channels.length - 1))];
       if (k === 'p' && !e.repeat) { e.preventDefault(); if (transport === 'playing') stopAll(); else void play(); }

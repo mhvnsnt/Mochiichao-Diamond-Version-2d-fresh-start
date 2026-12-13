@@ -106,7 +106,7 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
       const el = e.target as HTMLElement | null;
       const typing = !!el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable);
       if (typing) { if (e.key === 'Escape') el?.blur(); return; }
-      if (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') {
+      if (!e.repeat && (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x')) { // held back fires once: repeats must not leave export mode then the creator
         e.preventDefault();
         if (exportMode) { if (!recording) setExportMode(false); return; }
         onBack();
