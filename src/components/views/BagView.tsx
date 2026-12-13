@@ -107,6 +107,9 @@ export default function BagView({ onBack }: { onBack: () => void }) {
   const restorePocketCursor = (pocket: string) => { const i = pocketCursors[pocket]; if (i !== undefined) setSelected(i); };
   const [confirmToss, setConfirmToss] = useState(false);
   const [mendSelect, setMendSelect] = useState(false);
+  // Mend picker cursor: index into the healable members, with
+  // healable.length meaning Cancel. Cursor only, not game state.
+  const [mendIdx, setMendIdx] = useState(0);
   const [message, setMessage] = useState<string | null>(null);
 
   const entries = Object.entries(inventory)
@@ -236,6 +239,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
         return;
       }
       if (damaged.length === 1) { healMember(damaged[0].i); return; }
+      setMendIdx(0);
       setMendSelect(true);
       return;
     }
@@ -281,6 +285,38 @@ export default function BagView({ onBack }: { onBack: () => void }) {
     return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [actionIdx, confirmToss, mendSelect, current, party]);
+  // Mend picker keyboard (playtest queue 2026-12-13): the picker
+  // was mouse-only — arrows did nothing and Enter could re-fire a
+  // focused button. Pokemon party-picker shape: Up/Down (W/S) move
+  // through healable members then Cancel with wrap, A (Enter/Z)
+  // confirms, B (Escape/X) cancels. Fainted/full members are
+  // skipped, matching their disabled buttons. Capture phase +
+  // stopPropagation keeps the bag handlers below out of it.
+  useEffect(() => {
+    if (!mendSelect) return;
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const options = mendDamaged().map(({ i }) => i);
+      const total = options.length + 1; // + Cancel
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      if (down || up) {
+        e.preventDefault(); e.stopPropagation(); playCue('ui.cursor');
+        setMendIdx(i => (Math.min(i, total - 1) + (down ? 1 : -1) + total) % total);
+      } else if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        if (mendIdx < options.length) healMember(options[mendIdx]);
+        else { playCue('ui.cancel'); setMendSelect(false); }
+      } else if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
+        e.preventDefault(); e.stopPropagation();
+        playCue('ui.cancel'); setMendSelect(false);
+      }
+    };
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mendSelect, mendIdx, party]);
   // Bag Y2K skin ONLY (per-menu skins 2/8): .bag-y2k (index.css) gives
   // this screen the Y2K skin — glossy green gradient, white border,
   // glow, star/heart accents. Pocket order, inputs, and behaviour are
@@ -369,18 +405,20 @@ export default function BagView({ onBack }: { onBack: () => void }) {
         <div className="absolute inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
           <div className="game-panel p-6 w-full max-w-sm">
             <div className="text-white font-bold text-lg mb-2">Heal who with a Mend Patch?</div>
-            <p className="text-sm text-slate-400 mb-4">Restores 50 HP. Fainted members cannot be revived by a Mend Patch.</p>
+            <p className="text-sm text-slate-400 mb-4">Restores 50 HP. Fainted members cannot be revived by a Mend Patch. Arrows/W S choose, Enter/Z confirm, Escape/X cancel.</p>
             <div className="flex flex-col gap-2">
               {party.map((m: any, i: number) => {
                 const cur = mendCur(m);
                 const usable = cur > 0 && cur < m.maxHp;
+                const pos = mendDamaged().findIndex(({ i: di }) => di === i);
+                const cursor = usable && pos === mendIdx;
                 return (
-                  <button key={i} disabled={!usable} onClick={() => healMember(i)} className="game-button px-4 py-2 font-bold min-h-[48px] text-left disabled:opacity-40">
-                    {m.nickname || 'Your Mochiichao'} — {cur}/{m.maxHp} HP{usable ? '' : cur <= 0 ? ' (fainted)' : ' (full HP)'}
+                  <button key={i} disabled={!usable} onClick={() => healMember(i)} onMouseEnter={() => { if (usable) setMendIdx(pos); }} className={`game-button px-4 py-2 font-bold min-h-[48px] text-left disabled:opacity-40 ${cursor ? 'ring-2 ring-yellow-300' : ''}`}>
+                    {cursor ? '► ' : ''}{m.nickname || 'Your Mochiichao'} — {cur}/{m.maxHp} HP{usable ? '' : cur <= 0 ? ' (fainted)' : ' (full HP)'}
                   </button>
                 );
               })}
-              <button onClick={() => { playCue('ui.cancel'); setMendSelect(false); }} className="game-button px-4 py-2 font-bold min-h-[48px]">Cancel</button>
+              <button onClick={() => { playCue('ui.cancel'); setMendSelect(false); }} onMouseEnter={() => setMendIdx(mendDamaged().length)} className={`game-button px-4 py-2 font-bold min-h-[48px] ${mendIdx === mendDamaged().length ? 'ring-2 ring-yellow-300' : ''}`}>{mendIdx === mendDamaged().length ? '► ' : ''}Cancel</button>
             </div>
           </div>
         </div>
