@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import CheatCodesPanel from '../game/CheatCodesPanel';
 
@@ -29,6 +29,24 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
   const [states, setStates] = useState(() => [1, 2, 3, 4].map(n => {
     try { return localStorage.getItem(SAVE_STATE_KEY(n)) ? JSON.parse(localStorage.getItem(SAVE_STATE_KEY(n))!).timestamp : null; } catch { return null; }
   }));
+
+  // Keyboard parity (same B-button pattern as the Dex/Team/Bag/
+  // Shop/PC/Battle/Arena/Garden cursor PRs): Escape/X closes the
+  // console. Guarded for typing: while focus is in the cheat-code
+  // input (or any text field), X is a letter of the code and Escape
+  // must not throw the typed code away, so both are ignored there.
+  useEffect(() => {
+    const down = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
+        e.preventDefault();
+        if (!e.repeat) onBack();
+      }
+    };
+    window.addEventListener('keydown', down);
+    return () => window.removeEventListener('keydown', down);
+  }, [onBack]);
 
   const saveState = (slot: number) => {
     localStorage.setItem(SAVE_STATE_KEY(slot), JSON.stringify({ timestamp: Date.now(), data: useGameStore.getState() }));
@@ -76,7 +94,7 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
             </div>
           ))}
         </div>
-        <div className="text-xs text-slate-400 mt-4">This console takes Mochiichao cheat codes only — the same codes as Settings &gt; Cheat Codes.</div>
+        <div className="text-xs text-slate-400 mt-4">This console takes Mochiichao cheat codes only — the same codes as Settings &gt; Cheat Codes. Esc / X closes (not while typing a code).</div>
       </div>
     </div>
   );
