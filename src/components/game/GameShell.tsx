@@ -12,6 +12,7 @@ import { getDayNightMenuVariant, getWorldMenuVariant, dayNightMenuVarStyle } fro
 import { playCue } from '../../lib/soundCues';
 import { announcementsBefore, announcementsForDay, announcementsSince } from '../../lib/calendar';
 import { deriveWorldState } from '../../lib/worldClock';
+import { PINNED_SUBTITLE_FONT } from '../../lib/fonts';
 
 /**
  * Gap-fill S12 slice 4 — the pause menu's first announcement reader.
@@ -258,7 +259,15 @@ export function WorldHud({ mapName, timeLabel, goalLabel, onMenu, onRoster }: { 
       className="absolute top-0 left-0 right-0 z-40 flex items-start justify-between gap-2 p-3 pointer-events-none"
       style={{ paddingTop: 'max(0.75rem, env(safe-area-inset-top))' }}
     >
-      <div className="game-panel px-3 py-2 pointer-events-auto">
+      {/* Playtest 2026-12-12: HUD layout is fine at desktop size
+          (no clipping/overlap), but in a saved display font the
+          readout digits (sector number, clock, team count, route
+          number, wallet amount) collapse into tiny dotted marks.
+          Status readouts are functional text, not display text:
+          pin the left panel + wallet to the readable stack (same
+          pin as the subtitle and A/B key letters). Team/Menu
+          buttons and every font-row choice keep the chosen font. */}
+      <div className="game-panel px-3 py-2 pointer-events-auto" style={{ fontFamily: PINNED_SUBTITLE_FONT }}>
         <div className="font-bold text-white text-sm leading-tight">{mapName}</div>
         {timeLabel && <div className="text-xs text-slate-100 font-semibold">{timeLabel}</div>}
         <div className="text-xs text-slate-100 font-semibold">{party.length === 0 ? 'No partner yet' : `${party.length} in team`}</div>
@@ -270,7 +279,7 @@ export function WorldHud({ mapName, timeLabel, goalLabel, onMenu, onRoster }: { 
             <div key={m.id}><CreaturePortrait speciesId={m.speciesId} view="front" size={28} /></div>
           ))}
         </div>
-        <div className="game-panel px-3 py-2 font-bold text-yellow-300 text-sm min-h-[48px] flex items-center">{wallet} CR</div>
+        <div className="game-panel px-3 py-2 font-bold text-yellow-300 text-sm min-h-[48px] flex items-center" style={{ fontFamily: PINNED_SUBTITLE_FONT }}>{wallet} CR</div>
         <button onClick={onRoster} className="game-button px-3 py-2 text-sm min-h-[48px]">Team</button>
         <button onClick={onMenu} className="game-button px-3 py-2 text-sm min-h-[48px]">Menu</button>
       </div>
