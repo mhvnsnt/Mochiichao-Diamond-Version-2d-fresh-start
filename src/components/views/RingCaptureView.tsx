@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import { createMochii } from '../../lib/engine';
 import { SPECIES_DB } from '../../lib/species';
@@ -54,6 +54,34 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
       });
     }, 60);
   };
+  // Keyboard parity with the pointer hold (same pattern as the
+  // Dex/Team/Bag/Shop/PC/Battle cursor PRs): hold Space/Enter/Z to
+  // draw the ring, release early and it breaks exactly like
+  // releasing the pointer; Escape/X (B button) closes. Key repeat
+  // is ignored so a held key starts one hold, not many.
+  useEffect(() => {
+    const isHoldKey = (k: string) => k === ' ' || k === 'Enter' || k === 'z' || k === 'Z';
+    const down = (e: KeyboardEvent) => {
+      if (isHoldKey(e.key)) {
+        e.preventDefault();
+        if (!e.repeat) startHold();
+      } else if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
+        e.preventDefault();
+        if (!e.repeat) { endHold(false); onBack(); }
+      }
+    };
+    const up = (e: KeyboardEvent) => {
+      if (isHoldKey(e.key)) { e.preventDefault(); endHold(false); }
+    };
+    window.addEventListener('keydown', down);
+    window.addEventListener('keyup', up);
+    return () => {
+      window.removeEventListener('keydown', down);
+      window.removeEventListener('keyup', up);
+    };
+  });
+  useEffect(() => () => { if (timer.current) clearInterval(timer.current); }, []);
+
   const endHold = (completed: boolean) => {
     if (timer.current) clearInterval(timer.current);
     timer.current = null;
@@ -90,7 +118,7 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
           {holding ? 'DRAWING RING…' : 'HOLD TO DRAW RING'}
         </button>
         <div className="mt-4 text-sm text-slate-200 min-h-[3rem]">{message}</div>
-        <div className="text-xs text-slate-400 mt-2">Hold to fill the ring.</div>
+        <div className="text-xs text-slate-400 mt-2">Hold the button — or hold Space / Enter / Z — to fill the ring. Esc / X closes.</div>
       </div>
     </div>
   );
