@@ -178,6 +178,26 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
         }
         return;
       }
+      // A on the item (Pokemon mart shape): Enter/Space/Z opens
+      // the same buy/sell confirm the Buy/Sell button opens, for
+      // the row under the cursor. Previously the list cursor moved
+      // by keyboard but confirming was mouse-only. Buy keeps the
+      // button's affordability guard (error cue, no confirm); an
+      // empty sell list does nothing. Capture + stopPropagation so
+      // a focused row button does not also fire.
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        if (mode === 'buy') {
+          const price = bandPrice(buySelected.cost);
+          if (!infiniteMoney && wallet < price) { playCue('ui.error'); return; }
+          playCue('ui.confirm');
+          setConfirm({ kind: 'buy', id: buySelected.id, name: buySelected.name, price });
+        } else if (sellSelected) {
+          playCue('ui.confirm');
+          setConfirm({ kind: 'sell', id: sellSelected.id, name: sellSelected.name, price: sellSelected.sellPrice });
+        }
+        return;
+      }
       if (!down && !up) return;
       if (shopListLength === 0) return;
       e.preventDefault();
@@ -192,7 +212,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keydown', handler, true);
     return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected, confirm, mode, shopListLength, menuCursor]);
+  }, [selected, confirm, mode, shopListLength, menuCursor, buySelected, sellSelected, wallet, infiniteMoney, deedLedger]);
 
   const doConfirm = () => {
     if (!confirm) return;
