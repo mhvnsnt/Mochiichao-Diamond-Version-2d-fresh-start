@@ -49,6 +49,18 @@ export default function PcView({ onBack }: { onBack: () => void }) {
   const [partyIdx, setPartyIdx] = useState(0);
   const [partyFocus, setPartyFocus] = useState(false);
   const [confirm, setConfirm] = useState<{ kind: 'deposit' | 'withdraw' | 'release'; id: string; name: string } | null>(null);
+  // Confirm cursor: 0 = Yes, 1 = No. Opens on No every time, so a
+  // stray Enter (or a held key) can never deposit, withdraw, or
+  // release by accident — same safe-default shape as the Save
+  // load confirm (#534) and NEW GAME overwrite confirms (#535).
+  const [confirmIdx, setConfirmIdx] = useState(1);
+  const confirmIdxRef = React.useRef(1);
+  confirmIdxRef.current = confirmIdx;
+  // Reset to No on the same render a confirm opens (not in an
+  // effect after paint), so the first visible frame already
+  // shows the safe answer highlighted.
+  const [lastConfirm, setLastConfirm] = useState<typeof confirm>(null);
+  if (confirm !== lastConfirm) { setLastConfirm(confirm); setConfirmIdx(1); }
   const [message, setMessage] = useState<string | null>(null);
   // SKELETON wallpaper state (per box). Assignment key + upload
   // key are the staged spec keys; see wallpaperCatalogue.ts.
@@ -146,18 +158,34 @@ export default function PcView({ onBack }: { onBack: () => void }) {
     setConfirm(null);
   };
 
-  // Audit-plan Y/N scope: PC deposit/withdraw/release confirm had
-  // NO keyboard answer at all — Y confirms, N cancels, via the
-  // shared yesNoKeys module, like Bag Toss and Shop buy/sell.
-  // Wording and behaviour are otherwise unchanged.
+  // PC deposit/withdraw/release confirm keyboard cursor: arrows /
+  // WASD move between Yes and No (opens on No, the safe answer —
+  // Release is destructive), Enter/Z activates the highlighted
+  // answer, Escape/X cancels just the confirm. Y/N still answer
+  // directly via the shared yesNoKeys module. Capture phase +
+  // stopPropagation so App's Escape/X back-out (which would leave
+  // the PC entirely) and the box cursor never see these keys.
+  // Held-key repeats never move or confirm twice. Wording and
+  // behaviour are otherwise unchanged.
   useEffect(() => {
     if (!confirm) return;
     const handler = (e: KeyboardEvent) => {
-      if (isYesKey(e)) doConfirm();
-      else if (isNoKey(e)) { playCue('ui.cancel'); setConfirm(null); }
+      if (e.repeat) return;
+      if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'a', 'd', 'w', 's', 'A', 'D', 'W', 'S'].includes(e.key)) {
+        e.preventDefault(); e.stopPropagation(); playCue('ui.cursor');
+        setConfirmIdx(i => 1 - i);
+      } else if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        if (confirmIdxRef.current === 0) doConfirm();
+        else { playCue('ui.cancel'); setConfirm(null); }
+      } else if (e.key === 'Escape' || e.key === 'x' || e.key === 'X' || isNoKey(e)) {
+        e.preventDefault(); e.stopPropagation(); playCue('ui.cancel'); setConfirm(null);
+      } else if (isYesKey(e)) {
+        e.preventDefault(); e.stopPropagation(); doConfirm();
+      }
     };
-    window.addEventListener('keydown', handler);
-    return () => window.removeEventListener('keydown', handler);
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [confirm]);
 
@@ -360,9 +388,10 @@ export default function PcView({ onBack }: { onBack: () => void }) {
             </div>
             <p className="text-sm text-slate-400 mb-4">Nothing moves until you confirm.</p>
             <div className="flex gap-2">
-              <button onClick={doConfirm} className="game-button px-4 py-2 font-bold min-h-[48px] flex-1">Yes</button>
-              <button onClick={() => { playCue('ui.cancel'); setConfirm(null); }} className="game-button px-4 py-2 font-bold min-h-[48px] flex-1">No</button>
+              <button onMouseEnter={() => setConfirmIdx(0)} onClick={doConfirm} className={`game-button px-4 py-2 font-bold min-h-[48px] flex-1 ${confirmIdx === 0 ? 'ring-2 ring-yellow-300' : ''}`}>{confirmIdx === 0 ? '► ' : ''}Yes</button>
+              <button onMouseEnter={() => setConfirmIdx(1)} onClick={() => { playCue('ui.cancel'); setConfirm(null); }} className={`game-button px-4 py-2 font-bold min-h-[48px] flex-1 ${confirmIdx === 1 ? 'ring-2 ring-yellow-300' : ''}`}>{confirmIdx === 1 ? '► ' : ''}No</button>
             </div>
+            <div className="text-xs text-slate-400 mt-3">Arrows choose · Enter/Z confirm · Esc/X cancel</div>
           </div>
         </div>
       )}
