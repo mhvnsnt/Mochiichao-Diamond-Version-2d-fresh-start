@@ -3011,6 +3011,11 @@ const finishDialog = () => {
   // (State is declared next to battleState, above.)
   useEffect(() => {
     if (!battleState || battleState.phase !== "menu") setBattleMenu("main");
+    // Cursor resets between battles (playtest 2026-12-13: after
+    // fleeing, the next battle opened with the cursor still on
+    // FLEE). Within a battle it is remembered across turns, the
+    // way the decomp battle menu remembers the fight cursor.
+    if (!battleState) setBattleCursor(0);
   }, [battleState]);
 
   const doBattleAction = (action: any) => {
