@@ -163,7 +163,8 @@ export default function TitleScene({
   // static there (existing reduced-motion behaviour, unchanged).
   useEffect(() => {
     if (!startPrompt) return;
-    const onPress = () => {
+    const onPress = (e: Event) => {
+      if ((e as KeyboardEvent).repeat) return;
       if (cryGateFiredRef.current) return;
       if (!titleCryUrl(figureName)) return;
       cryGateFiredRef.current = true;
