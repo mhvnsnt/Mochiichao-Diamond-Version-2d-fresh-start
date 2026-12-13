@@ -30,8 +30,31 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
   const [selected, setSelected] = useState(() => Math.min(lastSelectedSlot, Math.max(0, party.length - 1)));
   const [contextOpen, setContextOpen] = useState(false);
+  // Keyboard cursor inside the Actions menu: 0 Summary, 1 Switch,
+  // 2 Cancel. Give/Take Item stay disabled (no held-item field), so
+  // the cursor skips them, like a Pokemon party menu skipping a
+  // greyed row.
+  const [contextIdx, setContextIdx] = useState(0);
   const [contextMessage, setContextMessage] = useState<string | null>(null);
-  const selectSlot = (i: number) => { lastSelectedSlot = i; setSelected(i); setContextOpen(false); };
+  const selectSlot = (i: number) => { lastSelectedSlot = i; setSelected(i); setContextOpen(false); setContextIdx(0); };
+  const activateContext = (idx: number) => {
+    const member = party[Math.min(selected, Math.max(0, party.length - 1))];
+    if (!member) return;
+    const name = member.nickname || SPECIES_DB[member.speciesId]?.name || 'Mochiichao';
+    setContextOpen(false);
+    if (idx === 0) {
+      setContextMessage(`Summary: ${name} — Lv. ${member.level} · ${SPECIES_DB[member.speciesId]?.name || member.speciesId}.`);
+    } else if (idx === 1 && selected !== 0) {
+      useGameStore.setState(s => {
+        const next = [...s.party];
+        if (next.length > 1 && selected < next.length) {
+          const tmp = next[0]; next[0] = next[selected]; next[selected] = tmp;
+        }
+        return { party: next };
+      });
+      setContextMessage(`${name} moved to the front of the team.`);
+    }
+  };
   // Playtest 2026-12-12: Team was the last pause sub-screen with no
   // keyboard cursor (pause PR #483, Dex PR #486). Pokemon party menus
   // move the cursor with the D-pad; arrows/WASD do the same here,
@@ -39,18 +62,44 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
   // the variant selects is left alone.
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
-      const down = e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 's' || e.key === 'S' || e.key === 'd' || e.key === 'D';
-      const up = e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'w' || e.key === 'W' || e.key === 'a' || e.key === 'A';
-      if (!down && !up) return;
       const el = e.target as HTMLElement | null;
       if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable)) return;
       if (party.length === 0) return;
+      const down = e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 's' || e.key === 'S' || e.key === 'd' || e.key === 'D';
+      const up = e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'w' || e.key === 'W' || e.key === 'a' || e.key === 'A';
+      // Actions menu open (playtest queue 2026-12-13): arrows used
+      // to change the party slot and close the menu, and Enter/Z
+      // never opened it, so Summary/Switch were mouse/Tab-only.
+      // Pokemon party menu shape: A (Enter/Z) opens the slot menu,
+      // D-pad moves inside it, B (Escape/X) closes just the menu.
+      // Capture phase + stopPropagation keeps App's Escape/X
+      // back-to-pause from also firing while the menu is open.
+      if (contextOpen) {
+        if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
+          e.preventDefault(); e.stopPropagation(); setContextOpen(false); return;
+        }
+        if (down || up) {
+          e.preventDefault();
+          const rows = selected === 0 ? [0, 2] : [0, 1, 2];
+          const at = Math.max(0, rows.indexOf(contextIdx));
+          setContextIdx(rows[(at + (down ? 1 : -1) + rows.length) % rows.length]);
+          return;
+        }
+        if (e.key === 'z' || e.key === 'Z' || (e.key === 'Enter' && el?.tagName !== 'BUTTON')) {
+          e.preventDefault(); activateContext(contextIdx); return;
+        }
+        return;
+      }
+      if (e.key === 'z' || e.key === 'Z' || (e.key === 'Enter' && el?.tagName !== 'BUTTON')) {
+        e.preventDefault(); setContextIdx(0); setContextOpen(true); return;
+      }
+      if (!down && !up) return;
       e.preventDefault();
       selectSlot((selected + (down ? 1 : -1) + party.length) % party.length);
     };
-    window.addEventListener('keydown', handler);
-    return () => window.removeEventListener('keydown', handler);
-  }, [selected, party.length]);
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+  }, [selected, party.length, contextOpen, contextIdx]);
   const current = party[Math.min(selected, Math.max(0, party.length - 1))];
   const species = current ? SPECIES_DB[current.speciesId] : undefined;
   const pct = current && current.maxHp ? Math.max(0, (current.hp / current.maxHp) * 100) : 0;
@@ -88,7 +137,7 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
       {/* Message line while choosing (v2): not just a header. */}
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
         {contextMessage || 'Choose a Mochiichao.'}
-        <div className="text-xs text-slate-400 mt-1">Arrows / WASD move - Esc / X back</div>
+        <div className="text-xs text-slate-400 mt-1">{contextOpen ? 'Arrows / WASD choose - Enter / Z confirm - Esc / X close actions' : 'Arrows / WASD move - Enter / Z actions - Esc / X back'}</div>
       </div>
 
       {party.length === 0 ? (
@@ -177,27 +226,18 @@ export default function RosterView({ onBack }: { onBack: () => void }) {
                 </button>
                 {contextOpen && (
                   <div className="game-panel p-3 mt-2 flex flex-wrap gap-2" role="menu">
-                    <button className="game-button px-3 py-2 text-sm min-h-[48px]" onClick={() => { setContextOpen(false); setContextMessage(`Summary: ${current.nickname || species?.name || 'Mochiichao'} — Lv. ${current.level} · ${species?.name || current.speciesId}.`); }}>Summary</button>
+                    <button className={`game-button px-3 py-2 text-sm min-h-[48px] ${contextIdx === 0 ? 'ring-2 ring-yellow-300' : ''}`} onMouseEnter={() => setContextIdx(0)} onClick={() => activateContext(0)}>{contextIdx === 0 ? '► ' : ''}Summary</button>
                     <button
-                      className="game-button px-3 py-2 text-sm min-h-[48px]"
+                      className={`game-button px-3 py-2 text-sm min-h-[48px] ${contextIdx === 1 ? 'ring-2 ring-yellow-300' : ''}`}
                       disabled={selected === 0}
-                      onClick={() => {
-                        useGameStore.setState(s => {
-                          const next = [...s.party];
-                          if (next.length > 1 && selected < next.length) {
-                            const tmp = next[0]; next[0] = next[selected]; next[selected] = tmp;
-                          }
-                          return { party: next };
-                        });
-                        setContextOpen(false);
-                        setContextMessage(`${current.nickname || species?.name || 'Mochiichao'} moved to the front of the team.`);
-                      }}
+                      onMouseEnter={() => { if (selected !== 0) setContextIdx(1); }}
+                      onClick={() => activateContext(1)}
                     >
-                      Switch
+                      {contextIdx === 1 ? '► ' : ''}Switch
                     </button>
                     <button className="game-button px-3 py-2 text-sm min-h-[48px] opacity-60" disabled>Give Item</button>
                     <button className="game-button px-3 py-2 text-sm min-h-[48px] opacity-60" disabled>Take Item</button>
-                    <button className="game-button px-3 py-2 text-sm min-h-[48px]" onClick={() => setContextOpen(false)}>Cancel</button>
+                    <button className={`game-button px-3 py-2 text-sm min-h-[48px] ${contextIdx === 2 ? 'ring-2 ring-yellow-300' : ''}`} onMouseEnter={() => setContextIdx(2)} onClick={() => activateContext(2)}>{contextIdx === 2 ? '► ' : ''}Cancel</button>
                   </div>
                 )}
                 <p className="text-xs text-slate-400 mt-2">Held item: none.</p>
