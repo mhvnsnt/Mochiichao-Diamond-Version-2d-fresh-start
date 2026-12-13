@@ -662,6 +662,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
               return (
                 <button
                   key={`slot-${row.num}`}
+                  data-dex-num={row.num}
                   onClick={() => setSelectedNum(row.num)}
                   aria-label={`#${pad(row.num)} undiscovered slot`}
                   className={`game-panel p-3 flex items-center gap-3 text-left shrink-0 min-h-[48px] ${isSelected ? 'ring-2' : 'opacity-80'}`}
@@ -680,6 +681,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
             return (
               <button
                 key={row.speciesId}
+                data-dex-num={row.num}
                 onClick={() => setSelectedNum(row.num)}
                 aria-label={discovered ? `#${pad(row.num)} ${creatureName(row.speciesId)}` : `#${pad(row.num)} undiscovered`}
                 className={`game-panel p-3 flex items-center gap-3 text-left shrink-0 min-h-[48px] ${isSelected ? 'ring-2' : 'opacity-80'}`}
