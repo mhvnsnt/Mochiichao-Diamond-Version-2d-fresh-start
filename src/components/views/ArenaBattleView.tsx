@@ -75,7 +75,12 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // never-miss encoding in the move pool. PP is still spent on a
     // miss, and the enemy still gets its reply.
     const hit = !move || move.acc <= 0 || move.acc >= 100 || Math.random() * 100 < move.acc;
-    const effDmg = hit ? dmg : 0;
+    // Critical hits match the main battle engine (battle-math via
+    // battleResolver): stage table {16,8,4,3,2}, so 1/16 base and
+    // 1/8 for HIGH_CRIT moves, damage x2. Arena never critted before.
+    const critDenom = move?.effect === 'HIGH_CRIT' ? 8 : 16;
+    const isCrit = hit && Math.random() * critDenom < 1;
+    const effDmg = hit ? (isCrit ? dmg * 2 : dmg) : 0;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
     if (targetIdx === -1) return;
     setActing(0);
@@ -86,7 +91,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - effDmg) };
         return next;
       });
-      setLog(l => [...l.slice(-8), hit ? `${fighters[targetIdx].name} took ${effDmg} damage!` : `${fighters[0].name}'s attack missed!`]);
+      setLog(l => [...l.slice(-8), hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${effDmg} damage!` : `${fighters[0].name}'s attack missed!`]);
       // Turn lock: acting stays set until the enemy reply resolves
       // (Pokemon turn order). Clearing it here let move spam during
       // the reply window queue extra player turns.
@@ -108,7 +113,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           setActing(replyIdx);
           setLog(l => [...l.slice(-8), `${fighters[replyIdx].name} used Tackle!`]);
           schedule(() => {
-            const newHp = Math.max(0, fighters[0].hp - 8);
+            // Enemy reply crits at the same engine rate (1/16, x2).
+            const replyCrit = Math.random() * 16 < 1;
+            if (replyCrit) setLog(l => [...l.slice(-8), 'Critical hit!']);
+            const newHp = Math.max(0, fighters[0].hp - (replyCrit ? 16 : 8));
             setActing(null);
             if (newHp > 0) {
               setFighters(fs => {
