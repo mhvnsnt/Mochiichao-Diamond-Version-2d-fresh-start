@@ -447,6 +447,12 @@ export default function DexView({ onBack }: { onBack: () => void }) {
   const [gen2Page, setGen2Page] = useState(1);
   const [gen1Side, setGen1Side] = useState<'DATA' | 'AREA'>('DATA');
   const [cryMsg, setCryMsg] = useState('');
+  // Side-menu cursor: Tab switches the keyboard between the entry
+  // list and the side buttons (Gen 1 DATA/CRY/AREA/QUIT, Gen 2
+  // OPTION/PAGE/AREA/CRY, default Play cry) — mouse-only until
+  // now. Same two-pane cursor shape as PC (#515) and Garden (#519).
+  const [actionFocus, setActionFocus] = useState(false);
+  const [actionIdx, setActionIdx] = useState(0);
   const ownCount = ROWS.filter((r) => r.kind === 'creature' && statusOf(r.speciesId) === 'caught').length;
   const playSelectedCry = async () => {
     if (selected.kind !== 'creature' || selectedStatus === 'undiscovered') { setCryMsg('No cry for an undiscovered entry.'); return; }
@@ -486,11 +492,35 @@ export default function DexView({ onBack }: { onBack: () => void }) {
   useEffect(() => {
     const visibleRows = dexCfg.look === 'gen2' ? gen2Rows : ROWS;
     const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const key = e.key.toLowerCase();
+      if (key === 'tab') {
+        // Only claim Tab when this look actually has side buttons;
+        // with none (undiscovered default entry) Tab keeps its
+        // normal focus movement.
+        if (document.querySelectorAll('[data-dex-action]:not([disabled])').length === 0) return;
+        e.preventDefault();
+        setActionFocus((v) => !v);
+        return;
+      }
+      if (actionFocus) {
+        const actions = document.querySelectorAll<HTMLButtonElement>('[data-dex-action]:not([disabled])');
+        if (actions.length === 0) return;
+        const step = key === 'arrowdown' || key === 's' || key === 'arrowright' || key === 'd' ? 1
+          : key === 'arrowup' || key === 'w' || key === 'arrowleft' || key === 'a' ? -1 : 0;
+        if (step !== 0) {
+          e.preventDefault();
+          setActionIdx((i) => (i + step + actions.length) % actions.length);
+        } else if (key === 'enter' || key === 'z') {
+          e.preventDefault();
+          actions[Math.min(actionIdx, actions.length - 1)].click();
+        }
+        return;
+      }
       const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
       const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
       if (!down && !up) return;
-      const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       if (visibleRows.length === 0) return;
       e.preventDefault();
       const idx = visibleRows.findIndex((r) => r.num === selectedNum);
@@ -504,7 +534,19 @@ export default function DexView({ onBack }: { onBack: () => void }) {
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
-  }, [selectedNum, dexCfg.look, gen2Rows]);
+  }, [selectedNum, dexCfg.look, gen2Rows, actionFocus, actionIdx]);
+
+  // Paint the side-menu cursor: ring on the cursored side button,
+  // scrolled into view. DOM order is reading order; re-runs when
+  // the entry/look/page changes reshape which buttons exist.
+  useEffect(() => {
+    const actions = document.querySelectorAll<HTMLButtonElement>('[data-dex-action]:not([disabled])');
+    actions.forEach((b) => b.classList.remove('ring-2', 'ring-yellow-300'));
+    if (!actionFocus || actions.length === 0) return;
+    const cur = actions[Math.min(actionIdx, actions.length - 1)];
+    cur.classList.add('ring-2', 'ring-yellow-300');
+    cur.scrollIntoView({ block: 'nearest' });
+  }, [actionFocus, actionIdx, selectedNum, gen1Side, gen2Page, dexCfg.look, cryMsg]);
 
   const dexShell = (lookLabel: string, middle: React.ReactNode) => (
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]">
@@ -515,7 +557,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
       <div className="text-slate-400 text-xs mb-2">{lookLabel}</div>
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
         Discovered {discoveredCount} / {ROSTER_COUNT} · Unfilled slots {SLOT_COUNT} (#047–#146)
-        <div className="text-xs text-slate-400 mt-1">Arrows / W S move - Esc / X back</div>
+        <div className="text-xs text-slate-400 mt-1">{actionFocus ? 'Side buttons: arrows / WASD choose - Enter/Z press - Tab back to list - Esc / X back' : 'Arrows / W S move - Tab side buttons - Esc / X back'}</div>
       </div>
       {middle}
       {cryMsg && <div className="text-teal-300 text-sm font-bold py-2">{cryMsg}</div>}
@@ -563,15 +605,15 @@ export default function DexView({ onBack }: { onBack: () => void }) {
                 ) : (
                   <p className="text-slate-400 leading-relaxed mt-3">Unfilled slot — no creature is recorded here yet.</p>
                 )}
-                <button onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 mt-4 min-h-[48px]">BACK TO DATA</button>
+                <button data-dex-action onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 mt-4 min-h-[48px]">BACK TO DATA</button>
               </div>
             )}
           </div>
           <div className="flex flex-col gap-2 shrink-0">
-            <button onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 min-h-[48px]">DATA</button>
-            <button onClick={playSelectedCry} className="game-button px-4 py-2 min-h-[48px]">CRY</button>
-            <button onClick={() => setGen1Side('AREA')} className="game-button px-4 py-2 min-h-[48px]">AREA</button>
-            <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">QUIT</button>
+            <button data-dex-action onClick={() => setGen1Side('DATA')} className="game-button px-4 py-2 min-h-[48px]">DATA</button>
+            <button data-dex-action onClick={playSelectedCry} className="game-button px-4 py-2 min-h-[48px]">CRY</button>
+            <button data-dex-action onClick={() => setGen1Side('AREA')} className="game-button px-4 py-2 min-h-[48px]">AREA</button>
+            <button data-dex-action onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">QUIT</button>
           </div>
         </div>
       </div>
@@ -592,7 +634,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
               <div>SEEN {discoveredCount}</div>
               <div>OWN {ownCount}</div>
             </div>
-            <button onClick={() => setGen2Sort((s) => (s === 'old' ? 'abc' : 'old'))} className="game-panel p-3 text-left text-white">
+            <button data-dex-action onClick={() => setGen2Sort((s) => (s === 'old' ? 'abc' : 'old'))} className="game-panel p-3 text-left text-white">
               SELECT &gt; OPTION<br /><span className="text-yellow-300 font-bold">Order: {gen2Sort === 'old' ? 'OLD (number)' : 'ABC (name)'}</span>
             </button>
             <div className="game-panel p-3 text-white">
@@ -626,9 +668,9 @@ export default function DexView({ onBack }: { onBack: () => void }) {
             </div>
           )}
           <div className="flex gap-2 mt-4 flex-wrap">
-            <button onClick={() => setGen2Page((p) => (p === 1 ? 2 : 1))} className="game-button px-4 py-2 min-h-[48px]">PAGE ({gen2Page}/2)</button>
-            <button onClick={() => setCryMsg(selected.kind === 'creature' ? dexAreaMessage(selected.speciesId, selectedStatus) : 'Unfilled slot.')} className="game-button px-4 py-2 min-h-[48px]">AREA</button>
-            <button onClick={playSelectedCry} className="game-button px-4 py-2 min-h-[48px]">CRY</button>
+            <button data-dex-action onClick={() => setGen2Page((p) => (p === 1 ? 2 : 1))} className="game-button px-4 py-2 min-h-[48px]">PAGE ({gen2Page}/2)</button>
+            <button data-dex-action onClick={() => setCryMsg(selected.kind === 'creature' ? dexAreaMessage(selected.speciesId, selectedStatus) : 'Unfilled slot.')} className="game-button px-4 py-2 min-h-[48px]">AREA</button>
+            <button data-dex-action onClick={playSelectedCry} className="game-button px-4 py-2 min-h-[48px]">CRY</button>
           </div>
         </div>
       </div>
@@ -650,7 +692,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
 
       <div className="game-panel px-4 py-2 mb-4 text-white shrink-0" role="status">
         Discovered {discoveredCount} / {ROSTER_COUNT} · Unfilled slots {SLOT_COUNT} (#047–#146)
-        <div className="text-xs text-slate-400 mt-1">Arrows / W S move - Esc / X back</div>
+        <div className="text-xs text-slate-400 mt-1">{actionFocus ? 'Side buttons: arrows / WASD choose - Enter/Z press - Tab back to list - Esc / X back' : 'Arrows / W S move - Tab side buttons - Esc / X back'}</div>
       </div>
 
       <div className="flex flex-col md:flex-row gap-4 flex-1 min-h-0">
@@ -764,7 +806,7 @@ export default function DexView({ onBack }: { onBack: () => void }) {
               {selected.kind === 'creature' && selectedStatus !== 'undiscovered' && (
                 <div className="mt-4">
                   {cryUrl ? (
-                    <button onClick={playCry} className="game-button px-4 py-2 min-h-[48px]" aria-label={`Play ${selectedName} cry`}>
+                    <button data-dex-action onClick={playCry} className="game-button px-4 py-2 min-h-[48px]" aria-label={`Play ${selectedName} cry`}>
                       ▶ Play cry
                     </button>
                   ) : (
