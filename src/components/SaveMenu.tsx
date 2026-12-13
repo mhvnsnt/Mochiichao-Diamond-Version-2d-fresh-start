@@ -52,7 +52,8 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
     if (viewing !== "CONFIRM_LOAD") return;
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Escape in a field just blurs (#548/#549 pattern); second Escape cancels/backs out.
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) { if (e.key === 'Escape') t.blur(); return; }
       // Capture phase + stopPropagation: Escape/X here cancels the
       // confirm back to the list; it must not also reach the
       // WorldEngine save_menu handler, which would close the whole
@@ -83,7 +84,8 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
     if (viewing !== "LIST") return;
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Escape in a field just blurs (#548/#549 pattern); second Escape cancels/backs out.
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) { if (e.key === 'Escape') t.blur(); return; }
       const count = saves.length + 1;
       const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
       const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';

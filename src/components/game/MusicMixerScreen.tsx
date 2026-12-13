@@ -197,6 +197,9 @@ export default function MusicMixerScreen({ onBack }: { onBack: () => void }) {
     const handler = (e: KeyboardEvent) => {
       const el = document.activeElement as HTMLElement | null;
       const k = e.key.toLowerCase();
+      // Escape on a focused slider just blurs (#548/#549 pattern);
+      // a second Escape (or X/B) backs out.
+      if (e.key === 'Escape' && el?.tagName === 'INPUT') { el.blur(); return; }
       if (e.key === 'Escape' || k === 'x' || k === 'b') { e.preventDefault(); onBack(); return; }
       if (el?.tagName === 'INPUT' && e.key.startsWith('Arrow')) return;
       const ch = channels[Math.min(selIdx, Math.max(0, channels.length - 1))];

@@ -49,7 +49,8 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
   useEffect(() => {
     const down = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Escape in the code field just blurs (#548/#549 pattern); second Escape closes.
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) { if (e.key === 'Escape') t.blur(); return; }
       if (e.key === 'Escape' || e.key === 'x' || e.key === 'X') {
         e.preventDefault();
         if (!e.repeat) onBack();
