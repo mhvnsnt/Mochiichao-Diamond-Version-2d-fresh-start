@@ -215,7 +215,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
   const [walkStep, setWalkStep] = useState(0);
   const [dir, setDir] = useState('down');
   const [activeIdx, setActiveIdx] = useState(0);
-  const [log, setLog] = useState('Hold WASD to move, Shift to sprint, 1–4 moves, Space dodge (250ms), Q hop, Tab switch, C catch, G Garden/Daycare. Wild creatures are on the map.');
+  const [log, setLog] = useState('Hold WASD to move, Shift to sprint, 1–4 moves, Space dodge (250ms), Q hop, Tab switch, C catch, G Garden/Daycare, R target, T tape, V guardian. Wild creatures are on the map.');
   const [stamina, setStamina] = useState(100);
   const [dodging, setDodging] = useState(false);
   const [hopping, setHopping] = useState(false);
@@ -373,6 +373,29 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
     }
   };
 
+  // Keyboard parity for the three mouse/touch-only button groups:
+  // R cycles the target through living wilds, T cycles the Data Tape
+  // Transform through the party, V toggles the Guardian assignment.
+  // Same state/log lines as the buttons below.
+  const cycleTarget = () => {
+    const alive = wildsRef.current.filter(w => w.hp > 0);
+    if (alive.length === 0) { setLog('No wild creatures left on this map.'); return; }
+    const idx = alive.findIndex(w => w.id === targetId);
+    const w = alive[(idx + 1) % alive.length];
+    setTargetId(w.id);
+    setLog(`Target: ${w.nickname} (${w.temperament}), ${w.hp}/${w.maxHp} HP at (${Math.floor(w.x)}, ${Math.floor(w.y)}).`);
+  };
+  const cycleTape = () => {
+    if (party.length === 0) return;
+    const i = (activeIdx + 1) % party.length;
+    setActiveIdx(i);
+    setLog(`Data Tape Transform: playing as ${party[i].nickname} (recorded creature).`);
+  };
+  const toggleGuardian = () => {
+    if (guardian) { setGuardian(null); setLog('Guardian released from Garden duty.'); }
+    else if (active) { setGuardian({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' }); setLog(`${active.nickname} assigned as Guardian of the Mainframe Gardens!`); }
+  };
+
   const catchTarget = () => {
     const chosen = wildsRef.current.find(w => w.id === targetId) || wildsRef.current.find(w => w.hp > 0 && w.hp <= w.maxHp * 0.3);
     if (!chosen) { setLog('No catchable wild targeted — weaken one to 30% HP or less first.'); return; }
@@ -410,6 +433,9 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
       // Catch and Garden/Daycare were mouse/touch-only buttons.
       if (k === 'c') { e.preventDefault(); if (!e.repeat) catchTarget(); return; }
       if (k === 'g') { e.preventDefault(); if (!e.repeat) setShowGarden(true); return; }
+      if (k === 'r') { e.preventDefault(); if (!e.repeat) cycleTarget(); return; }
+      if (k === 't') { e.preventDefault(); if (!e.repeat) cycleTape(); return; }
+      if (k === 'v') { e.preventDefault(); if (!e.repeat) toggleGuardian(); return; }
       if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(k)) e.preventDefault();
       if (k === 'tab') { e.preventDefault(); doSwitch(); return; }
       if (k === ' ') { doDodge(); return; }
@@ -422,7 +448,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keyup', up);
     return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack, showGarden]);
+  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack, showGarden, guardian]);
 
   // 50ms game tick (pass 3): smooth player movement + smooth wild glide
   // + stamina (drain 8/s sprinting, refill 12/s at rest) + UI clock.
@@ -635,7 +661,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           <button onClick={catchTarget} className="game-button min-h-[48px] px-3 py-1.5 text-sm flex-1">Catch (C)</button>
         </div>
         <div className="mt-3">
-          <div className="text-white font-bold text-sm mb-1">Wild creatures (tap to target)</div>
+          <div className="text-white font-bold text-sm mb-1">Wild creatures (tap or press R to target)</div>
           <div className="flex flex-wrap gap-2">
             {wilds.map(w => (
               <button key={w.id} onClick={() => { setTargetId(w.id); setLog(`Target: ${w.nickname} (${w.temperament}), ${w.hp}/${w.maxHp} HP at (${Math.floor(w.x)}, ${Math.floor(w.y)}).`); }} className={`game-button min-h-[48px] px-3 py-1.5 text-sm ${w.id === target?.id ? 'ring-2 ring-yellow-300' : ''} ${w.hp <= 0 ? 'opacity-50' : ''}`}>
@@ -645,7 +671,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           </div>
         </div>
         <div className="mt-3">
-          <div className="text-white font-bold text-sm mb-1">Data Tape Transform — play as a recorded creature</div>
+          <div className="text-white font-bold text-sm mb-1">Data Tape Transform — play as a recorded creature (T cycles)</div>
           <div className="flex flex-wrap gap-2">
             {party.map((p, i) => (
               <button key={p.id} onClick={() => { setActiveIdx(i); setLog(`Data Tape Transform: playing as ${p.nickname} (recorded creature).`); }} className={`game-button min-h-[48px] px-3 py-1.5 text-sm ${i === activeIdx ? 'ring-2 ring-yellow-300' : ''}`}>
@@ -662,13 +688,10 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
             <div className="text-xs text-slate-400">No Guardian assigned yet. Assign the creature you are playing as to defend a Garden.</div>
           )}
           <button
-            onClick={() => {
-              if (guardian) { setGuardian(null); setLog('Guardian released from Garden duty.'); }
-              else if (active) { setGuardian({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' }); setLog(`${active.nickname} assigned as Guardian of the Mainframe Gardens!`); }
-            }}
+            onClick={toggleGuardian}
             className="game-button min-h-[48px] px-3 py-1.5 text-sm mt-2"
           >
-            {guardian ? 'Release Guardian' : 'Assign as Garden Guardian'}
+            {guardian ? 'Release Guardian (V)' : 'Assign as Garden Guardian (V)'}
           </button>
         </div>
         <div className="text-[11px] text-slate-400 mt-2">
