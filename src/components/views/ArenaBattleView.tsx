@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import CreaturePortrait from '../game/CreaturePortrait';
 import { MOVES_DB } from '../../lib/moves';
@@ -34,21 +34,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const [acting, setActing] = useState<number | null>(null);
   const [log, setLog] = useState<string[]>(['Arena Mode — doubles layout. Choose a move for your front creature.']);
   const [over, setOver] = useState(false);
-
-  if (party.length === 0) {
-    return (
-      <div className="game-screen flex flex-col p-6 items-center justify-center bg-[#0b1526]">
-        <div className="game-panel p-6 text-center max-w-md">
-          <div className="font-bold text-white text-xl mb-2">Arena Mode needs a partner</div>
-          <div className="text-slate-300 text-sm mb-4">Visit Prof. Aeon's Lab and choose a starter first.</div>
-          <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Back</button>
-        </div>
-      </div>
-    );
-  }
+  const [selectedMove, setSelectedMove] = useState(0);
 
   const doMove = (moveId: string) => {
-    if (over) return;
+    if (over || acting !== null) return;
     const move = MOVES_DB[moveId];
     const dmg = move ? Math.max(1, Math.floor(move.bp / 2) + 5) : 5;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
@@ -86,6 +75,50 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     }, 600);
   };
 
+  // Keyboard cursor, same pattern as BattleView (PR #491): arrows/WASD
+  // move over the 2-column move grid, Enter/Z confirms, Escape/X leaves.
+  // Mouse hover still selects. Held-key repeats never confirm twice.
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      const key = e.key.toLowerCase();
+      if (party.length === 0) {
+        if (['escape', 'x', 'enter', 'z'].includes(key)) { e.preventDefault(); onBack(); }
+        return;
+      }
+      if (key === 'escape' || key === 'x') { e.preventDefault(); onBack(); return; }
+      const moveCount = Math.min(4, fighters[0].moves.length);
+      if (moveCount === 0) return;
+      const step = key === 'arrowleft' || key === 'a' ? -1
+        : key === 'arrowright' || key === 'd' ? 1
+        : key === 'arrowup' || key === 'w' ? -2
+        : key === 'arrowdown' || key === 's' ? 2 : 0;
+      if (step !== 0) {
+        e.preventDefault();
+        setSelectedMove(sel => (sel + step + moveCount) % moveCount);
+        return;
+      }
+      if ((key === 'enter' || key === 'z') && !e.repeat && !over && fighters[0].hp > 0) {
+        e.preventDefault();
+        const moveId = fighters[0].moves[selectedMove];
+        if (moveId) doMove(moveId);
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  });
+
+  if (party.length === 0) {
+    return (
+      <div className="game-screen flex flex-col p-6 items-center justify-center bg-[#0b1526]">
+        <div className="game-panel p-6 text-center max-w-md">
+          <div className="font-bold text-white text-xl mb-2">Arena Mode needs a partner</div>
+          <div className="text-slate-300 text-sm mb-4">Visit Prof. Aeon's Lab and choose a starter first.</div>
+          <button onClick={onBack} className="game-button px-4 py-2 min-h-[48px]">Back</button>
+        </div>
+      </div>
+    );
+  }
+
   const slot = (f: Fighter, i: number, big: boolean) => {
     const pct = Math.max(0, (f.hp / f.maxHp) * 100);
     return (
@@ -118,7 +151,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         </div>
         <div className="p-3 grid grid-cols-2 gap-2 w-full sm:w-[46%]">
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
-            <button key={i} disabled={over || fighters[0].hp <= 0} onClick={() => doMove(mId)} className="game-button px-3 py-2 text-left min-h-[48px]">
+            <button key={i} disabled={over || fighters[0].hp <= 0} onClick={() => doMove(mId)} onMouseEnter={() => setSelectedMove(i)} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove ? 'ring-2 ring-yellow-300' : ''}`}>
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
             </button>
           ))}
