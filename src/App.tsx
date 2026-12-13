@@ -27,7 +27,9 @@ export default function App() {
   const [view, setView] = useState<ViewState>('WORLD');
   const [battleEnemyId, setBattleEnemyId] = useState<string | null>(null);
   // Playtest 2026-12-12: B (Escape/X) from a pause sub-screen
-  // (Team/Shop/Bag/PC/Dex) dumped the player in the overworld.
+  // dumped the player in the overworld (Team/Shop/Bag/PC/Dex
+  // fixed first; Garden/Ring/Arena/Creature/Cheats followed
+  // the same evening when the pause playtest caught them too).
   // Pokemon menus back out one level, to the pause menu itself.
   // WorldEngine unmounts while a sub-screen shows, so App holds
   // the return flag and hands it back on remount, once.
@@ -70,11 +72,11 @@ export default function App() {
       {view === 'SHOP' && <ShopView onBack={backToPause} />}
       {view === 'BAG' && <BagView onBack={backToPause} />}
       {view === 'PC' && <PcView onBack={backToPause} />}
-      {view === 'GARDEN' && <GardenView onBack={() => setView('WORLD')} />}
-      {view === 'RING' && <RingCaptureView onBack={() => setView('WORLD')} />}
-      {view === 'ARENA' && <ArenaBattleView onBack={() => setView('WORLD')} />}
-      {view === 'CREATURE' && <CreatureModeView onBack={() => setView('WORLD')} />}
-      {view === 'CHEATS' && <CheatConsoleView onBack={() => setView('WORLD')} />}
+      {view === 'GARDEN' && <GardenView onBack={backToPause} />}
+      {view === 'RING' && <RingCaptureView onBack={backToPause} />}
+      {view === 'ARENA' && <ArenaBattleView onBack={backToPause} />}
+      {view === 'CREATURE' && <CreatureModeView onBack={backToPause} />}
+      {view === 'CHEATS' && <CheatConsoleView onBack={backToPause} />}
       {view === 'DEX' && <DexView onBack={backToPause} />}
 
       {/* MochiiMind toggle — v4: moved below the HUD (top 4.5rem) so it
