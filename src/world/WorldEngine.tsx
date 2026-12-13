@@ -2068,7 +2068,11 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
         // (typing-complete-first, then next page). Handling it here
         // as well would advance twice per press.
       } else if (screen === "save_menu") {
-        if (e.key === "Escape") {
+        // B-button parity: X closes like Escape, matching pause,
+        // battle submenus and every other screen (PRs #481-#497).
+        // SaveMenu has no text input, so X cannot conflict.
+        if (e.key === "Escape" || e.key === "x" || e.key === "X") {
+          playCue('ui.cancel');
           setScreen("overworld");
         }
       } else if (screen === "menu") {
