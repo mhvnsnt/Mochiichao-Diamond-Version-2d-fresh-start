@@ -16,7 +16,7 @@ import { MOVES_DB } from '../../lib/moves';
  * their canon stats/types are not set yet. They are not in the roster
  * and this does not set their canon.
  */
-interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; isPlayer: boolean; empty?: boolean }
+interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean }
 
 export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
@@ -33,10 +33,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const front = p0 && p0.hp > 0 ? p0 : (p1 && p1.hp > 0 ? p1 : p0);
     const back = front === p0 ? p1 : p0;
     return [
-      { name: front ? front.nickname : 'No partner', speciesId: front?.speciesId || '001', level: front?.level || 5, hp: front?.hp || 0, maxHp: front?.maxHp || 1, moves: front?.moves || [], isPlayer: true },
-      { name: back ? back.nickname : 'Empty slot', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], isPlayer: true, empty: !back },
-      { name: 'Dorowani', speciesId: '147', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], isPlayer: false },
-      { name: 'Gabu', speciesId: '148', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], isPlayer: false },
+      { name: front ? front.nickname : 'No partner', speciesId: front?.speciesId || '001', level: front?.level || 5, hp: front?.hp || 0, maxHp: front?.maxHp || 1, moves: front?.moves || [], pp: (front?.moves || []).map(m => MOVES_DB[m]?.pp ?? 0), isPlayer: true },
+      { name: back ? back.nickname : 'Empty slot', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], pp: (back?.moves || []).map(m => MOVES_DB[m]?.pp ?? 0), isPlayer: true, empty: !back },
+      { name: 'Dorowani', speciesId: '147', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], pp: [MOVES_DB['TACKLE']?.pp ?? 0], isPlayer: false },
+      { name: 'Gabu', speciesId: '148', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], pp: [MOVES_DB['TACKLE']?.pp ?? 0], isPlayer: false },
     ];
   })();
   const bothFainted = party.length > 0 && initialFighters[0].hp <= 0 && initialFighters[1].hp <= 0;
@@ -58,6 +58,15 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
 
   const doMove = (moveId: string) => {
     if (over || acting !== null || fighters[0].hp <= 0) return;
+    // PP counts down like Pokemon (playtest 2026-12-13: PP35 never
+    // moved). A 0-PP move cannot be chosen; PP follows the creature
+    // when the partner steps up, since it lives on the Fighter.
+    const moveIdx = fighters[0].moves.indexOf(moveId);
+    if (moveIdx >= 0 && (fighters[0].pp[moveIdx] ?? 0) <= 0) {
+      setLog(l => [...l.slice(-8), `${MOVES_DB[moveId]?.name || moveId} has no PP left!`]);
+      return;
+    }
+    if (moveIdx >= 0) setFighters(fs => { const next = [...fs]; const pp = [...next[0].pp]; pp[moveIdx] = Math.max(0, (pp[moveIdx] ?? 0) - 1); next[0] = { ...next[0], pp }; return next; });
     const move = MOVES_DB[moveId];
     const dmg = move ? Math.max(1, Math.floor(move.bp / 2) + 5) : 5;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
@@ -149,7 +158,8 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       // No moves known: Enter/Z leaves like the over state instead of
       // doing nothing behind an empty move grid (soft-lock, only
       // Escape worked and nothing on screen said why).
-      if (moveCount === 0) {
+      const anyPp = fighters[0].moves.slice(0, 4).some((_, i) => (fighters[0].pp[i] ?? 0) > 0);
+      if (moveCount === 0 || !anyPp) {
         if ((key === 'enter' || key === 'z') && !e.repeat) { e.preventDefault(); onBack(); }
         return;
       }
@@ -229,10 +239,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           {fighters[0].moves.length === 0 && (
             <div className="col-span-2 text-sm text-slate-300 self-center">{fighters[0].name} knows no moves yet. Press Enter/Z (or Leave Arena) to head back.</div>
           )}
+          {fighters[0].moves.length > 0 && fighters[0].moves.slice(0, 4).every((_, i) => (fighters[0].pp[i] ?? 0) <= 0) && (
+            <div className="col-span-2 text-sm text-slate-300 self-center">{fighters[0].name} is out of PP. Press Enter/Z (or Leave Arena) to head back.</div>
+          )}
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
-            <button key={i} disabled={over || acting !== null || fighters[0].hp <= 0} onClick={() => doMove(mId)} onMouseEnter={() => { if (!over && acting === null && fighters[0].hp > 0) setSelectedMove(i); }} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove && !over && acting === null && fighters[0].hp > 0 ? 'ring-2 ring-yellow-300' : ''}`}>
+            <button key={i} disabled={over || acting !== null || fighters[0].hp <= 0 || (fighters[0].pp[i] ?? 0) <= 0} onClick={() => doMove(mId)} onMouseEnter={() => { if (!over && acting === null && fighters[0].hp > 0) setSelectedMove(i); }} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove && !over && acting === null && fighters[0].hp > 0 ? 'ring-2 ring-yellow-300' : ''}`}>
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
-              {MOVES_DB[mId] && <span className="block text-[11px] text-slate-300 truncate">{MOVES_DB[mId].type} • {MOVES_DB[mId].cat} • Pow {MOVES_DB[mId].bp > 0 ? MOVES_DB[mId].bp : '—'} • PP {MOVES_DB[mId].pp}</span>}
+              {MOVES_DB[mId] && <span className="block text-[11px] text-slate-300 truncate">{MOVES_DB[mId].type} • {MOVES_DB[mId].cat} • Pow {MOVES_DB[mId].bp > 0 ? MOVES_DB[mId].bp : '—'} • PP {fighters[0].pp[i] ?? 0}/{MOVES_DB[mId].pp}</span>}
             </button>
           ))}
         </div>
