@@ -30,6 +30,12 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
   // data are unchanged.
   const saveMenuLayout = useMenuLayout('save');
   const [selectedSave, setSelectedSave] = useState<SaveEntry | null>(null);
+  // Keyboard cursor over the list (Pokemon save-screen shape, same
+  // pattern as Shop #505): row 0 = CREATE NEW SAVE, rows 1..n = the
+  // save entries (confirm loads that entry, via the existing
+  // CONFIRM_LOAD Y/N prompt). Arrows/W/S move with wrap,
+  // Enter/Space/Z confirms the row under the cursor.
+  const [cursor, setCursor] = useState(0);
 
   useEffect(() => {
     setSaves(getSaves(slotId));
@@ -49,6 +55,38 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
     return () => window.removeEventListener('keydown', handler);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [viewing, selectedSave]);
+
+  useEffect(() => {
+    if (viewing !== "LIST") return;
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const count = saves.length + 1;
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      // Capture phase + stopPropagation (Shop #506 lesson): arrows
+      // and the confirm key must not leak into the pause/world
+      // handlers underneath this screen.
+      if (down || up) {
+        e.preventDefault(); e.stopPropagation();
+        const pos = Math.min(cursor, count - 1);
+        const next = (pos + (down ? 1 : -1) + count) % count;
+        if (next !== cursor) playCue('ui.cursor');
+        setCursor(next);
+        requestAnimationFrame(() => {
+          document.querySelector(`[data-save-idx="${next}"]`)?.scrollIntoView({ block: 'nearest' });
+        });
+      } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        const pos = Math.min(cursor, count - 1);
+        if (pos === 0) handleSave();
+        else { playCue('ui.cursor'); setSelectedSave(saves[pos - 1]); setViewing("CONFIRM_LOAD"); }
+      }
+    };
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [viewing, cursor, saves]);
 
   const handleSave = () => {
     // Explicit manual save releases a START OVER autosave hold.
@@ -83,28 +121,28 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
          {viewing === "LIST" && (
            <div className="flex flex-col gap-4" style={cssAlignment(saveMenuLayout.overrides.alignment) ? { textAlign: cssAlignment(saveMenuLayout.overrides.alignment) } : undefined}>
              <div className="flex gap-4">
-               <button onClick={handleSave} className="flex-1 bg-teal-900/50 hover:bg-teal-700/50 border-2 border-teal-500 text-teal-100 p-4 rounded font-bold tracking-widest transition-colors">
-                 + CREATE NEW SAVE
+               <button data-save-idx={0} onClick={() => { setCursor(0); handleSave(); }} className={`flex-1 bg-teal-900/50 hover:bg-teal-700/50 border-2 border-teal-500 text-teal-100 p-4 rounded font-bold tracking-widest transition-colors ${cursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}>
+                 {cursor === 0 ? '► ' : ''}+ CREATE NEW SAVE
                </button>
              </div>
 
              <div className="flex flex-col gap-2 max-h-[50vh] overflow-y-auto pr-2">
                {saves.length === 0 && <div className="text-gray-500 text-center py-8">NO SAVES YET</div>}
-               {saves.map(save => (
-                 <div key={save.id} className="bg-black/50 border border-teal-900/50 p-4 rounded flex justify-between items-center group hover:border-yellow-400 transition-colors save-skin-row">
+               {saves.map((save, i) => (
+                 <div key={save.id} data-save-idx={i + 1} onClick={() => { if (cursor !== i + 1) playCue('ui.cursor'); setCursor(i + 1); }} className={`bg-black/50 border border-teal-900/50 p-4 rounded flex justify-between items-center group hover:border-yellow-400 transition-colors save-skin-row ${cursor === i + 1 ? 'ring-2 ring-yellow-300' : ''}`}>
                     <div>
                       <div className="flex items-center gap-2 mb-1">
                          <span className={`text-xs font-bold px-2 py-0.5 rounded ${save.type === 'auto' ? 'bg-indigo-900 text-indigo-300' : 'bg-teal-900 text-teal-300'}`}>
                            {save.type === 'auto' ? 'AUTOSAVE' : 'SAVE'}
                          </span>
-                         <span className="text-yellow-400 font-bold">{save.label}</span>
+                         <span className="text-yellow-400 font-bold">{cursor === i + 1 ? '► ' : ''}{save.label}</span>
                       </div>
                       <div className="text-gray-400 text-xs">
                         {new Date(save.timestamp).toLocaleString()} • {MAP_DISPLAY_NAMES[save.data.currentMap] || save.data.currentMap || save.label}
                       </div>
                     </div>
                     <button
-                       onClick={() => { playCue('ui.cursor'); setSelectedSave(save); setViewing("CONFIRM_LOAD"); }}
+                       onClick={() => { playCue('ui.cursor'); setCursor(i + 1); setSelectedSave(save); setViewing("CONFIRM_LOAD"); }}
                        className="bg-slate-800 hover:bg-yellow-400 hover:text-black text-xs font-bold text-teal-100 px-4 py-2 min-h-[48px] border border-slate-600 rounded opacity-100 sm:opacity-50 sm:group-hover:opacity-100 transition-all"
                     >
                       LOAD
