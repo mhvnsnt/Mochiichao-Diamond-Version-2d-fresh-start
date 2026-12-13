@@ -41,7 +41,7 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
       // screen's buttons/fields (Tab also works), Z presses the
       // focused button like Enter. Fields keep their own keys above.
       if (e.key.startsWith("Arrow")) {
-        const items = Array.from(rootRef.current?.querySelectorAll<HTMLElement>("button:not(:disabled), select, input") ?? []);
+        const items = Array.from(rootRef.current?.querySelectorAll("button:not(:disabled), select, input") ?? []) as HTMLElement[];
         if (!items.length) return;
         e.preventDefault();
         const i = items.indexOf(document.activeElement as HTMLElement);
