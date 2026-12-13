@@ -634,7 +634,12 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
       // the shown moves. Q/E shoulders and Enter/Space confirm
       // below are unchanged; hover/focus selection is unchanged.
       const shown = Math.min(moveCount, 4);
-      const total = shown + 2; // moves + Luigi Cube + Flee
+      // Data Fusion / Split sits below the grid; it joins the cursor
+      // as the last position when a partner (or an active fusion)
+      // exists, so it is not mouse-only.
+      const fusionPartnerIdx = party.findIndex((pp, i) => i !== activeIdx && pp.hp > 0);
+      const hasFusionAction = fusedPartnerIdx !== null || fusionPartnerIdx !== -1;
+      const total = shown + 2 + (hasFusionAction ? 1 : 0); // moves + Luigi Cube + Flee (+ Fuse/Split)
       const t = e.target as HTMLElement | null;
       if (!(t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable))) {
         let step: number | null = null;
@@ -657,13 +662,23 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
         if (e.repeat) return;
         if (selectedMove === shown) { handleCatch(); return; }
         if (selectedMove === shown + 1) { handleRun(); return; }
+        if (hasFusionAction && selectedMove === shown + 2) {
+          if (fusedPartnerIdx !== null && playerActive) {
+            pushLog(`Data Revert split ${playerActive.nickname} and ${party[fusedPartnerIdx].nickname} back!`);
+            setFusedPartnerIdx(null);
+          } else if (fusionPartnerIdx !== -1 && playerActive) {
+            setFusedPartnerIdx(fusionPartnerIdx);
+            pushLog(`${playerActive.nickname} fused with ${party[fusionPartnerIdx].nickname}! Data Fusion — one battle only.`);
+          }
+          return;
+        }
         const moveId = playerActive?.moves?.[selectedMove];
         if (moveId) { playCue('ui.confirm'); handlePlayerMove(moveId); }
       }
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
-  }, [bState, switchOptions, buttonMode, selectedMove, playerActive, handleCatch, handleRun]);
+  }, [bState, switchOptions, buttonMode, selectedMove, playerActive, handleCatch, handleRun, party, activeIdx, fusedPartnerIdx]);
 
   // Switch-choice keyboard (the NEED noted above, same cursor
   // series as Dex #486 / Team #487 / Bag #488 / Shop #489 /
@@ -970,7 +985,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   <div className="text-white font-bold text-xs truncate">{fusedAttacker.nickname}</div>
                   <div className="text-[11px] text-slate-300">Fusion form · ATK {fusedAttacker.stats.atk} · lasts this battle</div>
                 </div>
-                <button onClick={() => { pushLog(`Data Revert split ${playerActive.nickname} and ${fusionPartner.nickname} back!`); setFusedPartnerIdx(null); }} className="game-button px-2 py-1 text-xs shrink-0 min-h-[48px]">Split (Data Revert)</button>
+                <button onClick={() => { pushLog(`Data Revert split ${playerActive.nickname} and ${fusionPartner.nickname} back!`); setFusedPartnerIdx(null); }} onMouseEnter={() => { const i = Math.min(playerActive.moves.length, 4) + 2; if (i !== selectedMove) playCue('ui.cursor'); setSelectedMove(i); }} className={`game-button px-2 py-1 text-xs shrink-0 min-h-[48px] ${selectedMove === Math.min(playerActive.moves.length, 4) + 2 ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}>{selectedMove === Math.min(playerActive.moves.length, 4) + 2 ? '► ' : ''}Split (Data Revert)</button>
               </div>
             ) : (
               (() => {
@@ -979,9 +994,10 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   <button
                     disabled={bState !== 'PLAYER_TURN'}
                     onClick={() => { setFusedPartnerIdx(partnerIdx); pushLog(`${playerActive.nickname} fused with ${party[partnerIdx].nickname}! Data Fusion — one battle only.`); }}
-                    className="game-button mt-2 w-full px-3 py-2 text-sm text-purple-200 min-h-[48px] disabled:opacity-50"
+                    onMouseEnter={() => { const i = Math.min(playerActive.moves.length, 4) + 2; if (i !== selectedMove) playCue('ui.cursor'); setSelectedMove(i); }}
+                    className={`game-button mt-2 w-full px-3 py-2 text-sm text-purple-200 min-h-[48px] disabled:opacity-50 ${selectedMove === Math.min(playerActive.moves.length, 4) + 2 ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}
                   >
-                    Fuse with {party[partnerIdx].nickname} (Data Fusion)
+                    {selectedMove === Math.min(playerActive.moves.length, 4) + 2 ? '► ' : ''}Fuse with {party[partnerIdx].nickname} (Data Fusion)
                   </button>
                 ) : null;
               })()
