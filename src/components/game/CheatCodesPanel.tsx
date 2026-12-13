@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import { CHEAT_CODES, applyCheatCode, CHEAT_CUBE_ITEM_ID, CHEAT_CUBE_ITEM_NAME, type CheatCodeDef } from '../../lib/cheatCodes';
 import { playUiMove } from '../../lib/audioRouting';
@@ -95,6 +95,39 @@ export default function CheatCodesPanel() {
     if (g) g.rows.push(d); else families.push({ name: d.family, rows: [d] });
   }
 
+  // Keyboard cursor (Pokemon list-menu shape, same series as
+  // Shop #505 / Save-Load #510): arrows/W/S move the selection
+  // through the rows in displayed family order with wrap; the
+  // description window follows. Enter/Space/Z is two-step like
+  // click-then-Run: first press fills the entry box with the
+  // selected code, second press (box already holds it) runs it —
+  // so a stray confirm never fires a cheat. Held off while typing
+  // in the entry box (arrows/letters belong to the code there).
+  useEffect(() => {
+    const rows = families.flatMap(g => g.rows);
+    const handler = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      const down = e.key === 'ArrowDown' || e.key === 's' || e.key === 'S';
+      const up = e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W';
+      if (down || up) {
+        e.preventDefault(); e.stopPropagation();
+        const pos = Math.max(0, rows.findIndex(d => d.code === selected.code));
+        const next = rows[(pos + (down ? 1 : -1) + rows.length) % rows.length];
+        if (next.code !== selected.code) pick(next);
+        requestAnimationFrame(() => {
+          document.querySelector(`[data-cheat-code="${next.code}"]`)?.scrollIntoView({ block: 'nearest' });
+        });
+      } else if (e.key === 'Enter' || e.key === ' ' || e.key === 'z' || e.key === 'Z') {
+        e.preventDefault(); e.stopPropagation();
+        if (code === selected.code) run(); else pick(selected);
+      }
+    };
+    window.addEventListener('keydown', handler, true);
+    return () => window.removeEventListener('keydown', handler, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selected, code, families]);
+
   const recent = [...cheatLog].slice(-8).reverse();
   const selectedState = rowState(selected);
 
@@ -165,6 +198,7 @@ export default function CheatCodesPanel() {
                 return (
                   <button
                     key={d.code}
+                    data-cheat-code={d.code}
                     role="option"
                     aria-selected={isSel}
                     onClick={() => pick(d)}
