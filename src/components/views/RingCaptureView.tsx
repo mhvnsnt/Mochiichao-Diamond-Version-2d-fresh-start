@@ -4,6 +4,7 @@ import { createMochii } from '../../lib/engine';
 import { SPECIES_DB } from '../../lib/species';
 import CreaturePortrait from '../game/CreaturePortrait';
 import { ringCaptureChance } from '../../lib/mochiichao-systems';
+import { PINNED_SUBTITLE_FONT } from '../../lib/fonts';
 
 /**
  * Ring Capture — Ranger-style loop, separate from Luigi Cubes.
@@ -121,7 +122,8 @@ export default function RingCaptureView({ onBack }: { onBack: () => void }) {
         <div className="flex justify-center mb-2">
           <CreaturePortrait speciesId={targetId} view="front" size={128} showName />
         </div>
-        <div className="text-slate-300 text-sm">Target {(targetIdx % TARGETS.length) + 1}/{TARGETS.length}: {SPECIES_DB[targetId].name} · Lv. 5 · Loops: {loops} · Breaks: {breaks}</div>
+        {/* Playtest 2026-12-12: display-font digits tiny/illegible in this line (same family as HUD fix PR #503); pin readable stack, numbers only line. */}
+        <div className="text-slate-300 text-sm" style={{ fontFamily: PINNED_SUBTITLE_FONT }}>Target {(targetIdx % TARGETS.length) + 1}/{TARGETS.length}: {SPECIES_DB[targetId].name} · Lv. 5 · Loops: {loops} · Breaks: {breaks}</div>
         <div className="flex gap-2 mt-3">
           <button onClick={() => cycleTarget(-1)} disabled={holding} className="game-button flex-1 px-3 py-2 min-h-[48px] text-sm" aria-label="Previous target">◄ Prev target</button>
           <button onClick={() => cycleTarget(1)} disabled={holding} className="game-button flex-1 px-3 py-2 min-h-[48px] text-sm" aria-label="Next target">Next target ►</button>
