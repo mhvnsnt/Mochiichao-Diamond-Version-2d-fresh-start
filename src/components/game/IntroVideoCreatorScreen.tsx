@@ -92,6 +92,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
   const [introPlayer, setIntroPlayerState] = useState(() => getIntroPlayer());
   const [newKeyframeTarget, setNewKeyframeTarget] = useState<IntroVideoKeyframeTarget>('position');
   const [importText, setImportText] = useState('');
+  const rootRef = useRef<HTMLDivElement>(null);
   const rafRef = useRef<number>(0);
   const lastTickRef = useRef<number>(0);
   // --- Video export mode (full screen, not a popup) ---------------
@@ -146,6 +147,23 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
         setPlaying(false);
         setSkippedMsg('Preview skipped (any key) — press PLAY to resume.');
         return;
+      }
+      // Game controls (2026-12-13, Sound Creator parity): arrows move
+      // focus between this screen's buttons/fields (Tab also works),
+      // Z presses the focused button like Enter. Fields keep their
+      // own keys above, so range/number/text editing is untouched.
+      if (e.key.startsWith('Arrow')) {
+        const items = Array.from(rootRef.current?.querySelectorAll('button:not(:disabled), select, input, textarea') ?? []) as HTMLElement[];
+        if (!items.length) return;
+        e.preventDefault();
+        const i = items.indexOf(document.activeElement as HTMLElement);
+        const fwd = e.key === 'ArrowDown' || e.key === 'ArrowRight';
+        const next = i < 0 ? (fwd ? 0 : items.length - 1) : (i + (fwd ? 1 : -1) + items.length) % items.length;
+        items[next].focus();
+        return;
+      }
+      if (!e.repeat && (e.key === 'z' || e.key === 'Z') && (e.target as HTMLElement | null)?.tagName === 'BUTTON') {
+        e.preventDefault(); (e.target as HTMLButtonElement).click(); return;
       }
       if (!e.repeat && (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x')) { // held back fires once: first press stops preview, repeats must not then exit // X = B parity, same as every other screen
         e.preventDefault();
@@ -443,7 +461,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
   const btn = 'game-button px-3 py-2 font-bold min-h-[48px] text-sm';
 
   return (
-    <div className="game-screen bg-[#050810] flex flex-col items-center relative overflow-hidden p-4">
+    <div ref={rootRef} className="game-screen bg-[#050810] flex flex-col items-center relative overflow-hidden p-4">
       <div className="absolute inset-0 bg-[url('https://transparenttextures.com/patterns/stardust.png')] opacity-20"></div>
       <div className="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-cyan-900/40 to-transparent"></div>
       <div className="relative z-10 w-full max-w-5xl flex flex-col gap-3 max-h-full overflow-y-auto">
