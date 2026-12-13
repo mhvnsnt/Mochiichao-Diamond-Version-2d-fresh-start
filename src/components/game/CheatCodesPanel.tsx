@@ -30,7 +30,12 @@ const DIALOGUE_FONT = 'var(--dialogue-font, "Trebuchet MS", "Segoe UI", system-u
 const MENU_FONT = 'var(--menu-font, "Trebuchet MS", "Segoe UI", system-ui, sans-serif)';
 const SMALL_FONT = 'var(--small-font, "Trebuchet MS", sans-serif)';
 
-export default function CheatCodesPanel() {
+export default function CheatCodesPanel({ keyboardActive = true }: { keyboardActive?: boolean } = {}) {
+  // keyboardActive (2026-12-13): the Cheat Console puts a second
+  // keyboard cursor under this panel (fast-forward + save-state
+  // slots) and Tab switches between the two, so while the console
+  // actions hold the cursor this panel's list keys stand down.
+  // Settings renders the panel alone and keeps the default.
   const wallet = useGameStore(s => s.wallet);
   const cubeCount = useGameStore(s => s.inventory[CHEAT_CUBE_ITEM_ID] || 0);
   const inventory = useGameStore(s => s.inventory);
@@ -104,6 +109,7 @@ export default function CheatCodesPanel() {
   // so a stray confirm never fires a cheat. Held off while typing
   // in the entry box (arrows/letters belong to the code there).
   useEffect(() => {
+    if (!keyboardActive) return;
     const rows = families.flatMap(g => g.rows);
     const handler = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
@@ -126,7 +132,7 @@ export default function CheatCodesPanel() {
     window.addEventListener('keydown', handler, true);
     return () => window.removeEventListener('keydown', handler, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected, code, families]);
+  }, [selected, code, families, keyboardActive]);
 
   const recent = [...cheatLog].slice(-8).reverse();
   const selectedState = rowState(selected);
