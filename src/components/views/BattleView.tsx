@@ -610,9 +610,12 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
   // act on a fainted creature). LR: Q/E move the selected move
   // (the hover/focus index the move buttons already use). A:
   // Enter / Space, plus 'l' when L_EQUALS_A, fires the selected
-  // move — the same handlePlayerMove the buttons call. NEED:
-  // switch-choice keys, catch/run keys, and end-state keys (those
-  // screens leave on timers today, unchanged).
+  // move — the same handlePlayerMove the buttons call. The cursor
+  // grid also covers the Luigi Cube and Flee buttons sitting in
+  // the same grid (positions shown / shown+1, the Pokemon battle
+  // menu shape: fight choices and run in one cursor), so catch
+  // and flee are no longer mouse-only. NEED: end-state keys
+  // (those screens leave on timers today, unchanged).
   useEffect(() => {
     if (bState !== 'PLAYER_TURN' || switchOptions) return;
     const handler = (e: KeyboardEvent) => {
@@ -625,6 +628,7 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
       // the shown moves. Q/E shoulders and Enter/Space confirm
       // below are unchanged; hover/focus selection is unchanged.
       const shown = Math.min(moveCount, 4);
+      const total = shown + 2; // moves + Luigi Cube + Flee
       const t = e.target as HTMLElement | null;
       if (!(t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable))) {
         let step: number | null = null;
@@ -635,22 +639,25 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
         if (step !== null) {
           e.preventDefault();
           playCue('ui.cursor');
-          setSelectedMove(sv => ((Math.min(sv, shown - 1) + step) % shown + shown) % shown);
+          setSelectedMove(sv => ((Math.min(sv, total - 1) + step) % total + total) % total);
           return;
         }
       }
       const shoulder = shoulderKey(e, buttonMode);
-      if (shoulder === 'L') { e.preventDefault(); playCue('ui.cursor'); setSelectedMove(s => (s - 1 + moveCount) % moveCount); return; }
-      if (shoulder === 'R') { e.preventDefault(); playCue('ui.cursor'); setSelectedMove(s => (s + 1) % moveCount); return; }
+      if (shoulder === 'L') { e.preventDefault(); playCue('ui.cursor'); setSelectedMove(s => (s - 1 + total) % total); return; }
+      if (shoulder === 'R') { e.preventDefault(); playCue('ui.cursor'); setSelectedMove(s => (s + 1) % total); return; }
       if (isConfirmKey(e, buttonMode)) {
         e.preventDefault();
+        if (e.repeat) return;
+        if (selectedMove === shown) { handleCatch(); return; }
+        if (selectedMove === shown + 1) { handleRun(); return; }
         const moveId = playerActive?.moves?.[selectedMove];
         if (moveId) { playCue('ui.confirm'); handlePlayerMove(moveId); }
       }
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
-  }, [bState, switchOptions, buttonMode, selectedMove, playerActive]);
+  }, [bState, switchOptions, buttonMode, selectedMove, playerActive, handleCatch, handleRun]);
 
   // Switch-choice keyboard (the NEED noted above, same cursor
   // series as Dex #486 / Team #487 / Bag #488 / Shop #489 /
@@ -896,11 +903,11 @@ export default function BattleView({ enemyId, onLeave }: { enemyId: string | nul
                   </button>
                 );
               })}
-              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleCatch} className="game-button text-indigo-200 min-h-[48px] disabled:opacity-50">
-                Luigi Cube ({inventory['luigi_cube'] || 0})
+              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleCatch} onMouseEnter={() => { const i = Math.min(playerActive.moves.length, 4); if (i !== selectedMove) playCue('ui.cursor'); setSelectedMove(i); }} className={`game-button text-indigo-200 min-h-[48px] disabled:opacity-50 ${selectedMove === Math.min(playerActive.moves.length, 4) ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}>
+                {selectedMove === Math.min(playerActive.moves.length, 4) ? '► ' : ''}Luigi Cube ({inventory['luigi_cube'] || 0})
               </button>
-              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleRun} className="game-button text-red-200 min-h-[48px] disabled:opacity-50">
-                Flee
+              <button disabled={bState !== 'PLAYER_TURN'} onClick={handleRun} onMouseEnter={() => { const i = Math.min(playerActive.moves.length, 4) + 1; if (i !== selectedMove) playCue('ui.cursor'); setSelectedMove(i); }} className={`game-button text-red-200 min-h-[48px] disabled:opacity-50 ${selectedMove === Math.min(playerActive.moves.length, 4) + 1 ? (skin ? 'skin-selected' : 'ring-2 ring-yellow-300') : ''}`}>
+                {selectedMove === Math.min(playerActive.moves.length, 4) + 1 ? '► ' : ''}Flee
               </button>
             </div>
             {/* Data Fusion (monster-tamer spec step 1): one battle only.
