@@ -375,6 +375,19 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
   const battleSeenRef = React.useRef(false);
   const battleMenuStampedRef = React.useRef(false);
   const battleMenuOpenedAtRef = React.useRef(0);
+  // Keys already down when the battle menu opens (the walk key
+  // that triggered the encounter) stay blocked until released:
+  // a time window alone leaked on the first battle after reload
+  // (playtest 2026-12-13), when loading stretched the gap.
+  const keysDownRef = React.useRef<Set<string>>(new Set());
+  const blockedKeysRef = React.useRef<Set<string>>(new Set());
+  useEffect(() => {
+    const down = (e: KeyboardEvent) => { keysDownRef.current.add(e.key); };
+    const up = (e: KeyboardEvent) => { keysDownRef.current.delete(e.key); blockedKeysRef.current.delete(e.key); };
+    window.addEventListener("keydown", down);
+    window.addEventListener("keyup", up);
+    return () => { window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); };
+  }, []);
   // v5.1: pending end-of-battle cleanup, run ONLY when the player
   // advances past the win/lose banner. Before v5.1 the "over" phase
   // auto-advanced on a 2000-2500ms timer, so a playtest that did not
@@ -3044,6 +3057,7 @@ const finishDialog = () => {
       setBattleCursor(0);
       setBattleSubCursor(0);
       battleMenuOpenedAtRef.current = Date.now();
+      blockedKeysRef.current = new Set(keysDownRef.current);
     }
   }, [battleState]);
 
@@ -3318,6 +3332,7 @@ const finishDialog = () => {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       if (Date.now() - battleMenuOpenedAtRef.current < 600) return;
+      if (blockedKeysRef.current.has(e.key)) return;
       let step: number | null = null;
       if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') step = 1;
       else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') step = -1;
@@ -3372,6 +3387,7 @@ const finishDialog = () => {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       if (Date.now() - battleMenuOpenedAtRef.current < 600) return;
+      if (blockedKeysRef.current.has(e.key)) return;
       let step: number | null = null;
       if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 's' || e.key === 'S' || e.key === 'd' || e.key === 'D') step = 1;
       else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'w' || e.key === 'W' || e.key === 'a' || e.key === 'A') step = -1;
@@ -3928,7 +3944,7 @@ const finishDialog = () => {
                        <button
                          key={mName}
                          onClick={() => doBattleAction({ type: 'move', move: mName })}
-                         onMouseEnter={() => mouseMainCursor(mi)}
+                         onMouseMove={() => mouseMainCursor(mi)}
                          className={`bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded text-left p-2 transition-colors flex flex-col justify-center min-w-0 ${mi === battleCursor ? 'ring-2 ring-yellow-300' : ''}`}
                        >
                           <span className="font-bold text-white text-[12px] sm:text-[13px] leading-tight w-full line-clamp-2">{mi === battleCursor ? '► ' : ''}{mDisplay}</span>
@@ -3941,7 +3957,7 @@ const finishDialog = () => {
                    {bs.canCatch && (
                      <button
                        onClick={() => doBattleAction({ type: 'catch' })}
-                       onMouseEnter={() => mouseMainCursor(battleCatchIdx)}
+                       onMouseMove={() => mouseMainCursor(battleCatchIdx)}
                        className={`flex-1 min-w-0 truncate bg-teal-950/40 hover:bg-teal-900 border border-teal-700 text-teal-400 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battleCatchIdx ? 'ring-2 ring-yellow-300' : ''}`}
                      >
                        {battleCursor === battleCatchIdx ? '► ' : ''}LUIGI CUBE
@@ -3949,7 +3965,7 @@ const finishDialog = () => {
                    )}
                    <button
                      onClick={() => doBattleAction({ type: 'run' })}
-                     onMouseEnter={() => mouseMainCursor(battleRunIdx)}
+                     onMouseMove={() => mouseMainCursor(battleRunIdx)}
                      className={`flex-1 min-w-0 truncate bg-red-950/40 hover:bg-red-900 border border-red-800 text-red-400 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battleRunIdx ? 'ring-2 ring-yellow-300' : ''}`}
                    >
                      {battleCursor === battleRunIdx ? '► ' : ''}FLEE
@@ -3961,14 +3977,14 @@ const finishDialog = () => {
                  <div className="flex gap-1.5 sm:gap-2 h-12 shrink-0">
                    <button
                      onClick={() => { playCue('ui.cursor'); setBattleMenu("bag"); }}
-                     onMouseEnter={() => mouseMainCursor(battleBagIdx)}
+                     onMouseMove={() => mouseMainCursor(battleBagIdx)}
                      className={`flex-1 min-w-0 truncate bg-amber-950/40 hover:bg-amber-900 border border-amber-700 text-amber-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battleBagIdx ? 'ring-2 ring-yellow-300' : ''}`}
                    >
                      {battleCursor === battleBagIdx ? '► ' : ''}BAG
                    </button>
                    <button
                      onClick={() => { playCue('ui.cursor'); setBattleMenu("party"); }}
-                     onMouseEnter={() => mouseMainCursor(battlePartyIdx)}
+                     onMouseMove={() => mouseMainCursor(battlePartyIdx)}
                      className={`flex-1 min-w-0 truncate bg-indigo-950/40 hover:bg-indigo-900 border border-indigo-700 text-indigo-300 font-bold text-[13px] sm:text-sm rounded tracking-wider sm:tracking-widest px-1 ${battleCursor === battlePartyIdx ? 'ring-2 ring-yellow-300' : ''}`}
                    >
                      {battleCursor === battlePartyIdx ? '► ' : ''}PARTY
@@ -3979,7 +3995,7 @@ const finishDialog = () => {
                <div className="flex flex-col h-full gap-2">
                  <div className="flex items-center justify-between shrink-0">
                    <span className="font-bold text-amber-300 tracking-widest text-sm">BAG</span>
-                   <button onClick={() => { playCue('ui.cancel'); setBattleSubCursor(0); setBattleMenu("main"); }} onMouseEnter={() => mouseSubCursor(subBagBackIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px] ${battleSubCursor === subBagBackIdx ? 'ring-2 ring-yellow-300' : ''}`}>{battleSubCursor === subBagBackIdx ? '► ' : ''}◄ BACK</button>
+                   <button onClick={() => { playCue('ui.cancel'); setBattleSubCursor(0); setBattleMenu("main"); }} onMouseMove={() => mouseSubCursor(subBagBackIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px] ${battleSubCursor === subBagBackIdx ? 'ring-2 ring-yellow-300' : ''}`}>{battleSubCursor === subBagBackIdx ? '► ' : ''}◄ BACK</button>
                  </div>
                  {(() => {
                    const mendCount = inventory?.["mend_patch"] || 0;
@@ -3989,7 +4005,7 @@ const finishDialog = () => {
                        <button
                          disabled={mendCount <= 0 || damaged.length === 0}
                          onClick={() => { if (damaged.length === 1) { doBattleAction({ type: 'item', itemId: 'mend_patch', index: damaged[0].i }); } else { setBattleSubCursor(0); setBattleMenu("mend"); } }}
-                         onMouseEnter={() => { if (subMendUsable) mouseSubCursor(0); }}
+                         onMouseMove={() => { if (subMendUsable) mouseSubCursor(0); }}
                          className={`bg-slate-900 hover:bg-slate-800 disabled:opacity-40 border border-amber-700/60 rounded text-left p-2 flex flex-col justify-center min-w-0 ${subMendUsable && battleSubCursor === 0 ? 'ring-2 ring-yellow-300' : ''}`}
                        >
                          <span className="font-bold text-white text-[13px] leading-tight">{subMendUsable && battleSubCursor === 0 ? '► ' : ''}Mend Patch ×{mendCount}</span>
@@ -4007,7 +4023,7 @@ const finishDialog = () => {
                <div className="flex flex-col h-full gap-2">
                  <div className="flex items-center justify-between shrink-0">
                    <span className="font-bold text-amber-300 tracking-widest text-sm">USE ON WHOM?</span>
-                   <button onClick={() => { playCue('ui.cancel'); setBattleSubCursor(0); setBattleMenu("bag"); }} onMouseEnter={() => mouseSubCursor(subMendBackIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px] ${battleSubCursor === subMendBackIdx ? 'ring-2 ring-yellow-300' : ''}`}>{battleSubCursor === subMendBackIdx ? '► ' : ''}◄ BACK</button>
+                   <button onClick={() => { playCue('ui.cancel'); setBattleSubCursor(0); setBattleMenu("bag"); }} onMouseMove={() => mouseSubCursor(subMendBackIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px] ${battleSubCursor === subMendBackIdx ? 'ring-2 ring-yellow-300' : ''}`}>{battleSubCursor === subMendBackIdx ? '► ' : ''}◄ BACK</button>
                  </div>
                  <div className="flex-1 min-h-0 overflow-y-auto flex flex-col gap-2">
                    {playerTeam.map((m: any, i: number) => {
@@ -4015,7 +4031,7 @@ const finishDialog = () => {
                      if (!(cur > 0 && cur < m.maxHp)) return null;
                      const rowIdx = playerTeam.slice(0, i).filter((x: any) => subHp(x) > 0 && subHp(x) < x.maxHp).length;
                      return (
-                       <button key={i} onClick={() => doBattleAction({ type: 'item', itemId: 'mend_patch', index: i })} onMouseEnter={() => mouseSubCursor(rowIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded text-left p-2 flex items-center justify-between gap-2 min-w-0 ${battleSubCursor === rowIdx ? 'ring-2 ring-yellow-300' : ''}`}>
+                       <button key={i} onClick={() => doBattleAction({ type: 'item', itemId: 'mend_patch', index: i })} onMouseMove={() => mouseSubCursor(rowIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded text-left p-2 flex items-center justify-between gap-2 min-w-0 ${battleSubCursor === rowIdx ? 'ring-2 ring-yellow-300' : ''}`}>
                          <span className="font-bold text-white text-[13px] truncate">{battleSubCursor === rowIdx ? '► ' : ''}{battleMonName(m)}</span>
                          <span className="text-[11px] text-teal-300 shrink-0">{cur}/{m.maxHp} HP</span>
                        </button>
@@ -4027,7 +4043,7 @@ const finishDialog = () => {
                <div className="flex flex-col h-full gap-2">
                  <div className="flex items-center justify-between shrink-0">
                    <span className="font-bold text-indigo-300 tracking-widest text-sm">PARTY</span>
-                   <button onClick={() => { playCue('ui.cancel'); setBattleSubCursor(0); setBattleMenu("main"); }} onMouseEnter={() => mouseSubCursor(subPartyBackIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px] ${battleSubCursor === subPartyBackIdx ? 'ring-2 ring-yellow-300' : ''}`}>{battleSubCursor === subPartyBackIdx ? '► ' : ''}◄ BACK</button>
+                   <button onClick={() => { playCue('ui.cancel'); setBattleSubCursor(0); setBattleMenu("main"); }} onMouseMove={() => mouseSubCursor(subPartyBackIdx)} className={`bg-slate-900 hover:bg-slate-800 border border-slate-600 text-white font-bold text-[13px] rounded px-3 py-1.5 min-h-[48px] ${battleSubCursor === subPartyBackIdx ? 'ring-2 ring-yellow-300' : ''}`}>{battleSubCursor === subPartyBackIdx ? '► ' : ''}◄ BACK</button>
                  </div>
                  <div className="flex-1 min-h-0 overflow-y-auto flex flex-col gap-2">
                    {playerTeam.map((m: any, i: number) => {
@@ -4040,7 +4056,7 @@ const finishDialog = () => {
                          key={i}
                          disabled={isActive || fainted}
                          onClick={() => doBattleAction({ type: 'switch', index: i })}
-                         onMouseEnter={() => { if (rowIdx >= 0) mouseSubCursor(rowIdx); }}
+                         onMouseMove={() => { if (rowIdx >= 0) mouseSubCursor(rowIdx); }}
                          className={`bg-slate-900 hover:bg-slate-800 disabled:opacity-40 border border-slate-700 rounded text-left p-2 flex items-center justify-between gap-2 min-w-0 ${battleSubCursor === rowIdx ? 'ring-2 ring-yellow-300' : ''}`}
                        >
                          <span className="font-bold text-white text-[13px] truncate">{battleSubCursor === rowIdx ? '► ' : ''}{battleMonName(m)} <span className="text-slate-400 font-normal">Lv.{m.level}</span></span>
