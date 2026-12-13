@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import {
   BUILTIN_SOUNDS, SOUND_SLOTS, loadCreatorSave, persistCreatorSave,
   playChirp, playJingle, chirpToWav, validateChirp,
@@ -23,6 +23,7 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
   const [recNote, setRecNote] = useState("");
   const [sealKind, setSealKind] = useState<SealKind>("star");
   const [sealLetter, setSealLetter] = useState("M");
+  const rootRef = useRef<HTMLDivElement>(null);
   const [note, setNote] = useState("Saved sounds live in this browser (localStorage). Export a chirp as WAV to keep it outside the game.");
 
   const update = (next: CreatorSave) => { setSave(next); persistCreatorSave(next); };
@@ -36,6 +37,22 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
       const el = e.target as HTMLElement | null;
       const typing = !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
       if (typing) { if (e.key === "Escape") el?.blur(); return; }
+      // Game controls (2026-12-13): arrows move focus between this
+      // screen's buttons/fields (Tab also works), Z presses the
+      // focused button like Enter. Fields keep their own keys above.
+      if (e.key.startsWith("Arrow")) {
+        const items = Array.from(rootRef.current?.querySelectorAll("button:not(:disabled), select, input") ?? []) as HTMLElement[];
+        if (!items.length) return;
+        e.preventDefault();
+        const i = items.indexOf(document.activeElement as HTMLElement);
+        const fwd = e.key === "ArrowDown" || e.key === "ArrowRight";
+        const next = i < 0 ? (fwd ? 0 : items.length - 1) : (i + (fwd ? 1 : -1) + items.length) % items.length;
+        items[next].focus();
+        return;
+      }
+      if (!e.repeat && (e.key === "z" || e.key === "Z") && el?.tagName === "BUTTON") {
+        e.preventDefault(); (el as HTMLButtonElement).click(); return;
+      }
       if (!e.repeat && (e.key === "Escape" || e.key === "x" || e.key === "X" || e.key === "b" || e.key === "B")) { // held back fires once, no cascade to the screen underneath
         e.preventDefault(); onBack();
       }
@@ -121,7 +138,7 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
   const stopRecord = () => { recording?.stop(); setRecording(null); };
 
   return (
-    <div className="game-screen bg-[#050810] flex flex-col items-center p-4" style={{ overflowY: "auto" }}>
+    <div ref={rootRef} className="game-screen bg-[#050810] flex flex-col items-center p-4" style={{ overflowY: "auto" }}>
       <h1 style={{ color: "#fff", fontSize: 22 }}>SOUND CREATOR — DigiCore Audio</h1>
       <p style={{ color: "#aaa", maxWidth: 640, textAlign: "center" }}>
         Make boot sounds, chirps and little jingles, and set which sound plays for each menu.
@@ -192,7 +209,7 @@ export default function SoundCreatorScreen({ onBack }: { onBack: () => void }) {
       <p style={{ color: "#fff" }}>Send-out effects: {sealEffectsForSendOut(save.capsule).join(" · ") || "none"}</p>
 
       <p style={{ color: "#888", maxWidth: 640 }}>{note}</p>
-      <p style={{ color: "#888", maxWidth: 640 }}>Keyboard: Esc/X/B back to Settings · Tab through slots and fields</p>
+      <p style={{ color: "#888", maxWidth: 640 }}>Keyboard: arrows/Tab move · Z/Enter press · Esc/X/B back to Settings</p>
       <button onClick={onBack} style={{ marginTop: 16, padding: "8px 24px" }}>◄ BACK TO SETTINGS</button>
     </div>
   );
