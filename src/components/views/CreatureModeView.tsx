@@ -225,6 +225,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
   const [switchReadyAt, setSwitchReadyAt] = useState(0);
   const [now, setNow] = useState(Date.now());
   const [showGarden, setShowGarden] = useState(false);
+  const [gardenCursor, setGardenCursor] = useState(0);
 
   const posRef = useRef(pos);
   const wildsRef = useRef(wilds);
@@ -396,6 +397,65 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
     else if (active) { setGuardian({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' }); setLog(`${active.nickname} assigned as Guardian of the Mainframe Gardens!`); }
   };
 
+  // Garden/Daycare actions: same handlers the buttons call, named so
+  // the keyboard cursor below activates exactly what a click does.
+  const assignPartner = () => {
+    if (!active) return;
+    if (guardian && active.id === guardian.creatureId) { setLog('That creature is already the Guardian — pick a different party creature as Partner.'); return; }
+    setDaycarePartner({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' });
+    setLog(`${active.nickname} assigned as Daycare Partner.`);
+  };
+  const releasePartner = () => { setDaycarePartner(null); setLog('Daycare Partner released.'); };
+  const checkForEgg = () => {
+    if (!guardian || !daycarePartner) return;
+    if (!daycareEggReady(daycareSteps, true)) { setLog('No egg check hit yet — walk until daycare steps hit a 256 multiple.'); return; }
+    const g = party.find(p => p.id === guardian.creatureId);
+    const q = party.find(p => p.id === daycarePartner.creatureId);
+    if (!g || !q) { setLog('Egg check failed: pair not in party.'); return; }
+    const c = daycareCompatibility({ hasSecondCreature: true, sameSpecies: g.speciesId === q.speciesId })!;
+    if (c.score > Math.random() * 100) {
+      setDaycareEgg({ speciesId: g.speciesId, parentA: g.nickname, parentB: q.nickname, createdAtSteps: daycareSteps });
+      setLog(`Egg created! ${g.speciesId} egg (base form of ${g.nickname}). Hatch after 256 more steps.`);
+    } else setLog(`No egg this check (compatibility ${c.score}). Walk to the next 256-step check.`);
+  };
+  const hatchEgg = () => {
+    if (!daycareEgg) return;
+    const baby = createMochii(daycareEgg.speciesId, 5);
+    if (!baby) { setLog('Hatch failed: species not found.'); return; }
+    addMochii(baby);
+    setDaycareEgg(null);
+    setLog(`${baby.nickname} hatched at Lv 5 and joined your party/PC!`);
+  };
+  const retrieveGuardian = () => {
+    if (!guardian) return;
+    const st = useGameStore.getState();
+    const i = st.party.findIndex(p => p.id === guardian.creatureId);
+    if (i < 0) { setLog('Retrieve failed: Guardian not in party.'); return; }
+    const updated = { ...st.party[i], stats: { ...st.party[i].stats } };
+    const lv0 = updated.level;
+    gainExp(updated, st.daycareSteps * DAYCARE_EXP_PER_STEP);
+    const fee = daycareRetrieveCost(updated.level - lv0);
+    if (st.wallet < fee) { setLog(`Retrieve needs ${fee} CR, wallet has ${st.wallet} CR.`); return; }
+    st.updatePartyMember(i, updated);
+    st.gainWallet(-fee);
+    st.setDaycareSteps(0);
+    setLog(`${guardian.nickname} retrieved: Lv ${lv0} → Lv ${updated.level}, ${fee} CR paid, daycare steps reset.`);
+  };
+  // Visible Garden/Daycare buttons in reading order, for the cursor.
+  const gardenActions: string[] = ['assign-partner'];
+  if (daycarePartner) gardenActions.push('release-partner');
+  if (guardian && daycarePartner && !daycareEgg) gardenActions.push('check-egg');
+  if (daycareEgg && daycareSteps - daycareEgg.createdAtSteps >= 256) gardenActions.push('hatch-egg');
+  if (guardian && daycareSteps > 0 && party.some(p => p.id === guardian.creatureId)) gardenActions.push('retrieve-guardian');
+  const gardenSel = gardenActions[Math.min(gardenCursor, gardenActions.length - 1)];
+  const runGardenAction = (id: string) => {
+    if (id === 'assign-partner') assignPartner();
+    else if (id === 'release-partner') releasePartner();
+    else if (id === 'check-egg') checkForEgg();
+    else if (id === 'hatch-egg') hatchEgg();
+    else if (id === 'retrieve-guardian') retrieveGuardian();
+  };
+
   const catchTarget = () => {
     const chosen = wildsRef.current.find(w => w.id === targetId) || wildsRef.current.find(w => w.hp > 0 && w.hp <= w.maxHp * 0.3);
     if (!chosen) { setLog('No catchable wild targeted — weaken one to 30% HP or less first.'); return; }
@@ -426,13 +486,18 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
       // B (Escape/X) or G closes it first, one level, instead of
       // exiting Creature Mode entirely; other keys do not act behind it.
       if (showGarden) {
-        if (k === 'escape' || k === 'x' || k === 'g') { e.preventDefault(); if (!e.repeat) setShowGarden(false); }
+        if (k === 'escape' || k === 'x' || k === 'g') { e.preventDefault(); if (!e.repeat) setShowGarden(false); return; }
+        // Daycare buttons were mouse/touch-only: arrows/WASD move the
+        // ring cursor over the visible buttons, Enter/Z activates.
+        if (['arrowdown', 'arrowright', 's', 'd'].includes(k)) { e.preventDefault(); if (!e.repeat) setGardenCursor(c => (Math.min(c, gardenActions.length - 1) + 1) % gardenActions.length); return; }
+        if (['arrowup', 'arrowleft', 'w', 'a'].includes(k)) { e.preventDefault(); if (!e.repeat) setGardenCursor(c => (Math.min(c, gardenActions.length - 1) - 1 + gardenActions.length) % gardenActions.length); return; }
+        if (k === 'enter' || k === 'z') { e.preventDefault(); if (!e.repeat) runGardenAction(gardenSel); return; }
         return;
       }
       if (k === 'escape' || k === 'x') { e.preventDefault(); if (!e.repeat) onBack(); return; }
       // Catch and Garden/Daycare were mouse/touch-only buttons.
       if (k === 'c') { e.preventDefault(); if (!e.repeat) catchTarget(); return; }
-      if (k === 'g') { e.preventDefault(); if (!e.repeat) setShowGarden(true); return; }
+      if (k === 'g') { e.preventDefault(); if (!e.repeat) { setGardenCursor(0); setShowGarden(true); } return; }
       if (k === 'r') { e.preventDefault(); if (!e.repeat) cycleTarget(); return; }
       if (k === 't') { e.preventDefault(); if (!e.repeat) cycleTape(); return; }
       if (k === 'v') { e.preventDefault(); if (!e.repeat) toggleGuardian(); return; }
@@ -448,7 +513,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keyup', up);
     return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack, showGarden, guardian]);
+  }, [party, active, activeIdx, cooldowns, switchReadyAt, targetId, dir, onBack, showGarden, guardian, gardenCursor, daycarePartner, daycareEgg, daycareSteps]);
 
   // 50ms game tick (pass 3): smooth player movement + smooth wild glide
   // + stamina (drain 8/s sprinting, refill 12/s at rest) + UI clock.
@@ -638,7 +703,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
           <div className="text-[11px] text-slate-300">Wilds alive: {aliveWilds.length}/5 {target ? `• Target: ${target.nickname} ${target.hp}/${target.maxHp} HP (${target.temperament})${target.telegraph ? ' — ATTACK INCOMING, DODGE!' : ''}` : ''}</div>
         </div>
         <div className="flex gap-2">
-          <button onClick={() => setShowGarden(true)} className="game-button min-h-[48px] px-3 py-2 text-sm">Garden / Daycare (G)</button>
+          <button onClick={() => { setGardenCursor(0); setShowGarden(true); }} className="game-button min-h-[48px] px-3 py-2 text-sm">Garden / Daycare (G)</button>
           <button onClick={onBack} className="game-button min-h-[48px] px-3 py-2 text-sm">Exit Creature Mode</button>
         </div>
       </div>
@@ -704,6 +769,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
             <div className="font-bold text-white text-lg">Garden / Daycare</div>
             <button onClick={() => setShowGarden(false)} className="game-button min-h-[48px] px-3 py-2 text-sm">Back</button>
           </div>
+          <div className="text-[11px] text-slate-400 mb-2">Keyboard: arrows / WASD choose a Daycare action · Enter/Z use it · Esc/X/G back</div>
           <div className="text-sm text-slate-300 mb-3">Dedicated full screen, in the FireRed screen pattern (menu / summary screens are full screens, not popups). Garden Form is palette + accessories + aura — it never changes species or evolution.</div>
           {gardenFormPres ? (
             <div className="game-panel p-3 mb-3">
@@ -746,13 +812,8 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
             <div className="text-sm text-slate-200">Daycare steps (persisted, tile changes while a Guardian is assigned): {daycareSteps} • EXP on retrieve: {daycareSteps * DAYCARE_EXP_PER_STEP} (FireRed: 1 EXP per step).</div>
             <div className="text-sm text-slate-200">Slot 1: {guardian ? `${guardian.nickname} — Guardian, ${guardian.garden}` : 'Empty — assign a Guardian from Creature Mode'}</div>
             <div className="text-sm text-slate-200">Slot 2 (Partner): {daycarePartner ? `${daycarePartner.nickname} — Partner, ${daycarePartner.garden}` : 'Empty — assign a Partner from Creature Mode'}</div>
-            <button className="game-button min-h-[48px] mt-1 mr-2" onClick={() => {
-              if (!active) return;
-              if (guardian && active.id === guardian.creatureId) { setLog('That creature is already the Guardian — pick a different party creature as Partner.'); return; }
-              setDaycarePartner({ creatureId: active.id, nickname: active.nickname, garden: 'Mainframe Gardens' });
-              setLog(`${active.nickname} assigned as Daycare Partner.`);
-            }}>Assign active creature as Partner</button>
-            {daycarePartner && <button className="game-button min-h-[48px] mt-1" onClick={() => { setDaycarePartner(null); setLog('Daycare Partner released.'); }}>Release Partner</button>}
+            <button className={`game-button min-h-[48px] mt-1 mr-2 ${gardenSel === 'assign-partner' ? 'ring-2 ring-yellow-300' : ''}`} onClick={assignPartner}>{gardenSel === 'assign-partner' ? '► ' : ''}Assign active creature as Partner</button>
+            {daycarePartner && <button className={`game-button min-h-[48px] mt-1 ${gardenSel === 'release-partner' ? 'ring-2 ring-yellow-300' : ''}`} onClick={releasePartner}>{gardenSel === 'release-partner' ? '► ' : ''}Release Partner</button>}
             <div className="text-sm text-slate-200">Compatibility: {(() => {
               if (!guardian || !daycarePartner) return '— no pair yet (needs Guardian + Partner)';
               const g = party.find(p => p.id === guardian.creatureId);
@@ -763,26 +824,10 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
             })()}</div>
             <div className="text-sm text-slate-200">Egg: {daycareEgg ? `${daycareEgg.speciesId} egg (parents ${daycareEgg.parentA} + ${daycareEgg.parentB}) — hatch after ${Math.max(0, 256 - (daycareSteps - daycareEgg.createdAtSteps))} more steps` : (daycareEggReady(daycareSteps, !!daycarePartner) ? 'check hit — press Check for Egg' : 'none — needs Guardian + Partner and a 256-step check hit (FireRed: steps & 0xFF == 0xFF)')}</div>
             {guardian && daycarePartner && !daycareEgg && (
-              <button className="game-button min-h-[48px] mt-1" onClick={() => {
-                if (!daycareEggReady(daycareSteps, true)) { setLog('No egg check hit yet — walk until daycare steps hit a 256 multiple.'); return; }
-                const g = party.find(p => p.id === guardian!.creatureId);
-                const q = party.find(p => p.id === daycarePartner!.creatureId);
-                if (!g || !q) { setLog('Egg check failed: pair not in party.'); return; }
-                const c = daycareCompatibility({ hasSecondCreature: true, sameSpecies: g.speciesId === q.speciesId })!;
-                if (c.score > Math.random() * 100) {
-                  setDaycareEgg({ speciesId: g.speciesId, parentA: g.nickname, parentB: q.nickname, createdAtSteps: daycareSteps });
-                  setLog(`Egg created! ${g.speciesId} egg (base form of ${g.nickname}). Hatch after 256 more steps.`);
-                } else setLog(`No egg this check (compatibility ${c.score}). Walk to the next 256-step check.`);
-              }}>Check for Egg</button>
+              <button className={`game-button min-h-[48px] mt-1 ${gardenSel === 'check-egg' ? 'ring-2 ring-yellow-300' : ''}`} onClick={checkForEgg}>{gardenSel === 'check-egg' ? '► ' : ''}Check for Egg</button>
             )}
             {daycareEgg && daycareSteps - daycareEgg.createdAtSteps >= 256 && (
-              <button className="game-button min-h-[48px] mt-1" onClick={() => {
-                const baby = createMochii(daycareEgg!.speciesId, 5);
-                if (!baby) { setLog('Hatch failed: species not found.'); return; }
-                addMochii(baby);
-                setDaycareEgg(null);
-                setLog(`${baby.nickname} hatched at Lv 5 and joined your party/PC!`);
-              }}>Hatch Egg</button>
+              <button className={`game-button min-h-[48px] mt-1 ${gardenSel === 'hatch-egg' ? 'ring-2 ring-yellow-300' : ''}`} onClick={hatchEgg}>{gardenSel === 'hatch-egg' ? '► ' : ''}Hatch Egg</button>
             )}
             {guardian && daycareSteps > 0 && (() => {
               const idx = party.findIndex(p => p.id === guardian.creatureId);
@@ -794,20 +839,7 @@ export default function CreatureModeView({ onBack }: { onBack: () => void }) {
               return (
                 <div className="mt-2">
                   <div className="text-sm text-slate-200">Retrieve preview: Lv {before} → Lv {preview.level} ({preview.level - before} levels) • Cost {cost} CR • Wallet {wallet} CR</div>
-                  <button className="game-button min-h-[48px] mt-1" onClick={() => {
-                    const st = useGameStore.getState();
-                    const i = st.party.findIndex(p => p.id === guardian!.creatureId);
-                    if (i < 0) { setLog('Retrieve failed: Guardian not in party.'); return; }
-                    const updated = { ...st.party[i], stats: { ...st.party[i].stats } };
-                    const lv0 = updated.level;
-                    gainExp(updated, st.daycareSteps * DAYCARE_EXP_PER_STEP);
-                    const fee = daycareRetrieveCost(updated.level - lv0);
-                    if (st.wallet < fee) { setLog(`Retrieve needs ${fee} CR, wallet has ${st.wallet} CR.`); return; }
-                    st.updatePartyMember(i, updated);
-                    st.gainWallet(-fee);
-                    st.setDaycareSteps(0);
-                    setLog(`${guardian!.nickname} retrieved: Lv ${lv0} → Lv ${updated.level}, ${fee} CR paid, daycare steps reset.`);
-                  }}>Retrieve Guardian (apply EXP, pay cost)</button>
+                  <button className={`game-button min-h-[48px] mt-1 ${gardenSel === 'retrieve-guardian' ? 'ring-2 ring-yellow-300' : ''}`} onClick={retrieveGuardian}>{gardenSel === 'retrieve-guardian' ? '► ' : ''}Retrieve Guardian (apply EXP, pay cost)</button>
                 </div>
               );
             })()}
