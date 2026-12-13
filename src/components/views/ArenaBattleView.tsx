@@ -183,8 +183,8 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     return (
       <div key={i} className={`flex flex-col items-center ${acting === i ? 'scale-110 z-10' : ''} transition-transform`}>
         <CreaturePortrait speciesId={f.speciesId} view={f.isPlayer ? 'back' : 'front'} size={big ? 128 : 104} />
-        <div className="game-panel px-3 py-1.5 mt-1 w-40 text-center">
-          <div className="font-bold text-white text-sm truncate">{f.name} <span className="text-slate-400 font-normal">Lv.{f.level}</span></div>
+        <div className="game-panel px-3 py-1.5 mt-1 w-44 sm:w-52 text-center">
+          <div className="flex items-baseline justify-between gap-2 font-bold text-white text-sm"><span className="truncate min-w-0 text-left" title={f.name}>{f.name}</span><span className="text-slate-400 font-normal shrink-0">Lv.{f.level}</span></div>
           <div className="h-2 bg-black/70 rounded-full overflow-hidden mt-1 border border-white/20">
             <div className="h-full" style={{ width: `${pct}%`, background: pct > 50 ? '#4caf50' : pct > 20 ? '#ff9800' : '#f44336' }} />
           </div>
