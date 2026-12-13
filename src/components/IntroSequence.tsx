@@ -419,7 +419,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
     return (
       <div className="game-screen bg-black flex flex-col items-center justify-center cursor-pointer selection:bg-none p-4">
         <div className="w-full max-w-md text-center">
-          <div className="text-teal-300 text-xs tracking-[0.3em] mb-4">INTRO MOVIE — SCENE {introScene + 1} / 4 · ANY KEY SKIPS</div>
+          <div className="text-teal-300 text-xs tracking-[0.3em] mb-4">INTRO MOVIE — STEP {introScene + 1} / 4 · ANY KEY SKIPS</div>
           <StdWindow accent={frameColor} className="p-6">
             <div className="text-white text-xl font-black tracking-widest">{scene.title}</div>
             <p className="text-slate-300 text-sm mt-4 leading-relaxed">{scene.body}</p>
