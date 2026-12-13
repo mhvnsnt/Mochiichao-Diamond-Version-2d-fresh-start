@@ -42,6 +42,9 @@ export default function PcView({ onBack }: { onBack: () => void }) {
   const [cardStored, setCardStored] = useState<Record<string, boolean>>({});
   const [box, setBox] = useState(0);
   const [selected, setSelected] = useState(() => boxCursor[0] || 0);
+  // Party cursor for the empty-box keyboard path (below): a cursor,
+  // not game state, same as the box cursor.
+  const [partyIdx, setPartyIdx] = useState(0);
   const [confirm, setConfirm] = useState<{ kind: 'deposit' | 'withdraw' | 'release'; id: string; name: string } | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   // SKELETON wallpaper state (per box). Assignment key + upload
@@ -169,9 +172,37 @@ export default function PcView({ onBack }: { onBack: () => void }) {
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
       const len = boxCreatures.length;
-      if (confirm || len === 0) return;
+      if (confirm) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      // Empty box (playtest queue 2026-12-12): the box cursor has
+      // nothing to move through, so arrows/WASD cycle the party
+      // cursor and Enter/Z opens that member's Deposit confirm —
+      // previously Deposit was mouse-only with an empty box. The
+      // deposit guard (never empty the party) matches the button.
+      if (len === 0) {
+        if (party.length === 0) return;
+        const cur = Math.min(partyIdx, party.length - 1);
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 's' || e.key === 'S' || e.key === 'd' || e.key === 'D') {
+          e.preventDefault(); playCue('ui.cursor'); setPartyIdx((cur + 1) % party.length);
+        } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'w' || e.key === 'W' || e.key === 'a' || e.key === 'A') {
+          e.preventDefault(); playCue('ui.cursor'); setPartyIdx((cur - 1 + party.length) % party.length);
+        } else if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+          if (STORAGE_RULES.depositBlockedWhenItWouldEmptyParty && party.length <= 1) return;
+          e.preventDefault(); playCue('ui.confirm');
+          setConfirm({ kind: 'deposit', id: party[cur].id, name: party[cur].nickname });
+        }
+        return;
+      }
+      // Enter/Z on a selected box slot opens its Withdraw confirm
+      // (same confirm the button opens; Y/N answers it).
+      if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
+        const m = boxCreatures[Math.min(selected, len - 1)];
+        if (!m || party.length >= STORAGE_RULES.partyMax) return;
+        e.preventDefault(); playCue('ui.confirm');
+        setConfirm({ kind: 'withdraw', id: m.id, name: m.nickname });
+        return;
+      }
       const pos = Math.min(selected, len - 1);
       let next: number | null = null;
       if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') next = (pos + 1) % len;
@@ -191,7 +222,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox]);
+  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox, party, partyIdx]);
 
   return (
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]" data-menu-skin={skin?.id} data-menu-layout={pcMenuLayout.entryId} style={menuSkinVars(skin)}>
@@ -293,11 +324,11 @@ export default function PcView({ onBack }: { onBack: () => void }) {
 
         <div className="overflow-y-auto pr-1">
           <h3 className="text-white font-bold mb-2">Party ({party.length}/{STORAGE_RULES.partyMax})</h3>
-          {party.map(m => (
-            <div key={m.id} className="game-panel p-3 mb-2 flex items-center gap-3">
+          {party.map((m, i) => (
+            <div key={m.id} data-pc-party-idx={i} className={`game-panel p-3 mb-2 flex items-center gap-3 ${boxCreatures.length === 0 && i === Math.min(partyIdx, Math.max(0, party.length - 1)) ? 'ring-2 ring-yellow-300' : ''}`}>
               <CreaturePortrait speciesId={m.speciesId} view="front" size={48} />
               <div className="flex-1 min-w-0">
-                <div className="font-bold text-white truncate">{m.nickname}</div>
+                <div className="font-bold text-white truncate">{boxCreatures.length === 0 && i === Math.min(partyIdx, Math.max(0, party.length - 1)) ? '► ' : ''}{m.nickname}</div>
                 <div className="text-xs text-slate-400">Lv. {m.level} · {SPECIES_DB[m.speciesId]?.name}</div>
               </div>
               <button disabled={STORAGE_RULES.depositBlockedWhenItWouldEmptyParty && party.length <= 1} onClick={() => { playCue('ui.confirm'); setConfirm({ kind: 'deposit', id: m.id, name: m.nickname }); }} className="game-button px-2 py-2 text-xs min-h-[48px]">Deposit</button>
@@ -308,7 +339,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
       </div>
 
       <div className="shrink-0 mt-3">
-        <MenuHelpLine text={selectedCreature ? `${selectedCreature.nickname} — Box ${safeBox + 1}, slot ${selected + 1}. Withdraw moves it to your team; Deposit moves a team member here.` : 'Select a box, then a slot.'} />
+        <MenuHelpLine text={selectedCreature ? `${selectedCreature.nickname} — Box ${safeBox + 1}, slot ${selected + 1}. Arrows move, Enter/Z withdraws to your team; Deposit moves a team member here.` : party.length > 0 ? 'Box empty — arrows choose a team member, Enter/Z deposits it here.' : 'Select a box, then a slot.'} />
       </div>
 
       {confirm && (
