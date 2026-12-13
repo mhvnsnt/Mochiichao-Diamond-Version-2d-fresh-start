@@ -171,7 +171,7 @@ export default function CheatCodesPanel({ keyboardActive = true }: { keyboardAct
           onKeyDown={e => { if (e.key === 'Enter' && !e.repeat) run(); }} // held Enter: run clears the field, so a repeat would run '' and overwrite the success message with Unknown code (repeat audit 2026-12-13)
           placeholder="INFINITE MONEY"
           aria-label="Cheat code"
-          className="flex-1 bg-black/60 border border-white/20 rounded-lg px-3 py-2 text-white outline-none"
+          className="flex-1 min-w-0 bg-black/60 border border-white/20 rounded-lg px-3 py-2 text-white outline-none"
           style={{ fontFamily: DIALOGUE_FONT, fontSize: '16px' }}
         />
         <button onClick={run} className="game-button px-4 py-2 font-bold min-h-[48px]">Run</button>
@@ -180,7 +180,7 @@ export default function CheatCodesPanel({ keyboardActive = true }: { keyboardAct
       {/* Feedback — the screen's message box, dialogue treatment. */}
       <div
         role="status"
-        className={`mt-3 min-h-[3rem] ${lastOk === false ? 'text-red-300' : 'text-slate-100'}`}
+        className={`mt-3 min-h-[3rem] break-words ${lastOk === false ? 'text-red-300' : 'text-slate-100'}`}
         style={{ fontFamily: DIALOGUE_FONT, fontSize: 'var(--menu-text-size, 16px)', lineHeight: 'var(--menu-line-height, 1.625)' }}
       >
         {message}
@@ -229,7 +229,7 @@ export default function CheatCodesPanel({ keyboardActive = true }: { keyboardAct
             </div>
           ))}
         </div>
-        <div className="flex-1 bg-black/40 rounded-lg px-4 py-3">
+        <div className="flex-1 min-w-0 bg-black/40 rounded-lg px-4 py-3">
           <div className="text-[11px] uppercase tracking-widest text-slate-400" style={{ fontFamily: SMALL_FONT }}>Selected code</div>
           <div className="text-white font-bold text-lg" style={{ fontFamily: DIALOGUE_FONT }}>{selected.code}</div>
           <div
