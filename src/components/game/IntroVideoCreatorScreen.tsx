@@ -144,7 +144,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
         setSkippedMsg('Preview skipped (any key) — press PLAY to resume.');
         return;
       }
-      if (e.key === 'Escape' || e.key.toLowerCase() === 'b') {
+      if (e.key === 'Escape' || e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') { // X = B parity, same as every other screen
         e.preventDefault();
         onBack();
       }
@@ -447,7 +447,7 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
         <StdWindow style={panel} className="p-4 text-center">
           <div className="text-white text-xl font-black tracking-widest">CREATE INTRO VIDEO</div>
           <div className="text-cyan-200 text-xs mt-1">
-            Settings → Menu Creator → CREATE INTRO VIDEO · Pokemon layout, Y2K skin · Full screen, not a popup · B: BACK
+            Settings → Menu Creator → CREATE INTRO VIDEO · Pokemon layout, Y2K skin · Full screen, not a popup · Esc/X/B: BACK
           </div>
           <div className="text-slate-300 text-xs mt-1">
             Preset: <b className="text-yellow-300">{preset.name}</b>
