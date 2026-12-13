@@ -141,7 +141,13 @@ export default function IntroVideoCreatorScreen({ onBack }: { onBack: () => void
       // Escape in a field just blurs (same as Start Screen / Sound /
       // Music Creator); every other key stays with the field, so
       // typing 'b'/'x' never exits and arrows keep editing.
-      if (isEditableTarget(e)) { if (e.key === 'Escape') (e.target as HTMLElement | null)?.blur(); return; }
+      // ArrowDown/Up cycle focus even from a select/range/number
+      // field (playtest 2026-12-13: native Down trapped traversal
+      // at the Kind select / scrub slider); Left/Right still
+      // adjust the field, text fields keep every arrow.
+      const el0 = e.target as HTMLInputElement | null;
+      const cycleFromField = !!el0 && (el0.tagName === 'SELECT' || (el0.tagName === 'INPUT' && (el0.type === 'range' || el0.type === 'number'))) && (e.key === 'ArrowDown' || e.key === 'ArrowUp');
+      if (isEditableTarget(e) && !cycleFromField) { if (e.key === 'Escape') (e.target as HTMLElement | null)?.blur(); return; }
       if (playing) {
         e.preventDefault();
         setPlaying(false);
