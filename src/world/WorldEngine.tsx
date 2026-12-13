@@ -2024,6 +2024,13 @@ export default function WorldEngine({ setView, setBattleEnemy, startWithPause, o
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      // Typing in a field owns its keys (playtest 2026-12-13:
+      // typing "x" in the MochiiMind query opened PAUSED behind
+      // the panel, and w/a/s/d would walk the player while
+      // typing). Same guard the battle handlers already use;
+      // Escape-to-close is handled by the panel's own listener.
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       if (screen === "overworld" && pauseOpen) {
         // Playtest 2026-12-12: Esc opened pause but could not close
         // it (this branch re-set pauseOpen(true)), and field keys
