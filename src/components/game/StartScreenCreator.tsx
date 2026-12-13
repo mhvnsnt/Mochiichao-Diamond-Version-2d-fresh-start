@@ -106,7 +106,13 @@ export default function StartScreenCreator({ onBack }: { onBack: () => void }) {
     const handler = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement | null;
       const typing = !!el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable);
-      if (typing) { if (e.key === 'Escape') el?.blur(); return; }
+      // ArrowDown/Up cycle focus even from a select/range/number
+      // field (playtest 2026-12-13: native Down trapped traversal
+      // at the Kind select); Left/Right still adjust the field,
+      // text fields keep every arrow.
+      const el0 = el as HTMLInputElement | null;
+      const cycleFromField = !!el0 && (el0.tagName === 'SELECT' || (el0.tagName === 'INPUT' && (el0.type === 'range' || el0.type === 'number'))) && (e.key === 'ArrowDown' || e.key === 'ArrowUp');
+      if (typing && !cycleFromField) { if (e.key === 'Escape') el?.blur(); return; }
       // Game controls (2026-12-13, Sound Creator parity): arrows move
       // focus between this screen's buttons/fields (Tab also works),
       // Z presses the focused button like Enter. Fields keep their
