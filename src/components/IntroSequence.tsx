@@ -56,7 +56,7 @@ function NamePad({ title, slot, value, setValue, confirmLabel, onConfirm, note }
     const handler = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "Backspace") { e.preventDefault(); setValue(value.slice(0, -1)); }
-      else if (e.key === "Enter") { e.preventDefault(); onConfirm(value.trim()); }
+      else if (e.key === "Enter" && !e.repeat) { e.preventDefault(); onConfirm(value.trim()); } // held Enter fires once: it must not confirm the name and leak into the next screen
       else if (e.key.length === 1 && letters.includes(e.key) && value.length < 10) {
         e.preventDefault(); setValue(value + e.key);
       }
@@ -256,7 +256,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
       else if (e.key === 'ArrowDown') { e.preventDefault(); playUiMove(); setMainSelected(s => (s + 1) % itemCount); }
       else if (shoulderKey(e, settings.buttonMode) === 'L') { e.preventDefault(); playUiMove(); setMainSelected(s => (s - 1 + itemCount) % itemCount); }
       else if (shoulderKey(e, settings.buttonMode) === 'R') { e.preventDefault(); playUiMove(); setMainSelected(s => (s + 1) % itemCount); }
-      else if (isConfirmKey(e, settings.buttonMode)) {
+      else if (isConfirmKey(e, settings.buttonMode) && !e.repeat) { // held confirm fires once (PRs #551/#552 pattern): a held Enter from the title must not also pick CONTINUE/NEW GAME/SETTINGS
         e.preventDefault();
         playUiConfirm();
         const keys = hasSaves ? ['CONTINUE', 'NEW GAME', 'SETTINGS'] : ['NEW GAME', 'SETTINGS'];
@@ -302,7 +302,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "ArrowLeft" || e.key === "a") setGender("boy");
       else if (e.key === "ArrowRight" || e.key === "d") setGender("girl");
-      else if (e.key === "Enter" || e.key === " " || e.key === "z") { e.preventDefault(); setPhase("NAME_ENTRY"); }
+      else if ((e.key === "Enter" || e.key === " " || e.key === "z") && !e.repeat) { e.preventDefault(); setPhase("NAME_ENTRY"); } // held confirm must not cascade into NamePad Enter and confirm a default name
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -362,7 +362,7 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
       const k = e.key;
       if (k === "ArrowUp" || k === "w" || k === "W") { e.preventDefault(); setSlotCursor(c => (c + 2) % 3); }
       else if (k === "ArrowDown" || k === "s" || k === "S") { e.preventDefault(); setSlotCursor(c => (c + 1) % 3); }
-      else if (k === "Enter" || k === " " || k === "z" || k === "Z") { e.preventDefault(); chooseSlotRef.current?.(slotCursor + 1); }
+      else if ((k === "Enter" || k === " " || k === "z" || k === "Z") && !e.repeat) { e.preventDefault(); chooseSlotRef.current?.(slotCursor + 1); } // held confirm from the main menu must not also choose a save slot
       else if (k === "Escape" || k === "x" || k === "X" || k === "Backspace") { e.preventDefault(); setPhase("MAIN_MENU"); }
     };
     window.addEventListener("keydown", h);
@@ -393,11 +393,14 @@ export default function IntroSequence({ onComplete, onEnterWorld }: IntroSequenc
 
   useEffect(() => {
     if (phase === "BOOT" || phase === "INTRO" || phase === "TITLE") {
+      // Held key fires once: OS key-repeat must not skip boot ->
+      // every intro scene -> title -> main menu in one hold.
+      const keyHandler = (e: KeyboardEvent) => { if (!e.repeat) advanceIntro(); };
       const handler = () => advanceIntro();
-      window.addEventListener("keydown", handler);
+      window.addEventListener("keydown", keyHandler);
       window.addEventListener("mousedown", handler);
       return () => {
-        window.removeEventListener("keydown", handler);
+        window.removeEventListener("keydown", keyHandler);
         window.removeEventListener("mousedown", handler);
       };
     }

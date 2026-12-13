@@ -589,7 +589,7 @@ export default function SettingsScreen({ onBack, onViewTitle }: { onBack: () => 
       else if (e.key === 'ArrowDown') { e.preventDefault(); setCursor(c => (c + 1) % rows.length); }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); rows[safeCursor]?.onLeft(); }
       else if (e.key === 'ArrowRight') { e.preventDefault(); rows[safeCursor]?.onRight(); }
-      else if (isConfirmKey(e, draft.buttonMode)) { e.preventDefault(); const r = rows[safeCursor]; if (r?.onSelect) r.onSelect(); else r?.onRight(); }
+      else if (isConfirmKey(e, draft.buttonMode) && !e.repeat) { e.preventDefault(); const r = rows[safeCursor]; if (r?.onSelect) r.onSelect(); else r?.onRight(); } // held confirm fires once (PRs #551/#552 pattern): holding Enter must not cycle the row value / re-open screens on key-repeat
       else if (e.key === 'Escape' || ((e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'x') && !isTypingTarget(e))) { // B-button parity: X backs out like Escape/B on every other screen (PRs #481-#496); B/X ignored while typing (preset-name input)
         e.preventDefault();
         if (screen === 'SETTINGS') saveAndBack();
