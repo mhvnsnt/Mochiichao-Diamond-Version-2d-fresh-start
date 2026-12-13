@@ -248,6 +248,25 @@ export default function PcView({ onBack }: { onBack: () => void }) {
         }
         return;
       }
+      // R opens the selected slot's Release confirm and C stores
+      // it on a Data Card (keyboard audit 2026-12-13: both buttons
+      // were mouse-only, Enter/Z only withdrew). Same guards as
+      // the buttons; held keys fire once. Release still goes
+      // through the Y/N confirm, defaulting to No.
+      if (e.key === 'r' || e.key === 'R' || e.key === 'c' || e.key === 'C') {
+        const m = boxCreatures[Math.min(selected, len - 1)];
+        if (!m) return;
+        e.preventDefault();
+        if (e.repeat) return;
+        if (e.key === 'r' || e.key === 'R') {
+          playCue('ui.confirm');
+          setConfirm({ kind: 'release', id: m.id, name: m.nickname });
+        } else if (!cardStored[m.id] && (inventory[DATA_CARD_ID] || 0) > 0 && useItem(DATA_CARD_ID)) {
+          playCue('ui.confirm');
+          setCardStored(prev => ({ ...prev, [m.id]: true }));
+        }
+        return;
+      }
       // Enter/Z on a selected box slot opens its Withdraw confirm
       // (same confirm the button opens; Y/N answers it).
       if (e.key === 'Enter' || e.key === 'z' || e.key === 'Z') {
@@ -276,7 +295,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox, boxCount, party, partyIdx, partyFocus]);
+  }, [selected, confirm, boxCreatures.length, pcColumns, safeBox, boxCount, party, partyIdx, partyFocus, cardStored, inventory]);
 
   return (
     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]" data-menu-skin={skin?.id} data-menu-layout={pcMenuLayout.entryId} style={menuSkinVars(skin)}>
@@ -393,7 +412,7 @@ export default function PcView({ onBack }: { onBack: () => void }) {
       </div>
 
       <div className="shrink-0 mt-3">
-        <MenuHelpLine text={partyFocus && party.length > 0 ? 'Team focus — arrows choose a team member, Enter/Z deposits it here, Tab returns to the box.' : selectedCreature ? `${selectedCreature.nickname} — Box ${safeBox + 1}, slot ${selected + 1}. Arrows move, Enter/Z withdraws to your team; Q/E switch box; Tab switches to your team to deposit.` : party.length > 0 ? 'Box empty — arrows choose a team member, Enter/Z deposits it here.' : 'Select a box, then a slot.'} />
+        <MenuHelpLine text={partyFocus && party.length > 0 ? 'Team focus — arrows choose a team member, Enter/Z deposits it here, Tab returns to the box.' : selectedCreature ? `${selectedCreature.nickname} — Box ${safeBox + 1}, slot ${selected + 1}. Arrows move, Enter/Z withdraws to your team, R releases, C stores on a Data Card; Q/E switch box; Tab switches to your team to deposit.` : party.length > 0 ? 'Box empty — arrows choose a team member, Enter/Z deposits it here.' : 'Select a box, then a slot.'} />
       </div>
 
       {confirm && (
