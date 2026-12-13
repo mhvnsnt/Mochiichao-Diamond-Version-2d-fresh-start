@@ -574,7 +574,7 @@ export default function MenuEditorScreen({ onBack, onViewTitle }: { onBack: () =
       else if (e.key === "ArrowDown") { e.preventDefault(); setCursor((c) => (c + 1) % rows.length); }
       else if (e.key === "ArrowLeft") { e.preventDefault(); cur?.onLeft?.(); }
       else if (e.key === "ArrowRight") { e.preventDefault(); cur?.onRight?.(); }
-      else if (e.key === "Enter" && !e.repeat) { // held confirm fires once: repeats must not re-run SAVE/DELETE/EXPORT/save+back rows e.preventDefault(); if (cur?.onSelect) cur.onSelect(); else cur?.onRight?.(); }
+      else if (e.key === "Enter" && !e.repeat) { e.preventDefault(); if (cur?.onSelect) cur.onSelect(); else cur?.onRight?.(); } // held confirm fires once: repeats must not re-run SAVE/DELETE/EXPORT/save+back rows
       else if (!e.repeat && (e.key === "Escape" || e.key.toLowerCase() === "b" || e.key.toLowerCase() === "x")) { // held back fires once: repeats must not close panel then editor // X = B parity, same as every other screen
         e.preventDefault();
         if (activePanel === "EDITOR") saveAndBack();
