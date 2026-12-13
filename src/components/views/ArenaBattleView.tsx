@@ -146,7 +146,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       // 2026-12-13: arrows still moved it after defeat).
       const cursorOpen = !over && acting === null && fighters[0].hp > 0;
       const moveCount = Math.min(4, fighters[0].moves.length);
-      if (moveCount === 0) return;
+      // No moves known: Enter/Z leaves like the over state instead of
+      // doing nothing behind an empty move grid (soft-lock, only
+      // Escape worked and nothing on screen said why).
+      if (moveCount === 0) {
+        if ((key === 'enter' || key === 'z') && !e.repeat) { e.preventDefault(); onBack(); }
+        return;
+      }
       const step = key === 'arrowleft' || key === 'a' ? -1
         : key === 'arrowright' || key === 'd' ? 1
         : key === 'arrowup' || key === 'w' ? -2
@@ -220,6 +226,9 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           {log.slice(-3).map((l, i) => <div key={i} className={i === log.slice(-3).length - 1 ? 'text-white font-bold' : 'opacity-70'}>{l}</div>)}
         </div>
         <div className="p-3 grid grid-cols-2 gap-2 w-full sm:w-[46%]">
+          {fighters[0].moves.length === 0 && (
+            <div className="col-span-2 text-sm text-slate-300 self-center">{fighters[0].name} knows no moves yet. Press Enter/Z (or Leave Arena) to head back.</div>
+          )}
           {fighters[0].moves.slice(0, 4).map((mId, i) => (
             <button key={i} disabled={over || acting !== null || fighters[0].hp <= 0} onClick={() => doMove(mId)} onMouseEnter={() => { if (!over && acting === null && fighters[0].hp > 0) setSelectedMove(i); }} className={`game-button px-3 py-2 text-left min-h-[48px] ${i === selectedMove && !over && acting === null && fighters[0].hp > 0 ? 'ring-2 ring-yellow-300' : ''}`}>
               <span className="font-bold text-white block truncate">{MOVES_DB[mId]?.name || mId}</span>
