@@ -181,7 +181,7 @@ export default function CheatCodesPanel({ keyboardActive = true }: { keyboardAct
       <div
         role="status"
         className={`mt-3 min-h-[3rem] break-words ${lastOk === false ? 'text-red-300' : 'text-slate-100'}`}
-        style={{ fontFamily: DIALOGUE_FONT, fontSize: 'var(--menu-text-size, 16px)', lineHeight: 'var(--menu-line-height, 1.625)' }}
+        style={{ fontFamily: DIALOGUE_FONT, fontSize: 'var(--menu-text-size, 16px)', lineHeight: 'var(--menu-line-height, 1.625)', whiteSpace: 'normal', overflowWrap: 'anywhere', maxWidth: '100%' }} // explicit normal: white-space inherits, and playtest 2026-12-13 showed this line clipped single-line despite break-words
       >
         {message}
       </div>
