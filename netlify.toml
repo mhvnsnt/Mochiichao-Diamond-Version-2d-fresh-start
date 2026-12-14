@@ -1,0 +1,7 @@
+# Netlify builds are paused (Dec 14, 2026) while Mochiichao work is on hold.
+# Netlify runs this "ignore" command before every build. "exit 0" means
+# "skip this build", so merges and pull requests use no Netlify credits.
+# The live site keeps serving its last deploy.
+# To resume Netlify builds: delete this file.
+[build]
+  ignore = "exit 0"
