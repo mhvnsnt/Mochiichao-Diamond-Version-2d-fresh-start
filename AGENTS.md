@@ -1,3 +1,5 @@
+> **PAUSED by Marq on 2026-12-13. Read [`MUSE_PAUSE.md`](MUSE_PAUSE.md) first and do no work here until Marq says to resume.**
+
 # AGENTS.md
 
 # ANTI-CLOBBER LAWS (owner 2026-10-17 — the DXMMII 54k-file wipe)
