@@ -114,6 +114,15 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const hitRoll = Math.floor(Math.random() * 100);
     const hits = hit && move?.effect === 'MULTI_HIT' ? (hitRoll < 35 ? 2 : hitRoll < 70 ? 3 : hitRoll < 85 ? 4 : 5) : 1;
     let totalDmg = effDmg * hits;
+    // Offensive stat stages count like the main battle engine
+    // (battle-math stage-adjusted A/D, clamped -6..+6): ATK/SPATK up
+    // moves landed in Arena but changed no damage, and a lowered
+    // Attack never softened a hit. Crits ignore negative Attack
+    // stages and positive Defense stages (battle-math crit rule).
+    const stageMult = (stage: number) => stage > 0 ? (2 + stage) / 2 : 2 / (2 - stage);
+    const atkStageRaw = fighters[0].stages?.[move?.cat === 'Special' ? 'spa' : 'atk'] ?? 0;
+    const atkStage = isCrit && atkStageRaw < 0 ? 0 : atkStageRaw;
+    if (hit && !isStatusMove && atkStage !== 0) totalDmg = Math.max(1, Math.floor(totalDmg * stageMult(atkStage)));
     // Flinch rolls like the main battle engine (battleResolver:
     // secondary effects roll after damage; a flinched battler
     // "flinched and couldn't move"). Dark Wave / Dark Pulse carry
@@ -133,8 +142,9 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // later hits land harder (Pokemon stage table: -1 stage = 2/3
     // stat, so damage x1.5), raised means softer. Arena damage is
     // flat, so the stage multiplier is the whole effect here.
-    const defStage = fighters[targetIdx].stages?.[move?.cat === 'Special' ? 'spd' : 'def'] ?? 0;
-    if (hit && !isStatusMove && defStage !== 0) totalDmg = Math.max(1, Math.floor(totalDmg / (defStage > 0 ? (2 + defStage) / 2 : 2 / (2 - defStage))));
+    const defStageRaw = fighters[targetIdx].stages?.[move?.cat === 'Special' ? 'spd' : 'def'] ?? 0;
+    const defStage = isCrit && defStageRaw > 0 ? 0 : defStageRaw;
+    if (hit && !isStatusMove && defStage !== 0) totalDmg = Math.max(1, Math.floor(totalDmg / stageMult(defStage)));
     // Secondary status rolls like the main battle engine
     // (battleResolver status kind: burn/paralysis/poison, only on a
     // surviving target with no status yet). Ember Toss, Spark Shot,
