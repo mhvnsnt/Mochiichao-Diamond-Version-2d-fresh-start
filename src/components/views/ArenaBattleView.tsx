@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useGameStore } from '../../store/gameStore';
 import CreaturePortrait from '../game/CreaturePortrait';
 import { MOVES_DB } from '../../lib/moves';
+import { SPECIES_DB } from '../../lib/species';
 
 /**
  * Arena Mode — Colosseum presentation structure, selectable battle mode.
@@ -90,7 +91,15 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // 85-100 applied last): the same move no longer deals the exact
     // same number every turn in the Arena.
     const roll = 85 + Math.floor(Math.random() * 16);
-    const effDmg = hit ? Math.max(1, Math.floor((isCrit ? dmg * 2 : dmg) * roll / 100)) : 0;
+    // STAB matches the main battle engine (battle-math: crit, then
+    // STAB x1.5 when the move type matches an attacker type, then
+    // the 85-100 roll): a Tyrage Mud Blast or Mochii Aqua Shot hit
+    // no harder than an off-type move in Arena. Only the player
+    // side gets it here — Dorowani/Gabu types are not canon yet, so
+    // the enemy Tackle reply stays untyped rather than guessing.
+    const isStab = !!move && (SPECIES_DB[fighters[0].speciesId]?.types || []).includes(move.type);
+    const stabDmg = isStab ? Math.floor((isCrit ? dmg * 2 : dmg) * 15 / 10) : (isCrit ? dmg * 2 : dmg);
+    const effDmg = hit ? Math.max(1, Math.floor(stabDmg * roll / 100)) : 0;
     // Multi-hit moves strike 2-5 times like the main battle engine
     // (battle-math rollMultiHitCount, cutoffs 35/70/85): Iron Barrage
     // and Swarm Strike carry MULTI_HIT in MOVES_DB, but Arena landed
