@@ -99,6 +99,11 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // enemy always replied. Only a surviving target can flinch; a
     // fainted target's partner still answers, as before.
     const flinched = hit && move?.effect === 'FLINCH' && Math.random() * 100 < (move.effectChance || 0);
+    // Recoil matches the main battle engine (battleResolver recoil
+    // kind + battle-math recoilDamage floor(dealt/4)): Wild Charge
+    // carries RECOIL_25 in MOVES_DB, but Arena dealt it for free.
+    const recoilFrac = move?.effect === 'RECOIL_25' ? 0.25 : move?.effect === 'RECOIL_33' ? 1 / 3 : move?.effect === 'RECOIL_50' ? 0.5 : 0;
+    const recoil = hit && totalDmg > 0 ? Math.floor(totalDmg * recoilFrac) : 0;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
     if (targetIdx === -1) return;
     setActing(0);
@@ -107,8 +112,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       setFighters(fs => {
         const next = [...fs];
         next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - totalDmg) };
+        if (recoil > 0) next[0] = { ...next[0], hp: Math.max(0, next[0].hp - recoil) };
         return next;
       });
+      if (recoil > 0) setLog(l => [...l.slice(-8), `${fighters[0].name} took ${recoil} recoil damage!`]);
       setLog(l => [...l.slice(-8), hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}` : `${fighters[0].name}'s attack missed!`]);
       // Turn lock: acting stays set until the enemy reply resolves
       // (Pokemon turn order). Clearing it here let move spam during
@@ -127,6 +134,21 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
         }
         if (replyIdx === -1) { setActing(null); return; }
+        // Recoil fainted the front creature: partner steps up (or
+        // defeat if none) and the enemy reply is skipped this turn
+        // rather than hitting the fainted slot.
+        if (recoil > 0 && fighters[0].hp - recoil <= 0) {
+          if (fighters[1].hp > 0) {
+            setLog(l => [...l.slice(-8), `${fighters[0].name} fainted!`, `${fighters[1].name}, you're up!`]);
+            setSelectedMove(0);
+            setFighters(fs => { const next = [...fs]; next[0] = { ...fs[1] }; next[1] = { ...fs[0], hp: 0 }; return next; });
+          } else {
+            setLog(l => [...l.slice(-8), `${fighters[0].name} fainted!`, 'Arena defeat. Press Leave Arena (or Escape/X) to head back.']);
+            setOver(true);
+          }
+          setActing(null);
+          return;
+        }
         if (flinched && replyIdx === targetIdx) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} flinched and couldn't move!`]);
           setActing(null);
@@ -141,7 +163,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
             const replyRoll = 85 + Math.floor(Math.random() * 16);
             const replyDmg = Math.max(1, Math.floor((replyCrit ? 16 : 8) * replyRoll / 100));
             setLog(l => [...l.slice(-8), `${replyCrit ? 'Critical hit! ' : ''}${fighters[0].name} took ${replyDmg} damage!`]);
-            const newHp = Math.max(0, fighters[0].hp - replyDmg);
+            const newHp = Math.max(0, fighters[0].hp - recoil - replyDmg);
             setActing(null);
             if (newHp > 0) {
               setFighters(fs => {
