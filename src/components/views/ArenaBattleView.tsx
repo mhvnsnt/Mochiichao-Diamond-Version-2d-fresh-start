@@ -85,6 +85,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // same number every turn in the Arena.
     const roll = 85 + Math.floor(Math.random() * 16);
     const effDmg = hit ? Math.max(1, Math.floor((isCrit ? dmg * 2 : dmg) * roll / 100)) : 0;
+    // Multi-hit moves strike 2-5 times like the main battle engine
+    // (battle-math rollMultiHitCount, cutoffs 35/70/85): Iron Barrage
+    // and Swarm Strike carry MULTI_HIT in MOVES_DB, but Arena landed
+    // a single hit, so they dealt a fraction of their real damage.
+    const hitRoll = Math.floor(Math.random() * 100);
+    const hits = hit && move?.effect === 'MULTI_HIT' ? (hitRoll < 35 ? 2 : hitRoll < 70 ? 3 : hitRoll < 85 ? 4 : 5) : 1;
+    const totalDmg = effDmg * hits;
     // Flinch rolls like the main battle engine (battleResolver:
     // secondary effects roll after damage; a flinched battler
     // "flinched and couldn't move"). Dark Wave / Dark Pulse carry
@@ -99,15 +106,15 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     schedule(() => {
       setFighters(fs => {
         const next = [...fs];
-        next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - effDmg) };
+        next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - totalDmg) };
         return next;
       });
-      setLog(l => [...l.slice(-8), hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${effDmg} damage!` : `${fighters[0].name}'s attack missed!`]);
+      setLog(l => [...l.slice(-8), hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}` : `${fighters[0].name}'s attack missed!`]);
       // Turn lock: acting stays set until the enemy reply resolves
       // (Pokemon turn order). Clearing it here let move spam during
       // the reply window queue extra player turns.
       const remaining = fighters.filter((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0).length;
-      if (remaining === 0 && fighters[targetIdx].hp - effDmg <= 0) {
+      if (remaining === 0 && fighters[targetIdx].hp - totalDmg <= 0) {
         setLog(l => [...l.slice(-8), 'Arena victory! +100 CR.']);
         gainWallet(100);
         setActing(null);
@@ -115,8 +122,8 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       } else {
         // Enemy replies with a basic hit. A fainted enemy never replies:
         // its living partner answers instead (Pokemon faint order).
-        const replyIdx = fighters[targetIdx].hp - effDmg > 0 ? targetIdx : fighters.findIndex((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0);
-        if (fighters[targetIdx].hp - effDmg <= 0) {
+        const replyIdx = fighters[targetIdx].hp - totalDmg > 0 ? targetIdx : fighters.findIndex((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0);
+        if (fighters[targetIdx].hp - totalDmg <= 0) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
         }
         if (replyIdx === -1) { setActing(null); return; }
