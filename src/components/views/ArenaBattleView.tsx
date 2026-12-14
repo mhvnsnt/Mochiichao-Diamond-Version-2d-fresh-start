@@ -81,6 +81,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const critDenom = move?.effect === 'HIGH_CRIT' ? 8 : 16;
     const isCrit = hit && Math.random() * critDenom < 1;
     const effDmg = hit ? (isCrit ? dmg * 2 : dmg) : 0;
+    // Flinch rolls like the main battle engine (battleResolver:
+    // secondary effects roll after damage; a flinched battler
+    // "flinched and couldn't move"). Dark Wave / Dark Pulse carry
+    // FLINCH at 20% in MOVES_DB, but Arena never rolled it, so the
+    // enemy always replied. Only a surviving target can flinch; a
+    // fainted target's partner still answers, as before.
+    const flinched = hit && move?.effect === 'FLINCH' && Math.random() * 100 < (move.effectChance || 0);
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
     if (targetIdx === -1) return;
     setActing(0);
@@ -109,6 +116,11 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
         }
         if (replyIdx === -1) { setActing(null); return; }
+        if (flinched && replyIdx === targetIdx) {
+          setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} flinched and couldn't move!`]);
+          setActing(null);
+          return;
+        }
         schedule(() => {
           setActing(replyIdx);
           setLog(l => [...l.slice(-8), `${fighters[replyIdx].name} used Tackle!`]);
