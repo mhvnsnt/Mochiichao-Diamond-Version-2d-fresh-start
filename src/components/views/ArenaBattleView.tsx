@@ -16,7 +16,7 @@ import { MOVES_DB } from '../../lib/moves';
  * their canon stats/types are not set yet. They are not in the roster
  * and this does not set their canon.
  */
-interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean; status: string | null }
+interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean; status: string | null; stages?: Record<string, number> }
 
 export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
@@ -91,7 +91,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // a single hit, so they dealt a fraction of their real damage.
     const hitRoll = Math.floor(Math.random() * 100);
     const hits = hit && move?.effect === 'MULTI_HIT' ? (hitRoll < 35 ? 2 : hitRoll < 70 ? 3 : hitRoll < 85 ? 4 : 5) : 1;
-    const totalDmg = effDmg * hits;
+    let totalDmg = effDmg * hits;
     // Flinch rolls like the main battle engine (battleResolver:
     // secondary effects roll after damage; a flinched battler
     // "flinched and couldn't move"). Dark Wave / Dark Pulse carry
@@ -106,6 +106,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const recoil = hit && totalDmg > 0 ? Math.floor(totalDmg * recoilFrac) : 0;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
     if (targetIdx === -1) return;
+    // Stat stages count like the main battle engine (battleResolver
+    // stat kind, clamped -6..+6): a lowered Defense / Sp. Def means
+    // later hits land harder (Pokemon stage table: -1 stage = 2/3
+    // stat, so damage x1.5), raised means softer. Arena damage is
+    // flat, so the stage multiplier is the whole effect here.
+    const defStage = fighters[targetIdx].stages?.[move?.cat === 'Special' ? 'spd' : 'def'] ?? 0;
+    if (hit && defStage !== 0) totalDmg = Math.max(1, Math.floor(totalDmg / (defStage > 0 ? (2 + defStage) / 2 : 2 / (2 - defStage))));
     // Secondary status rolls like the main battle engine
     // (battleResolver status kind: burn/paralysis/poison, only on a
     // surviving target with no status yet). Ember Toss, Spark Shot,
@@ -117,6 +124,22 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const targetHpAfter = fighters[targetIdx].hp - totalDmg;
     const inflicted = hit && statusKind && targetHpAfter > 0 && !fighters[targetIdx].status && Math.random() * 100 < (move?.effectChance || 0) ? statusKind : null;
     const targetStatus = inflicted || fighters[targetIdx].status;
+    // Stat-change secondaries roll like the main battle engine
+    // (battleResolver stat kind): Water Orb / Flash Cannon / Earth
+    // Power / Mind Blast may lower Sp. Def, Munch may lower Defense,
+    // Bulldoze lowers Speed, Mud Blast may lower accuracy — Arena
+    // never applied any of them. Down stages land on a surviving
+    // target, up stages on the user, clamped -6..+6. Speed has no
+    // turn-order effect in Arena yet (player always acts first);
+    // accuracy lowers the enemy reply's hit chance below.
+    const statMatch = move?.effect.match(/^(SPDEF|DEF|SPE|ACC|ATK|SPATK|EVA)_(DOWN|UP)([123])$/);
+    const statKey = statMatch ? ({ SPDEF: 'spd', DEF: 'def', SPE: 'spe', ACC: 'acc', ATK: 'atk', SPATK: 'spa', EVA: 'eva' } as Record<string, string>)[statMatch[1]] : null;
+    const statDelta = statMatch ? (statMatch[2] === 'DOWN' ? -1 : 1) * Number(statMatch[3]) : 0;
+    const statWhoIdx = statDelta < 0 ? targetIdx : 0;
+    const statBefore = statKey ? (fighters[statWhoIdx].stages?.[statKey] ?? 0) : 0;
+    const statAfter = Math.max(-6, Math.min(6, statBefore + statDelta));
+    const statApplied = hit && statKey && targetHpAfter > 0 && statAfter !== statBefore && Math.random() * 100 < (move?.effectChance || 0) ? statAfter : null;
+    const statLabel = statKey ? ({ spd: 'Sp. Def', def: 'Defense', spe: 'Speed', acc: 'accuracy', atk: 'Attack', spa: 'Sp. Atk', eva: 'evasiveness' } as Record<string, string>)[statKey] : '';
     const tickDmg = (targetStatus === 'burn' || targetStatus === 'poison') && targetHpAfter > 0 ? Math.max(1, Math.floor(fighters[targetIdx].maxHp / 8)) : 0;
     setActing(0);
     setLog(l => [...l.slice(-8), `${fighters[0].name} used ${move?.name || moveId}!`]);
@@ -124,10 +147,12 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       setFighters(fs => {
         const next = [...fs];
         next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - totalDmg), status: inflicted || next[targetIdx].status };
+        if (statApplied !== null && statKey) next[statWhoIdx] = { ...next[statWhoIdx], stages: { ...next[statWhoIdx].stages, [statKey]: statApplied } };
         if (recoil > 0) next[0] = { ...next[0], hp: Math.max(0, next[0].hp - recoil) };
         return next;
       });
       if (inflicted) setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} was ${inflicted === 'paralysis' ? 'paralyzed' : inflicted === 'burn' ? 'burned' : 'poisoned'}!`]);
+      if (statApplied !== null) setLog(l => [...l.slice(-8), `${fighters[statWhoIdx].name}'s ${statLabel} ${statDelta < 0 ? 'fell' : 'rose'}!`]);
       // End-of-turn burn/poison tick, applied in whichever branch
       // ends the turn. A tick faint of the last enemy is a victory
       // unless the player side is already beaten.
@@ -197,6 +222,16 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           setLog(l => [...l.slice(-8), `${fighters[replyIdx].name} used Tackle!`]);
           schedule(() => {
             // Enemy reply crits at the same engine rate (1/16, x2).
+            // Lowered accuracy counts (Pokemon acc stage table:
+            // -1 = 75%): Mud Blast can make the reply miss.
+            const replyAccStage = (fighters[replyIdx].stages?.acc ?? 0) + (statApplied !== null && statKey === 'acc' && statWhoIdx === replyIdx ? statApplied - statBefore : 0);
+            const replyHitChance = replyAccStage >= 0 ? 100 : 100 * 3 / (3 - replyAccStage);
+            if (Math.random() * 100 >= replyHitChance) {
+              setLog(l => [...l.slice(-8), `${fighters[replyIdx].name}'s attack missed!`]);
+              setActing(null);
+              endTurnTick(true);
+              return;
+            }
             const replyCrit = Math.random() * 16 < 1;
             const replyRoll = 85 + Math.floor(Math.random() * 16);
             const replyDmg = Math.max(1, Math.floor((replyCrit ? 16 : 8) * replyRoll / 100));
