@@ -1,3 +1,5 @@
+> **PAUSED by Marq on 2026-12-13. Read [`MUSE_PAUSE.md`](MUSE_PAUSE.md) first and do no work here until Marq says to resume.**
+
 # HANDOFF — Mochiichao-Diamond-Version-2d-fresh-start
 
 **Last updated: 2026-11-22 (America/New_York).**
