@@ -16,7 +16,7 @@ import { MOVES_DB } from '../../lib/moves';
  * their canon stats/types are not set yet. They are not in the roster
  * and this does not set their canon.
  */
-interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean }
+interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean; status: string | null }
 
 export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
@@ -33,10 +33,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const front = p0 && p0.hp > 0 ? p0 : (p1 && p1.hp > 0 ? p1 : p0);
     const back = front === p0 ? p1 : p0;
     return [
-      { name: front ? front.nickname : 'No partner', speciesId: front?.speciesId || '001', level: front?.level || 5, hp: front?.hp || 0, maxHp: front?.maxHp || 1, moves: front?.moves || [], pp: (front?.moves || []).map(m => MOVES_DB[m]?.pp ?? 0), isPlayer: true },
-      { name: back ? back.nickname : 'Empty slot', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], pp: (back?.moves || []).map(m => MOVES_DB[m]?.pp ?? 0), isPlayer: true, empty: !back },
-      { name: 'Dorowani', speciesId: '147', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], pp: [MOVES_DB['TACKLE']?.pp ?? 0], isPlayer: false },
-      { name: 'Gabu', speciesId: '148', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], pp: [MOVES_DB['TACKLE']?.pp ?? 0], isPlayer: false },
+      { name: front ? front.nickname : 'No partner', speciesId: front?.speciesId || '001', level: front?.level || 5, hp: front?.hp || 0, maxHp: front?.maxHp || 1, moves: front?.moves || [], pp: (front?.moves || []).map(m => MOVES_DB[m]?.pp ?? 0), isPlayer: true, status: null },
+      { name: back ? back.nickname : 'Empty slot', speciesId: back?.speciesId || '001', level: back?.level || 5, hp: back?.hp || 0, maxHp: back?.maxHp || 1, moves: back?.moves || [], pp: (back?.moves || []).map(m => MOVES_DB[m]?.pp ?? 0), isPlayer: true, empty: !back, status: null },
+      { name: 'Dorowani', speciesId: '147', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], pp: [MOVES_DB['TACKLE']?.pp ?? 0], isPlayer: false, status: null },
+      { name: 'Gabu', speciesId: '148', level: 5, hp: 60, maxHp: 60, moves: ['TACKLE'], pp: [MOVES_DB['TACKLE']?.pp ?? 0], isPlayer: false, status: null },
     ];
   })();
   const bothFainted = party.length > 0 && initialFighters[0].hp <= 0 && initialFighters[1].hp <= 0;
@@ -106,15 +106,46 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const recoil = hit && totalDmg > 0 ? Math.floor(totalDmg * recoilFrac) : 0;
     const targetIdx = fighters.findIndex(f => !f.isPlayer && f.hp > 0);
     if (targetIdx === -1) return;
+    // Secondary status rolls like the main battle engine
+    // (battleResolver status kind: burn/paralysis/poison, only on a
+    // surviving target with no status yet). Ember Toss, Spark Shot,
+    // Poison Jab and friends carry these in MOVES_DB, but Arena
+    // never inflicted them. Paralysis can stop the reply (25% full
+    // paralysis, main-engine can-act gate); burn/poison tick 1/8
+    // max HP at end of turn (battle-math status ticks).
+    const statusKind = move?.effect === 'BURN' ? 'burn' : move?.effect === 'PARALYSIS' ? 'paralysis' : move?.effect === 'POISON' ? 'poison' : null;
+    const targetHpAfter = fighters[targetIdx].hp - totalDmg;
+    const inflicted = hit && statusKind && targetHpAfter > 0 && !fighters[targetIdx].status && Math.random() * 100 < (move?.effectChance || 0) ? statusKind : null;
+    const targetStatus = inflicted || fighters[targetIdx].status;
+    const tickDmg = (targetStatus === 'burn' || targetStatus === 'poison') && targetHpAfter > 0 ? Math.max(1, Math.floor(fighters[targetIdx].maxHp / 8)) : 0;
     setActing(0);
     setLog(l => [...l.slice(-8), `${fighters[0].name} used ${move?.name || moveId}!`]);
     schedule(() => {
       setFighters(fs => {
         const next = [...fs];
-        next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - totalDmg) };
+        next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - totalDmg), status: inflicted || next[targetIdx].status };
         if (recoil > 0) next[0] = { ...next[0], hp: Math.max(0, next[0].hp - recoil) };
         return next;
       });
+      if (inflicted) setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} was ${inflicted === 'paralysis' ? 'paralyzed' : inflicted === 'burn' ? 'burned' : 'poisoned'}!`]);
+      // End-of-turn burn/poison tick, applied in whichever branch
+      // ends the turn. A tick faint of the last enemy is a victory
+      // unless the player side is already beaten.
+      const endTurnTick = (playerStillIn: boolean) => {
+        if (tickDmg <= 0) return;
+        setFighters(fs => { const next = [...fs]; next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - tickDmg) }; return next; });
+        setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} took ${tickDmg} damage from ${targetStatus}!`]);
+        if (targetHpAfter - tickDmg <= 0) {
+          const othersLeft = fighters.filter((f, i) => i !== targetIdx && !f.isPlayer && f.hp > 0).length;
+          if (othersLeft === 0 && playerStillIn) {
+            setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`, 'Arena victory! +100 CR.']);
+            gainWallet(100);
+            setOver(true);
+          } else {
+            setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} fainted!`]);
+          }
+        }
+      };
       if (recoil > 0) setLog(l => [...l.slice(-8), `${fighters[0].name} took ${recoil} recoil damage!`]);
       setLog(l => [...l.slice(-8), hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}` : `${fighters[0].name}'s attack missed!`]);
       // Turn lock: acting stays set until the enemy reply resolves
@@ -146,11 +177,18 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
             setLog(l => [...l.slice(-8), `${fighters[0].name} fainted!`, 'Arena defeat. Press Leave Arena (or Escape/X) to head back.']);
             setOver(true);
           }
+          endTurnTick(fighters[1].hp > 0);
           setActing(null);
           return;
         }
         if (flinched && replyIdx === targetIdx) {
           setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} flinched and couldn't move!`]);
+          endTurnTick(true);
+          setActing(null);
+          return;
+        }
+        if (replyIdx === targetIdx && targetStatus === 'paralysis' && Math.random() * 100 < 25) {
+          setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} is fully paralyzed and couldn't move!`]);
           setActing(null);
           return;
         }
@@ -191,6 +229,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
               });
               setOver(true);
             }
+            endTurnTick(newHp > 0 || fighters[1].hp > 0);
           }, 500);
         }, 700);
       }
@@ -273,7 +312,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
       <div key={i} className={`flex flex-col items-center ${acting === i ? 'scale-110 z-10' : ''} transition-transform`}>
         <CreaturePortrait speciesId={f.speciesId} view={f.isPlayer ? 'back' : 'front'} size={big ? 128 : 104} />
         <div className="game-panel px-3 py-1.5 mt-1 w-44 sm:w-52 text-center">
-          <div className="flex items-baseline justify-between gap-2 font-bold text-white text-sm"><span className="truncate min-w-0 text-left" title={f.name}>{f.name}</span><span className="text-slate-400 font-normal shrink-0">Lv.{f.level}</span></div>
+          <div className="flex items-baseline justify-between gap-2 font-bold text-white text-sm"><span className="truncate min-w-0 text-left" title={f.name}>{f.name}</span><span className="shrink-0 flex items-baseline gap-1">{f.status && <span className="text-[10px] font-bold px-1 rounded bg-black/60" style={{ color: f.status === 'burn' ? '#ff7043' : f.status === 'paralysis' ? '#ffee58' : '#ba68c8' }}>{f.status === 'burn' ? 'BRN' : f.status === 'paralysis' ? 'PAR' : 'PSN'}</span>}<span className="text-slate-400 font-normal">Lv.{f.level}</span></span></div>
           <div className="h-2 bg-black/70 rounded-full overflow-hidden mt-1 border border-white/20">
             <div className="h-full" style={{ width: `${pct}%`, background: pct > 50 ? '#4caf50' : pct > 20 ? '#ff9800' : '#f44336' }} />
           </div>
