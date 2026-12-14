@@ -75,6 +75,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // First use begins charging (PP spent once, enemy still replies);
     // choosing it again next turn releases. Any other move cancels.
     const chargingNow = move?.effect === 'CHARGE_TURN' && fighters[0].charging !== moveId;
+    // Status moves deal no damage and their effect is primary, like
+    // the main battle engine (battleResolver status path: category
+    // Status or power 0 -> effect always applies, no damage roll).
+    // Arena dealt them a flat 5 damage and rolled the effect at its
+    // secondary chance, so a stat/status move hit like a weak attack
+    // and usually did nothing else.
+    const isStatusMove = !!move && (move.cat === 'Status' || move.bp === 0);
     const dmg = move ? Math.max(1, Math.floor(move.bp / 2) + 5) : 5;
     // Accuracy counts like Pokemon: a move below 100 can miss (the
     // Arena used to always hit, so Hydro Surge acc 80 / Inferno Wave
@@ -86,7 +93,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // battleResolver): stage table {16,8,4,3,2}, so 1/16 base and
     // 1/8 for HIGH_CRIT moves, damage x2. Arena never critted before.
     const critDenom = move?.effect === 'HIGH_CRIT' ? 8 : 16;
-    const isCrit = hit && Math.random() * critDenom < 1;
+    const isCrit = hit && !isStatusMove && Math.random() * critDenom < 1;
     // Damage roll matches the main battle engine (battle-math: roll
     // 85-100 applied last): the same move no longer deals the exact
     // same number every turn in the Arena.
@@ -99,7 +106,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // the enemy Tackle reply stays untyped rather than guessing.
     const isStab = !!move && (SPECIES_DB[fighters[0].speciesId]?.types || []).includes(move.type);
     const stabDmg = isStab ? Math.floor((isCrit ? dmg * 2 : dmg) * 15 / 10) : (isCrit ? dmg * 2 : dmg);
-    const effDmg = hit ? Math.max(1, Math.floor(stabDmg * roll / 100)) : 0;
+    const effDmg = hit && !isStatusMove ? Math.max(1, Math.floor(stabDmg * roll / 100)) : 0;
     // Multi-hit moves strike 2-5 times like the main battle engine
     // (battle-math rollMultiHitCount, cutoffs 35/70/85): Iron Barrage
     // and Swarm Strike carry MULTI_HIT in MOVES_DB, but Arena landed
@@ -127,7 +134,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // stat, so damage x1.5), raised means softer. Arena damage is
     // flat, so the stage multiplier is the whole effect here.
     const defStage = fighters[targetIdx].stages?.[move?.cat === 'Special' ? 'spd' : 'def'] ?? 0;
-    if (hit && defStage !== 0) totalDmg = Math.max(1, Math.floor(totalDmg / (defStage > 0 ? (2 + defStage) / 2 : 2 / (2 - defStage))));
+    if (hit && !isStatusMove && defStage !== 0) totalDmg = Math.max(1, Math.floor(totalDmg / (defStage > 0 ? (2 + defStage) / 2 : 2 / (2 - defStage))));
     // Secondary status rolls like the main battle engine
     // (battleResolver status kind: burn/paralysis/poison, only on a
     // surviving target with no status yet). Ember Toss, Spark Shot,
@@ -137,7 +144,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // max HP at end of turn (battle-math status ticks).
     const statusKind = move?.effect === 'BURN' ? 'burn' : move?.effect === 'PARALYSIS' ? 'paralysis' : move?.effect === 'POISON' ? 'poison' : null;
     const targetHpAfter = fighters[targetIdx].hp - totalDmg;
-    const inflicted = hit && statusKind && targetHpAfter > 0 && !fighters[targetIdx].status && Math.random() * 100 < (move?.effectChance || 0) ? statusKind : null;
+    const inflicted = hit && statusKind && targetHpAfter > 0 && !fighters[targetIdx].status && Math.random() * 100 < (isStatusMove ? 100 : (move?.effectChance || 0)) ? statusKind : null;
     const targetStatus = inflicted || fighters[targetIdx].status;
     // Stat-change secondaries roll like the main battle engine
     // (battleResolver stat kind): Water Orb / Flash Cannon / Earth
@@ -153,7 +160,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     const statWhoIdx = statDelta < 0 ? targetIdx : 0;
     const statBefore = statKey ? (fighters[statWhoIdx].stages?.[statKey] ?? 0) : 0;
     const statAfter = Math.max(-6, Math.min(6, statBefore + statDelta));
-    const statApplied = hit && statKey && targetHpAfter > 0 && statAfter !== statBefore && Math.random() * 100 < (move?.effectChance || 0) ? statAfter : null;
+    const statApplied = hit && statKey && targetHpAfter > 0 && statAfter !== statBefore && Math.random() * 100 < (isStatusMove ? 100 : (move?.effectChance || 0)) ? statAfter : null;
     const statLabel = statKey ? ({ spd: 'Sp. Def', def: 'Defense', spe: 'Speed', acc: 'accuracy', atk: 'Attack', spa: 'Sp. Atk', eva: 'evasiveness' } as Record<string, string>)[statKey] : '';
     const tickDmg = (targetStatus === 'burn' || targetStatus === 'poison') && targetHpAfter > 0 ? Math.max(1, Math.floor(fighters[targetIdx].maxHp / 8)) : 0;
     setActing(0);
@@ -188,7 +195,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         }
       };
       if (recoil > 0) setLog(l => [...l.slice(-8), `${fighters[0].name} took ${recoil} recoil damage!`]);
-      setLog(l => [...l.slice(-8), chargingNow ? `${fighters[0].name} began charging ${move?.name || moveId}!` : hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}` : `${fighters[0].name}'s attack missed!`]);
+      setLog(l => [...l.slice(-8), chargingNow ? `${fighters[0].name} began charging ${move?.name || moveId}!` : !hit ? `${fighters[0].name}'s attack missed!` : isStatusMove ? (inflicted || statApplied !== null ? `${move?.name || moveId} took effect!` : 'But it failed!') : `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}`]);
       // Turn lock: acting stays set until the enemy reply resolves
       // (Pokemon turn order). Clearing it here let move spam during
       // the reply window queue extra player turns.
