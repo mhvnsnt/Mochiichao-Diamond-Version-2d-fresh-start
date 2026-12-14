@@ -16,7 +16,7 @@ import { MOVES_DB } from '../../lib/moves';
  * their canon stats/types are not set yet. They are not in the roster
  * and this does not set their canon.
  */
-interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean; status: string | null; stages?: Record<string, number> }
+interface Fighter { name: string; speciesId: string; level: number; hp: number; maxHp: number; moves: string[]; pp: number[]; isPlayer: boolean; empty?: boolean; status: string | null; stages?: Record<string, number>; charging?: string }
 
 export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
   const party = useGameStore(s => s.party);
@@ -62,19 +62,25 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // moved). A 0-PP move cannot be chosen; PP follows the creature
     // when the partner steps up, since it lives on the Fighter.
     const moveIdx = fighters[0].moves.indexOf(moveId);
-    if (moveIdx >= 0 && (fighters[0].pp[moveIdx] ?? 0) <= 0) {
+    if (moveIdx >= 0 && fighters[0].charging !== moveId && (fighters[0].pp[moveIdx] ?? 0) <= 0) {
       setLog(l => [...l.slice(-8), `${MOVES_DB[moveId]?.name || moveId} has no PP left!`]);
       return;
     }
-    if (moveIdx >= 0) setFighters(fs => { const next = [...fs]; const pp = [...next[0].pp]; pp[moveIdx] = Math.max(0, (pp[moveIdx] ?? 0) - 1); next[0] = { ...next[0], pp }; return next; });
+    if (moveIdx >= 0 && fighters[0].charging !== moveId) setFighters(fs => { const next = [...fs]; const pp = [...next[0].pp]; pp[moveIdx] = Math.max(0, (pp[moveIdx] ?? 0) - 1); next[0] = { ...next[0], pp }; return next; });
     const move = MOVES_DB[moveId];
+    // Charge-turn moves charge first like the main battle engine
+    // (battleResolver chargeTurn + chargingMoveId state): Solar Blast
+    // carries CHARGE_TURN but Arena fired it instantly at full power.
+    // First use begins charging (PP spent once, enemy still replies);
+    // choosing it again next turn releases. Any other move cancels.
+    const chargingNow = move?.effect === 'CHARGE_TURN' && fighters[0].charging !== moveId;
     const dmg = move ? Math.max(1, Math.floor(move.bp / 2) + 5) : 5;
     // Accuracy counts like Pokemon: a move below 100 can miss (the
     // Arena used to always hit, so Hydro Surge acc 80 / Inferno Wave
     // acc 85 / Leaf Blast acc 95 never missed here). acc <= 0 is the
     // never-miss encoding in the move pool. PP is still spent on a
     // miss, and the enemy still gets its reply.
-    const hit = !move || move.acc <= 0 || move.acc >= 100 || Math.random() * 100 < move.acc;
+    const hit = !chargingNow && (!move || move.acc <= 0 || move.acc >= 100 || Math.random() * 100 < move.acc);
     // Critical hits match the main battle engine (battle-math via
     // battleResolver): stage table {16,8,4,3,2}, so 1/16 base and
     // 1/8 for HIGH_CRIT moves, damage x2. Arena never critted before.
@@ -149,6 +155,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         next[targetIdx] = { ...next[targetIdx], hp: Math.max(0, next[targetIdx].hp - totalDmg), status: inflicted || next[targetIdx].status };
         if (statApplied !== null && statKey) next[statWhoIdx] = { ...next[statWhoIdx], stages: { ...next[statWhoIdx].stages, [statKey]: statApplied } };
         if (recoil > 0) next[0] = { ...next[0], hp: Math.max(0, next[0].hp - recoil) };
+        next[0] = { ...next[0], charging: chargingNow ? moveId : undefined };
         return next;
       });
       if (inflicted) setLog(l => [...l.slice(-8), `${fighters[targetIdx].name} was ${inflicted === 'paralysis' ? 'paralyzed' : inflicted === 'burn' ? 'burned' : 'poisoned'}!`]);
@@ -172,7 +179,7 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
         }
       };
       if (recoil > 0) setLog(l => [...l.slice(-8), `${fighters[0].name} took ${recoil} recoil damage!`]);
-      setLog(l => [...l.slice(-8), hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}` : `${fighters[0].name}'s attack missed!`]);
+      setLog(l => [...l.slice(-8), chargingNow ? `${fighters[0].name} began charging ${move?.name || moveId}!` : hit ? `${isCrit ? 'Critical hit! ' : ''}${fighters[targetIdx].name} took ${totalDmg} damage!${hits > 1 ? ` Hit ${hits} times!` : ''}` : `${fighters[0].name}'s attack missed!`]);
       // Turn lock: acting stays set until the enemy reply resolves
       // (Pokemon turn order). Clearing it here let move spam during
       // the reply window queue extra player turns.
