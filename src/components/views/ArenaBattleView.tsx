@@ -267,7 +267,13 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
             }
             const replyCrit = Math.random() * 16 < 1;
             const replyRoll = 85 + Math.floor(Math.random() * 16);
-            const replyDmg = Math.max(1, Math.floor((replyCrit ? 16 : 8) * replyRoll / 100));
+            // Burn halves Physical damage like the main battle engine
+            // (battle-math: burn halves the Physical base before the
+            // roll; crits do not ignore it). Tackle is Physical, but a
+            // burned Dorowani/Gabu still replied at full strength.
+            const replyStatus = replyIdx === targetIdx ? targetStatus : fighters[replyIdx].status;
+            const replyBase = replyStatus === 'burn' ? 4 : 8;
+            const replyDmg = Math.max(1, Math.floor((replyCrit ? replyBase * 2 : replyBase) * replyRoll / 100));
             setLog(l => [...l.slice(-8), `${replyCrit ? 'Critical hit! ' : ''}${fighters[0].name} took ${replyDmg} damage!`]);
             const newHp = Math.max(0, fighters[0].hp - recoil - replyDmg);
             setActing(null);
