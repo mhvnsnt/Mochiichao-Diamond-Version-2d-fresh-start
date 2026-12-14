@@ -80,7 +80,11 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
     // 1/8 for HIGH_CRIT moves, damage x2. Arena never critted before.
     const critDenom = move?.effect === 'HIGH_CRIT' ? 8 : 16;
     const isCrit = hit && Math.random() * critDenom < 1;
-    const effDmg = hit ? (isCrit ? dmg * 2 : dmg) : 0;
+    // Damage roll matches the main battle engine (battle-math: roll
+    // 85-100 applied last): the same move no longer deals the exact
+    // same number every turn in the Arena.
+    const roll = 85 + Math.floor(Math.random() * 16);
+    const effDmg = hit ? Math.max(1, Math.floor((isCrit ? dmg * 2 : dmg) * roll / 100)) : 0;
     // Flinch rolls like the main battle engine (battleResolver:
     // secondary effects roll after damage; a flinched battler
     // "flinched and couldn't move"). Dark Wave / Dark Pulse carry
@@ -127,8 +131,10 @@ export default function ArenaBattleView({ onBack }: { onBack: () => void }) {
           schedule(() => {
             // Enemy reply crits at the same engine rate (1/16, x2).
             const replyCrit = Math.random() * 16 < 1;
-            if (replyCrit) setLog(l => [...l.slice(-8), 'Critical hit!']);
-            const newHp = Math.max(0, fighters[0].hp - (replyCrit ? 16 : 8));
+            const replyRoll = 85 + Math.floor(Math.random() * 16);
+            const replyDmg = Math.max(1, Math.floor((replyCrit ? 16 : 8) * replyRoll / 100));
+            setLog(l => [...l.slice(-8), `${replyCrit ? 'Critical hit! ' : ''}${fighters[0].name} took ${replyDmg} damage!`]);
+            const newHp = Math.max(0, fighters[0].hp - replyDmg);
             setActing(null);
             if (newHp > 0) {
               setFighters(fs => {
