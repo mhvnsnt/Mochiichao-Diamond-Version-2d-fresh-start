@@ -1,0 +1,138 @@
+batch3: 149 files, 41759558 bytes
+shipped src/assets/title/videos: 10 entries
+shipped src/assets/title/videos-fullres: 10 entries
+main sha: 9205f27c5648f8e1c93e5f4a335399674e3192ae
+HTTP 422 POST /repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/refs: {"message":"Reference already exists","documentation_url":"https://docs.github.com/rest/git/refs#create-a-reference","status":"422"}
+branch may already exist, continuing
+1/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/dorowani-title-anim-v1.mp4
+2/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/gabu-title-anim-v1.mp4
+3/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/kittember-title-anim-v1.mp4
+4/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/mochii-title-anim-v1.mp4
+5/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/mythar-title-anim-v1.mp4
+6/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/razorgater-title-anim-v1.mp4
+7/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/sproutle-title-anim-v1.mp4
+8/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/tyrage-title-anim-v1.mp4
+9/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/wispkin-title-anim-v1.mp4
+10/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos/yogiferno-title-anim-v1.mp4
+11/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/build_poses_v2.py
+12/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/build_videos_v2.py
+13/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v2/dorowani-title-anim-v2.mp4
+14/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/fix2_poses_v2.py
+15/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/fix3_poses_v2.py
+16/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/fix_poses_v2.py
+17/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v2/gabu-title-anim-v2.mp4
+18/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/kittember-title-anim-v2.mp4
+19/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/mochii-title-anim-v2.mp4
+20/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v2/mythar-title-anim-v2.mp4
+21/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/razorgater-title-anim-v2.mp4
+22/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/repair_gaps_v2.py
+23/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v2/sproutle-title-anim-v2.mp4
+24/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v2/tyrage-title-anim-v2.mp4
+25/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v2/wispkin-title-anim-v2.mp4
+26/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/yogiferno-title-anim-v2.mp4
+27/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/dorowani-pose-stand.png
+28/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/dorowani-pose-swim-apart.png
+29/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/dorowani-pose-swim-together.png
+30/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/gabu-pose-arms-up.png
+31/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/gabu-pose-crouch.png
+32/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/gabu-pose-leaf-throw.png
+33/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/gabu-pose-stand.png
+34/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/kittember-pose-sit-look.png
+35/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/kittember-pose-tail-down.png
+36/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/kittember-pose-tail-up.png
+37/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/kittember-pose-walk-a.png
+38/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/kittember-pose-walk-b.png
+39/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mochii-pose-round.png
+40/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mochii-pose-splash-flat.png
+41/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mochii-pose-squash-wide.png
+42/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mochii-pose-stretch-tall.png
+43/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mochii-pose-tilt.png
+44/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mythar-pose-wings-down.png
+45/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mythar-pose-wings-fold.png
+46/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mythar-pose-wings-neutral.png
+47/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/mythar-pose-wings-up.png
+48/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/razorgater-pose-mouth-closed.png
+49/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/razorgater-pose-mouth-half.png
+50/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/razorgater-pose-mouth-open.png
+51/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/sproutle-pose-stand.png
+52/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/sproutle-pose-step.png
+53/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/sproutle-pose-wave.png
+54/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/tyrage-pose-impact.png
+55/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/tyrage-pose-roar-up.png
+56/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/tyrage-pose-stand.png
+57/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/tyrage-pose-stomp-up.png
+58/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/wispkin-pose-hands-face.png
+59/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/wispkin-pose-hands-peel.png
+60/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/wispkin-pose-hands-press.png
+61/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/wispkin-pose-smoke-puff.png
+62/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/wispkin-pose-tilt-left.png
+63/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/wispkin-pose-tilt-right.png
+64/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/yogiferno-pose-lean.png
+65/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/yogiferno-pose-pass.png
+66/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v2/frames/yogiferno-pose-step-a.png
+67/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/build_poses_v3.py
+68/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/build_videos_v3.py
+69/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/build_yogi_torch_poses.py
+70/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/build_yogi_torch_video.py
+71/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v3/kittember-title-anim-v3.mp4
+72/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v3/mochii-title-anim-v3.mp4
+73/149 DUPLICATE of shipped video, skipping: /home/hatch/workspace/mochiichao-work/ui-art/title-backgrounds/action-videos-v3/razorgater-title-anim-v3.mp4
+74/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/yogiferno-title-anim-v3.mp4
+75/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/kittember-pose-sit-look.png
+76/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/kittember-pose-tail-down.png
+77/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/kittember-pose-tail-up.png
+78/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/kittember-pose-walk-a.png
+79/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/kittember-pose-walk-b.png
+80/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/mochii-pose-round.png
+81/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/mochii-pose-splash-flat.png
+82/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/mochii-pose-squash-wide.png
+83/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/mochii-pose-stretch-tall.png
+84/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/mochii-pose-tilt.png
+85/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/razorgater-pose-mouth-closed.png
+86/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/razorgater-pose-mouth-half.png
+87/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/razorgater-pose-mouth-open.png
+88/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/yogiferno-pose-lean.png
+89/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/yogiferno-pose-pass.png
+90/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/yogiferno-pose-step-a.png
+91/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/yogiferno-pose-stomp.png
+92/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/frames/yogiferno-pose-torch-raise.png
+93/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_poses.png
+94/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_torch_poses.png
+95/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_torch_poses2.png
+96/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_1.9.png
+97/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_2.1.png
+98/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_2.3.png
+99/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_2.5.png
+100/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_2.7.png
+101/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_full.png
+102/149 skipped (already uploaded): docs/title-lane-archive/staging/videos/action-videos-v3/check/yogi_v3_sheet.png
+HTTP 401 GET /repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/title-lane-archive/staging/videos/action-videos-v4/build_poses_v4.py?ref=feature/title-lane-archive-batch3-20261027: {
+  "message": "Bad credentials",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "401"
+}
+HTTP 422 PUT /repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/title-lane-archive/staging/videos/action-videos-v4/build_poses_v4.py: {"message":"Invalid request.\n\n\"sha\" wasn't supplied.","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"422"}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/disc-lane-audit/push_title_lane_archive.py", line 188, in <module>
+    main()
+  File "/home/hatch/workspace/disc-lane-audit/push_title_lane_archive.py", line 166, in main
+    s, out = call("PUT", f"/repos/{OWNER}/{REPO}/contents/{enc}", payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/disc-lane-audit/push_title_lane_archive.py", line 100, in call
+    with urllib.request.build_opener(NoRedirect()).open(req, timeout=180) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 422: Unprocessable Entity
