@@ -1,0 +1,68 @@
+{
+  "probe": {
+    "imgs": [
+      {
+        "src": "hatch/workspace/title-black-repro/tree/dist/assets/title-bg-snow-v2-L1itlabG.png",
+        "complete": true,
+        "naturalWidth": 1600,
+        "rect": [
+          0,
+          0,
+          1280,
+          663
+        ]
+      },
+      {
+        "src": "h/workspace/title-black-repro/tree/dist/assets/mochiichao-main-logo-BVWmfoDA.png",
+        "complete": true,
+        "naturalWidth": 764,
+        "rect": [
+          441,
+          82,
+          398,
+          234
+        ]
+      },
+      {
+        "src": "kspace/title-black-repro/tree/dist/assets/m-heavensent-studios-logo-b2ZtfZzQ.png",
+        "complete": true,
+        "naturalWidth": 2000,
+        "rect": [
+          517,
+          417,
+          246,
+          246
+        ]
+      }
+    ],
+    "vids": [
+      {
+        "src": "space/title-black-repro/tree/dist/assets/yogiferno-title-anim-final-ujoB_BFk.mp4",
+        "readyState": 4,
+        "error": null,
+        "paused": false
+      }
+    ],
+    "canvases": [
+      [
+        1280,
+        180,
+        0,
+        479
+      ]
+    ],
+    "bodyBg": "rgb(5, 8, 16)",
+    "text": "✦ DIAMOND VERSION ✦\nRESET TITLE ✕ (R)",
+    "hasReset": true,
+    "hasFallbackNote": false,
+    "preset": "title-snow-yogiferno",
+    "url": "file:///home/hatch/workspace/title-black-repro/tree/dist/index.html",
+    "afterKeyText": "►NEW GAME\nSETTINGS\nBACK TO TITLE (B)"
+  },
+  "consoleLogs": [
+    "API key should be set when using the Gemini API.",
+    "API key should be set when using the Gemini API.",
+    "API key should be set when using the Gemini API."
+  ],
+  "failedReqs": []
+}

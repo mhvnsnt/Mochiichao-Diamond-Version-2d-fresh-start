@@ -1,0 +1,23 @@
+{
+  "rowInfo": "TITLE SCREEN row not found",
+  "stored": null,
+  "rowAfter": "row gone",
+  "titleProbe": {
+    "imgs": [
+      {
+        "src": "ack-repro/tree/dist/assets/mochiichao-main-logo-BVWmfoDA.png",
+        "complete": true,
+        "naturalWidth": 764
+      },
+      {
+        "src": "epro/tree/dist/assets/m-heavensent-studios-logo-b2ZtfZzQ.png",
+        "complete": true,
+        "naturalWidth": 2000
+      }
+    ],
+    "vids": [],
+    "preset": null,
+    "hasReset": false,
+    "fallback": false
+  }
+}

@@ -1,0 +1,47 @@
+main: 977bbb357d89a75004efe0de91d3827c14787672 blobs: 10096
+walking: /home/hatch/workspace/presskey-work
+walking: /home/hatch/workspace/preset-build
+walking: /home/hatch/workspace/snow-fix
+walking: /home/hatch/workspace/preset-fix2
+walking: /home/hatch/workspace/mochiichao-work/title-bg-work
+walking: /home/hatch/workspace/mochiichao-work/title-biref-20261026
+walking: /home/hatch/workspace/mochiichao-work/title-press-settings-wiring
+walking: /home/hatch/workspace/mochiichao-work/yogiferno-title-scene
+walking: /home/hatch/workspace/mochiichao-work/batch1-title-anim
+walking: /home/hatch/workspace/phone-repro
+walking: /home/hatch/workspace/snow-repro
+walking: /home/hatch/workspace/presskey-repro
+walking: /home/hatch/workspace/mochiichao-work/title-creatures-9
+RESIDUAL MATCHED: 47418 KEPT: 1096
+matched bytes: 2493905588 (2378.4 MB)
+ KEEP: /home/hatch/workspace/presskey-work/.git
+ KEEP: /home/hatch/workspace/presskey-work/AGENTS.md
+ KEEP: /home/hatch/workspace/presskey-work/WORKLOG.md
+ KEEP: /home/hatch/workspace/presskey-work/docs/locked-versions.md
+ KEEP: /home/hatch/workspace/presskey-work/docs/research/color-neurochemistry-design.md
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/m-heavensent-studios-logo-official.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/m-heavensent-studios-logo-transparent.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/mochiichao-logo-draft-v1.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/mochiichao-logo-y2k-mixed-v3.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/mochiichao-logo-y2k-v2.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/mochiichao-main-logo-official.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/mochiichao-main-menu-v3-colors-logo-middle-v13.png
+ KEEP: /home/hatch/workspace/presskey-work/docs/ui-art-options/mochiichao-main-menu-with-logo-v12.png
+ KEEP: /home/hatch/workspace/presskey-work/public/assets/tiles/CREDITS.md
+ KEEP: /home/hatch/workspace/presskey-work/public/audio/mochiichao-boot-ui-art-option-c-melodic-logo.wav
+ KEEP: /home/hatch/workspace/presskey-work/sprite-art/animation/hurt/dorowani/dorowani.hurt.json
+ KEEP: /home/hatch/workspace/presskey-work/sprite-art/game-ready/strikechamp_unsuited_full/strikechamp_unsuited_full.manifest.locked.json
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/human-characters/in-game-sheets/battle-backs-2026-10-26/logo-tee-battle-back-2026-10-26.webp
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/sprite-atlases/animation/hurt/dorowani/dorowani.hurt.json
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/sprite-atlases/strikechamp_unsuited_full/strikechamp_unsuited_full.manifest.locked.json
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/ui/m-heavensent-studios-logo.png
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/ui/mochiichao-main-logo-official-band.png
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/ui/mochiichao-main-logo-v32-matched.png
+ KEEP: /home/hatch/workspace/presskey-work/src/assets/ui/mochiichao-main-logo.png
+ KEEP: /home/hatch/workspace/presskey-work/src/components/IntroSequence.tsx
+ KEEP: /home/hatch/workspace/presskey-work/src/components/game/DialogueBox.tsx
+ KEEP: /home/hatch/workspace/presskey-work/src/components/game/GameShell.tsx
+ KEEP: /home/hatch/workspace/presskey-work/src/components/game/IntroVideoCreatorScreen.tsx
+ KEEP: /home/hatch/workspace/presskey-work/src/components/game/MainMenuBackground.tsx
+ KEEP: /home/hatch/workspace/presskey-work/src/components/game/SettingsScreen.tsx
+RESIDUAL PASS DONE
