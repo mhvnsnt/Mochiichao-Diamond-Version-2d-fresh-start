@@ -1,0 +1,45 @@
+{
+ "character": "Player A",
+ "counted": "Player A 7/8 HELD \u2014 Held from checkpoint; Player A only is on main via PR #18. This data file does NOT change the count.",
+ "status": "STAGED, SHOW-FIRST, NOT PR'd, NOT WIRED, NOT LIVE (except Player A, on main via PR #18 per checkpoint)",
+ "atlas_verified_this_segment": {
+  "atlas": "player-a-atlas-64x64.png",
+  "atlas_size": [
+   256,
+   256
+  ],
+  "cells": 14,
+  "cell_names": [
+   "world_front",
+   "world_back",
+   "world_left",
+   "world_right",
+   "walk_down_idle",
+   "walk_down_step",
+   "walk_up_idle",
+   "walk_up_step",
+   "walk_left_idle",
+   "walk_left_step",
+   "walk_right_idle",
+   "walk_right_step",
+   "battle_back",
+   "portrait"
+  ],
+  "proportions": "chibi",
+  "source_sheets_from_manifest": [
+   "world 4-view v1",
+   "walk frames v1",
+   "battle back v1",
+   "portrait v1 (eye-colour drift noted, brown is canon)"
+  ],
+  "wiring_note_from_manifest": "Replace Player A placeholder silhouette in src/lib/humanSheets.ts with this atlas + manifest, same format as creature sheets in spriteSheets.ts. No other human slots changed in this batch.",
+  "atlas_png_verified_256x256_this_segment": true,
+  "atlas_size_note": "Some manifests omit atlas_size (recorded as null from the manifest); all 18 atlas PNGs were verified 256x256 by PIL this segment, and the PNG check is the authority."
+ },
+ "known_gaps_carried_forward_not_hidden": [
+  "Portrait eye colour drifted to teal/blue vs brown model/walk eyes \u2014 do NOT lock portrait eye colour as canon; correct via full-stack edit only, no hand edit."
+ ],
+ "count_method_note": "No numeric count is changed by this file. Prior checkpoint counts are held until the parent reconciles the data/special/world counting method, because no data file existed for these 18 before this segment. Battle-pack rule (checkpoint): every character eventually gets front AND back, for swapping / character-option use.",
+ "generation_method": "Staged atlas documentation only \u2014 no new generation in this file; model/sheet filenames are taken from the atlas manifest's source_sheets, not re-invented here.",
+ "mars_updates_2026_10_26_1415": "Technical call (AquariiOS 003, Chromejaww 005, Shellguard 039, Dreadtoise 040, Sproutle 55/68/64/45/55/31, Bug Catcher Rick = Squirmite 016), Iwao Earth+Chrome placement-open, and presets E-H / Champion handled by separate slices are recorded in mars-updates-2026-10-26-1415-applied.md; none of them changes this character's held count."
+}
