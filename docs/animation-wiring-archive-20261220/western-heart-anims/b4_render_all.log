@@ -1,0 +1,169 @@
+=== Chest_Open
+ACTION_FRANGE: (0.0, 32.79999923706055)
+FRAME 16
+WROTE previews/b4-ual2-Chest_Open.png
+=== ClimbUp_1m
+ACTION_FRANGE: (0.0, 16.0)
+FRAME 8
+WROTE previews/b4-ual2-ClimbUp_1m.png
+=== Consume
+ACTION_FRANGE: (0.0, 32.0)
+FRAME 16
+WROTE previews/b4-ual2-Consume.png
+=== Farm_Harvest
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Farm_Harvest.png
+=== Farm_PlantSeed
+ACTION_FRANGE: (0.0, 66.4000015258789)
+FRAME 33
+WROTE previews/b4-ual2-Farm_PlantSeed.png
+=== Farm_Watering
+ACTION_FRANGE: (0.0, 91.19999694824219)
+FRAME 45
+WROTE previews/b4-ual2-Farm_Watering.png
+=== Hit_Knockback
+ACTION_FRANGE: (0.0, 20.0)
+FRAME 10
+WROTE previews/b4-ual2-Hit_Knockback.png
+=== Idle_FoldArms_Loop
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Idle_FoldArms_Loop.png
+=== Idle_Lantern_Loop
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Idle_Lantern_Loop.png
+=== Idle_No_Loop
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Idle_No_Loop.png
+=== Idle_Rail_Call
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Idle_Rail_Call.png
+=== Idle_Rail_Loop
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Idle_Rail_Loop.png
+=== Idle_Shield_Break
+ACTION_FRANGE: (0.0, 25.60000228881836)
+FRAME 12
+WROTE previews/b4-ual2-Idle_Shield_Break.png
+=== Idle_Shield_Loop
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Idle_Shield_Loop.png
+=== Idle_TalkingPhone_Loop
+ACTION_FRANGE: (0.0, 70.4000015258789)
+FRAME 35
+WROTE previews/b4-ual2-Idle_TalkingPhone_Loop.png
+=== LayToIdle
+ACTION_FRANGE: (0.0, 36.79999923706055)
+FRAME 18
+WROTE previews/b4-ual2-LayToIdle.png
+=== Melee_Hook
+ACTION_FRANGE: (0.0, 11.199999809265137)
+FRAME 5
+WROTE previews/b4-ual2-Melee_Hook.png
+=== Melee_Hook_Rec
+ACTION_FRANGE: (0.0, 14.40000057220459)
+FRAME 7
+WROTE previews/b4-ual2-Melee_Hook_Rec.png
+=== NinjaJump_Idle_Loop
+ACTION_FRANGE: (0.0, 48.0)
+FRAME 24
+WROTE previews/b4-ual2-NinjaJump_Idle_Loop.png
+=== NinjaJump_Land
+ACTION_FRANGE: (0.0, 30.399999618530273)
+FRAME 15
+WROTE previews/b4-ual2-NinjaJump_Land.png
+=== NinjaJump_Start
+ACTION_FRANGE: (0.0, 23.19999885559082)
+FRAME 11
+WROTE previews/b4-ual2-NinjaJump_Start.png
+=== OverhandThrow
+ACTION_FRANGE: (0.0, 32.0)
+FRAME 16
+WROTE previews/b4-ual2-OverhandThrow.png
+=== Shield_Dash
+ACTION_FRANGE: (0.0, 26.400001525878906)
+FRAME 13
+WROTE previews/b4-ual2-Shield_Dash.png
+=== Shield_OneShot
+ACTION_FRANGE: (0.0, 20.0)
+FRAME 10
+WROTE previews/b4-ual2-Shield_OneShot.png
+=== Slide_Exit
+ACTION_FRANGE: (0.0, 12.0)
+FRAME 6
+WROTE previews/b4-ual2-Slide_Exit.png
+=== Slide_Loop
+ACTION_FRANGE: (0.0, 48.0)
+FRAME 24
+WROTE previews/b4-ual2-Slide_Loop.png
+=== Slide_Start
+ACTION_FRANGE: (0.0, 20.0)
+FRAME 10
+WROTE previews/b4-ual2-Slide_Start.png
+=== Sword_Block
+ACTION_FRANGE: (0.0, 29.600000381469727)
+FRAME 14
+WROTE previews/b4-ual2-Sword_Block.png
+=== Sword_Dash
+ACTION_FRANGE: (0.0, 37.60000228881836)
+FRAME 18
+WROTE previews/b4-ual2-Sword_Dash.png
+=== Sword_Heavy_Combo
+ACTION_FRANGE: (0.0, 104.0)
+FRAME 52
+WROTE previews/b4-ual2-Sword_Heavy_Combo.png
+=== Sword_Regular_A
+ACTION_FRANGE: (0.0, 10.399999618530273)
+FRAME 5
+WROTE previews/b4-ual2-Sword_Regular_A.png
+=== Sword_Regular_A_Rec
+ACTION_FRANGE: (0.0, 23.19999885559082)
+FRAME 11
+WROTE previews/b4-ual2-Sword_Regular_A_Rec.png
+=== Sword_Regular_B
+ACTION_FRANGE: (0.0, 12.80000114440918)
+FRAME 6
+WROTE previews/b4-ual2-Sword_Regular_B.png
+=== Sword_Regular_B_Rec
+ACTION_FRANGE: (0.0, 24.799999237060547)
+FRAME 12
+WROTE previews/b4-ual2-Sword_Regular_B_Rec.png
+=== Sword_Regular_C
+ACTION_FRANGE: (0.0, 48.0)
+FRAME 24
+WROTE previews/b4-ual2-Sword_Regular_C.png
+=== Sword_Regular_Combo
+ACTION_FRANGE: (0.0, 72.0)
+FRAME 36
+WROTE previews/b4-ual2-Sword_Regular_Combo.png
+=== TreeChopping_Loop
+ACTION_FRANGE: (0.0, 23.19999885559082)
+FRAME 11
+WROTE previews/b4-ual2-TreeChopping_Loop.png
+=== Walk_Carry_Loop
+ACTION_FRANGE: (0.0, 48.0)
+FRAME 24
+WROTE previews/b4-ual2-Walk_Carry_Loop.png
+=== Yes
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 30
+WROTE previews/b4-ual2-Yes.png
+=== Zombie_Idle_Loop
+ACTION_FRANGE: (0.0, 32.0)
+FRAME 16
+WROTE previews/b4-ual2-Zombie_Idle_Loop.png
+=== Zombie_Scratch
+ACTION_FRANGE: (0.0, 43.19999694824219)
+FRAME 21
+WROTE previews/b4-ual2-Zombie_Scratch.png
+=== Zombie_Walk_Fwd_Loop
+ACTION_FRANGE: (0.0, 32.0)
+FRAME 16
+WROTE previews/b4-ual2-Zombie_Walk_Fwd_Loop.png
+DONE

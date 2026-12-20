@@ -1,0 +1,175 @@
+{
+ "files": [
+  {
+   "path": "anims/show/INDEX.json",
+   "status": "downloaded",
+   "size": 4928
+  },
+  {
+   "path": "anims/show/CLIP-INDEX.json",
+   "status": "downloaded",
+   "size": 1949
+  },
+  {
+   "path": "anims/show/cape-jones/SOURCES.md",
+   "status": "downloaded",
+   "size": 767
+  },
+  {
+   "path": "moveset-library/animations/UAL-CC0.json",
+   "status": "downloaded",
+   "size": 2559
+  },
+  {
+   "path": "game/assets/anim/oss/community/wired-clips.json",
+   "status": "downloaded",
+   "size": 44836
+  },
+  {
+   "path": "lab/skeleton/canonical_skeleton.json",
+   "status": "downloaded",
+   "size": 1550
+  },
+  {
+   "path": "lab/skeleton/retarget_maps.json",
+   "status": "downloaded",
+   "size": 2275
+  },
+  {
+   "path": "tools/anim-retarget/bone_maps/cmu_to_wh.json",
+   "status": "downloaded",
+   "size": 1036
+  },
+  {
+   "path": "tools/anim-retarget/bone_maps/mixamo_to_wh.json",
+   "status": "downloaded",
+   "size": 2222
+  },
+  {
+   "path": "tools/anim-retarget/bone_maps/cmu_to_scarlett_def.json",
+   "status": "downloaded",
+   "size": 2156
+  },
+  {
+   "path": "assets/free-pull-1/quaternius/animations/UAL1_Standard.fbx",
+   "status": "downloaded",
+   "size": 24908124
+  },
+  {
+   "path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "status": "downloaded",
+   "size": 2459987
+  },
+  {
+   "path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.bin",
+   "status": "downloaded",
+   "size": 1587224
+  },
+  {
+   "path": "assets/free-pull-1/quaternius/animations/LICENSE",
+   "status": "downloaded",
+   "size": 7048
+  },
+  {
+   "path": "assets/free-pull-1/quaternius/gltf-animations/LICENSE",
+   "status": "downloaded",
+   "size": 7048
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/86_06.bvh",
+   "status": "downloaded",
+   "size": 7537985
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/14_01.bvh",
+   "status": "downloaded",
+   "size": 4227101
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/13_17.bvh",
+   "status": "downloaded",
+   "size": 3675245
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/144_09.bvh",
+   "status": "downloaded",
+   "size": 2572011
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/144_05.bvh",
+   "status": "downloaded",
+   "size": 2115639
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/144_20.bvh",
+   "status": "downloaded",
+   "size": 1717048
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/144_13.bvh",
+   "status": "downloaded",
+   "size": 1480910
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/135_11.bvh",
+   "status": "downloaded",
+   "size": 1874229
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/144_07.bvh",
+   "status": "downloaded",
+   "size": 1850576
+  },
+  {
+   "path": "assets/free-pull-1/cmu-mocap/fighting/144_26.bvh",
+   "status": "downloaded",
+   "size": 2512737
+  },
+  {
+   "path": "game/assets/anim/oss/community/144_05.fbx",
+   "status": "downloaded",
+   "size": 400012
+  },
+  {
+   "path": "game/assets/anim/oss/community/144_09.fbx",
+   "status": "downloaded",
+   "size": 454956
+  },
+  {
+   "path": "game/assets/anim/oss/community/144_13.fbx",
+   "status": "downloaded",
+   "size": 308732
+  },
+  {
+   "path": "game/assets/anim/oss/community/144_20.fbx",
+   "status": "downloaded",
+   "size": 348540
+  },
+  {
+   "path": "game/assets/anim/oss/community/144_28.fbx",
+   "status": "downloaded",
+   "size": 345324
+  },
+  {
+   "path": "game/assets/anim/oss/community/86_01.fbx",
+   "status": "downloaded",
+   "size": 604732
+  },
+  {
+   "path": "game/assets/anim/oss/community/86_06.fbx",
+   "status": "downloaded",
+   "size": 1177836
+  },
+  {
+   "path": "game/assets/anim/oss/community/88_06.fbx",
+   "status": "downloaded",
+   "size": 111612
+  },
+  {
+   "path": "game/assets/anim/oss/community/90_05.fbx",
+   "status": "downloaded",
+   "size": 144508
+  }
+ ],
+ "total_bytes_counted": 62493442
+}

@@ -1,0 +1,95 @@
+{
+ "files": [
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu",
+   "status": "DIR",
+   "entries": [
+    "02_01.bvh",
+    "02_03.bvh",
+    "07_01.bvh",
+    "13_01.bvh",
+    "13_05.bvh",
+    "13_09.bvh",
+    "13_14.bvh",
+    "13_26.bvh",
+    "13_29.bvh",
+    "140_06.bvh",
+    "140_07.bvh",
+    "18_08.bvh",
+    "18_10.bvh",
+    "MANIFEST.md"
+   ]
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "assets/free-pull-1/cmu-mocap/fighting/17_10.bvh",
+   "status": "downloaded",
+   "size": 2106429,
+   "got": 2106429
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "assets/free-pull-1/cmu-mocap/fighting/143_23.bvh",
+   "status": "downloaded",
+   "size": 621290,
+   "got": 621290
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "assets/free-pull-1/cmu-mocap/fighting/143_24.bvh",
+   "status": "downloaded",
+   "size": 761432,
+   "got": 761432
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "assets/free-pull-1/cmu-mocap/fighting/135_04.bvh",
+   "status": "downloaded",
+   "size": 994158,
+   "got": 994158
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "assets/free-pull-1/cmu-mocap/fighting/135_07.bvh",
+   "status": "downloaded",
+   "size": 1119538,
+   "got": 1119538
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "assets/free-pull-1/cmu-mocap/fighting/135_09.bvh",
+   "status": "downloaded",
+   "size": 1629354,
+   "got": 1629354
+  },
+  {
+   "repo": "mhvnsnt/western-heart",
+   "path": "tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh",
+   "status": "downloaded",
+   "size": 58629,
+   "got": 58629
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/13_26.bvh",
+   "status": "downloaded",
+   "size": 2288964,
+   "got": 2288964
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/18_10.bvh",
+   "status": "downloaded",
+   "size": 1371839,
+   "got": 1371839
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/13_14.bvh",
+   "status": "downloaded",
+   "size": 1824950,
+   "got": 1824950
+  }
+ ]
+}
