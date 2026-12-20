@@ -1,0 +1,40 @@
+{
+  "probe": {
+    "imgs": [
+      {
+        "src": "h/workspace/title-black-repro/tree/dist/assets/mochiichao-main-logo-BVWmfoDA.png",
+        "complete": true,
+        "naturalWidth": 764,
+        "rect": [
+          441,
+          85,
+          398,
+          234
+        ]
+      },
+      {
+        "src": "kspace/title-black-repro/tree/dist/assets/m-heavensent-studios-logo-b2ZtfZzQ.png",
+        "complete": true,
+        "naturalWidth": 2000,
+        "rect": [
+          517,
+          417,
+          246,
+          246
+        ]
+      }
+    ],
+    "vids": [],
+    "canvases": [],
+    "bodyBg": "rgb(5, 8, 16)",
+    "text": "✦ DIAMOND VERSION ✦",
+    "hasReset": false,
+    "hasFallbackNote": false,
+    "preset": null,
+    "url": "file:///home/hatch/workspace/title-black-repro/tree/dist/index.html"
+  },
+  "consoleLogs": [
+    "API key should be set when using the Gemini API."
+  ],
+  "failedReqs": []
+}
