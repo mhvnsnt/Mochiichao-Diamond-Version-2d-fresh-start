@@ -1,0 +1,34 @@
+{
+  "t0": "✦ DIAMOND VERSION ✦",
+  "menuText": "►NEW GAME\nSETTINGS\nBACK TO TITLE (B)",
+  "clickedSettings": "clicked BUTTON",
+  "settingsText": "SETTINGS\nPokemon layout, Y2K skin — full screen, not a popup\n✦ ♥ ★ ✦ ♥ ★ ✦ ♥ ★\n► TEXT SPEED\nMID\nBATTLE SCENE\nON\nBATTLE STYLE\nSHIFT\nSOUND\nSTEREO\nBUTTON MODE\nNORMAL\nFRAME\nFrame 1 — Main panel\nFONT SETTINGS\nYagiza / Pokemon Base (Default) / Pokemon Base (Default)\nMENU CREATOR\nOPEN ►\nSKIN — PC STORAGE\nDefault\nSKIN — TEAM (PARTY)\nDefault\nSKIN — SAVE FILES\nDefault\nSKIN — BATTLE HUD\nDefault\nSKIN — DIALOGUE\nDefault\nTITLE SCREEN\nLocked Default\nRESET TITLE SCREEN\nLOCKED\nRESTORE LOCKED V32\nRESTORE ►\nMUSIC MIXER\nOPEN ►\nSOUND CREATOR\nOPEN ►\nMUSIC CREATOR\nOPEN ►\nCANCEL\nSAVE + EXIT\nDialogue typewriter speed. SLOW 45ms / MID 18ms / FAST 6ms per character.\nMenu Layouts — swappable by generation\nDefault is gen5 (Black 2, most recent gen) for every menu. A per-menu pick beats the global preset; a global preset beats the default. Changing one menu never changes another. Title is not here: the locked title default is never touched by this editor.\nGlobal preset (all menus without their own pick) \ngen5 default\ngen1 for all\ngen2 for all\ngen3 for all\ngen4 for all\ngen5 for all\nBattle menu — now: gen5.battle (gen5-default)\nLayout \ngen1.battle — corner-panel-2x2\ngen2.battle — corner-panel-2x2\ngen3.battle — grid-2x2\ngen4.battle — bottom-screen-touch-2x2\ngen5.battle — bottom-screen-touch-2x2\nAlignment \nCatalogue default\nLeft\nCentre\nRight\nRow spacing (px) \n Help bar\nGrid columns \nLive preview (dummy data) — gen5.battle · bottom-screen-touch-2x2\nRow 1\nRow 2\nRow 3\nRow 4\nReset to gen5 default\nDelete custom overrides\nPause menu — now: gen5.pause (gen5-default)\nLayout \ngen1.pause — single-column-list\ngen2.pause — single-column-list\ngen3.pause — single-column-list\ngen4.pause — single-column-list\ngen5.pause — single-column-list\nAlignment \nCatalogue default\nLeft\nCentre\nRight\nRow spacing (px) \n Help bar\nLive preview (dummy data) — gen5.pause · single-column-list\nRow 1\nRow 2\nRow 3\nRow 4\nReset to gen5 default\nDelete custom overrides\nBag menu — now: gen5.bag (gen5-default)\nLayout \ngen1.bag — single-column-li",
+  "titleRow": [
+    "HTML :: SETTINGS | Pokemon layout, Y2K skin — full screen, not a popup | ✦ ♥ ★ ✦ ♥ ★ ✦ ♥ ★ | ► TEXT SPEED | MID | BATTLE SCENE | ON | BATTLE STYLE | SHIFT | SOUND | STE",
+    "BODY :: SETTINGS | Pokemon layout, Y2K skin — full screen, not a popup | ✦ ♥ ★ ✦ ♥ ★ ✦ ♥ ★ | ► TEXT SPEED | MID | BATTLE SCENE | ON | BATTLE STYLE | SHIFT | SOUND | STE",
+    "DIV :: SETTINGS | Pokemon layout, Y2K skin — full screen, not a popup | ✦ ♥ ★ ✦ ♥ ★ ✦ ♥ ★ | ► TEXT SPEED | MID | BATTLE SCENE | ON | BATTLE STYLE | SHIFT | SOUND | STE",
+    "DIV :: SETTINGS | Pokemon layout, Y2K skin — full screen, not a popup | ✦ ♥ ★ ✦ ♥ ★ ✦ ♥ ★ | ► TEXT SPEED | MID | BATTLE SCENE | ON | BATTLE STYLE | SHIFT | SOUND | STE"
+  ],
+  "cycle": "clicked cycle button: ► TEXT SPEED\nMID",
+  "storedAfter": null,
+  "back": "clicked BACK: SAVE + BACK TO MAIN MENU",
+  "menuText2": "►NEW GAME\nSETTINGS\nBACK TO TITLE (B)",
+  "backToTitle": "clicked BACK TO TITLE",
+  "titleProbe": {
+    "imgs": [
+      {
+        "src": "ack-repro/tree/dist/assets/mochiichao-main-logo-BVWmfoDA.png",
+        "complete": true,
+        "naturalWidth": 764
+      },
+      {
+        "src": "epro/tree/dist/assets/m-heavensent-studios-logo-b2ZtfZzQ.png",
+        "complete": true,
+        "naturalWidth": 2000
+      }
+    ],
+    "vids": [],
+    "preset": null,
+    "text": "✦ DIAMOND VERSION ✦"
+  }
+}
