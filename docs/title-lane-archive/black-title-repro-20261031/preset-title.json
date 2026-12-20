@@ -1,0 +1,31 @@
+{
+  "imgs": [
+    {
+      "src": "e-black-repro/tree/dist/assets/title-bg-snow-v2-L1itlabG.png",
+      "complete": true,
+      "naturalWidth": 1600
+    },
+    {
+      "src": "ack-repro/tree/dist/assets/mochiichao-main-logo-BVWmfoDA.png",
+      "complete": true,
+      "naturalWidth": 764
+    },
+    {
+      "src": "epro/tree/dist/assets/m-heavensent-studios-logo-b2ZtfZzQ.png",
+      "complete": true,
+      "naturalWidth": 2000
+    }
+  ],
+  "vids": [
+    {
+      "src": "pro/tree/dist/assets/yogiferno-title-anim-final-ujoB_BFk.mp4",
+      "readyState": 4,
+      "error": null,
+      "paused": false
+    }
+  ],
+  "canvases": 1,
+  "preset": "title-snow-yogiferno",
+  "hasReset": true,
+  "fallback": false
+}
