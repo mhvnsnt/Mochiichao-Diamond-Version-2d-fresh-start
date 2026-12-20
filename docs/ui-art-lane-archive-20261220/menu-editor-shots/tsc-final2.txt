@@ -1,0 +1,3 @@
+src/components/views/GardenView.tsx(192,208): error TS2353: Object literal may only specify known properties, and 'raceWins' does not exist in type 'GardenCreature'.
+src/components/views/GardenView.tsx(193,208): error TS2353: Object literal may only specify known properties, and 'sparWins' does not exist in type 'GardenCreature'.
+src/components/views/GardenView.tsx(203,55): error TS2353: Object literal may only specify known properties, and 'egg' does not exist in type 'GardenCreature'.

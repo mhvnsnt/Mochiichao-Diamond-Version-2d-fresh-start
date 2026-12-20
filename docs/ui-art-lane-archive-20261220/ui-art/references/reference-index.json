@@ -1,0 +1,56 @@
+{
+  "dorowani": {
+    "sheet": "dorowani/dorowani_sheet_v1.webp",
+    "size": [
+      1920,
+      1280
+    ],
+    "crop": "/home/hatch/workspace/mochiichao-work/ui-art/references/dorowani-front-reference.png",
+    "palette": [
+      "#f2f0ee",
+      "#cfeff9",
+      "#f1efed",
+      "#f1efee",
+      "#f0eeec",
+      "#f1f1ee",
+      "#d0f0fa",
+      "#f0f0ee"
+    ]
+  },
+  "gabu": {
+    "sheet": "gabu/gabu_sheet_v1.webp",
+    "size": [
+      1920,
+      1280
+    ],
+    "crop": "/home/hatch/workspace/mochiichao-work/ui-art/references/gabu-front-reference.png",
+    "palette": [
+      "#f7e59b",
+      "#7cbeba",
+      "#f8efe2",
+      "#fbf2e3",
+      "#f8eee2",
+      "#7dbeba",
+      "#f3ebde",
+      "#f8e69e"
+    ]
+  },
+  "mochii": {
+    "sheet": "mochii/media-generation-mochii-sheet-v1-0-65de801c-ae7a-43be-a175-e256a7acc5ca.webp",
+    "size": [
+      1600,
+      1600
+    ],
+    "crop": "/home/hatch/workspace/mochiichao-work/ui-art/references/mochii-front-reference.png",
+    "palette": [
+      "#53bef5",
+      "#51bff5",
+      "#52bef5",
+      "#52bff5",
+      "#54bff6",
+      "#53bef4",
+      "#52c0f6",
+      "#53bef6"
+    ]
+  }
+}
