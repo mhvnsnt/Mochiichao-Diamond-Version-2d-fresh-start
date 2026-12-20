@@ -1,0 +1,3371 @@
+{
+ "format": "mochiichao-wiring-manifest/1",
+ "batch": "Stage 2 Batch 1 + Batch 2 + Batch 3 + Batch 4 + Batch 5 + Batch 6 + Batch 7 + Batch 8",
+ "date": "2026-10-25",
+ "source_repo": "mhvnsnt/western-heart",
+ "staging_dir": "western-heart-anims/staging (mirrors repo subpaths)",
+ "authority": "western-heart-anims/INVENTORY.md \u00a75 pull order and status rules; unknown origin defaults to RESTRICTED",
+ "guardrails_applied": "No baked cape-jones GLBs, no roster/game-model GLBs, no T3/T7/teardown banks, no WWF/WMXIX/Urban Reign banks, no arena/stage assets, no textures, no music. No repo clone. No file over 30 MB pulled (largest pulled: UAL1_Standard.fbx 24,908,124 bytes). No push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched.",
+ "characters": {
+  "human-player": "Generic human player slot (NOT a named roster creature)",
+  "human-npc": "Generic human NPC slot (NOT a named roster creature)"
+ },
+ "action_vocabulary": [
+  "idle",
+  "walk",
+  "run",
+  "guard",
+  "attack-<name>",
+  "hit",
+  "faint",
+  "intro",
+  "reaction-<name>",
+  "talk",
+  "wave",
+  "sit",
+  "attack-roundhouse-kick",
+  "attack-knee",
+  "attack-spin",
+  "attack-spin-kick",
+  "attack-jump-kick",
+  "dance",
+  "crouch",
+  "crouch-walk",
+  "jog",
+  "jump",
+  "jump-start",
+  "jump-land",
+  "roll",
+  "swim",
+  "swim-idle",
+  "drive",
+  "kneel",
+  "push",
+  "interact",
+  "pickup",
+  "sit-enter",
+  "sit-exit",
+  "idle-hold",
+  "attack-pistol-aim",
+  "attack-pistol-idle",
+  "attack-pistol-reload",
+  "attack-sword",
+  "attack-sword-idle",
+  "attack-spell-enter",
+  "attack-spell-exit",
+  "attack-spell-idle",
+  "attack-spell-shoot",
+  "walk-formal",
+  "interact-chest",
+  "climb",
+  "consume",
+  "farm-harvest",
+  "farm-plant",
+  "farm-water",
+  "hit-knockback",
+  "idle-foldarms",
+  "idle-lantern",
+  "call",
+  "idle-lean",
+  "shield-break",
+  "idle-shield",
+  "talk-phone",
+  "rise",
+  "attack-hook",
+  "attack-hook-recover",
+  "idle-ninja",
+  "throw",
+  "shield-dash",
+  "attack-shield-bash",
+  "slide",
+  "slide-start",
+  "slide-exit",
+  "guard-sword",
+  "attack-sword-dash",
+  "attack-sword-heavy",
+  "attack-sword-recover",
+  "attack-sword-combo",
+  "farm-chop",
+  "walk-carry",
+  "reaction-yes",
+  "idle-zombie",
+  "attack-zombie-scratch",
+  "walk-zombie",
+  "drink",
+  "sit-couch",
+  "reaction-no",
+  "attack-pistol-shoot",
+  "idle-look"
+ ],
+ "bone_mapping": {
+  "target_skeleton": "WH-Canonical-22 (lab/skeleton/canonical_skeleton.json, 22 bones, Mixamo-compatible names, Y-up)",
+  "cmu_to_wh": "staging/tools/anim-retarget/bone_maps/cmu_to_wh.json (CMU LowerBack/Spine/Spine1 -> WH Spine/Spine1/Spine2; fingers and hip-joint helpers dropped)",
+  "mixamo_to_wh": "staging/tools/anim-retarget/bone_maps/mixamo_to_wh.json (52-bone, strips mixamo: prefix)",
+  "retarget_maps": "staging/lab/skeleton/retarget_maps.json",
+  "note": "These maps are the documented retarget path (tools/anim-retarget/retarget_rot.py, the cape-jones-proven path). No retarget was performed in this batch."
+ },
+ "retarget_pending_creatures": {
+  "dorowani": "NOT wired. No Dorowani/Gabu clip is claimed retargeted. Humanoid clips are retarget-pending to Dorowani/Gabu until the rigging coordinator (owner of sprites-bake/rigged/) confirms their skeleton matches WH-Canonical-22 and a render on the creature rig proves it.",
+  "gabu": "NOT wired. Same as Dorowani."
+ },
+ "index_files_pulled": [
+  "staging/anims/show/INDEX.json (slot->CMU source map; baked arrays stale per inventory)",
+  "staging/anims/show/CLIP-INDEX.json (6 planned scenes)",
+  "staging/anims/show/cape-jones/SOURCES.md (CMU credit + T7-Alisa rig note; the reason the baked GLBs stay RESTRICTED)",
+  "staging/moveset-library/animations/UAL-CC0.json (86-clip CC0 map; UAL2 pulled in batch 4 from AshLane-prototype (see library_files_pulled))",
+  "staging/game/assets/anim/oss/community/wired-clips.json (55-move map, all retarget_status=pending-gpu-retarget, clip_trim/hit_frame UNMAPPED)"
+ ],
+ "library_files_pulled": [
+  "staging/assets/free-pull-1/quaternius/animations/UAL1_Standard.fbx (24,908,124 bytes; library file, clips enumerated via its glTF mirror, not individually previewed)",
+  "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf + .bin (46 animations incl. A_TPose; the 8 previewed Quaternius clips are named in `clips`)",
+  "staging-ual2/public/motion/ual/UAL2_Standard.glb (7,914,300 bytes; Quaternius UAL2, CC0, 43 animations incl. A_TPose; 41 wired in batch 4, A_TPose + Idle_No_Loop not wired) + LICENSE.txt (124 bytes)"
+ ],
+ "clips": [
+  {
+   "id": "quat-idle",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/idle.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing idle, arms relaxed. glTF carries its own mesh in the render; retarget to WH-Canonical-22 still pending.",
+   "frames": "0-60"
+  },
+  {
+   "id": "quat-walk",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "walk",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Walk_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/walk.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Walk stride, one leg forward / one back.",
+   "frames": "0-32"
+  },
+  {
+   "id": "quat-run",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "run",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sprint_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/run.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Forward-leaning sprint stride. Jog_Fwd_Loop not wired (not previewed).",
+   "frames": "0-16"
+  },
+  {
+   "id": "quat-talk",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "talk",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Idle_Talking_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/talk.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Hands raised, gesturing; distinct from idle.",
+   "frames": "0-70"
+  },
+  {
+   "id": "quat-sit",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sitting_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/sit.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Seated, knees bent, hands on thighs.",
+   "frames": "0-40"
+  },
+  {
+   "id": "quat-hit",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "hit",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Hit_Chest",
+   "verification": "partial-direct-preview",
+   "preview": "previews/hit.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Only a slight flinch/recoil at frame 4 of 8; present but subtle, not a dramatic hit reaction.",
+   "frames": "0-8"
+  },
+  {
+   "id": "quat-faint",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "faint",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Death01",
+   "verification": "verified-direct-preview",
+   "preview": "previews/faint.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Flat on back, arms out, at frame 45 of 57.",
+   "frames": "0-57"
+  },
+  {
+   "id": "quat-attack-punch",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Punch_Jab",
+   "verification": "verified-direct-preview",
+   "preview": "previews/attack-punch-quaternius.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Fists up in boxing guard, one fist forward at frame 12 of 20.",
+   "frames": "0-20"
+  },
+  {
+   "id": "cmu-attack-punch-14-01",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/14_01.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/14_01.bvh",
+   "bytes": 4227101,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "14_01 (Boxing)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/attack-punch.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "One arm fully extended horizontally, other tucked; frame 4235 of 5595.",
+   "frames": "1-5595"
+  },
+  {
+   "id": "cmu-attack-punch-144-20",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/144_20.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/144_20.bvh",
+   "bytes": 1717048,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "144_20 (Punch sequence)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-cmu-14420-971-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH 4 UPGRADE: verified-direct-preview on its OWN BVH renders (not the FBX twin). Arm-extension hunt (right-arm peaks, frame 0 T-pose ignored): frame 971 (Blender frame; hunt index 970) side render shows one arm fully extended forward horizontally, other hand tucked at chest, fighting stance (right-arm shoulder-hand 9.9, reach 10.8). Diag render b4-cmu-14420-971.png also kept. Was family-verified in batches 1-3. retarget_status still pending.",
+   "frames": "1-2271"
+  },
+  {
+   "id": "cmu-attack-punch-144-13",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/144_13.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/144_13.bvh",
+   "bytes": 1480910,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "144_13 (Punch sequence)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-cmu-14413-855-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH 4 UPGRADE: verified-direct-preview on its OWN BVH renders (not the FBX twin). Arm-extension hunt (left-arm peaks, frame 0 T-pose ignored): frame 855 (Blender frame; hunt index 854) side render shows one arm fully extended forward horizontally, other arm bent up, fighting stance (left-arm shoulder-hand 9.3, reach 11.1). Diag render b4-cmu-14413-855.png reads as guard-ish (arms bent, hand near face), so the SIDE render is the verification frame, same camera lesson as batch 1/2 kicks. Was family-verified in batches 1-3. retarget_status still pending.",
+   "frames": "1-1947"
+  },
+  {
+   "id": "cmu-attack-karate-kick-135-11",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-karate-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/135_11.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/135_11.bvh",
+   "bytes": 1874229,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "135_11 (Karate, yoko-geri)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/attack-karate-kick.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Leg fully extended horizontally, body leaning; clear kick extension at frame 350 of 2447. This is the batch's verified kick representative.",
+   "frames": "1-2447"
+  },
+  {
+   "id": "cmu-attack-block-144-26",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-block",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/144_26.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/144_26.bvh",
+   "bytes": 2512737,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "144_26 (Block)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/attack-block-14426.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Both feet planted wide, forearms up in front of torso, one forearm horizontal across; frame 1674 of 3348.",
+   "frames": "1-3348"
+  },
+  {
+   "id": "cmu-attack-block-144-07",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-block",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/144_07.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/144_07.bvh",
+   "bytes": 1850576,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "144_07 (Block)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/attack-block-14407b.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Forearms crossed in front of torso, feet planted (one foot slightly lifted); frame 613 of 2449. Second block frame at 0.5 (attack-block.png) was less clean, so 144_26 is the preferred block.",
+   "frames": "1-2449"
+  },
+  {
+   "id": "cmu-attack-mixed-86-06",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-mixed",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/86_06.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/86_06.bvh",
+   "bytes": 7537985,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "86_06 (Kicking / punching / knee)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/attack-mixed.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Knee raised in a knee-strike chamber, arms in fighting pose; frame 3777 of 9940. Long multi-move sequence: needs trimming before use as a single move.",
+   "frames": "1-9940"
+  },
+  {
+   "id": "fbx-attack-punch-144-20",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/144_20.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/144_20.fbx",
+   "bytes": 348540,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: Punch_Sequence, retarget pending-gpu-retarget, clip_trim/hit_frame UNMAPPED)",
+   "clip_name": "144_20.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b3-fbxjoint-14420-308-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Blender FBX import of its 144_05 twin produced a disjointed stick figure (attack-front-kick-fbx.png), so NO FBX clip is claimed eye-verified. Motion verified via the BVH take of the same number; FBX itself needs a clean import/retarget pass. BATCH 3 UPGRADE: verified-joint-render on its OWN joint render (frame 308, SIDE camera): arm fully extended forward horizontally, other hand tucked at chest, fighting stance (forward-hand 52.0 units, arm ext 49.5). The diag render of the same frame foreshortens the punch (same camera lesson as batch 1/2 kicks), so the side render is the verification frame. NOT claimed on any BVH twin."
+  },
+  {
+   "id": "fbx-attack-punch-144-13",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/144_13.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/144_13.fbx",
+   "bytes": 308732,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: Left_Punch_Sequence001, retarget pending)",
+   "clip_name": "144_13.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b3-fbxjoint-144_13-311.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "See fbx-attack-punch-144-20 note; BVH counterpart take verified at family level. BATCH 3 UPGRADE: verified-joint-render on its OWN joint render (frame 311, diag): one arm fully extended forward horizontally in a punch, other arm bent, wide fighting stance (forward-hand 51.1 units, arm ext 47.2). Side render b3-fbxjoint-14413-311-side.png also kept. Diag frame 466 reads as a fighting stance, 437 as a step; 311 is the verification frame. NOT claimed on any BVH twin."
+  },
+  {
+   "id": "fbx-attack-mixed-86-01",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-mixed",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/86_01.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/86_01.fbx",
+   "bytes": 604732,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: jumps kicks and punches, mixed sequence, trim required, retarget pending)",
+   "clip_name": "86_01.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b3-fbxjoint-86_01-587.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Mixed sequence, trim required; not individually previewed. BATCH 3 UPGRADE: verified-joint-render on its OWN joint render (frame 587, diag): one arm fully extended forward horizontally, other arm tucked, fighting stance (forward-hand 48.5, arm ext 49.8). Mixed sequence still needs a trim before single-move use (wired-clips.json: jumps kicks and punches, trim required). The 838 foot-height frame was rendered but is NOT claimed as a clean kick read. NOT claimed on any BVH twin."
+  },
+  {
+   "id": "fbx-attack-mixed-86-06",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-mixed",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/86_06.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/86_06.fbx",
+   "bytes": 1177836,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: knee kicking, mixed sequence, trim required, retarget pending)",
+   "clip_name": "86_06.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b3-fbxjoint-86_06-878.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BVH twin 86_06 directly previewed as attack-mixed; FBX itself not eye-verified. BATCH 3 UPGRADE: verified-joint-render on its OWN joint renders: frame 878 (diag) shows a leg fully straight, extended horizontally forward, standing leg planted (right foot 82.7 units high, leg ext 1.00); frame 1505 shows a double-arm forward strike (both hands forward 53.9/60.6 units). Mixed sequence still needs a trim before single-move use. NOT claimed on the BVH twin (which is separately wired as attack-mixed)."
+  },
+  {
+   "id": "cmu-attack-front-kick-144-05",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-front-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/144_05.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/144_05.bvh",
+   "bytes": 2115639,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "144_05 (Front kick)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-fk-14405-802-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Leg straight, extended up-forward, foot above head height; standing leg planted. Batch 1 read this frame as a knee chamber because the kick points at the batch-1 camera and foreshortens; the side view (render_frame2.py, preset side) resolves it as extension. Batch-1 frame number was the same (0.287 of 2787 = frame 802).",
+   "frames": "1-2787 (preview 802)"
+  },
+  {
+   "id": "cmu-attack-front-kick-144-09",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-front-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/144_09.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/144_09.bvh",
+   "bytes": 2572011,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "144_09 (Front kick)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-fk-14409-1960-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Leg fully straight, extended up-forward, foot high; standing leg planted. Side view resolves the batch-1 chamber read (same foreshortening cause as 144_05).",
+   "frames": "1-3383 (preview 1960)"
+  },
+  {
+   "id": "cmu-guard-13-17",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "guard",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/13_17.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh",
+   "bytes": 3675245,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_17 (Boxing) TRIMMED guard hold",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-guard-1317-3236.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "TRIM, NOT WHOLE FILE: low-motion window 3176-3296 (mean joint speed 0.10, hands ~2 units below head = face height), preview frame 3236 shows feet planted, fists up in front of face/chest, torso upright. The whole 13_17 file is a boxing sequence and must NOT be used as guard. Also the cape-jones guard source per SOURCES.md.",
+   "frames": "3176-3296 TRIM (preview 3236)"
+  },
+  {
+   "id": "cmu-attack-front-kick-135-04",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-front-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/135_04.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/135_04.bvh",
+   "bytes": 994158,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "135_04 (Karate, mae-geri)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-kick-13504-582-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Mae-geri front kick: leg extended horizontally forward, foot at hip height, standing leg planted. Second apex at frame 812 (right leg, up-forward diagonal, preview b2-kick-13504-812-side.png).",
+   "frames": "1-1317 (preview 582; second apex 812)"
+  },
+  {
+   "id": "cmu-attack-roundhouse-kick-135-07",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-roundhouse-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/135_07.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/135_07.bvh",
+   "bytes": 1119538,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "135_07 (Karate, mawashi-geri)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-kick-13507-443-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Mawashi-geri roundhouse: leg fully straight, extended up-forward (foot 27.5 units high, knee 180 deg at apex). Second apex at frame 773 (right leg, preview b2-kick-13507-773-side.png).",
+   "frames": "1-1473 (preview 443; second apex 773)"
+  },
+  {
+   "id": "cmu-attack-punch-17-10",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/17_10.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/17_10.bvh",
+   "bytes": 2106429,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "17_10 (Boxing)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-punch-1710-2160.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "One arm fully extended horizontally, other bent; feet in fighting stance. Right-arm extension peak (ext 0.967, reach 12.0).",
+   "frames": "1-2784 (preview 2160)"
+  },
+  {
+   "id": "cmu-attack-punch-143-23",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/143_23.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/143_23.bvh",
+   "bytes": 621290,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "143_23 (Punching / kicking)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-punch-14323-227.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Arm fully extended horizontally at frame 227 (left-arm ext 0.986); second punch at 694 (right arm, preview b2-punch-14323-694.png). NOTE: this take's feet never leave the ground (max foot height 0.7 units over 815 frames) \u2014 it is punching only, despite the inventory's 'punching/kicking' label; no kick is wired from it. Mid-frame 407 reads as a fighting stance, not a punch.",
+   "frames": "1-815 (preview 227; second punch 694)"
+  },
+  {
+   "id": "cmu-attack-punch-135-09",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/135_09.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/135_09.bvh",
+   "bytes": 1629354,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "135_09 (Karate, oi-zuki)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-punch-13509-984.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Oi-zuki lunge punch: arm extended forward, lunge stance, other arm bent. Preview 984; frame 522 also reads as a punch (preview b2-punch-13509-522.png).",
+   "frames": "1-2151 (preview 984; also 522)"
+  },
+  {
+   "id": "cmu-attack-knee-143-24",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-knee",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/143_24.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/143_24.bvh",
+   "bytes": 761432,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "143_24 (Punching / kicking)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-kick-14324-295-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Knee raise, NOT a full extension: thigh forward, knee bent, foot at mid height (max foot height 15.8 units, knee ~85 deg at peak). The second leg event at frame 621 reads as a low extended leg in a leaning pose, not a clean kick apex (preview b2-kick-14324-621-side.png), so no kick is wired from this take \u2014 only the knee.",
+   "frames": "1-1006 (preview 295)"
+  },
+  {
+   "id": "cmu-dance-lambada",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "dance",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh",
+   "staged_path": "staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh",
+   "bytes": 58629,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "cmu_55_02_lambada_loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-dance-lambada-36.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Dance loop: arms wide (one raised), stepping legs, hips in a dance step. 72-frame loop at 24 fps (frame time 0.0417), mid-frame 36. New action word 'dance' (social/NPC use, not combat).",
+   "frames": "1-72 (preview 36)"
+  },
+  {
+   "id": "cj-wave-13-26",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "wave",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/13_26.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/13_26.bvh",
+   "bytes": 2288964,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_26 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-wave-1326-1350.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones: the baked cape-jones wave.glb was NEVER pulled (RESTRICTED, T7-Alisa-derived rig). Raised-arm greeting pose at frame 1350 (between hand peaks 1291/1377, hand near head height). Slot mapping: western-heart anims/show/INDEX.json wave <- cape-jones 13_26.bvh, corroborated by SOURCES.md.",
+   "frames": "1-3029 (preview 1350)"
+  },
+  {
+   "id": "cj-reaction-anger-18-10",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "reaction-anger",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/18_10.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/18_10.bvh",
+   "bytes": 1371839,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "18_10 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-anger-1810-1522.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked react_anger.glb never pulled (RESTRICTED). Agitated wide-arm gesture at frame 1522: arms thrown out, one hand raised near face, wide stance. Honest limit: a stick figure has no face, so 'anger' rests on this gesture plus the WH INDEX react_anger <- 18_10 slot mapping, not on a facial read.",
+   "frames": "1-1806 (preview 1522)"
+  },
+  {
+   "id": "cj-reaction-laugh-13-14",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "reaction-laugh",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/13_14.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/13_14.bvh",
+   "bytes": 1824950,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_14 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b2-laugh-1314-1168.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked react_laugh.glb never pulled (RESTRICTED). Arms-up exuberant gesture at frame 1168 (left hand above head height), head tilted; frame 901 is a hand-speed burst (preview b2-laugh-1314-901.png). 'Laugh' rests on this gesture plus the WH INDEX react_laugh <- 13_14 slot mapping (no facial read on a stick figure).",
+   "frames": "1-2425 (preview 1168; also 901)"
+  },
+  {
+   "id": "fbx-attack-front-kick-144-05",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-front-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/144_05.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/144_05.fbx",
+   "bytes": 400012,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: kick base, clip_trim/hit_frame UNMAPPED)",
+   "clip_name": "144_05.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b2-fbxjoint-14405-146-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "JOINT RENDER, not head->tail: the FBX skeleton stores hip/abdomen/neck/buttock bones with use_connect=False and rest offsets that do not meet (rest: hip tail z=98.26 vs abdomen head z=105.49), so a head->tail stick render draws a torso/leg gap (diagnostic preview b2-fbx-14405-348.png). That is a file-layout property, NOT an import-setting issue (default import, scale/axis correct; leg/arm chains are connected in pose) and NOT a bad conversion (rotations intact: right-foot height peaks 136-141 units at frames 146/202). Side joint render at 146 shows the leg extended up-forward, nearly straight, foot high; second apex 202 (preview b2-fbxjoint-14405-202-side.png). BVH twin 144_05 is separately wired as cmu-attack-front-kick-144-05; this FBX entry is NOT claimed verified on the BVH twin \u2014 it has its own joint render.",
+   "frames": "1-697 (preview 146; second apex 202)"
+  },
+  {
+   "id": "fbx-attack-front-kick-144-09",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-front-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/144_09.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/144_09.fbx",
+   "bytes": 454956,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: kick base, clip_trim/hit_frame UNMAPPED)",
+   "clip_name": "144_09.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b2-fbxjoint-14409-491-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "JOINT RENDER (same FBX rest-gap cause as 144_05; see that entry). Raised-leg extension peak: frame 491, ext 0.995, foot 144.7 units high; side joint render shows the leg fully straight, extended up-forward. BVH twin 144_09 is separately wired; this entry stands on its own joint render.",
+   "frames": "1-846 (preview 491)"
+  },
+  {
+   "id": "fbx-attack-spin-144-28",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-spin",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/144_28.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/144_28.fbx",
+   "bytes": 345324,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: Right_Spin_reach, clip_trim/hit_frame UNMAPPED)",
+   "clip_name": "144_28.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b2-fbxjoint-14428-91.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "JOINT RENDER (same FBX rest-gap cause; see fbx-attack-front-kick-144-05). Spin evidence is numeric + visual: hip yaw swings repeatedly to 90-125 deg (peaks frame 91 at 125 deg, frame 151 at 97 deg) with the right foot lifting to ~18 units; joint render at 91 shows the torso twisted with one arm reaching out. Frame 200 reads as a neutral transition pose (preview b2-fbxjoint-14428-mid.png) and is NOT the verification frame.",
+   "frames": "1-572 (preview 91, hip yaw 125 deg)"
+  },
+  {
+   "id": "fbx-attack-spin-kick-88-06",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-spin-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/88_06.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/88_06.fbx",
+   "bytes": 111612,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: jump and spin kick, clip_trim/hit_frame UNMAPPED)",
+   "clip_name": "88_06.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b2-fbxjoint-8806-21.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "JOINT RENDER (same FBX rest-gap cause; see fbx-attack-front-kick-144-05). Airborne spin kick at frame 21 of only 58: body rotated ~90 deg, one leg extended straight up, both feet off the ground (left foot 170.2 units high, right foot 88.9 at frame 16-21). Frame 16 is a spin-transition pose (preview b2-fbxjoint-8806-16.png). Covers both the spin-kick and jump-kick pending actions in one clip; wired as attack-spin-kick with the jump evidence in this note.",
+   "frames": "1-58 (preview 21; also 16)"
+  },
+  {
+   "id": "fbx-attack-jump-kick-90-05",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-jump-kick",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "game/assets/anim/oss/community/90_05.fbx",
+   "staged_path": "staging/game/assets/anim/oss/community/90_05.fbx",
+   "bytes": 144508,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (community conversion; wired-clips.json: kick moves incl. Falcon's Perch / Longleap, clip_trim/hit_frame UNMAPPED)",
+   "clip_name": "90_05.fbx",
+   "verification": "verified-joint-render",
+   "preview": "previews/b2-fbxjoint-9005-71.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "JOINT RENDER (same FBX rest-gap cause; see fbx-attack-front-kick-144-05). Airborne kick at frame 71 of 129: kicked leg extended forward, both feet off the ground (left foot 154.9, right foot 73.8 units high), hip yaw swinging through the move (peak 162 deg at frame 66). Frame 66 is a mid-swing kick (preview b2-fbxjoint-9005-66.png).",
+   "frames": "1-129 (preview 71; also 66)"
+  },
+  {
+   "id": "quat-crouch-walk",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "crouch-walk",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Crouch_Fwd_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Crouch_Fwd_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Crouched forward-moving pose: knees bent, torso leaning forward, mid-stride. Distinct from crouch idle (static deep crouch).",
+   "frames": "0-48",
+   "fbx_frames": "1-61"
+  },
+  {
+   "id": "quat-crouch",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "crouch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Crouch_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Crouch_Idle_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Deep static crouch, one knee forward, hands low. Distinct from kneel (one knee on ground, Fixing_Kneeling).",
+   "frames": "0-70",
+   "fbx_frames": "1-89"
+  },
+  {
+   "id": "quat-dance",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "dance",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Dance_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Dance_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Dance loop: mid-frame alone reads as a standing step, so verified on three frames \u2014 mid (step, arms slightly out), 0.25 (stepping, arms swinging out, previews/b3-quat2-Dance_Loop-0_25.png) and 0.75 (opposite step, previews/b3-quat2-Dance_Loop-0_75.png). Different clip from the CMU lambada dance (cmu-dance-lambada); same action word.",
+   "frames": "0-24",
+   "fbx_frames": "1-31"
+  },
+  {
+   "id": "quat-drive",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "drive",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Driving_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Driving_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Seated driving pose: seated, both hands forward at wheel height. No vehicle mesh in the staging render; pose only.",
+   "frames": "0-40",
+   "fbx_frames": "1-51"
+  },
+  {
+   "id": "quat-kneel",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "kneel",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Fixing_Kneeling",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Fixing_Kneeling.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Kneeling work pose: one knee down, torso bent over, hands down working. Distinct from crouch (both feet planted).",
+   "frames": "0-124",
+   "fbx_frames": "1-157"
+  },
+  {
+   "id": "quat-hit-head",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "hit",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Hit_Head",
+   "verification": "partial-direct-preview",
+   "preview": "previews/b3-quat2-Hit_Head-0_75.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Head reaction, subtle: mid-frame and 0.25 read as neutral standing; 0.75 (frame 7 of 10, this preview) shows the head dipped forward in recoil. Partial, like Hit_Chest. Second action-word hit clip; clip_name distinguishes it from Hit_Chest.",
+   "frames": "0-10",
+   "fbx_frames": "1-14"
+  },
+  {
+   "id": "quat-idle-hold",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-hold",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Idle_Torch_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Idle_Torch_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing idle holding an object in front: one hand raised cupped at chest height, other at side. Torch prop itself is not in the staging render; hand pose only.",
+   "frames": "0-30",
+   "fbx_frames": "1-39"
+  },
+  {
+   "id": "quat-interact",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "interact",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Interact",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Interact.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing reach/press: leaning forward, both hands reaching forward-down as if using something at waist height.",
+   "frames": "0-48",
+   "fbx_frames": "1-61"
+  },
+  {
+   "id": "quat-jog",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "jog",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Jog_Fwd_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Jog_Fwd_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Jogging stride: forward lean, one leg back, arms pumping. Distinct from walk (Walk_Loop) and sprint (Sprint_Loop).",
+   "frames": "0-22",
+   "fbx_frames": "1-29"
+  },
+  {
+   "id": "quat-jump-land",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "jump-land",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Jump_Land",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Jump_Land.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Landing crouch: knees bent deep, torso forward, arms down \u2014 the landing beat of a jump, not the launch.",
+   "frames": "0-30",
+   "fbx_frames": "1-39"
+  },
+  {
+   "id": "quat-jump",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "jump",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Jump_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Jump_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Jump loop mid-frame: tucked airborne pose, knees bent, arms spread. Launch (Jump_Start) and landing (Jump_Land) are wired separately.",
+   "frames": "0-60",
+   "fbx_frames": "1-76"
+  },
+  {
+   "id": "quat-jump-start",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "jump-start",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Jump_Start",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Jump_Start.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Jump launch: airborne, legs tucked under, arms swinging \u2014 the takeoff beat.",
+   "frames": "0-32",
+   "fbx_frames": "1-41"
+  },
+  {
+   "id": "quat-pickup",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "pickup",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "PickUp_Table",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-PickUp_Table.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Picking up from a table: standing, leaning, hands reaching forward-down to table height. Table prop not in the staging render.",
+   "frames": "0-20",
+   "fbx_frames": "1-26"
+  },
+  {
+   "id": "quat-attack-pistol-aim-down",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-pistol-aim",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Pistol_Aim_Down",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Pistol_Aim_Down.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Static 4-frame pose (not a moving clip): head down, both hands held down-forward in a two-handed aim. Pistol prop not in the staging render; aim direction rests on hand/head pose plus the clip name.",
+   "frames": "0-4",
+   "fbx_frames": "1-6"
+  },
+  {
+   "id": "quat-attack-pistol-aim-neutral",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-pistol-aim",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Pistol_Aim_Neutral",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Pistol_Aim_Neutral.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Static 4-frame pose: two-handed forward aim at chest height, head up. Pistol prop not in the staging render.",
+   "frames": "0-4",
+   "fbx_frames": "1-6"
+  },
+  {
+   "id": "quat-attack-pistol-aim-up",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-pistol-aim",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Pistol_Aim_Up",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Pistol_Aim_Up.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Static 4-frame pose: both arms raised overhead in a two-handed upward aim. Pistol prop not in the staging render.",
+   "frames": "0-4",
+   "fbx_frames": "1-6"
+  },
+  {
+   "id": "quat-attack-pistol-idle",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-pistol-idle",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Pistol_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Pistol_Idle_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Pistol ready idle: two-handed hold low at waist/chest, head down. Distinct from the aim poses (hands lower, no forward extension). Prop not in the staging render.",
+   "frames": "0-40",
+   "fbx_frames": "1-51"
+  },
+  {
+   "id": "quat-attack-pistol-reload",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-pistol-reload",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Pistol_Reload",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat2-Pistol_Reload-0_25.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Reload: mid-frame and 0.75 read as hands together (indistinct), but 0.25 (this preview) shows the distinct reload beat \u2014 hands separated, one raised, one low, as if swapping a magazine. Verified on the 0.25 frame, not the mid-frame. Prop not in the staging render.",
+   "frames": "0-40",
+   "fbx_frames": "1-51"
+  },
+  {
+   "id": "quat-attack-punch-cross",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-punch",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Punch_Cross",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Punch_Cross.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Cross punch: one arm fully extended forward, other fist at chin, fighting stance. Distinct from Punch_Jab (batch 1).",
+   "frames": "0-24",
+   "fbx_frames": "1-31"
+  },
+  {
+   "id": "quat-guard-enter",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "guard",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Punch_Enter",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Punch_Enter.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Entry into a fighting guard: fists raised at face, stepping forward. This is a guard ENTRY, not a held guard (held guard is cmu-guard-13-17, the 13_17 trim) and NOT a prefight intro (no bow, entry, or taunt). glTF-mirror-only clip: UAL1_Standard.fbx has NO Punch_Enter take (45 FBX actions vs 46 glTF animations).",
+   "frames": "0-20",
+   "fbx_frames": "NO FBX TAKE"
+  },
+  {
+   "id": "quat-push",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "push",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Push_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Push_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Pushing: leaning forward, both arms extended forward, legs braced \u2014 a two-handed push loop.",
+   "frames": "0-64",
+   "fbx_frames": "1-81"
+  },
+  {
+   "id": "quat-roll",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "roll",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Roll",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Roll.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Roll mid-frame: on the back, tucked, mid-tumble. In-place variant; Roll_RM is the root-motion twin.",
+   "frames": "0-35",
+   "fbx_frames": "1-45"
+  },
+  {
+   "id": "quat-roll-rm",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "roll",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Roll_RM",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Roll_RM.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Roll, root-motion variant: same tucked mid-roll pose as Roll at mid-frame; differs in root translation, not pose. Wired separately so the retarget pass can choose in-place vs travelling.",
+   "frames": "0-35",
+   "fbx_frames": "1-45"
+  },
+  {
+   "id": "quat-sit-enter",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit-enter",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sitting_Enter",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Sitting_Enter.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sitting down: bending to sit, knees bent, hands forward \u2014 the transition into Sitting_Idle_Loop, not the idle itself.",
+   "frames": "0-31",
+   "fbx_frames": "1-40"
+  },
+  {
+   "id": "quat-sit-exit",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit-exit",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sitting_Exit",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Sitting_Exit.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing up from seated: rising, knees bent, hands on thighs \u2014 the transition out of Sitting_Idle_Loop.",
+   "frames": "0-24",
+   "fbx_frames": "1-32"
+  },
+  {
+   "id": "quat-talk-seated",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "talk",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sitting_Talking_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Sitting_Talking_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Seated talking: seated, hands gesturing forward. Seated variant of talk (standing talk is Idle_Talking_Loop, batch 1).",
+   "frames": "0-70",
+   "fbx_frames": "1-89"
+  },
+  {
+   "id": "quat-attack-spell-enter",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-spell-enter",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Spell_Simple_Enter",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat2-Spell_Simple_Enter-0_75.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Entering a spell stance: 0.25 reads as neutral standing (hands at sides); 0.75 (this preview) arrives at the channelling pose, hands raised forward. Verified on the 0.75 arrival frame. No effect/projectile in the staging render.",
+   "frames": "0-12",
+   "fbx_frames": "1-17"
+  },
+  {
+   "id": "quat-attack-spell-exit",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-spell-exit",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Spell_Simple_Exit",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat2-Spell_Simple_Exit-0_25.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Exiting a spell stance: 0.25 (this preview) is still in the channelling pose; 0.75 lowers the hands to neutral sides. Verified on the full arc (cast pose -> neutral), preview is the departure pose. No effect in the staging render.",
+   "frames": "0-10",
+   "fbx_frames": "1-14"
+  },
+  {
+   "id": "quat-attack-spell-idle",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-spell-idle",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Spell_Simple_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Spell_Simple_Idle_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Spell idle: standing, both hands held forward cupped as if channelling/holding a spell. No effect in the staging render.",
+   "frames": "0-50",
+   "fbx_frames": "1-64"
+  },
+  {
+   "id": "quat-attack-spell-shoot",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-spell-shoot",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Spell_Simple_Shoot",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Spell_Simple_Shoot.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Spell cast/shoot: both hands thrust forward, fingers together, in a casting release. No projectile/effect in the staging render.",
+   "frames": "0-12",
+   "fbx_frames": "1-16"
+  },
+  {
+   "id": "quat-swim",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "swim",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Swim_Fwd_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Swim_Fwd_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Swimming forward: prone horizontal, arms in stroke, legs kicking. No water in the staging render.",
+   "frames": "0-32",
+   "fbx_frames": "1-41"
+  },
+  {
+   "id": "quat-swim-idle",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "swim-idle",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Swim_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Swim_Idle_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Treading water: upright, arms out to the sides, legs below \u2014 the idle counterpart to Swim_Fwd_Loop. No water in the staging render.",
+   "frames": "0-80",
+   "fbx_frames": "1-101"
+  },
+  {
+   "id": "quat-attack-sword",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sword_Attack",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Sword_Attack.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword slash: lunging, arm raised overhead swinging down in a downward slash. Blade prop not in the staging render; motion is the slash arc. In-place variant; Sword_Attack_RM is the root-motion twin.",
+   "frames": "0-36",
+   "fbx_frames": "1-47"
+  },
+  {
+   "id": "quat-attack-sword-rm",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sword_Attack_RM",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Sword_Attack_RM.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword slash, root-motion variant: same overhead-slash lunge as Sword_Attack at mid-frame; differs in root translation, not pose.",
+   "frames": "0-36",
+   "fbx_frames": "1-47"
+  },
+  {
+   "id": "quat-attack-sword-idle",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword-idle",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Sword_Idle",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Sword_Idle.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword idle: standing, one hand down at the side in a grip pose, head down. Blade prop not in the staging render.",
+   "frames": "0-40",
+   "fbx_frames": "1-51"
+  },
+  {
+   "id": "quat-walk-formal",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "walk-formal",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Walk_Formal_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b3-quat-Walk_Formal_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Formal walk: upright, stiff, arms at sides, one leg forward \u2014 a formal/stiff gait, distinct from the relaxed Walk_Loop.",
+   "frames": "0-32",
+   "fbx_frames": "1-41"
+  },
+  {
+   "id": "ual2-chest-open",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "interact-chest",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Chest_Open",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Chest_Open.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Bent-over reach to a low chest: torso bent, both hands down at knee height. Chest prop itself is not in the staging render; pose + clip name only.",
+   "frames": "0-32"
+  },
+  {
+   "id": "ual2-climb",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "climb",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "ClimbUp_1m",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-ClimbUp_1m.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Climbing scramble: crouched, one arm reaching up, legs in a climb step.",
+   "frames": "0-16"
+  },
+  {
+   "id": "ual2-consume",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "consume",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Consume",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Consume.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Eat/drink pose: standing, both hands raised to the mouth.",
+   "frames": "0-32"
+  },
+  {
+   "id": "ual2-farm-harvest",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "farm-harvest",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Farm_Harvest",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Farm_Harvest.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Harvest bend: deep forward bend, hands down pulling at ground level.",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-farm-plant",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "farm-plant",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Farm_PlantSeed",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Farm_PlantSeed.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Planting reach: bent over, one hand down toward the ground, other arm back.",
+   "frames": "0-66"
+  },
+  {
+   "id": "ual2-farm-water",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "farm-water",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Farm_Watering",
+   "verification": "partial-direct-preview",
+   "preview": "previews/b4-ual2-Farm_Watering.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing lean, right arm held out down-forward in a watering sway across mid/0.25/0.75 (previews/b4-ual2-Farm_Watering-0_25.png, -0_75.png); can prop absent, so the watering read is partial, not a clean distinct proof.",
+   "frames": "0-91"
+  },
+  {
+   "id": "ual2-hit-knockback",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "hit-knockback",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Hit_Knockback",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Hit_Knockback.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Knocked flat on the back, legs up: a knockback fall, distinct from the Death01 faint and the Hit_Chest flinch.",
+   "frames": "0-20"
+  },
+  {
+   "id": "ual2-idle-foldarms",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-foldarms",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_FoldArms_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_FoldArms_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing idle, arms folded across the chest.",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-idle-lantern",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-lantern",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_Lantern_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_Lantern_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Standing idle holding a lantern forward at chest height: one hand raised cupped forward, other at side. Lantern prop itself is not in the staging render; hand pose only (same honesty note as batch-3 Idle_Torch).",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-call",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "call",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_Rail_Call",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_Rail_Call.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Beckoning/call gesture: leaning forward, one hand raised waving/calling. A call gesture, NOT an intro (no walk-in, bow, or taunt).",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-idle-lean",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-lean",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_Rail_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_Rail_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Leaning idle: torso forward, both hands down together in front as if on a rail. Rail prop absent; lean pose only.",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-shield-break",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "shield-break",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_Shield_Break",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_Shield_Break-0_25.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Shield-break stagger verified on the 0.25 frame: arms flung wide, torso leaning back. Mid reads as a one-arm-forward recoil and 0.75 as arms coming back to guard (previews/b4-ual2-Idle_Shield_Break-0_75.png); 0.25 is the verification frame.",
+   "frames": "0-25"
+  },
+  {
+   "id": "ual2-idle-shield",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-shield",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_Shield_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_Shield_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Shield idle: standing, both hands forward at waist/chest in a shield-hold pose. Shield prop absent; hand pose only.",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-talk-phone",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "talk-phone",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_TalkingPhone_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Idle_TalkingPhone_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Phone talk: one hand up at the ear, other hand at the chest. Distinct from quat-talk (both hands gesturing).",
+   "frames": "0-70"
+  },
+  {
+   "id": "ual2-rise",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "rise",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "LayToIdle",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-LayToIdle.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Rise transition: mid-frame rising from the ground, one hand on the floor, legs bent. A transition, like sit-enter, not a held pose.",
+   "frames": "0-36"
+  },
+  {
+   "id": "ual2-attack-hook",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-hook",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Melee_Hook",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Melee_Hook-0_75.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Hook swing verified on the 0.75 frame: torso twisted, one arm extended forward in a hook arc, other arm back, lunging. Mid was a crouched guard chamber and 0.25 a fist-up windup (previews/b4-ual2-Melee_Hook-0_25.png); 0.75 is the verification frame.",
+   "frames": "0-11"
+  },
+  {
+   "id": "ual2-attack-hook-recover",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-hook-recover",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Melee_Hook_Rec",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Melee_Hook_Rec.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Hook recovery segment: standing, arms swinging down/out after the swing. A recovery, not a full attack; use after Melee_Hook, not standalone.",
+   "frames": "0-14"
+  },
+  {
+   "id": "ual2-idle-ninja",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-ninja",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "NinjaJump_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-NinjaJump_Idle_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Crouched ninja ready stance: deep crouch, one arm extended sideways, one leg raised bent.",
+   "frames": "0-48"
+  },
+  {
+   "id": "ual2-jump-land-ninja",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "jump-land",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "NinjaJump_Land",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-NinjaJump_Land.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Ninja landing crouch: knees bent, torso forward, arms down. Second jump-land clip (batch-3 Jump_Land is the plain variant); clip_name distinguishes.",
+   "frames": "0-30"
+  },
+  {
+   "id": "ual2-jump-start-ninja",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "jump-start",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "NinjaJump_Start",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-NinjaJump_Start.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Ninja jump launch: airborne, one leg extended back, arms out. Second jump-start clip (batch-3 Jump_Start is the plain variant).",
+   "frames": "0-23"
+  },
+  {
+   "id": "ual2-throw",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "throw",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "OverhandThrow",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-OverhandThrow.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Overhand throw follow-through: torso bent, one arm swung down-forward, other up-back.",
+   "frames": "0-32"
+  },
+  {
+   "id": "ual2-shield-dash",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "shield-dash",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Shield_Dash",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Shield_Dash.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Shield dash: leaning forward sprint with the shield arm forward. Shield prop absent; arm pose + lean only.",
+   "frames": "0-26"
+  },
+  {
+   "id": "ual2-attack-shield-bash",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-shield-bash",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Shield_OneShot",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Shield_OneShot.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Shield bash one-shot: standing, both hands thrust forward in a push/bash. Shield prop absent; two-handed forward thrust is the read.",
+   "frames": "0-20"
+  },
+  {
+   "id": "ual2-slide-exit",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "slide-exit",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Slide_Exit",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Slide_Exit.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Slide exit: seated low, legs forward, one hand on the ground, rising out of the slide.",
+   "frames": "0-12"
+  },
+  {
+   "id": "ual2-slide",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "slide",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Slide_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Slide_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Slide loop: low sliding pose, legs forward, torso leaning back, arms out.",
+   "frames": "0-48"
+  },
+  {
+   "id": "ual2-slide-start",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "slide-start",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Slide_Start",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Slide_Start.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Slide start: low lunge/slide initiation, legs extended forward.",
+   "frames": "0-20"
+  },
+  {
+   "id": "ual2-guard-sword",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "guard-sword",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Block",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Block.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword block stance: knees bent, one arm forward-down, other arm back. Sword prop absent; guard arm pose only.",
+   "frames": "0-29"
+  },
+  {
+   "id": "ual2-attack-sword-dash",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword-dash",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Dash",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Dash.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword dash lunge: deep lunge, one arm thrust down-forward, other up-back.",
+   "frames": "0-37"
+  },
+  {
+   "id": "ual2-attack-sword-heavy",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword-heavy",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Heavy_Combo",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Heavy_Combo.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Heavy sword combo swing turn at mid-frame: torso twisted, arms in a swing follow-through. A combo sequence (104 frames); needs a trim before single-move use. Sword prop absent.",
+   "frames": "0-104"
+  },
+  {
+   "id": "ual2-attack-sword-a",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Regular_A",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Regular_A.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword swing down-stroke: wide stance, one arm swung down-forward across the body. Third attack-sword clip (batch-3 Sword_Attack + Sword_Attack_RM are the others); clip_name distinguishes.",
+   "frames": "0-10"
+  },
+  {
+   "id": "ual2-attack-sword-a-recover",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword-recover",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Regular_A_Rec",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Regular_A_Rec.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword A recovery segment: standing, one arm extended forward-down settling after the swing. A recovery, not a full attack.",
+   "frames": "0-23"
+  },
+  {
+   "id": "ual2-attack-sword-b",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Regular_B",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Regular_B.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword thrust/lunge swing: deep lunge, one arm thrust forward, other down-back. Fourth attack-sword clip.",
+   "frames": "0-12"
+  },
+  {
+   "id": "ual2-attack-sword-b-recover",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword-recover",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Regular_B_Rec",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Regular_B_Rec.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword B recovery segment: crouched, arms swinging down after the swing. A recovery, not a full attack.",
+   "frames": "0-24"
+  },
+  {
+   "id": "ual2-attack-sword-c",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Regular_C",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Regular_C.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword high swing arc: torso twisted, one arm raised high back, other forward-down. Fifth attack-sword clip.",
+   "frames": "0-48"
+  },
+  {
+   "id": "ual2-attack-sword-combo",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-sword-combo",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Sword_Regular_Combo",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Sword_Regular_Combo.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Sword regular combo swing arc at mid-frame: wide stance, one arm up high, other down-forward. A combo sequence (72 frames); needs a trim before single-move use.",
+   "frames": "0-72"
+  },
+  {
+   "id": "ual2-farm-chop",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "farm-chop",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "TreeChopping_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-TreeChopping_Loop-0_75.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Tree-chopping verified on the 0.75 frame: one arm raised high overhead (axe windup), other down at the waist; 0.25 is the down-swing (previews/b4-ual2-TreeChopping_Loop-0_25.png). Mid alone read as a generic standing swing setup, so 0.75 is the verification frame. Axe prop absent.",
+   "frames": "0-23"
+  },
+  {
+   "id": "ual2-walk-carry",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "walk-carry",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Walk_Carry_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Walk_Carry_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Carry walk: mid-stride, both hands forward cupped as if carrying. Carried object absent; hand pose + stride only.",
+   "frames": "0-48"
+  },
+  {
+   "id": "ual2-reaction-yes",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "reaction-yes",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Yes",
+   "verification": "partial-direct-preview",
+   "preview": "previews/b4-ual2-Yes-0_25.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Yes nod, PARTIAL: the read rests on head-pitch change across frames (upright + hand forward at 0.25, this preview; bowed at mid/0.75, previews/b4-ual2-Yes.png, b4-ual2-Yes-0_75.png), not on any single clean frame. Same honesty rule as batch-3 Hit_Head.",
+   "frames": "0-60"
+  },
+  {
+   "id": "ual2-idle-zombie",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-zombie",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Zombie_Idle_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Zombie_Idle_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Zombie idle: hunched, head down, arms dangling.",
+   "frames": "0-32"
+  },
+  {
+   "id": "ual2-attack-zombie-scratch",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-zombie-scratch",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Zombie_Scratch",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Zombie_Scratch.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Zombie scratch swipe: torso twisted, one arm reaching down-forward, other up-back, lunging legs.",
+   "frames": "0-43"
+  },
+  {
+   "id": "ual2-walk-zombie",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "walk-zombie",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Zombie_Walk_Fwd_Loop",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b4-ual2-Zombie_Walk_Fwd_Loop.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "Zombie walk: hunched shambling stride, arms forward-down.",
+   "frames": "0-32"
+  },
+  {
+   "id": "cj-walk-02-01",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "walk",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/02_01.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/02_01.bvh",
+   "bytes": 260091,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "02_01 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-walk-0201-173-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked walk.glb never pulled (RESTRICTED). Mid-stride walk at Blender frame 173 (side): one leg forward, one back, arms swinging. Slot mapping: WH anims/show/INDEX.json walk <- cape-jones 02_01.bvh.",
+   "frames": "1-344"
+  },
+  {
+   "id": "cj-walk-07-01",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "walk",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/07_01.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/07_01.bvh",
+   "bytes": 241649,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "07_01 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-walk-0701-159-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked walk.glb never pulled (RESTRICTED). Mid-stride walk at Blender frame 159 (side): one leg forward, one back. Second walk source in INDEX.json walk slot (02_01 + 07_01).",
+   "frames": "1-317"
+  },
+  {
+   "id": "cj-run-02-03",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "run",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/02_03.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/02_03.bvh",
+   "bytes": 135012,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "02_03 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-run-0203-88-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked run.glb never pulled (RESTRICTED). Run stride at Blender frame 88 (side): longer stride + faster cadence than the walk takes (FK mean speed 0.44 vs ~0.2 for walks). INDEX.json run <- 02_03.bvh.",
+   "frames": "1-174"
+  },
+  {
+   "id": "cj-idle-140-06",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/140_06.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/140_06.bvh",
+   "bytes": 2692800,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "140_06 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-idle-14006-1782.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked idle.glb never pulled (RESTRICTED). Standing idle at Blender frame 1782: feet planted, arms relaxed at sides. Long mostly-still take (FK speed ~0.02 in most windows); INDEX.json idle <- 140_06.bvh (+ 140_07).",
+   "frames": "1-3563"
+  },
+  {
+   "id": "cj-idle-140-07",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/140_07.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/140_07.bvh",
+   "bytes": 933574,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "140_07 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-idle-14007-619.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked idle.glb never pulled (RESTRICTED). Standing idle at Blender frame 619: feet planted, arms relaxed. Near-motionless take (FK speed 0.01-0.02). Second INDEX.json idle source.",
+   "frames": "1-1236"
+  },
+  {
+   "id": "cj-sit-13-05",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/13_05.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/13_05.bvh",
+   "bytes": 3335785,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_05 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-sit-1305-2501-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked sit_idle.glb never pulled (RESTRICTED). Seated hold at Blender frame 2501 (side): hips low (~10 units vs ~18.5 standing), thigh horizontal, shin down, foot forward. The take is sit/stand cycles (seated holds ~600-1100 and ~2200+, standing between), so the clip needs a trim to the seated hold before single-pose use; first seated hold at frame 801 also rendered (previews/b5-sit-1305-801-side.png). INDEX.json sit_idle <- 13_05.bvh.",
+   "frames": "1-4404"
+  },
+  {
+   "id": "cj-sit-stand-13-01",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit-exit",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/13_01.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/13_01.bvh",
+   "bytes": 1747390,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_01 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-sitstand-1301-951-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked sit_stand.glb never pulled (RESTRICTED). Mid-rise at Blender frame 951 (side): knees bent, torso leaning forward, hips midway between the ~15.7 perched hold and ~18.7 standing \u2014 the rise out of the seat in the 900-1000 window. The take is sit/stand cycles (perched holds ~700-900 and ~1700-2100, standing between), so the clip needs a trim to the rise segment before use as sit-exit; perched hold at frame 1801 (previews/b5-sitstand-1301-1801-side.png) and standing frame 1001 (previews/b5-sitstand-1301-1001-side.png) also rendered. INDEX.json sit_stand <- 13_01.bvh (+ 13_29).",
+   "frames": "1-2314"
+  },
+  {
+   "id": "cj-sit-stand-13-29",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/13_29.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/13_29.bvh",
+   "bytes": 3450144,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_29 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-sitstand-1329-3951-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked sit_stand.glb never pulled (RESTRICTED). Seated hold at Blender frame 3951 (side): hips low (~9.3 in the 3900-4000 FK window vs ~18.5 standing), thigh horizontal forward, legs folded. CORRECTION TO THE FIRST PROBE: frames 150/2297 read as standing because this take stays standing for its first ~3800 frames and only sits near the end (sit ~3900-4000, stand ~4100, sit ~4300-4400, stand ~4500); the 4001 frame is the tail of the first sit (already rising), not the hold. Second seated hold at frame 4351 also rendered (previews/b5-sitstand-1329-4351-side.png). The take is sit/stand cycles, so the clip needs a trim to a seated hold before single-pose use. INDEX.json sit_stand <- 13_29.bvh.",
+   "frames": "1-4593"
+  },
+  {
+   "id": "cj-talk-18-08",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "talk",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/18_08.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/18_08.bvh",
+   "bytes": 1567012,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "18_08 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-talk-1808-1251.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked talk_gesture.glb never pulled (RESTRICTED). Talk gesture at Blender frame 1251: standing, one hand raised gesturing near face height (FK hand-head rises to -3.4 in the 1200-1300 window vs ~-10.6 at rest). INDEX.json talk_gesture <- 18_08.bvh.",
+   "frames": "1-2087"
+  },
+  {
+   "id": "cj-drink-13-09",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "drink",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/13_09.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/13_09.bvh",
+   "bytes": 822966,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)",
+   "clip_name": "13_09 (cape-jones motion)",
+   "verification": "verified-direct-preview",
+   "preview": "previews/b5-drink-1309-851.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "MOTION ONLY from cape-jones; baked drink.glb never pulled (RESTRICTED). Drink pose at Blender frame 851: standing, one hand raised to mouth height (FK hand-head -3.9 in the 800-900 window vs -8.9 at rest); cup prop absent, so the drink read is hand-to-mouth pose + INDEX.json drink <- 13_09 slot mapping, not a prop read. New action word 'drink' (distinct from UAL2 'consume', which is a two-hands-to-mouth eat/drink clip). Second probe at frame 351 also rendered (previews/b5-drink-1309-351.png).",
+   "frames": "1-1103"
+  },
+  {
+   "id": "cj-sit-couch-113-15",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "sit-couch",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-sit/113_15.fbx",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-sit/113_15.fbx",
+   "bytes": 190492,
+   "format": "FBX",
+   "license": "CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit) (cape-jones mocap-sit README.md: CMU via HuggingFace gbionics/cmu-fbx; motion only, no baked GLB, no cape-jones rig file pulled)",
+   "clip_name": "113_15 (Sit in chair and get up)",
+   "verification": "verified-joint-render",
+   "preview": "previews/b6-sitcouch-11315-106-side.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH 6: MOTION ONLY from cape-jones; no baked cape-jones GLB pulled, listed, or opened. Provenance IN SCOPE: cape-jones mocap-sit README.md (2026-10-19 pipeline doc, read via GitHub API) tables 113_15.fbx as 'Sit in chair and get up', source 'CMU via HuggingFace gbionics/cmu-fbx' \u2014 CMU/open motion like the other cape-jones takes, not Tekken-derived, not commercial, not unknown. File 190,492 bytes (API size matched exactly, under 30 MB). JOINT RENDER (same FBX family as the oss/community FBXs: 43 bones, hip/abdomen/chest/neck/head + finger chains + buttock/thigh/shin/foot; joint-to-joint per the batch-2 FBX lesson, never a head->tail stick). Side render at frame 106 (diag render b6-sitcouch-11315-106.png also kept) shows a seated hold: hips low, thighs horizontal forward, shins vertical, feet on the ground plane, torso upright, arms forward resting. Numeric proof: hip Z ~44.9 at frame 106 vs ~81 standing, feet ~8-9 units (floor) through the hold; seated hold ~71-150, rise 151-176, walk-away after 176 \u2014 TRIM to the hold before single-pose use. No couch/chair mesh in the staging render, so the read is pose only; the slot name sit-couch comes from western-heart anims/show/INDEX.json. Retarget family C (abdomen->Spine, chest->Chest; no 3-spine collapse question). retarget_status still pending.",
+   "frames": "1-239 (preview 106; seated hold ~71-150)"
+  },
+  {
+   "id": "ual2-reaction-no",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "reaction-no",
+   "source_repo": "mhvnsnt/AshLane-prototype",
+   "source_path": "public/motion/ual/UAL2_Standard.glb",
+   "staged_path": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "bytes": 7914300,
+   "format": "GLB",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set; AshLane-prototype/public/motion/ual/LICENSE.txt)",
+   "clip_name": "Idle_No_Loop",
+   "verification": "partial-direct-preview",
+   "preview": "previews/b7-ual2-Idle_No_Loop-14-front.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH 7: head-shake 'no', PARTIAL. The shake does NOT read in any single still on the featureless mannequin head (both b7 front renders show the same bowed-head standing pose, as did batch-4's stills), so this is partial, not verified-direct. Proof is the motion track, from two independent reads of the staged GLB: (1) glTF Head local-rotation yaw oscillates +14.8deg to -6.4deg, ~2.5 cycles over keys ~14-38 of 76 (first ~1.25s), then static; controls Idle_Rail_Loop/Yes yaw range 0.6deg. (2) Blender facing-axis track (b7_probe_facing.py): head world Z-axis X-component swings +0.152/-0.223/+0.03/-0.244/-0.224/+0.038 over Blender frames 10-30, Rail control constant +0.139. Head stays bowed through the shake (bone direction ~18deg off rest), then returns to rest by frame 45; static hold ~frames 39-60. Trim to frames ~10-30 before single-gesture use; the full 0-60 clip is shake + hold. Second render previews/b7-ual2-Idle_No_Loop-20-front.png kept.",
+   "frames": "0-60 (shake beat ~10-30; static hold ~39-60)"
+  },
+  {
+   "id": "cj-dance-15-04",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "dance",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/15_04.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/15_04.bvh",
+   "bytes": 17068089,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for research and commercial use (NSF EIA-0196217 credit), BVH via cgspeed conversion, per cape-jones mocap-cmu MANIFEST.md and docs/production/AUTO-RIG-MOCAP-RESEARCH.md (both read via GitHub API this run); motion only, no baked GLB, no cape-jones rig file pulled",
+   "clip_name": "15_04 dance loop (multi-activity trial, dance window)",
+   "verification": "verified-fk-stick-render",
+   "preview": "previews/b1073-dance-1504-12800.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH 1073: first batch since 1050 to find a new upstream file \u2014 cape-jones mocap-cmu/ grew 14 -> 15 entries with 15_04.bvh. Dance LOOP window is documented upstream, not invented: source frames 12625-13100 (476 @120fps -> 96 @24fps), facing-scan front-facing 1.00 (median yaw -7 deg), root spread 7.0 (in one spot), seam distance 0.57. Full take 22,550 frames @120fps, 38 joints; analyze_bvh.py summary confirms the window region (12700-12900: hip height dips to 12.0-15.4 vs ~18.0 standing, hands reach head level). Eye-check at source frame 12800 via pure-Python FK stick render (analyze_bvh.py; NO Blender binary on this VM, so no Blender mannequin render \u2014 hence the new verified-fk-stick-render label, ranked lowest in the draft loader): crouched wide-stance dance dip, hips ~12.3, right hand ~22.3 above head ~19.6, feet near ground. Whole-take frames are NOT the clip: wire only 12625-13100 as the loop; the rest of the 22,550-frame trial is everyday moves, not dance. Retarget to WH-Canonical-22 still pending.",
+   "frames": "12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)"
+  },
+  {
+   "id": "quat-attack-pistol-shoot",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "attack-pistol-shoot",
+   "source_repo": "mhvnsnt/western-heart",
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "bytes": 2459987,
+   "format": "glTF",
+   "license": "CC0 1.0 (Quaternius Universal Animation Library, free standard set)",
+   "clip_name": "Pistol_Shoot",
+   "verification": "verified-fk-stick-render",
+   "preview": "previews/b9-quat-Pistol_Shoot-0042.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH 9: genuine recoil beat, overturns the batch-7 '2-keyframe drift, no recoil' pending reason (that read compared endpoints only). Fresh sampler proof from the staged glTF (b9_gltf_probe.py): Pistol_Shoot is 159 channels, 0-0.625s; 8 rotation channels carry 16 keys at 24fps (nodes DEF-head, DEF-hand/forearm/upper_arm.L, DEF-hand/forearm/upper_arm/shoulder.R); all other channels are 2-key and identical to Pistol_Aim_Neutral. Peak excursion vs Aim_Neutral at t=0.0417 (1 frame in): forearm.R 21.15 deg, forearm.L 17.33 deg, hand.R 12.24 deg (peak t=0.2083), upper_arm.R 11.29 deg, shoulder.R 10.71 deg, upper_arm.L 10.46 deg, hand.L 10.00 deg, head 6.38 deg (peak t=0.125). Hands pull back ~5cm (Z 0.374->0.322 R, 0.333->0.281 L) and return to the aim pose by t=0.625. Eye-check on 4 pure-Python FK stick renders (b9_fk_render.py, no Blender on this VM): peak t=0.0417 shows the arms snapped back/up from the two-handed aim; t=0.0, t=0.625 and the Aim_Neutral control all read as the same two-handed forward aim. Honest limit: recoil is arms+head only; torso, hips and legs are static, and the pistol prop is not in the staging render.",
+   "frames": "0-15"
+  },
+  {
+   "id": "cj-idle-137-41",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/137_41.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/137_41.bvh",
+   "bytes": 3904209,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for research and commercial use (NSF EIA-0196217 credit), BVH via cgspeed conversion, per cape-jones mocap-cmu MANIFEST.md (updated 2026-12-18, read via GitHub API this run); motion only, no baked GLB, no cape-jones rig file pulled",
+   "clip_name": "137_41 Strong Man Wait (calm span)",
+   "verification": "verified-fk-stick-render",
+   "preview": "previews/b0124-idle-13741-2600.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH animw0124 (2026-12-18): new upstream file (cape-jones mocap-cmu 15->17 entries). Upstream MANIFEST documents calm span f2320-f2880, weight on one leg, hands down, head look-around; already used as M Spawn world body idle. analyze_bvh summary confirms window: speed 0.00-0.01, hipH 16.5-16.8, hands ~10 below head, feet planted. Eye-check FK stick render f2600: standing idle, arms down at sides, feet apart/planted, not T-pose. Ranked lowest (fk) so quat-idle stays first-resolved for idle. Retarget pending.",
+   "frames": "2320-2880 (source frames @120fps; eye-check 2600)"
+  },
+  {
+   "id": "cj-look-40-10",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "action": "idle-look",
+   "source_repo": "mhvnsnt/cape-jones",
+   "source_path": "3d-assets/animation/mocap-cmu/40_10.bvh",
+   "staged_path": "staging-cape-jones/3d-assets/animation/mocap-cmu/40_10.bvh",
+   "bytes": 4668859,
+   "format": "BVH",
+   "license": "CMU Graphics Lab Motion Capture Database, free for research and commercial use (NSF EIA-0196217 credit), BVH via cgspeed conversion, per cape-jones mocap-cmu MANIFEST.md (updated 2026-12-18, read via GitHub API this run); motion only, no baked GLB, no cape-jones rig file pulled",
+   "clip_name": "40_10 wait for bus (neck/head look layer only)",
+   "verification": "verified-fk-stick-render",
+   "preview": "previews/b0124-look-4010-4900.png",
+   "retarget_status": "pending",
+   "retarget_target": "WH-Canonical-22",
+   "notes": "BATCH animw0124 (2026-12-18): new upstream file. Upstream MANIFEST: use ONLY neck+head tracks f4660-f5228 as additive look layer over 137_41 (whole-body use failed upstream cloth gate; slouched body). analyze_bvh confirms window speed 0.02, hipH 18.1-18.2, feet planted. Eye-check FK stick f4900: standing, arms down/bent, feet planted. Do NOT wire as whole-body idle. Retarget pending.",
+   "frames": "4660-5228 (source frames @120fps, neck/head only; eye-check 4900)"
+  }
+ ],
+ "pending_not_wired": [
+  {
+   "action": "intro",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/13_17.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh",
+   "reason": "No intro-distinct segment found in batch 3 either. Batch 2 sampled 13_17 at frames 100/500/3236/4780 (stance/guard/punch, no entry/bow/taunt) and WH INDEX names no trim. Batch 3 checked the newly enumerated Quaternius entries for an intro read: Punch_Enter is a guard entry (fists up, stepping \u2014 wired as guard, not intro), Sitting_Enter/Spell_Simple_Enter are sit/cast transitions, and no clip shows a bow, walk-in, or taunt. Wiring an intro would still require inventing a segment, so intro stays unwired; the guard trim (3176-3296) remains the stance an intro would settle into. Batch 4 checked the newly pulled UAL2 set (43 animations) for an intro read: Idle_Rail_Call is a beckoning/call gesture (wired as call, not intro), LayToIdle is a rise transition, and no clip shows a bow, walk-in, or taunt. Intro still unwired; no segment invented. Batch 5 checked the newly pulled cape-jones long-tail set (10 BVHs: walk/run/idle/sit/sit-stand/talk/drink) for an intro read: none shows a bow, walk-in, or taunt \u2014 the takes are locomotion, idle, seated, gesture, and drink poses. Intro still unwired; no segment invented. Batch 8 full-frame proof (outcome unchanged): analyze_bvh.py summary + guard modes over all 4,841 frames of 13_17 \u2014 every 100-frame window has hands below head (hand-head -2.2 to -6.6, never raised for a taunt), hip height stable 15.5-18.2 (no bow/crouch drop), feet 1.8-3.7 mean height (no walk-in stepping), speed 0.09-0.21 uniform (no travelling entry). Opening windows 0-120 match the rest (guard); lowest-motion windows are end-of-take settling (start 4720), not an intro hold. No bow, walk-in, or taunt segment exists anywhere in the take; no segment invented."
+  },
+  {
+   "action": "attack-kick (from 143_24)",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "source_path": "assets/free-pull-1/cmu-mocap/fighting/143_24.bvh",
+   "staged_path": "staging/assets/free-pull-1/cmu-mocap/fighting/143_24.bvh",
+   "reason": "143_24 is wired as attack-knee (frame 295), not as a kick: its left-leg peak is a knee raise (foot 15.8 units, knee ~85 deg) and its right-leg event at 621 reads as a low extended leg in a leaning pose, not a clean kick apex. No kick clip is claimed from this take. Batch 4 adds no new kick source: UAL2's 43 animations contain no kick (melee hook, sword, shield, slide, zombie scratch only, by clip name + mid-frame read). Batch 8 full-frame proof (outcome unchanged, question now closed at full-frame level): analyze_bvh.py kick mode over all 1,006 frames \u2014 left max footH 15.8 at frames 294-295 (ext 0.836-0.871, knee bent; frame 298 ext 0.922, knee 134deg, footH 15.0, reach 14.3); right max footH 10.7 at frame 621 (ext 0.966, knee 150deg, reach 13.8). No frame combines high foot + extended leg; high-extension frames are standing frames (footH 0-1.5). Same-metric wired-kick calibration: 144_09 footH 24.5 / ext 0.998 / knee 173deg; 135_07 footH 27.5 / ext 1.000 / knee 180deg. Batch-8 re-read of the batch-2 eye-check renders (b2-kick-14324-295-side.png: bent-knee raise; b2-kick-14324-621-side.png: low down-forward leg in a leaning pose) agrees. No clean kick apex exists in this take; do not re-sample it for a kick."
+  },
+  {
+   "action": "A_TPose",
+   "characters": [
+    "human-player",
+    "human-npc"
+   ],
+   "source_path": "assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "staged_path": "staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf",
+   "reason": "A_TPose is a bind pose, not a clip (present in both the UAL1 glTF mirror and the UAL2 GLB). It is never wired as an action. Batch 6: unchanged."
+  }
+ ],
+ "restricted_skipped": [
+  "anims/show/cape-jones/*.glb (12 baked GLBs, T7-Alisa-derived rig; motion is CMU but the files stay RESTRICTED)",
+  "moveset-library/animations/ANIMATION-INDEX.json (RESTRICTED: its indexed clips are overwhelmingly commercial)",
+  "moveset-library/animations/WMXIX-CLIP-INDEX.json (RESTRICTED: WWE WrestleMania XIX)",
+  "moveset-library/animations/OWNER-MOTION-BANK.json + owner-motion-bank/ (75 files, Mixamo account-holder terms, not open redistribution)",
+  "game/assets/anim/oss/cyborgx/stance.glb (RESTRICTED, same 211,388-byte class as cape-jones bakes)",
+  "game/assets/anim/made/ (5 MADE JSONs, T3-derived ADAPTs)",
+  "game/assets/anim/t3/ + assets/anim/t3/ (779 T3 JSONs), game/assets/anim/t7/ (MOTA banks, clips UNRESOLVED)",
+  "teardown/wwf-no-mercy/, teardown/wmxix/, teardown/urban-reign/, teardown/tekken3/, teardown/tekken6/ (all commercial banks)",
+  "roster/*/ + game/assets/models/ (250 + 64 GLBs, commercial/unstated origin), all textures, music, arena/stage assets",
+  "game/assets/anim/oss/cyborgx/stance.glb (batch 4 re-check: dir holds ONLY stance.glb, 211,388 bytes, no per-file provenance; same size class as the cape-jones cyborg-x bakes, so it stays RESTRICTED (motion: candidate) per INVENTORY.md \u00a71D \u2014 NOT pulled)"
+ ],
+ "counts": {
+  "files_pulled": 60,
+  "total_bytes": 124202521,
+  "clips_wired": 130,
+  "clips_verified_direct_preview": 111,
+  "clips_verified_joint_render": 10,
+  "clips_partial_direct_preview": 5,
+  "clips_family_verified": 0,
+  "clips_not_visually_verified": 0,
+  "pending_actions": 3,
+  "previews_rendered": 211,
+  "clips_verified_fk_stick_render": 4
+ },
+ "prior_batch": "Stage 2 Batch 1 (19 clips, unchanged above)",
+ "staging_dir_cape_jones": "western-heart-anims/staging-cape-jones (cape-jones motion BVHs ONLY; no baked GLBs, no other cape-jones files)",
+ "batch2": {
+  "date": "2026-10-25",
+  "files_pulled_new": 10,
+  "files_pulled_new_list": [
+   "staging/assets/free-pull-1/cmu-mocap/fighting/17_10.bvh (2,106,429)",
+   "staging/assets/free-pull-1/cmu-mocap/fighting/143_23.bvh (621,290)",
+   "staging/assets/free-pull-1/cmu-mocap/fighting/143_24.bvh (761,432)",
+   "staging/assets/free-pull-1/cmu-mocap/fighting/135_04.bvh (994,158)",
+   "staging/assets/free-pull-1/cmu-mocap/fighting/135_07.bvh (1,119,538)",
+   "staging/assets/free-pull-1/cmu-mocap/fighting/135_09.bvh (1,629,354)",
+   "staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh (58,629)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/13_26.bvh (2,288,964)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/18_10.bvh (1,371,839)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/13_14.bvh (1,824,950)"
+  ],
+  "bytes_pulled_new": 12776583,
+  "guardrails_applied_batch2": "Local staging only; no push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched. No baked cape-jones GLBs, no roster/game-model GLBs, no T3/T7/teardown banks, no textures/music/arenas. No file over 30 MB (largest new: 13_26.bvh 2,288,964). Blender 4.2.3 reinstalled to ~/workspace/tools/blender-4.2.3-linux-x64 (the batch-1 install was ephemeral; /tmp is a 512 MB tmpfs and overflowed on the 351 MB tarball, which is why the first extraction died at 168 MB).",
+  "method_notes": [
+   "BVH frame hunts used a pure-Python FK script (analyze_bvh.py): leg extension ratio + foot height + reach for kicks, arm extension ratio for punches, 120-frame low-motion windows + hand height for the guard hold.",
+   "CAMERA LESSON (corrects batch 1): the batch-1 diag camera sits on the -Y side, so kicks aimed at it foreshorten and read as chambers. Batch 2 verifies kicks with a side camera (render_frame2.py preset 'side', camera on +X, TRACK_TO up_axis UP_Y \u2014 UP_Z aims a Blender camera straight up/down and renders blank, two such renders were deleted). Batch-1 front-kick 'chamber' frames were the true apexes all along (144_05 frame 802, 144_09 frame 1960).",
+   "FBX diagnosis: default Blender FBX import is correct (scale/axis fine); the 'disjointed' look is the file's own skeleton layout (hip/abdomen/neck/buttock use_connect=False, rest offsets do not meet) plus a head->tail stick renderer. Fixed by a joint-to-joint renderer (render_joint.py); FBX clips wired from it carry verification=verified-joint-render, distinct from verified-direct-preview.",
+   "Cape-jones motions were pulled ONLY as .bvh files from mhvnsnt/cape-jones 3d-assets/animation/mocap-cmu/ via the GitHub API (pull_batch2.py); the dir listing was read first (14 BVHs + MANIFEST.md) and only 13_26/18_10/13_14 were fetched. No GLB was listed, fetched, or opened."
+  ],
+  "scripts": [
+   "pull_batch2.py",
+   "analyze_bvh.py",
+   "render_frame2.py",
+   "render_joint.py",
+   "update_manifest_batch2.py"
+  ]
+ },
+ "counts_note": "previews_rendered counts every PNG kept under previews/ (20 batch-1 + 35 batch-2, including diagnostic frames such as the 13_17 intro/tail samples and the FBX head->tail diagnostic). Clips wired in batch 2: 18 (13 verified-direct-preview + 5 verified-joint-render). Batch-1 clip entries (first 19) are unchanged.",
+ "batch3": {
+  "date": "2026-10-25",
+  "files_pulled_new": 0,
+  "files_pulled_new_list": [],
+  "guardrails_applied_batch3": "Local staging only; no push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched (not read or written). No new files pulled (glTF + UAL1 FBX already staged in batches 1-2); no file over 30 MB involved. No baked cape-jones GLBs, no roster/game-model GLBs, no T3/T7/teardown banks, no textures/music/arenas. Blender 4.2.3 verified present at ~/workspace/tools/blender-4.2.3-linux-x64 (persistent install from batch 2); no reinstall needed, nothing extracted into /tmp.",
+  "item1_fbx_upgrades": [
+   "fbx-attack-punch-144-13 -> verified-joint-render (frame 311 diag; side render also kept)",
+   "fbx-attack-punch-144-20 -> verified-joint-render (frame 308 SIDE; diag foreshortens, same camera lesson as batch 1/2)",
+   "fbx-attack-mixed-86-01 -> verified-joint-render (frame 587 punch in mixed sequence; 838 kick frame NOT claimed)",
+   "fbx-attack-mixed-86-06 -> verified-joint-render (frame 878 kick + frame 1505 double-arm strike)",
+   "Frame hunt: Blender per-frame forward-hand metric (hand position along the per-frame shoulder-line forward axis, not shoulder-hand distance \u2014 T-pose also maximises that distance) + foot height + leg extension."
+  ],
+  "item2_quaternius_enumeration": {
+   "fbx_actions": 45,
+   "fbx_note": "UAL1_Standard.fbx imported in Blender 4.2.3 lists 45 actions (65-joint Armature) \u2014 NOT the 43 in UAL-CC0.json. Frame ranges are Blender 1-based at the FBX native rate (~30 fps; e.g. Idle_Loop 1-76 = 2.5 s). Full list in batch3 fbx_enumeration below.",
+   "gltf_animations": 46,
+   "gltf_note": "glTF mirror holds 46 animations; names match the FBX exactly PLUS Punch_Enter (glTF-only, no FBX take). 46 = 45 FBX + Punch_Enter. UAL-CC0.json's '43' is therefore stale/undercounted against both staged files, not a third set.",
+   "wired_new": 36,
+   "wired_before": 8,
+   "not_wired": [
+    "A_TPose \u2014 bind pose, not a clip (T-pose preview b3-quat-A_TPose.png).",
+    "Pistol_Shoot \u2014 at 0.2/0.5/0.8 all frames read as the same two-handed forward aim as Pistol_Aim_Neutral; no recoil or trigger motion distinguishes a shot without the prop/effect, so it stays unwired rather than duplicating an aim clip under a shoot name."
+   ],
+   "verification_method": "Blender 4.2.3 headless renders of the glTF mannequin (mesh + joint spheres) via render_preview.py at mid-frame (0.5), plus second frames (0.25/0.75, or 0.2/0.8 for Pistol_Shoot) for Dance_Loop, Hit_Head, Pistol_Reload, Pistol_Shoot, Spell_Simple_Enter, Spell_Simple_Exit. Every newly wired clip was viewed by eye; clips whose only distinct read depended on an unseen prop are noted as pose-only in their notes."
+  },
+  "fbx_enumeration": [
+   [
+    "A_TPose",
+    "1-76"
+   ],
+   [
+    "Crouch_Fwd_Loop",
+    "1-61"
+   ],
+   [
+    "Crouch_Idle_Loop",
+    "1-89"
+   ],
+   [
+    "Dance_Loop",
+    "1-31"
+   ],
+   [
+    "Death01",
+    "1-73"
+   ],
+   [
+    "Driving_Loop",
+    "1-51"
+   ],
+   [
+    "Fixing_Kneeling",
+    "1-157"
+   ],
+   [
+    "Hit_Chest",
+    "1-11"
+   ],
+   [
+    "Hit_Head",
+    "1-14"
+   ],
+   [
+    "Idle_Loop",
+    "1-76"
+   ],
+   [
+    "Idle_Talking_Loop",
+    "1-89"
+   ],
+   [
+    "Idle_Torch_Loop",
+    "1-39"
+   ],
+   [
+    "Interact",
+    "1-61"
+   ],
+   [
+    "Jog_Fwd_Loop",
+    "1-29"
+   ],
+   [
+    "Jump_Land",
+    "1-39"
+   ],
+   [
+    "Jump_Loop",
+    "1-76"
+   ],
+   [
+    "Jump_Start",
+    "1-41"
+   ],
+   [
+    "PickUp_Table",
+    "1-26"
+   ],
+   [
+    "Pistol_Aim_Down",
+    "1-6"
+   ],
+   [
+    "Pistol_Aim_Neutral",
+    "1-6"
+   ],
+   [
+    "Pistol_Aim_Up",
+    "1-6"
+   ],
+   [
+    "Pistol_Idle_Loop",
+    "1-51"
+   ],
+   [
+    "Pistol_Reload",
+    "1-51"
+   ],
+   [
+    "Pistol_Shoot",
+    "1-20"
+   ],
+   [
+    "Punch_Cross",
+    "1-31"
+   ],
+   [
+    "Punch_Jab",
+    "1-27"
+   ],
+   [
+    "Push_Loop",
+    "1-81"
+   ],
+   [
+    "Roll",
+    "1-45"
+   ],
+   [
+    "Roll_RM",
+    "1-45"
+   ],
+   [
+    "Sitting_Enter",
+    "1-40"
+   ],
+   [
+    "Sitting_Exit",
+    "1-32"
+   ],
+   [
+    "Sitting_Idle_Loop",
+    "1-51"
+   ],
+   [
+    "Sitting_Talking_Loop",
+    "1-89"
+   ],
+   [
+    "Spell_Simple_Enter",
+    "1-17"
+   ],
+   [
+    "Spell_Simple_Exit",
+    "1-14"
+   ],
+   [
+    "Spell_Simple_Idle_Loop",
+    "1-64"
+   ],
+   [
+    "Spell_Simple_Shoot",
+    "1-16"
+   ],
+   [
+    "Sprint_Loop",
+    "1-21"
+   ],
+   [
+    "Swim_Fwd_Loop",
+    "1-41"
+   ],
+   [
+    "Swim_Idle_Loop",
+    "1-101"
+   ],
+   [
+    "Sword_Attack",
+    "1-47"
+   ],
+   [
+    "Sword_Attack_RM",
+    "1-47"
+   ],
+   [
+    "Sword_Idle",
+    "1-51"
+   ],
+   [
+    "Walk_Formal_Loop",
+    "1-41"
+   ],
+   [
+    "Walk_Loop",
+    "1-41"
+   ]
+  ],
+  "item3_intro": "Stays unwired. See pending_not_wired intro reason (batch 3 checks added). No segment invented.",
+  "item4_retarget_prep": "See RETARGET-NOTES.md in this dir and the manifest retarget_notes summary below. NO clip is claimed retargeted; every retarget_status stays 'pending'.",
+  "scripts": [
+   "update_manifest_batch3.py",
+   "render_joint.py (reused)",
+   "render_preview.py (reused)",
+   "/tmp/b3_fbx_analyze.py, /tmp/b3_fbx_punch.py, /tmp/b3_fbx_list.py, /tmp/b3_quat.sh, /tmp/b3_second.sh (batch-3 scratch, in /tmp, not staging)"
+  ]
+ },
+ "retarget_notes": {
+  "doc": "western-heart-anims/RETARGET-NOTES.md (full per-clip tables + coordinator needs list)",
+  "status": "PREP ONLY. No clip has been retargeted. All 114 wired clips keep retarget_status 'pending' until a render on the target rig proves otherwise.",
+  "target": "WH-Canonical-22 (staging/lab/skeleton/canonical_skeleton.json: Root, Hips, Spine, Chest, Neck, Head, L/R Shoulder/Arm/ForeArm/Hand, L/R UpLeg/Leg/Foot/ToeBase; Mixamo-compatible names, Y-up, identity rest rotations)",
+  "top10": [
+   "quat-idle",
+   "quat-walk",
+   "quat-run",
+   "quat-attack-punch",
+   "quat-hit",
+   "quat-faint",
+   "cmu-attack-punch-14-01",
+   "cmu-guard-13-17",
+   "cmu-attack-front-kick-144-05",
+   "fbx-attack-front-kick-144-05"
+  ],
+  "coordinator_must_provide": [
+   "Target rig files for Dorowani and Gabu (paths under sprites-bake/rigged/, confirmed by the rigging coordinator \u2014 this batch did not read that dir) + their bone-name lists.",
+   "Whether those rigs use WH-Canonical-22 names exactly or another naming (e.g. GameRig) \u2014 if another naming, the full source-name -> target-name map.",
+   "Spine collapse rule: Quaternius has 3 spine bones (DEF-spine.001/002/003) and cmu_to_wh maps CMU Spine/Spine1 to WH Spine1/Spine2, but Canonical-22 has only Spine + Chest. Coordinator rules which bones fold into Chest and which are dropped.",
+   "Bind pose + rest-rotation convention of each target rig (Canonical-22 assumes identity rests in a Tekken stance; a T-pose rig with non-identity rests needs world-delta conversion, per the mixamo49 rest_note).",
+   "Root-motion policy for Roll_RM / Sword_Attack_RM (keep travelling root vs bake in place).",
+   "Finger/toe policy (WH-22 has no fingers; ToeBase is optional \u2014 drop, or map where the creature rig has them).",
+   "Trim exports before retarget: guard = 13_17 frames 3176-3296 ONLY (whole file is boxing); mixed sequences 86_01/86_06/144_13/144_20 need clip_trim decisions (wired-clips.json: UNMAPPED).",
+   "Output format + frame rate for retargeted clips (sources: CMU BVH 120 fps staged at 30, Quaternius glTF 24 fps, community FBX ~30 fps) and unit scale (glTF meters vs FBX/BVH units) into WH meters.",
+   "A render on the target rig per clip before any clip may be called retargeted."
+  ]
+ },
+ "batch4": {
+  "date": "2026-10-25",
+  "files_pulled_new": 2,
+  "files_pulled_new_list": [
+   "staging-ual2/public/motion/ual/UAL2_Standard.glb (7,914,300)",
+   "staging-ual2/public/motion/ual/LICENSE.txt (124)"
+  ],
+  "bytes_pulled_new": 7914424,
+  "guardrails_applied_batch4": "Local staging only; no push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched (not read or written). No baked cape-jones GLBs, no roster/game-model GLBs, no T3/T7/teardown banks, no textures/music/arenas. No file over 30 MB (largest new: UAL2_Standard.glb 7,914,300). Blender 4.2.3 verified present at ~/workspace/tools/blender-4.2.3-linux-x64; nothing extracted into /tmp. UAL2 pulled via GitHub Contents API (custom.github-api surrogate, api.github.com only) from mhvnsnt/AshLane-prototype, bytes via public download_url.",
+  "item1_cmu_bvh_upgrades": [
+   "cmu-attack-punch-144-20 -> verified-direct-preview (frame 971 SIDE; diag also kept)",
+   "cmu-attack-punch-144-13 -> verified-direct-preview (frame 855 SIDE; diag reads guard-ish, side is the verification frame)",
+   "Frame hunt: per-arm shoulder-hand distance + forward reach, frame 0 T-pose excluded (it maximises shoulder-hand distance for both arms)."
+  ],
+  "item2_survey": [
+   "UAL2 pointer in UAL-CC0.json -> PULLED (AshLane-prototype/public/motion/ual/UAL2_Standard.glb, CC0, 43 animations, 7,914,300 bytes < 30 MB)",
+   "Other free-pull-1 sets -> NONE: cmu-mocap holds only the 16 fighting BVHs (all already staged); quaternius holds only the already-staged libraries; ambientcg = textures only; kenney = audio/particles (no clip sets); tk-fighting-game = a submodule pointer, not an in-repo clip set, provenance unestablished -> not pulled",
+   "oss/cyborgx stance -> LEFT RESTRICTED: dir holds only stance.glb (211,388 bytes) with no per-file provenance; same size class as the cape-jones cyborg-x bakes (T7-Alisa-derived rig pipeline) -> RESTRICTED (motion: candidate), not pulled",
+   "Quaternius part GLBs (8, CC0) -> NOT pulled: they are meshes, not clips, and the batch guardrail excludes model GLBs; they remain a possible later character-body input, not a clip wire"
+  ],
+  "item2_ual2_enumeration": "GLB JSON chunk lists 43 animations; Blender import lists 43 actions (Clip_root names, 52-pose-bone 'root' armature, mixamorig: node names). 41 wired (39 verified-direct-preview + 2 partial: Farm_Watering, Yes). NOT wired: A_TPose (bind pose, like UAL1) and Idle_No_Loop (all three stills show the same bowed head; no shake beat visible in stills, so no 'no' claim is made on stills alone).",
+  "item3_intro_and_14324_kick": "Both stay unwired (see pending_not_wired batch-4 notes). No segment invented.",
+  "item4_retarget": "NOT attempted. All 114 clips retarget_status pending. RETARGET-NOTES.md batch-4 appendix added (UAL2 = mixamo-named family, same spine problem). sprites-bake/rigged/ not read, relied on, or touched."
+ },
+ "batch4_not_wired": [
+  {
+   "clip_name": "A_TPose (UAL2)",
+   "source": "staging-ual2/public/motion/ual/UAL2_Standard.glb",
+   "reason": "Bind pose, not a clip (same as UAL1 A_TPose in batch 3)."
+  }
+ ],
+ "batch5": {
+  "date": "2026-10-25",
+  "files_pulled_new": 10,
+  "files_pulled_new_list": [
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/02_01.bvh (260,091)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/07_01.bvh (241,649)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/02_03.bvh (135,012)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/140_06.bvh (2,692,800)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/140_07.bvh (933,574)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/13_05.bvh (3,335,785)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/13_01.bvh (1,747,390)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/13_29.bvh (3,450,144)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/18_08.bvh (1,567,012)",
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/13_09.bvh (822,966)"
+  ],
+  "bytes_pulled_new": 15186423,
+  "guardrails_applied_batch5": "Local staging only; no push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched (not read or written). No baked cape-jones GLBs, no roster/game-model GLBs, no T3/T7/teardown banks, no textures/music/arenas. No file over 30 MB (largest new: 13_29.bvh 3,450,144). Blender 4.2.3 at ~/workspace/tools/blender-4.2.3-linux-x64; system libEGL.so.1 was missing on this VM and was installed via apt (libegl1) before rendering \u2014 no tarball extraction into /tmp. Cape-jones pulls via GitHub Contents API (custom.github-api surrogate, api.github.com only), bytes via public download_url.",
+  "dir_listing_evidence": {
+   "mocap-cmu": [
+    "02_01.bvh",
+    "02_03.bvh",
+    "07_01.bvh",
+    "13_01.bvh",
+    "13_05.bvh",
+    "13_09.bvh",
+    "13_14.bvh",
+    "13_26.bvh",
+    "13_29.bvh",
+    "140_06.bvh",
+    "140_07.bvh",
+    "18_08.bvh",
+    "18_10.bvh",
+    "MANIFEST.md"
+   ],
+   "mocap-sit": [
+    "113_15.fbx",
+    "README.md"
+   ]
+  },
+  "not_found_or_not_pulled": [
+   "113_15: NO .bvh exists in mocap-cmu (listing above has no 113_15 entry); it exists ONLY as mocap-sit/113_15.fbx. NOT pulled: batch 5 pulls motion BVHs only, and the task bars baked GLBs \u2014 an FBX from mocap-sit is outside the BVH-only pull rule, so sit_couch stays unwired pending a decision on whether mocap-sit FBX motion is in scope for a later batch."
+  ],
+  "clips_wired_new": 10,
+  "previews_rendered_new": 18,
+  "intro_and_143_24_kick": "Both stay unwired; no genuine segment/apex found in any newly staged file (intro: no bow/walk-in/taunt in any of the 10 takes; 143_24-kick: no new evidence \u2014 the 143_24 take itself was already staged in batch 2 and its kick read was already rejected there; batch 5 adds no new take bearing on it). No segment invented.",
+  "retarget": "NOT attempted. All 124 clips retarget_status pending. RETARGET-NOTES.md coordinator items (spine ruling + target rig files + bone names) still open.",
+  "render_note": "Blender frame = FK index + 1 (BVH import starts at frame 1). Side camera used for walk/run/sit/sit-stand (stride and seat read in profile); diag for idle/talk/drink (hand/arm read)."
+ },
+ "batch7": {
+  "item1_idle_no_wired": "UAL2 Idle_No_Loop -> ual2-reaction-no (reaction-no), partial-direct-preview; batch-4's asked-for motion-proof supplied (glTF yaw track + Blender facing-axis track + flat controls). UAL2 now 42/43 wired; only A_TPose (bind pose) remains unwired from UAL2.",
+  "item2_pistol_shoot_refined": "Pistol_Shoot stays pending; batch-7 sampler read refines 'reads identically' to '2-keyframe near-identical drift, no recoil' (see pending reason). No new staged file changes intro / 143_24-kick / A_TPose.",
+  "item3_ual1_ual2_enumeration_recheck": "UAL1 glTF 46 animations: 44 wired, unwired = A_TPose + Pistol_Shoot only. UAL2 GLB 43 animations: 42 wired, unwired = A_TPose only. All 126 clips' staged files + verification previews exist on disk (0 missing).",
+  "item4_retarget": "NOT attempted. All 126 clips retarget_status pending. sprites-bake/rigged/ not read, relied on, or touched.",
+  "guardrails_applied_batch7": "Local staging only; no pull (Idle_No proof came from the already-staged UAL2 GLB); no push, no work-clone git changes, no src/assets changes. No Tekken-derived or unclear-origin file touched. Blender 4.2.3 at ~/workspace/tools/blender-4.2.3-linux-x64 (PATH blender absent; batch-4 path used)."
+ },
+ "batch8": {
+  "item1_14324_kick_closed": "Full 1,006-frame kick analysis + wired-kick calibration + batch-8 re-read of batch-2 eye-check renders: no clean kick apex in 143_24 (left max footH 15.8 bent-knee; right max footH 10.7 low extended). Stays pending; do not re-sample this take for a kick.",
+  "item2_intro_closed": "Full 4,841-frame window analysis of 13_17: no bow, walk-in, or taunt segment anywhere (hands always below head, hips stable, feet unlifted, no travel). Stays pending; no segment invented.",
+  "item3_unchanged": "Pistol_Shoot (batch-7 sampler proof stands) and A_TPose (bind pose, never wires) unchanged. No new clip, no new file pulled.",
+  "item4_retarget": "NOT attempted. All 126 clips retarget_status pending. sprites-bake/rigged/ not read, relied on, or touched.",
+  "counts_fix": "previews_rendered corrected 202 -> 204: batch 7's 2 new PNGs were never counted in that field; 204 PNGs verified on disk in this batch.",
+  "guardrails_applied_batch8": "Local staging only; no pull, no push, no work-clone git changes, no src/assets changes. No Tekken-derived or unclear-origin file touched. Evidence is re-analysis of already-staged CMU BVHs + batch-2 renders only."
+ },
+ "batch1073": {
+  "date": "2026-11-03",
+  "upstream_relist": "6 candidate dirs via GitHub Contents API; only change since batch 1050 is 15_04.bvh in cape-jones mocap-cmu (14 -> 15 entries)",
+  "files_pulled_new": 1,
+  "files_pulled_new_list": [
+   "staging-cape-jones/3d-assets/animation/mocap-cmu/15_04.bvh"
+  ],
+  "bytes_pulled_new": 17068089,
+  "sha256_15_04": "3f51a5b19f9b54fdb0d046dac46ab85e4fb13a9e89365500c97c360468c2c55d",
+  "clips_wired_new": 1,
+  "clips_wired_new_list": [
+   "cj-dance-15-04"
+  ],
+  "previews_rendered_new": [
+   "previews/b1073-dance-1504-12800.png"
+  ],
+  "guardrails_applied_batch1073": "Local staging only; motion BVH only, no baked GLB, no cape-jones rig; under 30 MB; no push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched; Tekken-derived/unclear-origin material not staged for any public push (this clip is CMU/open, not Tekken-derived)."
+ },
+ "batch9": {
+  "date": "2026-11-24",
+  "upstream_relist": "6 candidate dirs via GitHub Contents API; 62/62 entries identical to the 2661 land baseline (md5 624099ff); western-heart head moved ebfd81e1 -> a130bdf4 (PR #1855, Land Urban Reign, 2026-11-24T06:05:12Z) with zero candidate-dir changes; fresh-start head unchanged 9d97e909",
+  "files_pulled_new": 0,
+  "files_pulled_new_list": [],
+  "bytes_pulled_new": 0,
+  "clips_wired_new": 1,
+  "clips_wired_new_list": [
+   "quat-attack-pistol-shoot"
+  ],
+  "previews_rendered_new": [
+   "previews/b9-quat-Pistol_Shoot-0042.png",
+   "previews/b9-quat-Pistol_Shoot-0000.png",
+   "previews/b9-quat-Pistol_Shoot-0625.png",
+   "previews/b9-quat-Pistol_Aim_Neutral-0000.png"
+  ],
+  "pending_correction": "Pistol_Shoot pending reason overturned: batch-7 '2-keyframe drift, no recoil' came from an endpoint-only comparison; fresh full-sampler proof shows a 16-keyframe 0-0.625s recoil impulse (peak t=0.0417). Pistol_Shoot removed from pending_not_wired; pending drops 4 -> 3 (intro, attack-kick (143_24), A_TPose).",
+  "guardrails_applied_batch9": "Local staging only; no new file pulled (source glTF already staged); no push, no work-clone git changes, no src/assets changes, sprites-bake/rigged untouched; Quaternius CC0 open origin only (no Tekken-derived material)."
+ },
+ "batch_animw0124": {
+  "date": "2026-12-18",
+  "upstream": "6 candidate dirs, 64 entries (was 62); NEW cape-jones mocap-cmu 137_41.bvh + 40_10.bvh, MANIFEST.md changed 3551->4779; western-heart main 601d00f6, fresh-start main bdf89fb9",
+  "files_pulled_new": [
+   "137_41.bvh",
+   "40_10.bvh",
+   "MANIFEST-20261218.md (index copy)"
+  ],
+  "clips_wired_new": [
+   "cj-idle-137-41",
+   "cj-look-40-10"
+  ],
+  "previews_rendered_new": [
+   "previews/b0124-idle-13741-2600.png",
+   "previews/b0124-look-4010-4900.png"
+  ],
+  "guardrails": "Local staging only; no push/PR/repo writes, no src/assets, CMU commercial-safe origin only, no Tekken-derived material."
+ }
+}
