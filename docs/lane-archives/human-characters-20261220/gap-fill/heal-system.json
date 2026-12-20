@@ -1,0 +1,41 @@
+{
+  "version": "gap-fill-2026-10-26",
+  "status": "STAGED, NOT WIRED, NOT IN REPO",
+  "source_structure": "FireRed heal_locations.json: 20 locations, fields {id, map, x, y, respawn_map, respawn_npc} \u2014 structure only, no town names copied; heal role at every heal point, respawn npc per town",
+  "healPoint": {
+    "id": "STRING",
+    "map": "STRING, existing Mochiichao map id",
+    "x": "INT",
+    "y": "INT",
+    "respawnMap": "STRING",
+    "respawnNpcRole": "healer role, not a copied character"
+  },
+  "healWorkflow": [
+    "player enters heal point",
+    "healer role offers heal (dialogue content AWAITING MARS, not copied)",
+    "all party creatures restored to full",
+    "save heal point as respawn point",
+    "on blackout, respawn at last heal point (money/penalty rule AWAITING MARS \u2014 not invented)"
+  ],
+  "namedNurseSlot": {
+    "name": "AWAITING MARS",
+    "faceHair": "AWAITING MARS (must differ from other healer-adjacent characters)",
+    "uniform": "healer uniform slot, 2-3 layers/colours, 2+ accessories, no single-colour outfit",
+    "locations": "AWAITING MARS (which towns' heal points)",
+    "dialogue": "AWAITING MARS, healing lines only"
+  },
+  "currentRoles": [
+    "Mom (home heal role)",
+    "MochiPlex nurse (role, not a named sheet)"
+  ],
+  "have": [
+    "heal-point table shape",
+    "heal workflow",
+    "respawn rule shape",
+    "named-nurse slot structure"
+  ],
+  "needsMars": [
+    "named nurse name/face/locations/dialogue (1 character)",
+    "blackout penalty rule if any"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "gap-fill-2026-10-26",
+  "status": "STAGED, NOT WIRED, NOT IN REPO",
+  "source_structure": "FireRed 107 trainer classes (count only, names not copied), HeartGold trainer-class table, Black2 237 class files / 815 trainer records (counts only); crowd = generic classes per town, not named characters",
+  "crowdSlot": {
+    "townId": "STRING, from existing Mochiichao maps only",
+    "outfitArchetype": "ENUM: existing lane archetypes only (flame, racing, logo, junkyard, workwear, streetwear, sport, punk) \u2014 no new archetype invented",
+    "skinToneBand": "SLOT, per-batch count before presenting, never all one tone",
+    "bodyType": "SLOT",
+    "role": "ENUM: shopper, worker, kid, elder, passerby, vendor",
+    "dialoguePoolId": "STRING, structure only \u2014 pool contents are Mochiichao lines to be written, none copied here"
+  },
+  "crowdTableExample": {
+    "townId": "EXAMPLE-ONLY, replace with real town id from maps",
+    "crowdSlots": []
+  },
+  "representation": "Track 1 generic background NPCs just exist; Track 2 cool named characters only on Mars pick; never diagnosed in dialogue",
+  "have": [
+    "crowd table shape",
+    "archetype list (existing only)",
+    "role list",
+    "dialogue-pool structure"
+  ],
+  "needsMars": [
+    "which towns get which crowd density",
+    "any Track 2 pick from the crowd"
+  ],
+  "builtInGame": "0% \u2014 table shape only, no crowd art, no spawn code wired"
+}

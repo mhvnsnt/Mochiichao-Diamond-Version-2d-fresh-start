@@ -1,0 +1,50 @@
+{
+  "version": "gap-fill-2026-10-26",
+  "status": "STAGED, NOT WIRED, NOT IN REPO",
+  "source_structure": "FireRed/HeartGold binary flag + name only (no pickers in those files); picker structure from later-gen preset method, rebuilt in Mochiichao words",
+  "playerCustom": {
+    "name": "STRING, player-entered, AWAITING MARS for any default",
+    "skin": "SLOT, values = preset list approved by Mars only; current presets A/B/C/D carried, no new values invented",
+    "hairStyle": "SLOT, catalogue id, no catalogue values invented beyond existing approved sheets",
+    "hairColour": "SLOT",
+    "eyes": "SLOT",
+    "top": "SLOT -> clothing-catalogue.json",
+    "bottom": "SLOT",
+    "shoes": "SLOT",
+    "accessories": [
+      "SLOT",
+      "SLOT"
+    ],
+    "head": "SLOT, optional",
+    "outer": "SLOT, optional"
+  },
+  "momFollowRule": {
+    "follows": "skin slot only",
+    "sameOutfit": true,
+    "samePersonality": true,
+    "noSeparateParentsRaceScreen": true,
+    "note": "Adding a race = adding a player preset, Mom follows the preset"
+  },
+  "pickerFlow": [
+    "choose look (preset-picker method: which look looks most like you, no gender question as the gate)",
+    "pick skin, hair style, hair colour, eyes separately",
+    "pick top/bottom/shoes/accessories separately",
+    "enter name",
+    "confirm -> save playerCustom -> world + battle sprites resolve from slots"
+  ],
+  "have": [
+    "data shape",
+    "picker flow",
+    "Mom-follow rule",
+    "save shape"
+  ],
+  "needsMars": [
+    "any new preset values beyond A/B/C/D",
+    "hair/outfit catalogue values not already approved"
+  ],
+  "notInThisFile": [
+    "Pokemon character names",
+    "Pokemon dialogue lines",
+    "Pokemon art"
+  ]
+}
