@@ -1,0 +1,39 @@
+{
+ "inputs": 2,
+ "changed": 1,
+ "flagged": 0,
+ "total_px_removed": 366,
+ "results": [
+  {
+   "path": "/home/hatch/workspace/mochiichao-work/sprite-art/walk-frames/razorgater/razorgater_walk_down_0.png",
+   "cut": 366,
+   "flag": null,
+   "size": [
+    64,
+    64
+   ],
+   "runs": [
+    [
+     49,
+     62
+    ]
+   ],
+   "bbox": [
+    7,
+    49,
+    59,
+    62
+   ]
+  },
+  {
+   "path": "/home/hatch/workspace/mochiichao-work/sprite-art/walk-frames/razorgater/razorgater_walk_down_1.png",
+   "cut": 0,
+   "flag": null,
+   "size": [
+    64,
+    64
+   ],
+   "note": "no bottom-most bright run (runs=[])"
+  }
+ ]
+}
