@@ -1,0 +1,18 @@
+{
+  "character": "Ferry Captain (secondary, approved model sheet v1)",
+  "status": "STAGED, SHOW-FIRST, NOT PR'd, NOT WIRED, NOT LIVE",
+  "source_reference": "townspeople/media-generation-npc-ferry-captain-v1-0-5973361d-6fd3-4645-958b-48ebf3bd4545.webp",
+  "generation_method": "reference-first, descriptive attributes only, no character name in prompt",
+  "steps": {
+    "1_model_sheet": "HAVE (v1, pre-existing)",
+    "2_world_views": "OWED",
+    "3_walk_frames": "OWED",
+    "4_battle_front_back": "DRAFT v1 (this segment): front media-generation-ferry-captain-battle-front-v1-0-e0386a19-4539-4241-8059-999b45e8597f.webp; back media-generation-ferry-captain-battle-back-v1-0-f5850078-fdbb-4ec4-bddd-969b8647a6a7.webp",
+    "5_portrait": "DRAFT v1 (this segment): media-generation-ferry-captain-portrait-v1-0-8331a266-e930-4743-9f1f-5d1a19805645.webp",
+    "6_special_action": "N/A — no special action for this character in canon files",
+    "7_data": "HAVE (this file)",
+    "8_atlas_64x64_manifest": "OWED — atlas cut not done; do not claim atlas until cut + manifest verified"
+  },
+  "eye_check": "PASS as draft (this segment): face, grey braids/beard, blue coat, gold anchor epaulettes, striped shirt, orange patterned sash, brown boots match v1 in all three views. Mars eye-check still owed.",
+  "counted": "Ferry Captain 1/8 -> 4/8 in this segment (+3: battle front/back, portrait, data). World, walk, atlas still owed."
+}

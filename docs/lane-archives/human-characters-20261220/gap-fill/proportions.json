@@ -1,0 +1,31 @@
+{
+  "version": "gap-fill-2026-10-26",
+  "status": "STAGED, NOT WIRED, NOT IN REPO",
+  "world": {
+    "options": [
+      "Full",
+      "Chibi"
+    ],
+    "default": "Chibi"
+  },
+  "battle": {
+    "options": [
+      "Full",
+      "Chibi"
+    ],
+    "default": "Full",
+    "note": "Battle default is full-size front + back; chibi is an option only, never a scaled-down full-size file presented as chibi"
+  },
+  "separateOptions": true,
+  "saveShape": {
+    "worldProportion": "Full|Chibi",
+    "battleProportion": "Full|Chibi"
+  },
+  "have": [
+    "spec",
+    "save shape",
+    "default values"
+  ],
+  "needsMars": [],
+  "builtInGame": "0% wired"
+}

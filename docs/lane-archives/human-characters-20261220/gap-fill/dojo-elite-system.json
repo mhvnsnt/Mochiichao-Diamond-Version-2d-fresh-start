@@ -1,0 +1,139 @@
+{
+  "version": "gap-fill-2026-10-26",
+  "status": "STAGED, NOT WIRED, NOT IN REPO",
+  "source_structure": "FireRed FLAG_BADGE01_GET..08_GET + NUM_BADGES 8; HeartGold 8 + 8 badge constants (counts/structure only); Black2 trainer record shape {class, battle_style, items, ai_flags, heals, money, reward, party[], messages[]} rebuilt with Mochiichao field names",
+  "dojoProgression": {
+    "dojoCountRegion1": 8,
+    "badgeFlagPerDojo": "dojo_1_defeated .. dojo_8_defeated",
+    "gateRule": "defeat dojo N to unlock next dojo town/route; defeat dojo 8 to unlock Victory Route + Plateau",
+    "badgeNamesKnownFromFiles": [
+      "Core Fragment",
+      "Wind Fragment"
+    ],
+    "badgeNamesUnknown": "dojo 3-7 badge names AWAITING MARS"
+  },
+  "dojos": [
+    {
+      "dojo": 1,
+      "leader": "Lin (LOCKED, existing)",
+      "status": "HAVE, name locked"
+    },
+    {
+      "dojo": 2,
+      "leader": "AWAITING MARS",
+      "theme": "AWAITING MARS",
+      "team": "AWAITING MARS",
+      "dialogue": "AWAITING MARS",
+      "badgeName": "AWAITING MARS"
+    },
+    {
+      "dojo": 3,
+      "leader": "AWAITING MARS",
+      "theme": "AWAITING MARS",
+      "team": "AWAITING MARS",
+      "dialogue": "AWAITING MARS",
+      "badgeName": "AWAITING MARS"
+    },
+    {
+      "dojo": 4,
+      "leader": "AWAITING MARS",
+      "theme": "AWAITING MARS",
+      "team": "AWAITING MARS",
+      "dialogue": "AWAITING MARS",
+      "badgeName": "AWAITING MARS"
+    },
+    {
+      "dojo": 5,
+      "leader": "AWAITING MARS",
+      "theme": "AWAITING MARS",
+      "team": "AWAITING MARS",
+      "dialogue": "AWAITING MARS",
+      "badgeName": "AWAITING MARS"
+    },
+    {
+      "dojo": 6,
+      "leader": "AWAITING MARS",
+      "theme": "AWAITING MARS",
+      "team": "AWAITING MARS",
+      "dialogue": "AWAITING MARS",
+      "badgeName": "AWAITING MARS"
+    },
+    {
+      "dojo": 7,
+      "leader": "AWAITING MARS",
+      "theme": "AWAITING MARS",
+      "team": "AWAITING MARS",
+      "dialogue": "AWAITING MARS",
+      "badgeName": "AWAITING MARS"
+    },
+    {
+      "dojo": 8,
+      "leader": "Luigi Castagnoli, displayed as MYSTERIOUS FIGURE until reveal (LOCKED 2026-10-26)",
+      "dialogueBranches": [
+        "met before: tricked you / lied / came out of retirement",
+        "not met before: introduces himself as boss"
+      ],
+      "team": "AWAITING MARS \u2014 island file team is 1 creature Lv48, do NOT assume it carries over to Dojo 8",
+      "gate": "Victory Route + Plateau open after defeat"
+    }
+  ],
+  "eliteFour": {
+    "seats": 4,
+    "order": "seat 1 -> seat 2 -> seat 3 -> seat 4, no skipping, no heal between seats except the system's own heal rule (to be set by Mars, not invented)",
+    "seat1": "AWAITING MARS",
+    "seat2": "AWAITING MARS",
+    "seat3": "AWAITING MARS",
+    "seat4": "AWAITING MARS",
+    "note": "Grand Champion Mythar (Plateau true final) is NOT a Region 1 Elite Four seat \u2014 do not conflate"
+  },
+  "syndicateAdmins": {
+    "count": "AWAITING MARS (uncounted \u2014 excluded from the counted denominator, see report)",
+    "hierarchyShape": [
+      "grunt",
+      "admin",
+      "boss"
+    ],
+    "adminFields": [
+      "name",
+      "theme",
+      "team",
+      "dialogue",
+      "territory"
+    ]
+  },
+  "hackerLeader": {
+    "name": "AWAITING MARS",
+    "team": "AWAITING MARS",
+    "dialogue": "AWAITING MARS",
+    "note": "Hacker grunt exists as model-only 1/8; leader is a separate sheet, not a renamed grunt"
+  },
+  "leaderBattleRecord": {
+    "fields": [
+      "dojoId",
+      "leaderName",
+      "trainerClass (Mochiichao role, not a copied class name)",
+      "battleStyle (single/double)",
+      "items",
+      "aiFlags",
+      "heals",
+      "money",
+      "reward",
+      "party[] {creature, level, moves}",
+      "dialogue {intro, defeat, after} \u2014 dialogue CONTENT awaiting Mars, field names only here"
+    ]
+  },
+  "have": [
+    "8-dojo progression + badge flags",
+    "Elite Four gating/order",
+    "admin hierarchy shape",
+    "hacker leader slot",
+    "leader battle record shape"
+  ],
+  "needsMars": [
+    "Dojo 2-7 names/themes/teams/dialogue/badge names (6 characters)",
+    "Elite Four names/themes/teams/dialogue (4)",
+    "Syndicate admin count/names/teams/dialogue (TBD)",
+    "Hacker leader name/team/dialogue (1)",
+    "Dojo 8 team (1 decision)"
+  ]
+}

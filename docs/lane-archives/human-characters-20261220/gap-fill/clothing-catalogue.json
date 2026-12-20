@@ -1,0 +1,45 @@
+{
+  "version": "gap-fill-2026-10-26",
+  "status": "STAGED, NOT WIRED, NOT IN REPO",
+  "source_structure": "Later-gen boutique/fitting-room method, rebuilt in Mochiichao words: shops sell per-town stock, fitting rooms let you change owned clothes, salons change hair; no shop names, prices, or item names copied",
+  "slots": [
+    "top",
+    "bottom",
+    "shoes",
+    "head",
+    "accessory1",
+    "accessory2",
+    "outer"
+  ],
+  "catalogueEntry": {
+    "id": "STRING",
+    "slot": "one of slots",
+    "brand": "ENUM proprietary only: MOCHI SUPPLY, MAINFRAME, SCRAPWEAR, NEON SECTOR, kanji",
+    "colours": [
+      "2-3 colours, lane rule"
+    ],
+    "pattern": "STRING",
+    "layer": "INT"
+  },
+  "flows": {
+    "shop": "browse per-town stock -> buy -> goes to owned list (prices are PLACEHOLDERS, AWAITING MARS \u2014 no price invented as canon)",
+    "fittingRoom": "change only owned clothes, at heal points and shops",
+    "salon": "change hair style + hair colour only, not clothes"
+  },
+  "wiringOrder": [
+    "existing approved outfits into slots first",
+    "playtest",
+    "THEN new outfits"
+  ],
+  "have": [
+    "slot list",
+    "catalogue entry shape",
+    "brand list (proprietary only)",
+    "shop/fitting-room/salon flows"
+  ],
+  "needsMars": [
+    "any new outfit catalogue values",
+    "shop prices (labelled placeholders until given)"
+  ],
+  "builtInGame": "0% wired"
+}
