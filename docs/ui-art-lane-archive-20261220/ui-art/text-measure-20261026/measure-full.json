@@ -1,0 +1,414 @@
+{
+ "v32": {
+  "CONTINUE": {
+   "label": {
+    "margin_full": 27.0,
+    "right_full": 367.0,
+    "centre_off_full": -170.0,
+    "glyph_h_full": 26.0,
+    "text_w_full": 208.0,
+    "y_top_full": 811.0,
+    "x_groups": [
+     [
+      19,
+      45
+     ],
+     [
+      62,
+      226
+     ]
+    ]
+   },
+   "sublabel": {
+    "margin_full": 30.0,
+    "right_full": 9.0,
+    "centre_off_full": 10.5,
+    "glyph_h_full": 23.0,
+    "text_w_full": 563.0,
+    "y_top_full": 796.0
+   }
+  },
+  "NEW GAME": {
+   "label": {
+    "margin_full": 33.0,
+    "right_full": 399.0,
+    "centre_off_full": -183.0,
+    "glyph_h_full": 20.0,
+    "text_w_full": 170.0,
+    "y_top_full": 944.0,
+    "x_groups": [
+     [
+      25,
+      42
+     ],
+     [
+      48,
+      61
+     ],
+     [
+      66,
+      94
+     ],
+     [
+      107,
+      148
+     ],
+     [
+      153,
+      174
+     ],
+     [
+      181,
+      194
+     ]
+    ]
+   }
+  },
+  "SETTINGS": {
+   "label": {
+    "margin_full": 29.0,
+    "right_full": 416.0,
+    "centre_off_full": -193.5,
+    "glyph_h_full": 26.0,
+    "text_w_full": 157.0,
+    "y_top_full": 1031.0,
+    "x_groups": [
+     [
+      21,
+      177
+     ]
+    ]
+   }
+  },
+  "BACK TO TITLE": {
+   "label": {
+    "margin_full": 33.0,
+    "right_full": 285.0,
+    "centre_off_full": -126.0,
+    "glyph_h_full": 25.0,
+    "text_w_full": 284.0,
+    "y_top_full": 1123.0,
+    "x_groups": [
+     [
+      25,
+      83
+     ],
+     [
+      89,
+      107
+     ],
+     [
+      117,
+      157
+     ],
+     [
+      170,
+      234
+     ],
+     [
+      239,
+      252
+     ],
+     [
+      267,
+      274
+     ],
+     [
+      281,
+      296
+     ],
+     [
+      302,
+      308
+     ]
+    ]
+   }
+  }
+ },
+ "proof": {
+  "CONTINUE": {
+   "label": {
+    "margin_full": 26.0,
+    "right_full": 370.0,
+    "centre_off_full": -172.0,
+    "glyph_h_full": 28.0,
+    "text_w_full": 208.0,
+    "y_top_full": 810.0,
+    "x_groups": [
+     [
+      9,
+      22
+     ],
+     [
+      31,
+      112
+     ]
+    ]
+   },
+   "sublabel": {
+    "margin_full": 30.0,
+    "right_full": 344.0,
+    "centre_off_full": -157.0,
+    "glyph_h_full": 22.0,
+    "text_w_full": 230.0,
+    "y_top_full": 798.0
+   }
+  },
+  "NEW GAME": {
+   "label": {
+    "margin_full": 32.0,
+    "right_full": 402.0,
+    "centre_off_full": -185.0,
+    "glyph_h_full": 20.0,
+    "text_w_full": 170.0,
+    "y_top_full": 944.0,
+    "x_groups": [
+     [
+      12,
+      46
+     ],
+     [
+      54,
+      96
+     ]
+    ]
+   }
+  },
+  "SETTINGS": {
+   "label": {
+    "margin_full": 28.0,
+    "right_full": 418.0,
+    "centre_off_full": -195.0,
+    "glyph_h_full": 28.0,
+    "text_w_full": 158.0,
+    "y_top_full": 1030.0,
+    "x_groups": [
+     [
+      10,
+      88
+     ]
+    ]
+   }
+  },
+  "BACK TO TITLE": {
+   "label": {
+    "margin_full": 32.0,
+    "right_full": 286.0,
+    "centre_off_full": -127.0,
+    "glyph_h_full": 24.0,
+    "text_w_full": 286.0,
+    "y_top_full": 1122.0,
+    "x_groups": [
+     [
+      12,
+      53
+     ],
+     [
+      59,
+      78
+     ],
+     [
+      85,
+      125
+     ],
+     [
+      133,
+      154
+     ]
+    ]
+   }
+  }
+ },
+ "matched": {
+  "CONTINUE": {
+   "label": {
+    "margin_full": 26.0,
+    "right_full": 368.0,
+    "centre_off_full": -171.0,
+    "glyph_h_full": 28.0,
+    "text_w_full": 210.0,
+    "y_top_full": 810.0,
+    "x_groups": [
+     [
+      9,
+      23
+     ],
+     [
+      31,
+      113
+     ]
+    ]
+   },
+   "sublabel": {
+    "margin_full": 30.0,
+    "right_full": 342.0,
+    "centre_off_full": -156.0,
+    "glyph_h_full": 22.0,
+    "text_w_full": 232.0,
+    "y_top_full": 798.0
+   }
+  },
+  "NEW GAME": {
+   "label": {
+    "margin_full": 32.0,
+    "right_full": 400.0,
+    "centre_off_full": -184.0,
+    "glyph_h_full": 20.0,
+    "text_w_full": 172.0,
+    "y_top_full": 944.0,
+    "x_groups": [
+     [
+      12,
+      46
+     ],
+     [
+      54,
+      97
+     ]
+    ]
+   }
+  },
+  "SETTINGS": {
+   "label": {
+    "margin_full": 28.0,
+    "right_full": 418.0,
+    "centre_off_full": -195.0,
+    "glyph_h_full": 28.0,
+    "text_w_full": 158.0,
+    "y_top_full": 1030.0,
+    "x_groups": [
+     [
+      10,
+      88
+     ]
+    ]
+   }
+  },
+  "BACK TO TITLE": {
+   "label": {
+    "margin_full": 32.0,
+    "right_full": 286.0,
+    "centre_off_full": -127.0,
+    "glyph_h_full": 24.0,
+    "text_w_full": 286.0,
+    "y_top_full": 1122.0,
+    "x_groups": [
+     [
+      12,
+      53
+     ],
+     [
+      59,
+      78
+     ],
+     [
+      85,
+      126
+     ],
+     [
+      133,
+      154
+     ]
+    ]
+   }
+  }
+ },
+ "render": {
+  "CONTINUE": {
+   "label": {
+    "margin_full": 221.9,
+    "right_full": 178.1,
+    "centre_off_full": 21.9,
+    "glyph_h_full": 25.0,
+    "text_w_full": 203.1,
+    "y_top_full": 3.1,
+    "x_groups": [
+     [
+      68,
+      132
+     ]
+    ]
+   },
+   "sublabel": {
+    "margin_full": 109.4,
+    "right_full": 143.8,
+    "centre_off_full": -17.2,
+    "glyph_h_full": 15.6,
+    "text_w_full": 350.0,
+    "y_top_full": 0.0
+   }
+  },
+  "NEW GAME": {
+   "label": {
+    "margin_full": 200.0,
+    "right_full": 203.1,
+    "centre_off_full": -1.6,
+    "glyph_h_full": 25.0,
+    "text_w_full": 200.0,
+    "y_top_full": 6.2,
+    "x_groups": [
+     [
+      61,
+      85
+     ],
+     [
+      92,
+      124
+     ]
+    ]
+   }
+  },
+  "SETTINGS": {
+   "label": {
+    "margin_full": 209.4,
+    "right_full": 215.6,
+    "centre_off_full": -3.1,
+    "glyph_h_full": 25.0,
+    "text_w_full": 178.1,
+    "y_top_full": 9.4,
+    "x_groups": [
+     [
+      64,
+      91
+     ],
+     [
+      99,
+      120
+     ]
+    ]
+   }
+  },
+  "BACK TO TITLE": {
+   "label": {
+    "margin_full": 109.4,
+    "right_full": 106.2,
+    "centre_off_full": 1.6,
+    "glyph_h_full": 31.2,
+    "text_w_full": 387.5,
+    "y_top_full": 9.4,
+    "x_groups": [
+     [
+      32,
+      35
+     ],
+     [
+      45,
+      75
+     ],
+     [
+      82,
+      95
+     ],
+     [
+      102,
+      134
+     ],
+     [
+      141,
+      155
+     ]
+    ]
+   }
+  }
+ }
+}

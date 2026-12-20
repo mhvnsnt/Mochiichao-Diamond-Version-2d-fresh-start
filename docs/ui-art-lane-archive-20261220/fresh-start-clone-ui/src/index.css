@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-fade-in: fade-in 0.3s ease-out;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(2px);
+    }
+  }
+}
+
+/*
+ * Pass 1 game shell — full viewport, portrait-mobile first.
+ * The game is NOT a centered box: every top-level screen fills the dynamic
+ * viewport (100dvh), controls sit inside safe-area padding, and nothing
+ * is clipped by the bottom edge on a phone.
+ */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none;
+  background: #050810;
+}
+
+body {
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.game-screen {
+  width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  position: relative;
+  background: #050810;
+  color: #fff;
+}
+
+.game-panel {
+  background: rgba(22, 35, 58, 0.92);
+  border: 2px solid rgba(34, 211, 238, 0.6);
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+
+/*
+ * v4 StdWindow — the ONE frame everywhere. Same palette, radius and
+ * shadow as .game-panel (they are intentionally identical: one frame,
+ * not a different frame per screen). Selected windows get the gold
+ * accent (#fbbf24) instead of the teal border. Text is #f1f5f9,
+ * danger is #ef4444, font is the game font above — never mono.
+ */
+.std-window {
+  background: rgba(22, 35, 58, 0.92);
+  border: 2px solid rgba(34, 211, 238, 0.6);
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  color: #f1f5f9;
+}
+
+.std-window-selected {
+  border-color: #fbbf24;
+  box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.6), 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+
+.game-panel-bottom {
+  background: #0a1222;
+  border-top: 3px solid rgba(120, 180, 255, 0.4);
+}
+
+.game-button {
+  background: linear-gradient(180deg, #1d3a5f, #12233d);
+  border: 2px solid rgba(140, 200, 255, 0.55);
+  border-radius: 12px;
+  color: #fff;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.05s ease, filter 0.1s ease;
+}
+.game-button:hover { filter: brightness(1.2); }
+.game-button:active { transform: translateY(2px); box-shadow: none; }
+.game-button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.game-title {
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.6), 0 0 18px rgba(80, 180, 255, 0.5);
+}
+
+.game-banner {
+  background: rgba(10, 18, 34, 0.9);
+  border: 2px solid rgba(255, 220, 120, 0.6);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+}
