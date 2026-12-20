@@ -1,0 +1,141 @@
+{
+  "atlas": "preset-f-atlas-64x64.png",
+  "cell_size": 64,
+  "cells": [
+    {
+      "index": 0,
+      "name": "world_front"
+    },
+    {
+      "index": 1,
+      "name": "world_back"
+    },
+    {
+      "index": 2,
+      "name": "world_left"
+    },
+    {
+      "index": 3,
+      "name": "world_right"
+    },
+    {
+      "index": 4,
+      "name": "walk_front_idle"
+    },
+    {
+      "index": 5,
+      "name": "walk_back_idle"
+    },
+    {
+      "index": 6,
+      "name": "walk_left_idle"
+    },
+    {
+      "index": 7,
+      "name": "walk_right_idle"
+    },
+    {
+      "index": 8,
+      "name": "walk_front_step"
+    },
+    {
+      "index": 9,
+      "name": "walk_back_step"
+    },
+    {
+      "index": 10,
+      "name": "walk_left_step"
+    },
+    {
+      "index": 11,
+      "name": "walk_right_step"
+    },
+    {
+      "index": 12,
+      "name": "battle_back"
+    },
+    {
+      "index": 13,
+      "name": "portrait"
+    }
+  ],
+  "world_bands": [
+    [
+      67,
+      1059
+    ]
+  ],
+  "world_runs": [
+    [
+      [
+        79,
+        569
+      ],
+      [
+        639,
+        1095
+      ],
+      [
+        1195,
+        1626
+      ],
+      [
+        1703,
+        2132
+      ]
+    ]
+  ],
+  "walk_bands": [
+    [
+      26,
+      553
+    ],
+    [
+      572,
+      1098
+    ]
+  ],
+  "walk_runs": [
+    [
+      [
+        174,
+        434
+      ],
+      [
+        692,
+        998
+      ],
+      [
+        1270,
+        1527
+      ],
+      [
+        1788,
+        2074
+      ]
+    ],
+    [
+      [
+        188,
+        435
+      ],
+      [
+        705,
+        973
+      ],
+      [
+        1268,
+        1514
+      ],
+      [
+        1797,
+        2066
+      ]
+    ]
+  ],
+  "world_sheet": "media-generation-preset-f-world-views-v1-2026-1-0-f42e05f4-bdd1-48a3-b7f7-29a25c818195.webp",
+  "walk": "media-generation-preset-f-walk-frames-v1-2026-1-0-af21a2e0-4afe-481a-ad9b-ed61ba5d483e.webp",
+  "battle": "media-generation-preset-f-battle-back-v1-2026-1-0-9cd818e9-a66d-43a7-b8ee-a1415918fbf4.webp",
+  "portrait": "media-generation-preset-f-portrait-v1-2026-10-2-0-ba06fdb4-3f90-49a1-81ca-d6d5990ce8e1.webp",
+  "world_order_note": "FLAG: world sheet side views both face right on disk; world_left atlas cell is a second right-facing view, not a true left view. Walk sheet left/right are correct. Mars eye-check decides re-render."
+}

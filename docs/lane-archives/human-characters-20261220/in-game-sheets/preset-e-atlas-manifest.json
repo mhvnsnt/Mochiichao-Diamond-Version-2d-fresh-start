@@ -1,0 +1,143 @@
+{
+  "atlas": "preset-e-atlas-64x64.png",
+  "cell_size": 64,
+  "cells": [
+    {
+      "index": 0,
+      "name": "world_front"
+    },
+    {
+      "index": 1,
+      "name": "world_back"
+    },
+    {
+      "index": 2,
+      "name": "world_left"
+    },
+    {
+      "index": 3,
+      "name": "world_right"
+    },
+    {
+      "index": 4,
+      "name": "walk_front_idle"
+    },
+    {
+      "index": 5,
+      "name": "walk_back_idle"
+    },
+    {
+      "index": 6,
+      "name": "walk_left_idle"
+    },
+    {
+      "index": 7,
+      "name": "walk_right_idle"
+    },
+    {
+      "index": 8,
+      "name": "walk_front_step"
+    },
+    {
+      "index": 9,
+      "name": "walk_back_step"
+    },
+    {
+      "index": 10,
+      "name": "walk_left_step"
+    },
+    {
+      "index": 11,
+      "name": "walk_right_step"
+    },
+    {
+      "index": 12,
+      "name": "battle_back"
+    },
+    {
+      "index": 13,
+      "name": "portrait"
+    }
+  ],
+  "world_bands": [
+    [
+      53,
+      1077
+    ]
+  ],
+  "world_runs": [
+    [
+      [
+        140,
+        466
+      ],
+      [
+        671,
+        1005
+      ],
+      [
+        1241,
+        1551
+      ],
+      [
+        1757,
+        2068
+      ]
+    ]
+  ],
+  "walk_bands": [
+    [
+      30,
+      563
+    ],
+    [
+      585,
+      1096
+    ]
+  ],
+  "walk_runs": [
+    [
+      [
+        200,
+        403
+      ],
+      [
+        703,
+        1015
+      ],
+      [
+        1296,
+        1505
+      ],
+      [
+        1808,
+        2077
+      ]
+    ],
+    [
+      [
+        207,
+        419
+      ],
+      [
+        689,
+        1011
+      ],
+      [
+        1284,
+        1496
+      ],
+      [
+        1756,
+        2073
+      ]
+    ]
+  ],
+  "world": "world-views sheet 0:0-0:3",
+  "walk_idle": "0:0,0:2,1:0,1:2",
+  "walk_steps": "0:1,0:3,1:1,1:3",
+  "world_sheet": "media-generation-preset-e-world-views-v1-2026-1-0-d57acd4c-dee8-4505-bd36-16f9b712ba0c.webp",
+  "walk": "media-generation-preset-e-walk-frames-v1-2026-1-0-f2aa6f57-b5e2-42e6-a6fc-b97aa34fd547.webp",
+  "battle": "media-generation-preset-e-battle-back-v1-2026-1-0-6365678d-dd9a-461f-8680-db4d64834fb7.webp",
+  "portrait": "media-generation-preset-e-portrait-v1-2026-10-2-0-82ef7c52-4427-488b-adf2-ad3e4aed16e0.webp"
+}

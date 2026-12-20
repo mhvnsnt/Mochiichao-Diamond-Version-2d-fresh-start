@@ -1,0 +1,17 @@
+{
+  "status": "PROPOSAL_SHOW_FIRST_NOT_CANON",
+  "character": "Cowboy Farmer Bob (pre-defeat) / Cowboy Farmer Kid (post-defeat)",
+  "locked_direction": "Farm-themed, strong overall, a couple early-evolution, most mid-to-later evolution, very powerful moves. All party slots filled, hard battle.",
+  "backstory_rule": "ALLUSION ONLY in dialogue. Never state outright that someone died or that a creature ate a body. The split below is a design note for Mars's eye-check, NOT dialogue text.",
+  "party_slots": [
+    {"slot": 1, "species": "Pupbble", "stage": "early", "origin_proposal": "his own, from his orphan days", "role": "Loyal opener, fast, scrappy"},
+    {"slot": 2, "species": "Terradog", "stage": "mid", "origin_proposal": "his own, from his orphan days", "role": "Farm dog, grown strong with him"},
+    {"slot": 3, "species": "Floatcalf", "stage": "mid", "origin_proposal": "SURPRISE, from the old guy who used to live on the farm", "role": "Farm calf creature, unexpected on a cowboy team in a good way"},
+    {"slot": 4, "species": "Sproutle", "stage": "early-mid", "origin_proposal": "SURPRISE, from the old guy who used to live on the farm", "role": "Garden/farm plant creature, old farm's crop hand"},
+    {"slot": 5, "species": "Quakehound", "stage": "later", "origin_proposal": "his own, from his orphan days", "role": "Powerful late-game farm guardian dog"},
+    {"slot": 6, "species": "Dreadtoise", "stage": "later", "origin_proposal": "SURPRISE, from the old guy who used to live on the farm", "role": "Heaviest hitter, old farm's strongest surprise"}
+  ],
+  "counts": {"total_slots": 6, "early": 2, "mid_to_later": 4, "his_own": 3, "old_guy_surprises": 3},
+  "levels_and_moves": "NOT SET IN THIS PROPOSAL. Exact levels and move lists await Mars. Direction only: powerful moves, late slots strongest. Moves to be picked from moves.ts at build, not invented here.",
+  "approval_needed": "Mars approves, swaps, or rejects each species before this becomes canon"
+}

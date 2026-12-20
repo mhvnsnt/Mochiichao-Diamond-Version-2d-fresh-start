@@ -1,0 +1,36 @@
+{
+  "status": "STRUCTURE_PROPOSAL_SHOW_FIRST_NOT_CANON",
+  "update_2026_10_26_1155": "Parents race screen ADDED, optional, after player creation. SUPERSEDES the earlier no-parents-screen direction. Do NOT re-impose the old rule.",
+  "player_presets": {
+    "total": 8,
+    "locked_existing": [
+      {"slot": "A", "note": "Black, existing"},
+      {"slot": "B", "note": "East Asian, existing"},
+      {"slot": "C", "note": "Latina, existing"},
+      {"slot": "D", "note": "White, existing"}
+    ],
+    "awaiting_mars": [
+      {"slot": "E", "identity": "AWAITING_MARS"},
+      {"slot": "F", "identity": "AWAITING_MARS"},
+      {"slot": "G", "identity": "AWAITING_MARS"},
+      {"slot": "H", "identity": "AWAITING_MARS"}
+    ]
+  },
+  "parents_screen": {
+    "when": "Optional, after player creation",
+    "options_total": 4,
+    "options": [
+      {"slot": "P1", "race_skin": "AWAITING_MARS"},
+      {"slot": "P2", "race_skin": "AWAITING_MARS"},
+      {"slot": "P3", "race_skin": "AWAITING_MARS"},
+      {"slot": "P4", "race_skin": "AWAITING_MARS"}
+    ],
+    "effect": "Sets an independent Mom/parents skin slot. A player can pick a different race/colour for their parents than their own.",
+    "default_if_skipped": "Mom/parents follow the player preset skin, as before"
+  },
+  "creator_switching": {
+    "playerCustom": ["name", "skin", "hairStyle", "hairColour", "eyes", "top", "bottom", "shoes", "accessories", "head", "outer"],
+    "parentsCustom": ["parentsSkin"],
+    "rule": "Player skin and parents skin are SEPARATE slots. Changing one never silently changes the other after the parents screen is used."
+  }
+}

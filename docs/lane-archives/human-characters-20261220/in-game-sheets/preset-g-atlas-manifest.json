@@ -1,0 +1,141 @@
+{
+  "atlas": "preset-g-atlas-64x64.png",
+  "cell_size": 64,
+  "cells": [
+    {
+      "index": 0,
+      "name": "world_front"
+    },
+    {
+      "index": 1,
+      "name": "world_back"
+    },
+    {
+      "index": 2,
+      "name": "world_left"
+    },
+    {
+      "index": 3,
+      "name": "world_right"
+    },
+    {
+      "index": 4,
+      "name": "walk_front_idle"
+    },
+    {
+      "index": 5,
+      "name": "walk_back_idle"
+    },
+    {
+      "index": 6,
+      "name": "walk_left_idle"
+    },
+    {
+      "index": 7,
+      "name": "walk_right_idle"
+    },
+    {
+      "index": 8,
+      "name": "walk_front_step"
+    },
+    {
+      "index": 9,
+      "name": "walk_back_step"
+    },
+    {
+      "index": 10,
+      "name": "walk_left_step"
+    },
+    {
+      "index": 11,
+      "name": "walk_right_step"
+    },
+    {
+      "index": 12,
+      "name": "battle_back"
+    },
+    {
+      "index": 13,
+      "name": "portrait"
+    }
+  ],
+  "world_bands": [
+    [
+      89,
+      1051
+    ]
+  ],
+  "world_runs": [
+    [
+      [
+        129,
+        592
+      ],
+      [
+        661,
+        1077
+      ],
+      [
+        1163,
+        1584
+      ],
+      [
+        1654,
+        2070
+      ]
+    ]
+  ],
+  "walk_bands": [
+    [
+      25,
+      553
+    ],
+    [
+      579,
+      1101
+    ]
+  ],
+  "walk_runs": [
+    [
+      [
+        174,
+        397
+      ],
+      [
+        699,
+        979
+      ],
+      [
+        1281,
+        1498
+      ],
+      [
+        1794,
+        2071
+      ]
+    ],
+    [
+      [
+        188,
+        404
+      ],
+      [
+        696,
+        953
+      ],
+      [
+        1272,
+        1489
+      ],
+      [
+        1816,
+        2071
+      ]
+    ]
+  ],
+  "world_sheet": "media-generation-preset-g-world-views-v1-2026-1-0-d56634c1-199d-4706-834a-d2c2dd25f4c5.webp",
+  "walk": "media-generation-preset-g-walk-frames-v1-2026-1-0-493474c7-6401-4d45-9e0b-5a91f43f8901.webp",
+  "battle": "media-generation-preset-g-battle-back-v1-2026-1-0-a53e33eb-da9f-4c0e-abb8-5dc9d4a11f80.webp",
+  "portrait": "media-generation-preset-g-portrait-v1-2026-10-2-0-3cb902e2-1f81-4c59-8dbe-4410188d1c56.webp",
+  "world_order_note": "World sheet runs on disk are front, left, back, right; atlas cells 1/2 swapped after cut so names are front/back/left/right in order."
+}
