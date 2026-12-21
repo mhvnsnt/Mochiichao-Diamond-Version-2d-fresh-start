@@ -1,0 +1,30 @@
+MAIN: 1eb548a90194ba770f9dd28464f0cf1cd5202a7e Merge pull request #483 from mhvnsnt/feature/rangers-term-amendment-1 2026-10-28T12:26:50Z
+COMPARE: 4 commits, 12 files
+PATHS: ['docs/arena-battle-presentation-spec.md', 'show/bible/SHOW-BIBLE.md', 'show/episodes/EP01/timing/EP01-ED-BEAT-MAP.json', 'show/episodes/EP01/timing/EP01-ED-BEAT-MAP.md', 'show/episodes/EP01/timing/EP01-ED-GAG-ABOVE-FLOOR-CHART.json', 'show/episodes/EP01/timing/EP01-ED-GAG-ABOVE-FLOOR-CHART.md', 'show/episodes/EP01/timing/V6-WALK-ABOVE-FLOOR-RETIME-CHART.json', 'show/production/PRODUCTION-LOG-2026-10-27.md', 'show/production/animation-method/ABOVE-THE-FLOOR-RESEARCH.md', 'show/production/animation-method/METHOD-REGISTRY.md', 'show/production/tooling/proof-gate/timing-profile-runs.json', 'show/production/tooling/proof-gate/verify_proof.py']
+OPEN_PRS: 12
+ PR: 468 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)
+ PR: 465 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ PR: 464 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+ PR: 456 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built
+ PR: 407 Canon sweep #2 (show): EP02 tablet + sweep record
+ PR: 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+ PR: 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first)
+ PR: 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first)
+ PR: 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+ PR: 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+ PR: 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+ PR: 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)
+COMMITS: [{"sha": "1eb548a9", "date": "2026-10-28T12:26:50Z", "msg": "Merge pull request #483 from mhvnsnt/feature/rangers-term-amendment-1"}, {"sha": "cf63c1be", "date": "2026-10-28T12:26:14Z", "msg": "Rangers term amendment: close the open term in Law 8 + arena spec \u00a79"}, {"sha": "e598c5c8", "date": "2026-10-28T12:23:04Z", "msg": "Merge PR #482: Above the floor \u2014 beat map, gag chart set, checker conformance, method v1.2"}, {"sha": "f5f71be5", "date": "2026-10-28T12:22:36Z", "msg": "Above the floor: ED beat map, gag chart set, checker chart-conformance, method v1.2"}, {"sha": "e7c32695", "date": "2026-10-28T12:06:01Z", "msg": "Merge pull request #481 from mhvnsnt/feature/terabox-voiceweights-correction-1"}]
+CLOSED: [{"number": 483, "title": "Rangers term amendment: close the open term (Law 8 + arena spec \u00a79)", "merged_at": "2026-10-28T12:26:51Z"}, {"number": 482, "title": "Above the floor: ED beat map, gag chart set, checker conformance, method v1.2", "merged_at": "2026-10-28T12:23:04Z"}, {"number": 481, "title": "Voice-weights TeraBox staging: dated completion correction", "merged_at": "2026-10-28T12:06:02Z"}, {"number": 480, "title": "Land THE NEW DEAL standing law (ORCHESTRATOR + production log)", "merged_at": "2026-10-28T12:01:04Z"}, {"number": 479, "title": "THE BAR: timing standard, Industry Method v1.1, timing checker", "merged_at": "2026-10-28T11:58:29Z"}, {"number": 478, "title": "Animation method: owner-memory note appended to YYH ending study", "merged_at": "2026-10-28T11:43:10Z"}, {"number": 477, "title": "Animation method: registry, diagnosis log, YYH ending study, gaps 12\u201321", "merged_at": "2026-10-28T11:40:48Z"}, {"number": 476, "title": "Avatar-stack parity round: lock/Turbo/Qwen wiring, character LoRAs, helper wiring, parity report", "merged_at": "2026-10-28T11:31:40Z"}, {"number": 335, "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it", "merged_at": "2026-10-28T10:00:54Z"}, {"number": 326, "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)", "merged_at": "2026-10-28T09:49:46Z"}]
+ DETAIL: 468 created 2026-10-28T05:31:15Z mergeable True files 2 add 55 del 3
+ DETAIL: 465 created 2026-10-28T05:05:03Z mergeable True files 2 add 36 del 4
+ DETAIL: 464 created 2026-10-28T04:48:48Z mergeable True files 2 add 25 del 1
+ DETAIL: 456 created 2026-10-28T04:08:17Z mergeable None files 4 add 124 del 3
+ DETAIL: 407 created 2026-10-28T01:43:53Z mergeable None files 6 add 18 del 7
+ DETAIL: 372 created 2026-10-28T00:32:14Z mergeable None files 3 add 225 del 0
+ DETAIL: 336 created 2026-10-27T18:17:13Z mergeable True files 9 add 1317 del 92
+ DETAIL: 322 created 2026-10-27T17:22:54Z mergeable None files 8 add 268 del 33
+ DETAIL: 296 created 2026-10-27T14:52:52Z mergeable True files 2 add 727 del 0
+ DETAIL: 282 created 2026-10-27T11:27:52Z mergeable None files 14 add 676 del 2
+ DETAIL: 256 created 2026-10-27T03:12:38Z mergeable True files 1 add 2 del 2
+ DETAIL: 186 created 2026-10-26T19:12:39Z mergeable True files 0 add 0 del 0

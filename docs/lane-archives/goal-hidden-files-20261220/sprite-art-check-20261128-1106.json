@@ -1,0 +1,135 @@
+{
+ "main": "2f544714362d992a42947d9c76692859148ce281",
+ "main_commit_date": "2026-11-27T16:06:59Z",
+ "repo_private": false,
+ "repo_fork": false,
+ "recent_commits": [
+  [
+   "2f544714362d992a42947d9c76692859148ce281",
+   "2026-11-27T16:06:59Z",
+   "Merge pull request #431 from mhvnsnt/grok/pull-in-first-law-20261127"
+  ],
+  [
+   "10e95d84d91654d9223bb471b671cb95550141ba",
+   "2026-11-27T15:54:03Z",
+   "Add PULL-IN-FIRST LAW to agent docs"
+  ],
+  [
+   "9d97e90949c6fe49ffa09e1d58f1147c7fac8399",
+   "2026-11-22T15:53:40Z",
+   "Merge pull request #430 from mhvnsnt/handoff-20261122"
+  ],
+  [
+   "3644e05d88b8522391ed049013ecff0da2bd3268",
+   "2026-11-22T15:53:03Z",
+   "HANDOFF.md: repo pickup doc \u2014 what we have done, where we are at, what we are working toward"
+  ],
+  [
+   "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+   "2026-11-13T16:43:40Z",
+   "Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113"
+  ]
+ ],
+ "open_prs": [
+  [
+   429,
+   "Docs: pre-made parts first rule (Mars, 2026-11-20)",
+   "4b8cd7c078a7efa44e4b67d96dd96ee39724e3bc"
+  ],
+  [
+   428,
+   "Docs: sourcing rule (Mars, 2026-11-19)",
+   "b021f6278e8c189ab9c671ba10005b0167c8e5ea"
+  ],
+  [
+   312,
+   "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+   "708e1e8f05dcea79d037770038398ce54dce3a91"
+  ],
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "3064b29176bebb0a612312b986125bceee0c38e3"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core",
+   "0f518cf6584fa68b162f841b405bfb12726ad44f"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)",
+   "6dfecf3d12e6242a20e1e0405858132934662315"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table",
+   "3353b19fdb597a057de73e981bbf6fe1f592d67a"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "108020040340828d21ed2db9e88764c968df14c2"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core",
+   "c0e0d1a07e9d77e3d513e36f2d926a98047f5792"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "87d79d643353cbe58f5958cddf9ceb130b4907ab"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "a199b1d1bd21a93e7bd6b8894fab8287222db241"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "b9073460b65e126251069cf345acea037ad9fecc"
+  ]
+ ],
+ "closed_recent": [
+  [
+   431,
+   "2026-11-27T16:07:00Z",
+   "Add PULL-IN-FIRST LAW to agent docs (owner order, Nov 27 2026)"
+  ],
+  [
+   430,
+   "2026-11-22T15:53:41Z",
+   "HANDOFF.md: repo pickup doc (owner order 2026-11-22)"
+  ],
+  [
+   427,
+   "2026-11-13T16:43:40Z",
+   "Wire Mythar R5-047 \u2014 Regions 3-5 NPC wiring (true final)"
+  ],
+  [
+   426,
+   "2026-11-13T15:34:32Z",
+   "Regions tests in CI + Plateau attendant name case"
+  ],
+  [
+   425,
+   "2026-11-13T14:33:34Z",
+   "Story-flag engine for WorldEngine exits (Regions 3-5 inter-region gates)"
+  ]
+ ],
+ "pages": {
+  "error": "pages read failed"
+ }
+}

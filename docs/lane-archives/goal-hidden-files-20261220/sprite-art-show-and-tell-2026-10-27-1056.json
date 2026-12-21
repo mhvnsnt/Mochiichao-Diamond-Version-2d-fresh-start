@@ -1,0 +1,138 @@
+{
+ "main_sha": "f5fa59a4136a92baef842228c4987eb49db09f85",
+ "main_commit_date": "2026-10-27T16:48:05Z",
+ "recent_commits": [
+  {
+   "sha": "f5fa59a4136a92baef842228c4987eb49db09f85",
+   "msg": "Merge pull request #319 from mhvnsnt/wiring/learnsets-live",
+   "date": "2026-10-27T16:48:05Z"
+  },
+  {
+   "sha": "749af627c5fc61a9e58f5f793cb3dfc44f3660e2",
+   "msg": "Wiring: JSON level-up learnsets live via engine (47 species)",
+   "date": "2026-10-27T16:44:56Z"
+  },
+  {
+   "sha": "26e38823680650ba33873f442a6c0949ac9b1df1",
+   "msg": "Merge pull request #318 from mhvnsnt/push-everything/title-work-20261027",
+   "date": "2026-10-27T16:39:30Z"
+  },
+  {
+   "sha": "5f0ed2cbd0c357f26bcc828ece37032cbff440b7",
+   "msg": "Merge pull request #317 from mhvnsnt/push-everything/work-clones-20261027",
+   "date": "2026-10-27T16:39:14Z"
+  },
+  {
+   "sha": "f6159059d1fd64251da8c003116bd00a5abf2890",
+   "msg": "docs: true-elements decision record true-elements-wiring-note-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:39:11Z"
+  },
+  {
+   "sha": "e3a420accffc2e8143eff98b32beca80c24816b9",
+   "msg": "docs: true-elements decision record true-elements-side-by-side-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:39:07Z"
+  },
+  {
+   "sha": "09ab89a8dae40c82e542bc2c2ded9d4fc4c183e9",
+   "msg": "docs: true-elements decision record true-elements-matchup-chart-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:39:03Z"
+  },
+  {
+   "sha": "57f3789f067f2e53aa6ae96994ba6d4662d6d7ad",
+   "msg": "docs: true-elements decision record true-elements-decisions-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:38:59Z"
+  },
+  {
+   "sha": "dbf407650794ee1dcd1e7819b51e0141645edbdc",
+   "msg": "docs: true-elements decision record true-elements-decisions-20261026-update3.md (docs only, no game change)",
+   "date": "2026-10-27T16:38:55Z"
+  },
+  {
+   "sha": "c8a937c1925f9ad834c3f7bc6b85f4235d8a53b6",
+   "msg": "group4b work-clones: add yogiferno-walk-cutout-20261025-v2.png (dated title cutout, additions only)",
+   "date": "2026-10-27T16:38:54Z"
+  },
+  {
+   "sha": "4cf2c4705882ee9eb9006b1b36b97a1a087ef44f",
+   "msg": "docs: true-elements decision record true-elements-decisions-20261026-update2.md (docs only, no game change)",
+   "date": "2026-10-27T16:38:51Z"
+  },
+  {
+   "sha": "1d66eaed757382f7f29cd2967b03864ceb12aef0",
+   "msg": "Merge pull request #311 from mhvnsnt/feature/show-sources-cn-gigaleak-1",
+   "date": "2026-10-27T16:38:50Z"
+  }
+ ],
+ "open_prs": [
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "merged_at": null
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "merged_at": null
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "merged_at": null
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "merged_at": null
+  }
+ ],
+ "pr282": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "9dc155f1a7c4f3bfa75f4c605f1785298c5dc6ee",
+  "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+  "additions": 676,
+  "deletions": 2,
+  "changed_files": 14
+ },
+ "pr288": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:00:58Z",
+  "merge_sha": "1572b969189b854c64e4dfed5c46a29203df5194",
+  "title": "Human 432 wiring: wire remaining 16 characters (128 steps) into humanSheets.ts",
+  "additions": 133,
+  "deletions": 3,
+  "changed_files": 1
+ },
+ "pr290": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:48:46Z",
+  "merge_sha": "983d7e748d0bd5c72cc5144ab72aa6e9d871ec7a",
+  "title": "UI Art: Day/Night Activation overlay spec + wiring plan (Mars verdict 2026-10-27, docs only)",
+  "additions": 845,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr291": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:15:14Z",
+  "merge_sha": "ae1d97e33eb2020e0e490d744f2572e6ed75ae64",
+  "title": "Phase 1 ship: Dorowani hurtfix + 2D cleaned sheets + sweep docs (confirmed only, 0 deletions)",
+  "additions": 8177,
+  "deletions": 3,
+  "changed_files": 91
+ },
+ "pr292": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:09:23Z",
+  "merge_sha": "131b289be18b33dc5a134d51413d10ffea692e32",
+  "title": "Docs: Garden pull-in manifest v7",
+  "additions": 622,
+  "deletions": 0,
+  "changed_files": 1
+ }
+}

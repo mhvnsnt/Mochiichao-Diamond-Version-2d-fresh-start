@@ -1,0 +1,75 @@
+{
+ "blender_running": false,
+ "diff_vs_1016": {},
+ "files_modified_since_0846": 0,
+ "local_counts": {
+  "dorowani_renders": 27,
+  "gabu_renders": 31,
+  "rigged_png": 206,
+  "sprite_art_webp": 250,
+  "sprites_bake_png": 534,
+  "v2_proof": 67
+ },
+ "main_date": "2026-11-09T09:06:05Z",
+ "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108",
+ "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+ "open_pr_count": 15,
+ "open_pr_heads": {
+  "312": "708e1e8",
+  "407": "eea2b5a",
+  "408": "cc6a395",
+  "409": "89fe948",
+  "47": "b907346",
+  "48": "3ac3cf8",
+  "49": "a199b1d",
+  "51": "87d79d6",
+  "52": "c0e0d1a",
+  "53": "1080200",
+  "54": "3353b19",
+  "55": "6dfecf3",
+  "56": "0f518cf",
+  "57": "ea12ce7",
+  "58": "3064b29"
+ },
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  407,
+  408,
+  409
+ ],
+ "pr407": {
+  "head": "eea2b5a",
+  "mergeable": true,
+  "mergeable_state": "unstable",
+  "merged": false,
+  "state": "open"
+ },
+ "pr408": {
+  "head": "cc6a395",
+  "mergeable": true,
+  "mergeable_state": "unstable",
+  "merged": false,
+  "state": "open"
+ },
+ "pr409": {
+  "head": "89fe948",
+  "mergeable": true,
+  "mergeable_state": "unstable",
+  "merged": false,
+  "state": "open"
+ },
+ "run": "2026-11-12 10:26 CST",
+ "verdict": "nothing changed vs 10:06 baseline; stayed silent per rule",
+ "workers_running": 0
+}

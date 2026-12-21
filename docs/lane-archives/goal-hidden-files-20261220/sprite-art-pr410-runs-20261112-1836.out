@@ -1,0 +1,50 @@
+{
+  "check_runs_status": 200,
+  "runs": [
+    {
+      "id": 131600191842,
+      "name": "budgets",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-13T00:36:16Z",
+      "completed_at": "2026-11-13T00:37:43Z",
+      "details_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/actions/runs/43338364009/job/131600191842",
+      "head_sha": "7175b08"
+    },
+    {
+      "id": 131600191696,
+      "name": "guard",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:36:16Z",
+      "completed_at": "2026-11-13T00:36:40Z",
+      "details_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/actions/runs/43338363904/job/131600191696",
+      "head_sha": "7175b08"
+    }
+  ],
+  "wf_status": 200,
+  "wf_runs": [
+    {
+      "id": 43338363904,
+      "name": "no-deletion-guard",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-13T00:36:14Z",
+      "updated_at": "2026-11-13T00:36:41Z",
+      "head_branch": "feature/ci-budgets-heap-20261112",
+      "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/actions/runs/43338363904"
+    },
+    {
+      "id": 43338364009,
+      "name": "ci-budgets",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-13T00:36:14Z",
+      "updated_at": "2026-11-13T00:37:44Z",
+      "head_branch": "feature/ci-budgets-heap-20261112",
+      "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/actions/runs/43338364009"
+    }
+  ]
+}

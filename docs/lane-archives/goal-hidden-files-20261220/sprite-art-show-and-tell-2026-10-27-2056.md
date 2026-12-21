@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-27 20:56 CDT run: NOTHING NEW FOR THE SPRITE ART LANE
+
+- Live main head moved since 20:46: bd8941c5 → 8b0fedc6 ("Merge PR #409: Falk design lock — model sheet + canon record (wardrobe ruling A/B/C)", 2026-10-28T01:57:28Z).
+- Window compare bd8941c5..8b0fedc6 = 10 commits, 18 files, 0 sprite-art/ or sprites-bake/ paths. Files: docs/human-characters Falk canon/model-sheet, show/production human-design-lane + species-data + tooling docs, show/shared cast/clip-index, Kittember show-bundle manifests, src/data/core species/schema JSON. Merges in window: #410 (Kittember individuals re-corrected), #411 (wiring pkg 20 cry schema), #412 (wiring pkg 22 rig/mouth cross-refs), #392 (human design lane charter/sources/cast queue), #409 (Falk design lock) — all show/human/wiring, none sprite-art lane.
+- Open PRs still 16: #392 merged since 20:46; newly open #413 (EP02 v2 rebuild) is not sprite-art lane. All 12 tracked sprite-art PRs still open: 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186 (plus 407, 406, 372 other lanes).
+- Lane files unchanged: 0 files newer than 20:46 in sprite-art/ or sprites-bake/. Lane log mtime still 2026-10-27 09:19; CHECKPOINT-V2-VERIFICATION still 2026-10-27 01:19; CHECKPOINT-COORDINATOR still 2026-10-26 03:37.
+- Bake counts identical: sheets-rigged dorowani renders 27, gabu renders 31, rigged v2-proof 67 files, gabu-handfix renders-fixed 25.
+- No Blender process running, no subagents running.
+- No continuation spawned: Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent — restore system libEGL or pick another renderer path before any f15/f22 resume); the other owed items (B2/B3 batch confirmations, 17-row template pick, WHIRLPOOL supplement) are Mars-decision-gated, not worker-spawnable. Spawning into a known-dead launcher would repeat a proven failure, not progress.
+- Stayed silent for this lane this run: literally nothing new for the sprite art lane.

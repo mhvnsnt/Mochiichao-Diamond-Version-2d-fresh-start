@@ -1,0 +1,46 @@
+{
+  "action": "stayed silent in lane; no sprite-art change since 04:06 check",
+  "check_time_cst": "2026-11-13 04:16",
+  "main_sha": "7baafb4237e06cd6c05a810a141218eb94a27204",
+  "main_sha_short": "7baafb42",
+  "main_date": "2026-11-13T10:03:48Z",
+  "main_msg": "Merge pull request #421 from mhvnsnt/feature/regions2-5-ink-dialogue",
+  "open_pr_count": 13,
+  "open_prs": [
+    422,
+    312,
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    49,
+    48,
+    47
+  ],
+  "new_pr_422": {
+    "number": 422,
+    "title": "trainer teams wiring audit: re-mark 5 stale-NEW rows KEEP + lock (R1-005/006/010/011/037)",
+    "state": "open",
+    "created": "2026-11-13T10:13:50Z",
+    "head": "9b2bba11",
+    "files": 3,
+    "note": "autonomous-continue trainer-teams work, 0 sprite-art files; not reported to the Sprite Art lane, same as #418/#419/#420/#421"
+  },
+  "local_counts": {
+    "rigged_png": 206,
+    "sprite_art_webp": 250,
+    "bake_png": 534,
+    "sheets_rigged_png": 127
+  },
+  "files_modified_since_0936_utc_sprite_art": 0,
+  "lane_log_last_entry": "2026-11-11 ~22:52 CST (Stormtalon PR #409)",
+  "checkpoints_unchanged": true,
+  "blender_running": false,
+  "active_workers": "trainer-teams worker 8691a25b (autonomous-continue) still running; no sprite-lane worker running; no duplicate spawned",
+  "quota_note": "creates work this run (check files written to hidden_files, no error); /tmp 3% used, home 75% used (38G avail); quota #43 closure still holding",
+  "spawn_rule": "no owed sprite item newly stalled this run; owed items remain blocked on Mars decisions or owned elsewhere; no continuation spawned"
+}

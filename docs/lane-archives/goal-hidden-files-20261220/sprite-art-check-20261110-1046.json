@@ -1,0 +1,51 @@
+{
+ "run": "2026-11-10 10:46 CST",
+ "main_full_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+ "main": "cce252c",
+ "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108",
+ "main_date": "2026-11-09T09:06:05Z",
+ "open_pr_count": 12,
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312
+ ],
+ "open_pr_heads": {
+  "312": "708e1e8",
+  "58": "3064b29",
+  "57": "ea12ce7",
+  "56": "0f518cf",
+  "55": "6dfecf3",
+  "54": "3353b19",
+  "53": "1080200",
+  "52": "c0e0d1a",
+  "51": "87d79d6",
+  "49": "a199b1d",
+  "48": "3ac3cf8",
+  "47": "b907346"
+ },
+ "bake_counts": {
+  "sprites_bake_pngs": 534,
+  "rigged_pngs": 206,
+  "sprite_art_webp": 250
+ },
+ "bake_renders": {
+  "dorowani": 27,
+  "gabu": 31
+ },
+ "lane_log_mtime": "2026-11-09 13:22:35.386564431 +0000",
+ "ckpt_v2_mtime": "2026-10-27 06:19:11.273113743 +0000",
+ "ckpt_coord_mtime": "2026-10-26 08:37:30.047778693 +0000",
+ "memory_mtime": "2026-11-09 03:56:11.873547401 +0000",
+ "blender_ps": "",
+ "modified_since_0936": []
+}

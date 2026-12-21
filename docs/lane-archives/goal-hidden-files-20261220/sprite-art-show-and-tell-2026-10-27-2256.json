@@ -1,0 +1,122 @@
+{
+ "main_sha": "4dab7df869a475a44584258b9fb58814f8d2dbc6",
+ "main_msg": "List 27 systems (257\u2013266): bloom, growth, garden joins \u2014 landed + wired (#452)",
+ "main_date": "2026-10-28T03:52:15Z",
+ "compare_files": [
+  "show/episodes/EP01/EP01-V3-BEDS.md",
+  "show/episodes/EP01/EP01-V3-DELIVERY-LEDGER.md",
+  "show/episodes/EP01/EP01-V3-RENDER-LEDGER.md",
+  "show/episodes/EP01/EP01-V3-STEMS-AND-MASTER-MANIFEST.md",
+  "show/episodes/EP01/EP01-V3-episode.json",
+  "show/episodes/EP01/EP01-V3-staging.json",
+  "show/episodes/EP01/EP01-V3.build-report.json",
+  "show/production/128-BATTLE-PLATES.md",
+  "show/production/266-FLOWER-SYMBOLISM.md",
+  "show/production/82-SHOW-ARC-PLANNING.md",
+  "show/production/PRODUCTION-LOG-2026-10-27.md",
+  "show/production/battle/147-MOVE-ANIM-COVERAGE.md",
+  "show/production/battle/184-ABILITY-TRIGGER-RESOLUTION.md",
+  "show/production/battle/260-CONTACT-DEFENCE-ANATOMY.md",
+  "show/production/battle/MOVE-ANIM-SCRIPT-FORMAT.md",
+  "show/production/battle/contact-citation-fragment.json",
+  "show/production/list27-systems-INDEX.md",
+  "show/production/list3-systems/TIME-WEATHER-STATES.md",
+  "show/production/list4-systems/GARDEN-RAISING-SYSTEM.md",
+  "show/production/species-data/130-FORME-CHANGE.md",
+  "show/production/species-data/152-SPECIES-BEHAVIOUR-PROFILES.md",
+  "show/production/species-data/231-WILD-TERRITORY-EVENTS.md",
+  "show/production/species-systems/258-GROWN-WEAPON-GROWTH.md",
+  "show/production/species-systems/259-GROWN-ARMOUR-ANATOMY.md",
+  "show/production/species-systems/growth-record-fragment.json",
+  "show/production/species-systems/parts-vocabulary-fragment.json",
+  "show/production/world-systems/123-MOUNT-TRAVERSAL.md",
+  "show/production/world-systems/134-FIELD-CAMP.md",
+  "show/production/world-systems/195-SEASONAL-WORLD-EVENTS.md",
+  "show/production/world-systems/209-AMBUSH-ENCOUNTERS.md",
+  "show/production/world-systems/212-GARDEN-VISITORS.md",
+  "show/production/world-systems/257-BLOOM-STATES.md",
+  "show/production/world-systems/261-POLLEN-SCENT.md",
+  "show/production/world-systems/262-SUNLIGHT-REST.md",
+  "show/production/world-systems/263-ROOTING-MODE.md",
+  "show/production/world-systems/264-GARDEN-PLANTING-SPOTS.md",
+  "show/production/world-systems/265-WILD-DUEL-ETIQUETTE.md",
+  "show/production/world-systems/GARDEN-CARE-LOOP.md",
+  "show/production/world-systems/GARDEN-FOLLOWER-SYSTEM.md",
+  "show/production/world-systems/STAGING-list27-2026-10-27.md",
+  "show/production/world-systems/WEATHER-SYSTEM.md",
+  "show/production/world-systems/bloom-fragment.json",
+  "show/production/world-systems/duel-etiquette-fragment.json",
+  "show/production/world-systems/planting-spot-fragment.json",
+  "show/production/world-systems/pollen-fragment.json",
+  "show/production/world-systems/rooting-fragment.json",
+  "show/production/world-systems/sunlight-care-fragment.json",
+  "show/shared/parts-catalog.json",
+  "src/data/core/docs/107-ABILITY-SYSTEM.md"
+ ],
+ "compare_commits": 4,
+ "merges": [
+  "af232c46 Merge pull request #451 \u2014 EP01 v3 finished master delivery"
+ ],
+ "open_prs": [
+  [
+   407,
+   "Canon sweep #2 (show): EP02 tablet + sweep record"
+  ],
+  [
+   406,
+   "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  ],
+  [
+   372,
+   "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  ],
+  [
+   337,
+   "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  ],
+  [
+   336,
+   "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)"
+  ],
+  [
+   335,
+   "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  ],
+  [
+   328,
+   "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row"
+  ],
+  [
+   327,
+   "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  ],
+  [
+   326,
+   "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  ],
+  [
+   323,
+   "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  ],
+  [
+   322,
+   "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)"
+  ],
+  [
+   296,
+   "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  ],
+  [
+   282,
+   "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  ],
+  [
+   256,
+   "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  ],
+  [
+   186,
+   "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  ]
+ ]
+}

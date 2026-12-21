@@ -1,0 +1,14 @@
+{
+  "number": 365,
+  "title": "gap-fill S14 slice 265: garden outing bundle + workplace-recognised predicate reading",
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "8a683b4cdd9096792923dcb50dd6f6959be0000d",
+  "additions": 11412,
+  "deletions": 0,
+  "changed_files": 2,
+  "files": [
+    "src/lib/s14slice265.test.ts",
+    "src/lib/s14slice265.ts"
+  ]
+}

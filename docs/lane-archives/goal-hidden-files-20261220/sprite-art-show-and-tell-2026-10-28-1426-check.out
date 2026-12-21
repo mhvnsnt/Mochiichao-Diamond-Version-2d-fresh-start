@@ -1,0 +1,20 @@
+MAIN: 5ba15862d5c61c64ffbde798084c90e6f58474fa Wielder expansion 5/5: circle detector — looping or stalled runs park themselves with evidence (#54) 2026-10-28T19:13:58Z
+COMPARE: main unchanged since 1416 run
+OPEN_PRS: 16
+ PR: 52 Grok kit: xAI teardown, capability map, and the xai-grok brain seat wired into Wielder 2026-10-28T19:09:58Z
+ PR: 44 Wielder gates: claim proof gate, instruction checker, circle detector, durable journal, repo index (+13 attack tests) 2026-10-28T18:59:31Z
+ PR: 38 Horsepower programme: locked-run kernel v3 + turbo channel fix + preflight channel contract 2026-10-28T18:21:33Z
+ PR: 19 Docs: AGENTS.md DISC-TO-REPO wording follows repo swap (canonical repo now private standalone) 2026-10-28T16:39:20Z
+ PR: 12 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong) 2026-10-28T16:02:55Z
+ PR: 11 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2) 2026-10-28T16:02:52Z
+ PR: 10 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456) 2026-10-28T16:02:50Z
+ PR: 9 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built 2026-10-28T16:02:48Z
+ PR: 8 Canon sweep #2 (show): EP02 tablet + sweep record 2026-10-28T16:02:46Z
+ PR: 7 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive) 2026-10-28T16:02:44Z
+ PR: 6 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first) 2026-10-28T16:02:42Z
+ PR: 5 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first) 2026-10-28T16:02:40Z
+ PR: 4 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27 2026-10-28T16:02:37Z
+ PR: 3 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons 2026-10-28T16:02:35Z
+ PR: 2 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT 2026-10-28T16:02:33Z
+ PR: 1 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift) 2026-10-28T16:02:30Z
+CLOSED: [{"number": 54, "title": "Wielder expansion 5/5: circle detector \u2014 looping or stalled runs park themselves with evidence", "merged_at": "2026-10-28T19:13:59Z"}, {"number": 53, "title": "Wielder expansion 4/5: repo index \u2014 deliverables may cite only indexed paths and APIs", "merged_at": "2026-10-28T19:11:17Z"}, {"number": 22, "title": "Docs: Black 2 migration gap \u2014 menu/wallpaper specs, start-screens plan, filled decisions, decision visuals (12 files, additions only)", "merged_at": "2026-10-28T19:09:14Z"}, {"number": 21, "title": "World Builder docs migration (13 docs, additions only)", "merged_at": "2026-10-28T19:09:06Z"}, {"number": 20, "title": "Disc-to-repo batch 1: icons (megalochrome, shellguard) + megalochrome ripple VFX", "merged_at": "2026-10-28T19:08:54Z"}, {"number": 14, "title": "Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line)", "merged_at": "2026-10-28T19:08:46Z"}, {"number": 13, "title": "Lint fix: binary-woods placeName apostrophe in places.ts (1 line)", "merged_at": "2026-10-28T19:08:33Z"}, {"number": 51, "title": "Wielder expansion 3/5: durable jobs \u2014 checkpoint + step-journal resume, no step repeated or lost", "merged_at": "2026-10-28T19:07:57Z"}, {"number": 50, "title": "Agent Commons: close the pull-in claim row (done, PR #49)", "merged_at": "2026-10-28T19:06:10Z"}, {"number": 49, "title": "Agent Commons: the owner's fleet coordination system, in-repo (board + tag-team + handoffs)", "merged_at": "2026-10-28T19:05:12Z"}]

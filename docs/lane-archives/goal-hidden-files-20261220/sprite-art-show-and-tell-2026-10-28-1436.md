@@ -1,0 +1,11 @@
+# Sprite Art show-and-tell — 2026-10-28 14:36 CDT run: NO SPRITE-LANE CHANGE (silent)
+
+- Live main head moved since the 14:26 run: 5ba15862d5c61c64ffbde798084c90e6f58474fa -> 210b28528a04796a925878a2ac16198e9f01a12a ("Main menu steps archive: the full V1-V36 instruction record, filed (#58)", 2026-10-28T19:35:44Z), verified via GitHub API branches/main + compare.
+- The 4 new commits / 23 files are ALL non-sprite-lane: PRs #55/#56/#57 Wielder reconciliation (show/production/wielder, agent-commons) + PR #58 UI-art main-menu steps archive (docs/ui-art-options, docs/ui-art/main-menu-steps-v1-to-v36). Zero files under sprite-art/, src/assets/sprites-2d/, sprites-bake/, or any sprite-lane path. No new sprite-lane PR merged, no sprite-lane batch closed, no proof file landed.
+- Open PRs unchanged: 16, same list as 14:26 (incl. PR #4 "[UNGATED — DO NOT MERGE YET]" sprite docs; no new sprite-lane PR, no sprite PR merged).
+- Local lane files unchanged: lane log mtime 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; find for files modified since 14:26 in sprite-art/ and sprites-bake/ = 0 files.
+- Bake/render counts unchanged: sheets-rigged 136 files, rigged 5,955 files, v2-proof 67 files; Dorowani sheets-rigged renders 27/27, Gabu 31/31.
+- No Blender/bake process running; no direct subagents active or recent.
+- No continuation spawned: this is the 2nd consecutive no-sprite-progress run after the 14:16 PR #20 merge report, but the remaining owed items (Wispkin V1-as-main restore, Phase A gate definition) remain Mars-decision-gated — spawning a continuation would presume a decision Mars has not made, so the 2+ run idle-spawn rule does not trigger here. PR #20 disc cleanup remains eligible but is a separate step, not done by this run (bytes cleaned: 0).
+- Per the lane's stay-silent-if-nothing-changed rule (applied to sprite-lane progress: the main-head movement above is other lanes' work, already covered by their own lanes), no message to the Sprite Art lane chat this run.
+- Sources: GitHub API check saved as sprite-art-show-and-tell-2026-10-28-1436-check.out in hidden_files; local mtime/find/render-count/process checks this run.

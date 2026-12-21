@@ -1,0 +1,91 @@
+{
+  "status": 200,
+  "name": "budgets",
+  "conclusion": "failure",
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:36:17Z",
+      "completed_at": "2026-11-13T00:36:17Z"
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:36:17Z",
+      "completed_at": "2026-11-13T00:36:36Z"
+    },
+    {
+      "name": "Run actions/setup-node@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:36:36Z",
+      "completed_at": "2026-11-13T00:36:37Z"
+    },
+    {
+      "name": "Install (lockfile)",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:36:37Z",
+      "completed_at": "2026-11-13T00:36:42Z"
+    },
+    {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-13T00:36:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "Existing unit tests (src/lib)",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "New unit-test scaffolding (tests/*.test.ts only, not e2e specs)",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "Production build",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "Bundle budget check (fails when budgets are exceeded)",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "Post Run actions/setup-node@v4",
+      "status": "completed",
+      "conclusion": "skipped",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T00:37:42Z",
+      "completed_at": "2026-11-13T00:37:42Z"
+    }
+  ]
+}

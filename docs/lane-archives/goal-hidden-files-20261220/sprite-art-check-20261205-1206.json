@@ -1,0 +1,81 @@
+{
+ "bake": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "blender_running": false,
+ "btime": 1796485433,
+ "btime_previous": 1796485433,
+ "coord": {
+  "md5": "205caa19de044c23ab7f5f1226c387d2",
+  "mtime": 1793003850.0477786,
+  "size": 82262
+ },
+ "files_unchanged": true,
+ "lane_log": {
+  "md5": "ad779cf0f044fbe81141650a61f680a9",
+  "mtime": 1794955725.4176683,
+  "size": 453054
+ },
+ "last_run_local": "2026-12-05 11:56:32 CST",
+ "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_commit_date": "2026-12-05T02:59:21Z",
+ "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "material_sprite_art_change": false,
+ "new_sprite_files_list": [],
+ "new_sprite_files_since_last_run": 0,
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "open_prs_count": 14,
+ "other_lane_298x_landings": [
+  "BATCH-2980-GUARD-LAND-SUMMARY.md (13446 B, md5 cacf48a674f9fef57eea61d301c0eb3c, mtime 2026-12-05 17:53:34 UTC)",
+  "BATCH-2981-WALK-LAND-SUMMARY.md (14793 B, md5 5d1809f8c760d66e00355db1db66546f, mtime 2026-12-05 18:00:01 UTC)",
+  "BATCH-2982-RUN-LAND-SUMMARY.md (13653 B, md5 b004480405eb70973395d4b6f051e41e, mtime 2026-12-05 18:03:10 UTC)"
+ ],
+ "other_lane_landings_since_last_run": [
+  "2981 WALK (14793 B, md5 5d1809f8c760d66e00355db1db66546f, mtime 2026-12-05 18:00:01 UTC)",
+  "2982 RUN (13653 B, md5 b004480405eb70973395d4b6f051e41e, mtime 2026-12-05 18:03:10 UTC)"
+ ],
+ "pages_http": 404,
+ "pr_merged_since_last_run": null,
+ "run_local": "2026-12-05 12:06:32 CST",
+ "v2verif": {
+  "md5": "420767fb8e0ee0ce84b6955276463ab0",
+  "mtime": 1793081951.2731137,
+  "size": 12879
+ },
+ "vm_reboot_since_last_run": false,
+ "write_probes": "FULL-OK: sprite-art-probe-1206a-20261205.txt (hidden_files) 63 B md5 b892b13daae2a3abc9d8c81ce07a3a56, ~/sprite-art-probe-1206b-20261205.txt 63 B md5 41d95a9fd005799969aa7bd68c150e18, bulk sprite-art-bulk-1206-20261205.txt 5493 B md5 7fa97530cafe2619b63feb24ee56149e; creates+appends rc=0, tails verified"
+}

@@ -1,0 +1,12 @@
+# Sprite Art show-and-tell — 2026-10-28 09:16 CDT run: NO NEW SPRITE-ART LANE PROGRESS
+
+- Live main head CHANGED since 09:06 run, but NOT a sprite-art lane merge: 0bd62efb8ea010b0fbde1b6ab1b2b4f7a076f4bb ("Merge PR #488: Wielder production system landed at show/production/wielder/ (69 files, byte-exact)", 2026-10-28T14:13:48Z). Compare vs prior head 084cb9754c3dd1cea4dbfa569572533860b214c7: 2 commits, 70 files, all under show/production/ (wielder/ + PRODUCTION-LOG-2026-10-27.md) — 0 sprite-art paths. Latest closed/merged is PR #488; prior head PR #487 is now second.
+- No new sprite-lane merges and no new open PRs in window: open count 12, unchanged. Latest open created remains PR #468 (2026-10-28T05:31:15Z), before this window.
+- Sprite-lane PR #296 unchanged: still open, mergeable True, 2 files, +727/-0.
+- Lane files unchanged: 0 files newer than the 09:06 run under sprite-art/ or sprites-bake/; lane log 2026-10-27 09:19 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT (all unmoved).
+- Bake/render counts unchanged: sprites-bake recursive *.png/*.gif = 550 files; sprite-art recursive *.png/*.gif = 27,686 files. (Full-tree renders-fixed recount was killed mid-scan as non-essential; the 0-newer-files result above already proves no new render landed.)
+- No Blender/bake/render process running; no subagents running (direct active [], recent []).
+- No continuation spawned: owed items unchanged — Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; re-spawning would repeat a proven failure); B2/B3 batch confirmations, the 17-row template pick, and the WHIRLPOOL supplement are Mars-decision-gated, not worker-spawnable. Withheld again with this reason recorded, not silently dropped.
+- Result intent for resolution: NO sprite-art lane result batch to send this run — literally nothing new landed in the lane itself (no lane merge, render, proof file, batch close, or new lane blocker). The #488 main advance is a show/production merge, not sprite-art lane progress, so it is recorded here only. Stay silent per the lane rule.
+- No tracking entry created: no lane completion or lane progress to record.
+- Sources: GitHub API branch main + compare + pulls + per-PR details (check script/output saved as sprite-art-show-and-tell-2026-10-28-0916-check.py/.out in hidden_files), local mtime/find/render-count checks this run.

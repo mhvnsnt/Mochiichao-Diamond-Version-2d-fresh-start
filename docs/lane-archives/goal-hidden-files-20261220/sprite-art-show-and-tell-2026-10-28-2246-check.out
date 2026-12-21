@@ -1,0 +1,8 @@
+MAIN: 93114e0dd7729c7032dc0992b44cad6866d6d745 Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references 2026-10-29T03:35:37Z
+MAIN_TREE: False 2 entries
+MAIN_SPRITES: 0
+OLD_HEAD_REACHABLE: b803f13db828 Restore full notes and append OpenToonz Rhubarb lip-sync + Blender Grease Pencil Onion Skin exact controls
+OPEN_PRS: 3
+ PR: 12 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)
+ PR: 11 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ PR: 10 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)

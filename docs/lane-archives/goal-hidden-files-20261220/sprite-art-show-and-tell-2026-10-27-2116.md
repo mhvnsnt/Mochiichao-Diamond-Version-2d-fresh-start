@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-27 21:16 CDT run: NOTHING NEW FOR THE SPRITE ART LANE
+
+- Live main head moved since 21:06: eee2adc2 → 151fbad0 ("Merge: List 5 teardowns (items 37-46) — land", 2026-10-28T02:16:27Z).
+- Window compare eee2adc2..151fbad0 = 8 commits, 55 files, 0 sprite-art/ or sprites-bake/ paths. Files: show/production list 3/4/5 system teardowns + staging docs, show bible/production docs, docs/human-characters/FALK-CANON-RECORD-2026-10-27.md, src/data/core ecology/encounter/schema JSON (region1 ecology, dojo circuit, capture/care/dojo/ecology/item/map-reveal/mochi-card/regional-variant/rival-encounter/spawn-table/status-condition schemas, species sheet template). Merges in window: List 3 teardowns (items 17-26), Falk walk gap closure, List 4 teardowns (items 27-36), List 5 teardowns (items 37-46) — all show/human/data-schema, none sprite-art lane.
+- Open PRs still 16, identical set to 21:06: 415, 407, 406, 372, 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186. All 12 tracked sprite-art PRs still open: 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186. No sprite-art PR merged or newly opened in this window.
+- Lane files unchanged: 0 files newer than 21:06 in sprite-art/ or sprites-bake/ (find -newermt), including 0 in sprites-bake/rigged/. Lane log mtime still 2026-10-27 09:19; CHECKPOINT-V2-VERIFICATION still 2026-10-27 01:19; CHECKPOINT-COORDINATOR still 2026-10-26 03:37.
+- Bake counts identical: rigged v2-proof still 67 files; no new renders (0 new files in rigged tree since 21:06).
+- No Blender process running, no subagents running.
+- No continuation spawned: Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent — restore system libEGL or pick another renderer path before any f15/f22 resume); the other owed items (B2/B3 batch confirmations, 17-row template pick, WHIRLPOOL supplement) are Mars-decision-gated, not worker-spawnable. Spawning into a known-dead launcher would repeat a proven failure, not progress.
+- Stayed silent for this lane this run: literally nothing new for the sprite art lane.

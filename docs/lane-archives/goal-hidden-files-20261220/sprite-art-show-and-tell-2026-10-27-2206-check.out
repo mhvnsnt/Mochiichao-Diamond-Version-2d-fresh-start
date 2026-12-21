@@ -1,0 +1,93 @@
+main_sha: 6c85f86f1caef58d0fc5d10d29d7473c377618c5
+main_msg: Merge pull request #440 from mhvnsnt/feature/list18-systems-1
+main_date: 2026-10-28T03:04:39Z
+compare_commits: 6
+compare_files: 70
+FILE public/assets/show-bundles/gen-retry-2026-10-27/wispkin-dark_wave-389-fixed/gate-packet.json added
+FILE public/assets/show-bundles/gen-retry-2026-10-27/wispkin-dark_wave-389-fixed/manifest.json added
+FILE public/assets/show-bundles/gen-retry-2026-10-27/wispkin-dark_wave-389-fixed/wispkin-dark_wave.mp4 added
+FILE public/assets/show-bundles/gen-retry-2026-10-27/wispkin-dark_wave-389-fixed/wispkin-dark_wave.transparent.webm added
+FILE public/assets/show-bundles/gen-retry-2026-10-27/wispkin-dark_wave-389-fixed/wispkin.webp added
+FILE show/production/PRODUCTION-LOG-2026-10-27.md modified
+FILE show/production/battle/157-MULTI-BATTLE-FORMATS.md added
+FILE show/production/battle/158-HORDE-BATTLES.md added
+FILE show/production/battle/159-RENTAL-BATTLES.md added
+FILE show/production/battle/165-BATTLE-BAG.md added
+FILE show/production/battle/173-REMATCH-SYSTEM.md added
+FILE show/production/battle/175-WEATHER-FORMES.md added
+FILE show/production/battle/STAGING-list17-2026-10-27.md added
+FILE show/production/battle/battle-bag-fragment.json added
+FILE show/production/battle/multi-battle-fragment.json added
+FILE show/production/battle/rematch-availability-fragment.json added
+FILE show/production/battle/rental-fragment.json added
+FILE show/production/battle/weather-forme-fragment.json added
+FILE show/production/list17-systems-INDEX.md added
+FILE show/production/list18-systems-INDEX.md added
+FILE show/production/species-data-system/GAP-AUDIT.md modified
+FILE show/production/species-data/104-INDIVIDUAL-HONOURS.md modified
+FILE show/production/species-data/130-FORME-CHANGE.md modified
+FILE show/production/species-data/171-BREEDING-COMPATIBILITY.md added
+FILE show/production/species-data/80-INDIVIDUAL-VARIATION.md modified
+FILE show/production/species-data/compatibility-fragment.json added
+FILE show/production/world-systems/102-HABITAT-RANGE-MAPS.md modified
+FILE show/production/world-systems/137-WORLD-ATLAS.md modified
+FILE show/production/world-systems/160-FIELD-PARTNER-AI.md added
+FILE show/production/world-systems/162-GROOMING-SPA.md added
+FILE show/production/world-systems/163-MYTHICAL-HABITAT-SEALING.md added
+FILE show/production/world-systems/164-MISSION-BOARD.md added
+FILE show/production/world-systems/167-PERFORMANCE-CONTESTS.md added
+FILE show/production/world-systems/169-RANGER-HIDEOUTS.md added
+FILE show/production/world-systems/170-SAFARI-ZONES.md added
+FILE show/production/world-systems/172-BROADCAST-MEDIA.md added
+FILE show/production/world-systems/176-TOWN-ARCADE.md added
+FILE show/production/world-systems/68-TRADE-PROTOCOL.md modified
+FILE show/production/world-systems/77-EGG-SYSTEM.md modified
+FILE show/production/world-systems/84-SOUND-ECOLOGY.md modified
+FILE show/production/world-systems/90-IRIDESCENCE-MEDIA.md modified
+FILE show/production/world-systems/GARDEN-CARE-LOOP.md modified
+FILE show/production/world-systems/GARDEN-FOLLOWER-SYSTEM.md modified
+FILE show/production/world-systems/SPAWN-TABLES.md modified
+FILE show/production/world-systems/STAGING-list18-2026-10-27.md added
+FILE show/production/world-systems/arcade-fragment.json added
+FILE show/production/world-systems/broadcast-fragment.json added
+FILE show/production/world-systems/contest-fragment.json added
+FILE show/production/world-systems/field-partner-fragment.json added
+FILE show/production/world-systems/hideout-fragment.json added
+FILE show/production/world-systems/mission-fragment.json added
+FILE show/production/world-systems/safari-fragment.json added
+FILE show/production/world-systems/sealing-fragment.json added
+FILE show/shared/clip-index.json modified
+FILE show/shared/parts-catalog.json modified
+FILE src/data/core/docs/109-VERSUS-LOBBY.md modified
+FILE src/data/core/docs/161-SIZE-RECORDS.md added
+FILE src/data/core/docs/166-WILD-DROP-TABLES.md added
+FILE src/data/core/docs/168-RANGER-TRADING.md added
+FILE src/data/core/docs/174-AGRICULTURE-CULTIVATION.md added
+FILE src/data/core/docs/96-SAVE-INTEGRITY.md modified
+FILE src/data/core/docs/cultivation-fragment.json added
+FILE src/data/core/docs/drop-tables-fragment.json added
+FILE src/data/core/docs/size-records-fragment.json added
+FILE src/data/core/docs/trade-transfer-fragment.json added
+FILE src/data/core/docs/versus-ruleset-fragment.json modified
+FILE src/data/core/schemas/individual.schema.json modified
+FILE src/data/core/schemas/item.schema.json modified
+FILE src/data/core/schemas/spawn-table.schema.json modified
+FILE src/data/core/wild-drop-tables.json added
+merges: ['876881a3 Merge pull request #439 from mhvnsnt/feature/list17-systems-1', '9f29a621 Merge PR #438: Wispkin #389 framing fix (hand-built)', '6c85f86f Merge pull request #440 from mhvnsnt/feature/list18-systems-1']
+open_prs: 15
+PR 407 Canon sweep #2 (show): EP02 tablet + sweep record
+PR 406 Canon sweep #2 (game): world-sense "Mainframe" cluster
+PR 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+PR 337 Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES
+PR 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED pr
+PR 335 MENU LIVE WIRING: catalogue 45/45 -> views actually read it
+PR 328 Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row
+PR 327 Human: Mysterious Figure scene slot (slot only, no scene placed)
+PR 326 Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)
+PR 323 Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)
+PR 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges
+PR 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+PR 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+PR 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+PR 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)
+wrote /tmp/sprite_show_20261027_2206.json

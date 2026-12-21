@@ -1,0 +1,14 @@
+# Sprite Art show-and-tell — 2026-10-28 08:06 CDT run: NO NEW SPRITE-ART LANE PROGRESS (repo main moved on a non-lane merge)
+
+- Live main head CHANGED since 07:56 run: 2b2012e4899c73cd81643a711c01d1762ae8b187 -> 2a377f23946981cff419a4856b20cf176dca342b ("Merge PR #484: avatar-stack corrective pass", 2026-10-28T13:02:50Z = 08:02:50 CDT).
+- PR #484 MERGED in this window (2026-10-28T13:02:51Z, 08:02:51 CDT): "Avatar-stack corrective pass: failure log, pre-flight abort gate, frame-1 gate, locked-run + harvest records". Compare vs 07:56 watermark: 3 commits, 14 files, ALL under show/production/tooling/avatar-stack/ (parity/, test-scene/, freedom/ records, gate scripts, scene-measurement JSONs). ZERO files in sprite-art lane paths (no sprite-art/, sprites-bake/, or src/assets/sprites-2d/ changes). This is a repo-main movement to record, NOT a sprite-art lane result batch — no art to show from it.
+- No new open PRs in window: open count 13 -> 12 because #484 closed on merge. Latest open created remains 2026-10-28T05:31:15Z (PR #468), before this window.
+- Sprite-lane PR #296 unchanged: still open, mergeable True, 2 files, +727/-0.
+- Mergeable-state note: PRs 456, 407, 372, 322, 282 read mergeable None this run (same transient as 07:56; GitHub recomputing after main moved), NOT treated as a conflict change, since no other field moved.
+- Lane files unchanged: lane log mtime 2026-10-27 09:19, CHECKPOINT-COORDINATOR 2026-10-26 03:37, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19; find -newermt 2026-10-28 07:56 under sprite-art/ and sprites-bake/ returned empty.
+- Bake/render counts unchanged: sprites-bake recursive *.png/*.gif = 550 files; sprite-art recursive *.png/*.gif = 27,686 files (same as 07:16 through 07:56 runs).
+- No Blender process running; no subagents running (direct active [], recent []).
+- No continuation spawned: owed items unchanged — Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent, re-spawning would repeat a proven failure); B2/B3 batch confirmations, the 17-row template pick, and the WHIRLPOOL supplement are Mars-decision-gated, not worker-spawnable. PR #484 does not resolve any of them. Withheld again with this reason recorded, not silently dropped.
+- Result intent for resolution: NO sprite-art lane result batch to send this run — literally nothing new landed in the lane itself (no lane merge, render, proof file, batch close, or new lane blocker). The only new repo event, PR #484, is recorded above so the main-head watermark does not look stale on the next run.
+- No tracking entry created: no lane completion or lane progress to record.
+- Sources: GitHub API branch main + compare + pulls + per-PR details (check script, output saved as sprite-art-show-and-tell-2026-10-28-0806-check.py/.out/.err in hidden_files), local mtime/find/render-count checks this run.

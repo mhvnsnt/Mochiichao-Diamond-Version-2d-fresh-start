@@ -1,0 +1,143 @@
+{
+ "main_sha": "ceea7b35a82b20f8cf77a4e4f11f13c093075a4c",
+ "main_msg": "List 29 systems (277\u2013286): parts, the anti-hero route, transitions \u2014 landed + wired (#454)",
+ "main_date": "2026-10-28T04:04:18Z",
+ "compare_files": [
+  "show/production/136-CRY-COMPREHENSION.md",
+  "show/production/211-RELEASE-FAREWELL.md",
+  "show/production/276-SHOW-MORALE-REPUTATION.md",
+  "show/production/277-GENERATIONAL-ROTATION.md",
+  "show/production/278-ANTI-HERO-ROUTE.md",
+  "show/production/279-DUAL-SELF-PORTRAYAL.md",
+  "show/production/280-FALSE-FRIENDSHIP.md",
+  "show/production/281-DOUBLE-LIFE.md",
+  "show/production/282-SECTOR-ENSEMBLE-ROTATION.md",
+  "show/production/283-RETURNING-CAST.md",
+  "show/production/284-THIEFS-PARTNERS.md",
+  "show/production/285-PART-TONE-SHIFTS.md",
+  "show/production/286-PART-TRANSITIONS.md",
+  "show/production/82-SHOW-ARC-PLANNING.md",
+  "show/production/PRODUCTION-LOG-2026-10-27.md",
+  "show/production/SEASON-CANON-MAP.md",
+  "show/production/STAGING-list29-2026-10-27.md",
+  "show/production/anti-hero-route-fragment.json",
+  "show/production/battle/180-BOND-EFFECTS.md",
+  "show/production/battle/268-SNAG-SYSTEM.md",
+  "show/production/battle/273-STOLEN-MOCHI.md",
+  "show/production/battle/snag-fragment.json",
+  "show/production/battle/stolen-fragment.json",
+  "show/production/double-life-fragment.json",
+  "show/production/dual-self-fragment.json",
+  "show/production/false-friendship-fragment.json",
+  "show/production/list28-RESEARCH-SOURCES.md",
+  "show/production/list28-systems-INDEX.md",
+  "show/production/list29-systems-INDEX.md",
+  "show/production/list5-systems/38-CAPTURE-SYSTEM.md",
+  "show/production/part-rotation-fragment.json",
+  "show/production/partners-fragment.json",
+  "show/production/returning-cast-fragment.json",
+  "show/production/rotation-fragment.json",
+  "show/production/show-mirror-fragment.json",
+  "show/production/species-data/80-INDIVIDUAL-VARIATION.md",
+  "show/production/tone-fragment.json",
+  "show/production/transition-fragment.json",
+  "show/production/world-systems/145-TRAVELLING-NPCS.md",
+  "show/production/world-systems/164-MISSION-BOARD.md",
+  "show/production/world-systems/169-RANGER-HIDEOUTS.md",
+  "show/production/world-systems/201-RANGER-REPUTATION.md",
+  "show/production/world-systems/230-LICENCE-DISCIPLINE.md",
+  "show/production/world-systems/272-WITNESSES-WANTED.md",
+  "show/production/world-systems/274-UNDERWORLD-FENCES.md",
+  "show/production/world-systems/89-TRACKING-MECHANIC.md",
+  "show/production/world-systems/93-NPC-SCHEDULES.md",
+  "show/production/world-systems/98-RANGER-LICENCE.md",
+  "show/production/world-systems/99-SYNDICATE-ENCOUNTERS.md",
+  "show/production/world-systems/STAGING-list28-2026-10-27.md",
+  "show/production/world-systems/fence-fragment.json",
+  "show/production/world-systems/wanted-fragment.json",
+  "show/shared/parts-catalog.json",
+  "src/data/core/docs/106-MOCHI-STORAGE.md",
+  "src/data/core/docs/109-VERSUS-LOBBY.md",
+  "src/data/core/docs/118-SHOP-SYSTEM.md",
+  "src/data/core/docs/168-RANGER-TRADING.md",
+  "src/data/core/docs/240-SAVE-SELECT.md",
+  "src/data/core/docs/267-RELEASED-RETURN.md",
+  "src/data/core/docs/269-MORALE-HONOR.md",
+  "src/data/core/docs/270-REPUTATION.md",
+  "src/data/core/docs/271-FIFTY-STEP-SPECTRUM.md",
+  "src/data/core/docs/275-REDEMPTION.md",
+  "src/data/core/docs/morale-fragment.json",
+  "src/data/core/docs/redemption-fragment.json",
+  "src/data/core/docs/reputation-fragment.json",
+  "src/data/core/docs/return-fragment.json",
+  "src/data/core/docs/spectrum-fragment.json"
+ ],
+ "compare_commits": 6,
+ "merges": [],
+ "open_prs": [
+  [
+   455,
+   "List 30 systems (287\u2013296): closed hearts, raising depth, Sonic grammar \u2014 landed + wired"
+  ],
+  [
+   407,
+   "Canon sweep #2 (show): EP02 tablet + sweep record"
+  ],
+  [
+   406,
+   "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  ],
+  [
+   372,
+   "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  ],
+  [
+   337,
+   "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  ],
+  [
+   336,
+   "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)"
+  ],
+  [
+   335,
+   "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  ],
+  [
+   328,
+   "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row"
+  ],
+  [
+   327,
+   "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  ],
+  [
+   326,
+   "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  ],
+  [
+   323,
+   "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  ],
+  [
+   322,
+   "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)"
+  ],
+  [
+   296,
+   "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  ],
+  [
+   282,
+   "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  ],
+  [
+   256,
+   "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  ],
+  [
+   186,
+   "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  ]
+ ]
+}

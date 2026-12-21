@@ -1,0 +1,141 @@
+{
+  "main_status": 200,
+  "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle ",
+  "prs_status": 200,
+  "open_pr_count": 15,
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312,
+    407,
+    408,
+    409
+  ],
+  "open_pr_heads": {
+    "409": "89fe948",
+    "408": "cc6a395",
+    "407": "eea2b5a",
+    "312": "708e1e8",
+    "58": "3064b29",
+    "57": "ea12ce7",
+    "56": "0f518cf",
+    "55": "6dfecf3",
+    "54": "3353b19",
+    "53": "1080200",
+    "52": "c0e0d1a",
+    "51": "87d79d6",
+    "49": "a199b1d",
+    "48": "3ac3cf8",
+    "47": "b907346"
+  },
+  "open_pr_titles": {
+    "409": "Stormtalon #021 walk-set exclusion fix: add _clean down_1 frame to src/assets co",
+    "408": "Reaperdile #006 walk-set exclusion fix: add 2 _clean up frames to src/assets cop",
+    "407": "Wispkin #042 V1-restore: V1 as default, V2 state + V3 trait folders",
+    "312": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+    "58": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+    "57": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+    "56": "teardown-bw2 T-B4: Habitat List derivation core",
+    "55": "teardown-fallout: companion affinity fragment (patterns only)",
+    "54": "teardown-yakuza PR-Y3: civic help effects table",
+    "53": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+    "52": "teardown-spore T1/T2: part grammar + derivation core",
+    "51": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+    "49": "records: battle-payoff lane records (audit, spec, in-game proof)",
+    "48": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+    "47": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  },
+  "pr407": {
+    "status": 200,
+    "head": "eea2b5a",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pr408": {
+    "status": 200,
+    "head": "cc6a395",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pr409": {
+    "status": 200,
+    "head": "89fe948",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "local_counts": {
+    "rigged_dorowani_png": 41,
+    "rigged_gabu_png": 97,
+    "rigged_png": 206,
+    "sprite_art_webp": 250,
+    "sprites_bake_png": 534,
+    "v2_proof_png": 66,
+    "v2_proof_total_files": 67,
+    "rigged_dorowani_all_files": 90,
+    "rigged_gabu_all_files": 5550,
+    "files_newer_than_1736_in_sprite_art_and_sprites_bake": 0
+  },
+  "pages": {
+    "status": 404,
+    "bytes": 9115,
+    "md5": "1eb970ce5a18bec7165f016df8238566"
+  },
+  "netlify": {
+    "status": 503,
+    "body": "usage_exceeded",
+    "request_id": "01M792J1H595A4FJJWKKEKR3TC"
+  }
+}

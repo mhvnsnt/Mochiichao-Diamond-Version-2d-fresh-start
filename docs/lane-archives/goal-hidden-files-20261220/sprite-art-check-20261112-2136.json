@@ -1,0 +1,83 @@
+{
+  "check_time_cst": "2026-11-12 21:36",
+  "action": "stayed silent in lane; no new sprite-lane progress since 21:26 run",
+  "main_status": 200,
+  "main_sha": "cdce0625b77e4e0c1c472f0a26b1a19ccc174f60",
+  "main_date": "2026-11-13T03:29:33Z",
+  "main_msg": "Merge pull request #411 from mhvnsnt/feature/audit-plan-fixes-20261112\n\nAudit-plan: Y/N unification + placeholder labels",
+  "open_pr_count": 12,
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312
+  ],
+  "open_pr_heads": {
+    "312": "708e1e8",
+    "58": "3064b29",
+    "57": "ea12ce7",
+    "56": "0f518cf",
+    "55": "6dfecf3",
+    "54": "3353b19",
+    "53": "1080200",
+    "52": "c0e0d1a",
+    "51": "87d79d6",
+    "49": "a199b1d",
+    "48": "3ac3cf8",
+    "47": "b907346"
+  },
+  "pr407": {
+    "head": "d467d30",
+    "merged": true,
+    "state": "closed"
+  },
+  "pr408": {
+    "head": "2cc9aa9",
+    "merged": true,
+    "state": "closed"
+  },
+  "pr409": {
+    "head": "acfe095",
+    "merged": true,
+    "state": "closed"
+  },
+  "pr411": {
+    "head": "288c9bd",
+    "merged": true,
+    "state": "closed"
+  },
+  "pr411_runs": [
+    {
+      "name": "budgets",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "guard",
+      "conclusion": "success",
+      "status": "completed"
+    }
+  ],
+  "changed_vs_2126": "none sprite-lane: main still cdce0625 (PR #411 merge, already reported by autonomous-continue lane); open PRs still 12, same heads; #411 merged, code-only, 0 sprite files",
+  "local_counts": {
+    "sprite_art_webp": 250,
+    "sprites_bake_png": 534,
+    "rigged_png_total": 206,
+    "dorowani_renders": 27,
+    "gabu_renders": 31
+  },
+  "files_modified_since_1826": 0,
+  "lane_log_last_entry": "2026-11-11 ~22:52 CST (Stormtalon PR #409)",
+  "checkpoints_unchanged": true,
+  "blender_running": false,
+  "active_workers": "battle-math step (c) worker fd1899b1 (autonomous-continue, running ~2 min) \u2014 not a sprite-lane worker; no duplicate spawned",
+  "spawn_rule": "no owed sprite item newly stalled this run; prior runs also stayed silent without spawning"
+}

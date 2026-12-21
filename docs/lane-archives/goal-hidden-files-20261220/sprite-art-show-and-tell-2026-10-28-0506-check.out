@@ -1,0 +1,30 @@
+MAIN: 4b54e032033118d292eb92e3aab20dc0a90cfe71 Merge pull request #335 from mhvnsnt/feature/menu-live-wiring-1 2026-10-28T10:00:53Z
+COMPARE: 13 commits, 11 files
+PATHS: ['docs/menu-live-wiring.md', 'src/components/SaveMenu.tsx', 'src/components/game/GameShell.tsx', 'src/components/game/MenuLayoutLiveEditors.tsx', 'src/components/game/MenuList.tsx', 'src/components/game/SettingsScreen.tsx', 'src/components/views/BagView.tsx', 'src/components/views/BattleView.tsx', 'src/components/views/PcView.tsx', 'src/components/views/ShopView.tsx', 'src/lib/menuLayoutLive.ts']
+OPEN_PRS: 12
+ PR: 468 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)
+ PR: 465 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ PR: 464 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+ PR: 456 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built
+ PR: 407 Canon sweep #2 (show): EP02 tablet + sweep record
+ PR: 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+ PR: 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first)
+ PR: 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first)
+ PR: 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+ PR: 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+ PR: 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+ PR: 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)
+COMMITS: [{"sha": "4b54e032", "date": "2026-10-28T10:00:53Z", "msg": "Merge pull request #335 from mhvnsnt/feature/menu-live-wiring-1"}, {"sha": "a92fbf7e", "date": "2026-10-28T09:58:52Z", "msg": "Merge main into feature/menu-live-wiring-1 (Mochi #335)"}, {"sha": "df36fed9", "date": "2026-10-28T09:49:45Z", "msg": "Merge pull request #326 from mhvnsnt/feature/menu-custom-painted-backgrounds-20261027"}, {"sha": "941096e1", "date": "2026-10-28T09:49:21Z", "msg": "Merge pull request #328 from mhvnsnt/feature/locked-v32-full-snapshot-20261027"}, {"sha": "ba22a853", "date": "2026-10-28T09:48:49Z", "msg": "Merge pull request #327 from mhvnsnt/feature/mysterious-figure-slot-20261027"}]
+CLOSED: [{"number": 335, "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it", "merged_at": "2026-10-28T10:00:54Z"}, {"number": 326, "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)", "merged_at": "2026-10-28T09:49:46Z"}, {"number": 328, "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row", "merged_at": "2026-10-28T09:49:21Z"}, {"number": 327, "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)", "merged_at": "2026-10-28T09:48:50Z"}, {"number": 406, "title": "Canon sweep #2 (game): world-sense \"Mainframe\" cluster", "merged_at": "2026-10-28T09:48:30Z"}, {"number": 323, "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)", "merged_at": "2026-10-28T09:48:13Z"}, {"number": 337, "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES", "merged_at": "2026-10-28T09:47:53Z"}, {"number": 475, "title": "Full-stack wiring package \u2014 tooling/full-stack/ (grades as graded)", "merged_at": "2026-10-28T07:33:25Z"}, {"number": 474, "title": "Animation method, second pass: defects 6-11, corrections, first-time-right directive", "merged_at": "2026-10-28T07:02:14Z"}, {"number": 472, "title": "Animation method record \u2014 industry-method teardown, corrected method, pull-in list", "merged_at": "2026-10-28T07:02:00Z"}]
+ DETAIL: 468 created 2026-10-28T05:31:15Z mergeable True files 2 add 55 del 3
+ DETAIL: 465 created 2026-10-28T05:05:03Z mergeable True files 2 add 36 del 4
+ DETAIL: 464 created 2026-10-28T04:48:48Z mergeable True files 2 add 25 del 1
+ DETAIL: 456 created 2026-10-28T04:08:17Z mergeable None files 4 add 124 del 3
+ DETAIL: 407 created 2026-10-28T01:43:53Z mergeable None files 6 add 18 del 7
+ DETAIL: 372 created 2026-10-28T00:32:14Z mergeable None files 3 add 225 del 0
+ DETAIL: 336 created 2026-10-27T18:17:13Z mergeable True files 9 add 1317 del 92
+ DETAIL: 322 created 2026-10-27T17:22:54Z mergeable False files 8 add 268 del 33
+ DETAIL: 296 created 2026-10-27T14:52:52Z mergeable True files 2 add 727 del 0
+ DETAIL: 282 created 2026-10-27T11:27:52Z mergeable False files 14 add 676 del 2
+ DETAIL: 256 created 2026-10-27T03:12:38Z mergeable True files 1 add 2 del 2
+ DETAIL: 186 created 2026-10-26T19:12:39Z mergeable True files 0 add 0 del 0

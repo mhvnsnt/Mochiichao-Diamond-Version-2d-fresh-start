@@ -1,0 +1,62 @@
+{
+  "bake": {
+    "dorowani": {
+      "files": 63,
+      "renders": 27
+    },
+    "gabu": {
+      "files": 68,
+      "renders": 31
+    },
+    "renders_v2": {
+      "files": 44,
+      "pngs": 44
+    },
+    "sheets_v2": {
+      "files": 56,
+      "pngs": 54
+    },
+    "v2_proof": {
+      "files": 67,
+      "pngs": 66
+    }
+  },
+  "blender_running": false,
+  "btime": 1796463973,
+  "btime_previous": 1796463973,
+  "files_unchanged": true,
+  "last_run_local": "2026-12-05 04:16:32 CST",
+  "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+  "main_commit_date": "2026-12-05T02:59:21Z",
+  "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+  "material_sprite_art_change": false,
+  "new_sprite_files_since_last_run": 0,
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312,
+    428,
+    429
+  ],
+  "open_prs_count": 14,
+  "other_lane_landings_since_last_run": [
+    "2867 DANCE (9327 B, md5 8c3122d121489c621ca2dfbf3c1d85ca, mtime 2026-12-05 10:17 UTC)",
+    "2868 GUARD (9269 B, md5 412be2e134ef4c8110fb1e9034561213, mtime 2026-12-05 10:23 UTC)"
+  ],
+  "pages": "404",
+  "pr_merged_since_last_run": null,
+  "run_local": "2026-12-05 04:26:32 CST",
+  "vm_reboot_since_last_run": false,
+  "workers_active": 0,
+  "workers_active_note": "0 active children at check time (subagent.list descendants); recent completions are autonomous-continue other lane (2867 DANCE run0377 + 2868 GUARD run0382 + Pages 404 browser checks); no sprite-art worker; no blender",
+  "writes": "FULL-OK"
+}

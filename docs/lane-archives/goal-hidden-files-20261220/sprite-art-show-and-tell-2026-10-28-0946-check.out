@@ -1,0 +1,29 @@
+MAIN: 4360d2673c20be06704a73082ea6d13048f10170 Merge PR #491: platform wiring (reference packs, verified platforms, free equivalents) 2026-10-28T14:38:26Z
+COMPARE: 2 commits, 21 files
+PATHS: ['show/production/tooling/avatar-stack/platforms/FREE-EQUIVALENTS.md', 'show/production/tooling/avatar-stack/platforms/OPEN-IMPLEMENTATIONS.md', 'show/production/tooling/avatar-stack/platforms/PRODUCTION-PATTERN.md', 'show/production/tooling/avatar-stack/platforms/PROMPT-PATTERNS.md', 'show/production/tooling/avatar-stack/platforms/VERIFIED-PLATFORMS.md', 'show/production/tooling/avatar-stack/platforms/job_profiles.json', 'show/production/tooling/avatar-stack/platforms/job_profiles.md', 'show/production/tooling/avatar-stack/reference-packs/PACK-MANIFEST.md', 'show/production/tooling/avatar-stack/reference-packs/README.md', 'show/production/tooling/avatar-stack/reference-packs/dorowani/front.png', 'show/production/tooling/avatar-stack/reference-packs/dorowani/pack.json', 'show/production/tooling/avatar-stack/reference-packs/gabu/front.png', 'show/production/tooling/avatar-stack/reference-packs/gabu/pack.json', 'show/production/tooling/avatar-stack/reference-packs/kittember/front.png', 'show/production/tooling/avatar-stack/reference-packs/kittember/pack.json', 'show/production/tooling/avatar-stack/reference-packs/mochii/front.png', 'show/production/tooling/avatar-stack/reference-packs/mochii/pack.json', 'show/production/tooling/avatar-stack/reference-packs/sproutle/front.png', 'show/production/tooling/avatar-stack/reference-packs/sproutle/pack.json', 'show/production/tooling/avatar-stack/reference-packs/wispkin/front.png', 'show/production/tooling/avatar-stack/reference-packs/wispkin/pack.json']
+OPEN_PRS: 12
+ PR: 468 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong) 2026-10-28T05:31:15Z
+ PR: 465 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2) 2026-10-28T05:05:03Z
+ PR: 464 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456) 2026-10-28T04:48:48Z
+ PR: 456 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built 2026-10-28T04:08:17Z
+ PR: 407 Canon sweep #2 (show): EP02 tablet + sweep record 2026-10-28T01:43:53Z
+ PR: 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive) 2026-10-28T00:32:14Z
+ PR: 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first) 2026-10-27T18:17:13Z
+ PR: 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first) 2026-10-27T17:22:54Z
+ PR: 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27 2026-10-27T14:52:52Z
+ PR: 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons 2026-10-27T11:27:52Z
+ PR: 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT 2026-10-27T03:12:38Z
+ PR: 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift) 2026-10-26T19:12:39Z
+CLOSED: [{"number": 491, "title": "Platform wiring: reference packs, verified profiles, production pattern, free equivalents", "merged_at": "2026-10-28T14:38:27Z"}, {"number": 490, "title": "Generated-turnaround pipeline wired (Industry Method v1.3)", "merged_at": "2026-10-28T14:29:55Z"}, {"number": 489, "title": "Pre-delivery gate wired: WORKING-RULES + delivery_gate.py + 20-point audit checklist", "merged_at": "2026-10-28T14:26:58Z"}, {"number": 488, "title": "Wielder production system landed at show/production/wielder/ (69 files, byte-exact)", "merged_at": "2026-10-28T14:13:49Z"}, {"number": 487, "title": "Grants architecture \u2014 stop generating one-shot approval prompts by design", "merged_at": "2026-10-28T13:16:43Z"}, {"number": 486, "title": "V7 walk proof: likeness-gate run record appended", "merged_at": "2026-10-28T13:15:52Z"}, {"number": 484, "title": "Avatar-stack corrective pass: failure log, pre-flight abort gate, frame-1 gate, locked-run + harvest records", "merged_at": "2026-10-28T13:02:51Z"}, {"number": 485, "title": "Likeness gate correction: Gap 15 evidence + verify_proof.py --likeness (Method v1.2 gate addition)", "merged_at": "2026-10-28T12:56:33Z"}, {"number": 483, "title": "Rangers term amendment: close the open term (Law 8 + arena spec \u00a79)", "merged_at": "2026-10-28T12:26:51Z"}, {"number": 482, "title": "Above the floor: ED beat map, gag chart set, checker conformance, method v1.2", "merged_at": "2026-10-28T12:23:04Z"}]
+ DETAIL: 468 created 2026-10-28T05:31:15Z mergeable True files 2 add 55 del 3
+ DETAIL: 465 created 2026-10-28T05:05:03Z mergeable True files 2 add 36 del 4
+ DETAIL: 464 created 2026-10-28T04:48:48Z mergeable True files 2 add 25 del 1
+ DETAIL: 456 created 2026-10-28T04:08:17Z mergeable False files 4 add 124 del 3
+ DETAIL: 407 created 2026-10-28T01:43:53Z mergeable False files 6 add 18 del 7
+ DETAIL: 372 created 2026-10-28T00:32:14Z mergeable False files 3 add 225 del 0
+ DETAIL: 336 created 2026-10-27T18:17:13Z mergeable True files 9 add 1317 del 92
+ DETAIL: 322 created 2026-10-27T17:22:54Z mergeable False files 8 add 268 del 33
+ DETAIL: 296 created 2026-10-27T14:52:52Z mergeable True files 2 add 727 del 0
+ DETAIL: 282 created 2026-10-27T11:27:52Z mergeable False files 14 add 676 del 2
+ DETAIL: 256 created 2026-10-27T03:12:38Z mergeable True files 1 add 2 del 2
+ DETAIL: 186 created 2026-10-26T19:12:39Z mergeable True files 0 add 0 del 0

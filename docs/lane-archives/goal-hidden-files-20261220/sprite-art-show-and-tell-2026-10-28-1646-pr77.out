@@ -1,0 +1,31 @@
+PR 77 | merged: 2026-10-28T21:44:08Z | merge_sha: bfd91cc2754ce3dae68c40ca9029964996395f4c | head: feature/docs-landing-package-1 | base: main
+title: Documentation landing package — working rules, research, movement specs/gates, timing rules, pipeline seats + registry application + VACE template fix
+files(changed reported): 28 | + 3430 /- 1
+  modified show/production/PRODUCTION-LOG-2026-10-27.md +64/-0
+  modified show/production/WORKING-RULES.md +104/-0
+  modified show/production/animation-method/METHOD-REGISTRY.md +68/-0
+  added show/production/animation-method/timing_rules.json +1/-0
+  added show/production/movement/GATES.md +82/-0
+  added show/production/movement/gates/motion_gates.py +295/-0
+  added show/production/movement/specs/README.md +3/-0
+  added show/production/movement/specs/dorowani.json +110/-0
+  added show/production/movement/specs/dorowani.md +112/-0
+  added show/production/movement/specs/kittember.json +132/-0
+  added show/production/movement/specs/kittember.md +119/-0
+  added show/production/movement/specs/mochii.json +109/-0
+  added show/production/movement/specs/mochii.md +112/-0
+  added show/production/movement/specs/sproutle.json +103/-0
+  added show/production/movement/specs/sproutle.md +108/-0
+  added show/production/movement/specs/wispkin.json +105/-0
+  added show/production/movement/specs/wispkin.md +110/-0
+  added show/production/pipeline/BLOCKING-SEAT.md +43/-0
+  added show/production/pipeline/blender_blocking.py +184/-0
+  added show/production/pipeline/blocking_stage.py +91/-0
+  added show/production/pipeline/episode_board.py +138/-0
+  added show/production/pipeline/kage_layers.py +258/-0
+  added show/production/research/2026-10-28-likeness/REPORT.md +220/-0
+  added show/production/research/2026-10-28-movement-identity/REPORT.md +255/-0
+  added show/production/research/2026-10-28-movement-identity/notes/sources.md +25/-0
+  added show/production/research/2026-10-28-pokemon-tv-spec/REPORT.md +218/-0
+  added show/production/research/2026-10-28-pokemon-tv-spec/notes/sources.md +26/-0
+  modified show/production/tooling/avatar-stack/wan21_vace_first_last_frame.json +235/-1

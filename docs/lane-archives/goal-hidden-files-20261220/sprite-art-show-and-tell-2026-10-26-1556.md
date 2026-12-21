@@ -1,0 +1,39 @@
+# Sprite Art show-and-tell run — 2026-10-26 ~15:52–15:56 CDT
+Previous check: sprite-art-show-and-tell-2026-10-26-1546.md (head 1a438ff0 at close, plus addenda).
+Checks this run: git ls-remote live main + GitHub API commit/PR lookups (#208, #209), lane log (mtime 15:52 CDT, new rev2 entry at tail), CHECKPOINT-COORDINATOR.md (03:37 CDT, unchanged), CHECKPOINT-V2-VERIFICATION.md (03:32 CDT, unchanged), bake renders, v2-proof, Blender processes (none), direct subagents (none), title-creatures-9/work + show-100, mouth-shape staging, Dorowani mouth-options NOTE.md.
+
+NEW since 15:46 (Sprite Art lane):
+
+1. LIVE MAIN MOVED — VERIFIED BY THIS RUN:
+   - git ls-remote HEAD: 52402bc2c86008f3fb76a8ffcbb52cf70a6e463e (was 1a438ff0).
+   - GitHub API commit for that SHA: "Merge pull request #209 from mhvnsnt/feature/cries-ship-r1-20261026 — Ship staged r1 cry audio (49 WAVs) to public/audio/cries — files only, no wiring, v1 untouched", parent 1a438ff0, 2026-10-26T20:42:54Z.
+   - PR #209 verified: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/209, state closed, merged True, merge SHA 52402bc2, head feature/cries-ship-r1-20261026, base main, 49 files changed, additions/deletions fields returned 0 in the API summary (file-count 49 is the verified figure; do not quote 0/0 as the diff).
+   - This CLOSES the pending cry-r1 item from the last run: 49/49 r1 WAVs are now on main. Per the MEMORY record arriving this run (~15:53 CDT): main public/audio/cries/ now 100 files (51 v1/v2 + 49 r1), r1 blob SHAs 49/49 match staged files, v1 spot-checked unchanged, NO code touched, NO wiring, 49/49 jsDelivr 200 + audio/wav. r1 replaces v1 ONLY after Mars approves r1 by name — approval still owed; title-10 confirmation remains provisional until he re-confirms after hearing r1.
+
+2. RAZORGATER TAKE-6 MOUTH-SHAPE PR OPENED — NOT MERGED:
+   - PR #208: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/208, "Razorgater take-6 triangle mouth tool + locked cells", state open, merged False, mergeable True, mergeable_state clean, head feature/razorgater-mouth-shape-take6, 40 files, +2148/−0.
+   - Staged source verified on disk: ~/workspace/mochiichao-work/sprite-art/mouth-shape-pr-20261026/ — README.md, mouth-shape-registry.json, shape-detection-log.json, mouth_shape.py / mouth_fit_wide5.py / mouth_fit_wide6.py / build_razorgater_wide6.py / scan_mouth_shapes.py, docs/locked-versions.json + locked-versions.md, razorgater/ (22 take-6 cells, take-6 GIF, take-5 vs take-6 GIF, mouth zooms, manifest shape=triangle, 4/4 impact frames gate_ok, verification note).
+   - Rule in README/registry: take-6 APPROVED PERFECT 2026-10-26 ~15:29 CDT, mouth = upside-down triangle (wide top, point at chin), NOT ellipse/circle; take-6 is LOCKED MAIN for Razorgater attacks; take-5/take-4/take-1-2-3 are SUPERSEDED DO NOT USE for that slot. Only Razorgater is locked triangle — Tyrage, Sproutle, Kittember, Tiidebiite propose "unknown" on v2-rework batch-a impact cells, no other shape locked.
+   - Registry gap note: this PR stages docs/locked-versions.json/.md — the registry the last run found 404 on main. Do NOT claim the registry is on main until PR #208 merges; it is on the branch until then.
+   - Check scripts at ~/workspace/mochiichao-work/sprite-art/mouth-shape-pr-check.py (checks PR #208), mouth-shape-upload.py, mouth-shape-check.py (15:40–15:45 CDT) show the PR was staged/checked this window. Do NOT report #208 as merged.
+
+3. DOROWANI OPTION 2 REV2 DELIVERED — STAGED, SHOW-FIRST, NO PR, NO LOCK:
+   - Dir: ~/workspace/mochiichao-work/sprite-art/animation/expanded-scope/dorowani-mouth-options-20261026/ — NOTE.md updated with the full rev2 section, and files at 15:51–15:52 CDT: option2/dorowani-option2-rev2-action-left-20261026.png (630x400 keyframe), option2_before_after_rev2.png, option2_eye_zoom_rev2.png, option2_facing_rev2.png.
+   - Lane log tail (mtime 15:52 CDT) now carries the rev2 entry — this run's disk check matches the log, so rev2 is no longer "in flight, no file verified" as the last run left it.
+   - Per NOTE.md: base = left-facing side stride figure from the original source sheet (crop origin sheet (40,460), 430x400), NOT T-pose, already facing LEFT. TURTLE shell present in the base, untouched (tan shell with scute plates on body side/back) — "snail" struck, per Mars 15:41 CDT correction. Crocodile snout present WITH the open jaw: lower jaw shifted down the real seam (22 px at snout tip tapering to 0 px at jaw corner x 175), dark interior + 4 white upper teeth, original lower teeth kept. Cheek fins red (already red in base), top head crest BLUE untouched. Eyes rebuilt from measured original eyes: red oval + black vertical pupil + white highlight dot, dark outline, at the true side-eye location (crop x 134–143, y 105–128). Water jet blasting LEFT from the open mouth (spray blues matching spray_jet cells), solid splash blob + droplets, canvas extended left (noted as extension, not art).
+   - Facing sheet shows all three for judgment: front original (water-right), front mirrored (water-left), rev2 side (faces-left). A plain mirror of the front attack cell still reads as facing the viewer, NOT facing left — the side keyframe is the facing answer.
+   - First-draft faults fixed, not hidden: double eye (draft eye 12 px left of true eye — discarded, redrawn in place), jaw spike past corner (wedge now ends at corner), hollow-ring splash (redrawn solid), feet cut at crop edge (re-cropped taller, same origin).
+   - Status: SHOW-FIRST candidate only. Rev1, original option 2, eyes-only sets, locked canon untouched. NO PR, NO LOCK until Mars says so in words.
+
+UNCHANGED / STILL IN FLIGHT (not duplicated):
+- Bake renders unchanged: sheets-rigged/dorowani/renders = 27, gabu/renders = 24; v2-proof = 67; no Blender process running (pgrep clean). Bake remains STOPPED per PR #177 checkpoint.
+- Coordinator + V2-verification checkpoints unchanged (03:37 / 03:32 CDT). Yogiferno clean v3 + show sheet unchanged (15:48 CDT); Mythar white-removed v2 + show sheet unchanged (15:38–15:41 CDT) — both still awaiting Mars's words, not re-reported as new.
+- No direct subagent children of this run. No worker spawned by this run — fresh activity this run (PR #209 merged, PR #208 opened, Dorowani rev2 delivered), not 2+ silent runs -> do NOT spawn.
+- Yogiferno V4 (front-hand torch, ~30-frame slow entrance, 8+ poses, tundra story, opposite stride REQUIRED) still NOT delivered as a file by this run's targeted checks; no action-videos-v4 file verified. Do not present v4 as done.
+- Owed list is NOT at 100%, so no next-plan draft triggered. Final lock still open on Yogiferno + Mythar (both now have newer staged candidates awaiting Mars's words); Razorgater attacks lock is now take-6, with its PR (#208) still open, not merged.
+- One broad workspace find command was backgrounded then killed after targeted checks superseded it (same pattern as the last run). No data was claimed from it.
+
+FOR THE MAIN AGENT (new since 15:46, Sprite Art lane — present with actual files, not description alone):
+- CRY R1 NOW ON MAIN: PR #209 merged, merge SHA 52402bc2, 49 r1 WAVs in public/audio/cries/, files only, no wiring. Approval by name still owed before r1 replaces v1.
+- RAZORGATER TAKE-6 PR TO SHOW (open, not merged): PR #208, 40 files, +2148/−0, mergeable clean — take-6 triangle-mouth tool + locked cells + version-lock registry docs. Files: ~/workspace/mochiichao-work/sprite-art/mouth-shape-pr-20261026/razorgater/ (GIF + cells + mouth zooms).
+- DOROWANI REV2 TO SHOW: ~/workspace/mochiichao-work/sprite-art/animation/expanded-scope/dorowani-mouth-options-20261026/option2/dorowani-option2-rev2-action-left-20261026.png + option2_before_after_rev2.png + option2_eye_zoom_rev2.png + option2_facing_rev2.png — turtle shell + crocodile snout + open jaw, facing left, no T-pose, crest blue, cheek fins red, pupil eyes. Staged only, no PR, no lock.

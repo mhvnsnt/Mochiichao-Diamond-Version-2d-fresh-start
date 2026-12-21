@@ -1,0 +1,248 @@
+{
+ "main_sha": "7d5f20028044da9b3d23ef01a2cd05880f93382d",
+ "main_commit_date": "2026-10-27T12:36:53Z",
+ "recent_commits": [
+  {
+   "sha": "7d5f20028044da9b3d23ef01a2cd05880f93382d",
+   "msg": "Merge pull request #284 from mhvnsnt/feature/overworld-walk-remaining36-20261027",
+   "date": "2026-10-27T12:36:53Z"
+  },
+  {
+   "sha": "3e16f107d19427c7d90188b52eb4c48b221d9691",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:41Z"
+  },
+  {
+   "sha": "420fd43071f75c2b7778db95da0fcc3067c52737",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:39Z"
+  },
+  {
+   "sha": "48ee7da7120f0e421a7d2ac30b8a24fa27db4c40",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:37Z"
+  },
+  {
+   "sha": "121f2dbca3ee17888d214cab169662f3f1a2edfb",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:35Z"
+  },
+  {
+   "sha": "1fb23ae3ffe949445bdc0bd7772193cda9ed1e62",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:32Z"
+  },
+  {
+   "sha": "8fb512f6f8a450dba860235057d77e5707916fd2",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:30Z"
+  },
+  {
+   "sha": "b1543ec0ff23be27242074e1a935c322716cbeb0",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:27Z"
+  },
+  {
+   "sha": "03feb9070f7780b7fd6375a3a5e237262cb7bb30",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:25Z"
+  },
+  {
+   "sha": "90641a87cc852c2e89ef7aeff2764ad006480059",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:23Z"
+  },
+  {
+   "sha": "b90800410e4df5e7b4702e71e7ff2f267751d560",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:21Z"
+  },
+  {
+   "sha": "d2cdbd799902bab25a7c5d20b1b05b934632bf2d",
+   "msg": "Overworld walk manifests remaining 36/51 + right stands",
+   "date": "2026-10-27T12:36:19Z"
+  }
+ ],
+ "open_prs": [
+  {
+   "number": 285,
+   "title": "Remove PRESS ANY KEY text from main title screens (Mars 2026-10-27)",
+   "merged_at": null
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "merged_at": null
+  },
+  {
+   "number": 279,
+   "title": "World: Phase B group 2 maps + regions 1-5 dialogue content",
+   "merged_at": null
+  },
+  {
+   "number": 261,
+   "title": "UI Art: cloud exact-target + emblem slow speed + field + logo hearts",
+   "merged_at": null
+  },
+  {
+   "number": 260,
+   "title": "UI Art: Menu Editor \u2014 edit everything from inside the game (live preview, templates, pause + Mochioteka)",
+   "merged_at": null
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "merged_at": null
+  },
+  {
+   "number": 249,
+   "title": "Phase 4: every other system + workspace mods (additions only, not merged)",
+   "merged_at": null
+  },
+  {
+   "number": 233,
+   "title": "Cloud shape fix: calibrated frame lands original puffy cloud on locked box (transform only)",
+   "merged_at": null
+  },
+  {
+   "number": 215,
+   "title": "Section O: logo orbit fix + side stars + stale comment (new dated logo asset, old asset untouched)",
+   "merged_at": null
+  },
+  {
+   "number": 214,
+   "title": "Formula symbols v2 + logo emblems (Mars: stop cheating, follow the formula)",
+   "merged_at": null
+  },
+  {
+   "number": 212,
+   "title": "UI Art: day/night menu variants wiring (stacks on #153, DO NOT merge to main)",
+   "merged_at": null
+  },
+  {
+   "number": 206,
+   "title": "UI Art: panel text exact \u2014 left margins, measured sizes, derived spacing",
+   "merged_at": null
+  },
+  {
+   "number": 199,
+   "title": "UI Art: title-screen presets selectable \u2014 wiring only, stacks on #157",
+   "merged_at": null
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "merged_at": null
+  },
+  {
+   "number": 167,
+   "title": "UI Art: Persona-mode dialogue presentation, Tier 1 only (presentation only, opt-in)",
+   "merged_at": null
+  },
+  {
+   "number": 157,
+   "title": "UI Art: interchangeable title-screen preset assembly (definitions only, 10 presets)",
+   "merged_at": null
+  },
+  {
+   "number": 155,
+   "title": "Creator Phase 2: video export + open-source asset wiring for intro/start creators",
+   "merged_at": null
+  },
+  {
+   "number": 154,
+   "title": "docs: UI lane research finish \u2014 Yellow intro + Diamond title logic + color lab studies",
+   "merged_at": null
+  },
+  {
+   "number": 153,
+   "title": "UI Art: day/night menu spec + variants sketch (spec only, not wired)",
+   "merged_at": null
+  },
+  {
+   "number": 98,
+   "title": "Data-driven JSON core: species/moves/learnsets/evolutions/trainers/encounters + schemas (additions only)",
+   "merged_at": null
+  },
+  {
+   "number": 96,
+   "title": "Add music system + 35-45-track soundtrack plan (plan section 5)",
+   "merged_at": null
+  },
+  {
+   "number": 92,
+   "title": "Pull-everything-then-swap rule (Mars standing rule, 2026-10-25)",
+   "merged_at": null
+  }
+ ],
+ "pr278": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T11:58:18Z",
+  "merge_sha": "8342c20a45c32b9fe0aa4938e4a446a9bc9bf9f0",
+  "title": "Overworld manifests: 7 redrawn-wired creatures + 3 right-stand PNGs",
+  "additions": 813,
+  "deletions": 0,
+  "changed_files": 10
+ },
+ "pr279": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "559216fc96f2c64ec86b20b75206eb38c7e5a4cb",
+  "title": "World: Phase B group 2 maps + regions 1-5 dialogue content",
+  "additions": 728,
+  "deletions": 2,
+  "changed_files": 6
+ },
+ "pr280": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T11:59:29Z",
+  "merge_sha": "6b6726b24ed4040326a59e485b57549a414fcc2e",
+  "title": "Ink dialogue: exit/flag checks + game wiring hookup",
+  "additions": 779,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr281": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T12:11:01Z",
+  "merge_sha": "b79529fcfa6ece033c86f4c544daed6620a211dd",
+  "title": "Opponent VFX: code-true origin + angle table (table first, no art flips)",
+  "additions": 537,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr282": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "6345002cd29801ec11af1ba1badbfb6724fba71d",
+  "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+  "additions": 494,
+  "deletions": 1,
+  "changed_files": 11
+ },
+ "pr283": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T11:52:21Z",
+  "merge_sha": "c43892568964dc036a4dae4e25dc29a94de970e0",
+  "title": "Fix PresetTitleErrorBoundary tsc errors (declare props, type-only)",
+  "additions": 6,
+  "deletions": 0,
+  "changed_files": 1
+ },
+ "pr284": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T12:36:54Z",
+  "merge_sha": "7d5f20028044da9b3d23ef01a2cd05880f93382d",
+  "title": "Overworld walk manifests: remaining 36/51 + dangling right stands",
+  "additions": 4831,
+  "deletions": 0,
+  "changed_files": 243
+ }
+}

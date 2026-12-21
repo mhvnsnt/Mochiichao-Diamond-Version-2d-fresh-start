@@ -1,0 +1,16 @@
+PR 482: Above the floor: ED beat map, gag chart set, checker conformance, method v1.2 | merged_at=2026-10-28T12:23:04Z | files=10 add=5681 del=3 head=f5f71be5 branch=feature/above-the-floor-1
+   show/episodes/EP01/timing/EP01-ED-BEAT-MAP.json +1975/-0 added
+   show/episodes/EP01/timing/EP01-ED-BEAT-MAP.md +100/-0 added
+   show/episodes/EP01/timing/EP01-ED-GAG-ABOVE-FLOOR-CHART.json +2163/-0 added
+   show/episodes/EP01/timing/EP01-ED-GAG-ABOVE-FLOOR-CHART.md +112/-0 added
+   show/episodes/EP01/timing/V6-WALK-ABOVE-FLOOR-RETIME-CHART.json +334/-0 added
+   show/production/PRODUCTION-LOG-2026-10-27.md +18/-0 modified
+   show/production/animation-method/ABOVE-THE-FLOOR-RESEARCH.md +242/-0 added
+   show/production/animation-method/METHOD-REGISTRY.md +89/-2 modified
+   show/production/tooling/proof-gate/timing-profile-runs.json +508/-1 modified
+   show/production/tooling/proof-gate/verify_proof.py +140/-0 modified
+PR 483: Rangers term amendment: close the open term (Law 8 + arena spec §9) | merged_at=2026-10-28T12:26:51Z | files=3 add=31 del=12 head=cf63c1be branch=feature/rangers-term-amendment-1
+   docs/arena-battle-presentation-spec.md +7/-5 modified
+   show/bible/SHOW-BIBLE.md +10/-7 modified
+   show/production/PRODUCTION-LOG-2026-10-27.md +14/-0 modified
+Compare e7c32695...main: 4 commits, 12 unique files (PRODUCTION-LOG-2026-10-27.md modified in both PRs, so 10+3=13 PR-file rows, 12 unique paths).

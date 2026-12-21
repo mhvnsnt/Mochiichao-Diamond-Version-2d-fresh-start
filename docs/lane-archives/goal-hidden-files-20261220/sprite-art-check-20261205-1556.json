@@ -1,0 +1,121 @@
+{
+ "api_id": 197314870,
+ "api_login": "mhvnsnt",
+ "bake": {
+  "dorowani": {
+   "files": 63,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 68,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 44,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 56,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "bake_changed": false,
+ "bake_previous": {
+  "dorowani": {
+   "files": 63,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 68,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 44,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 56,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "blender_pgrep_rc": 1,
+ "blender_running": false,
+ "btime": 1796500526,
+ "btime_previous": 1796500526,
+ "coord": {
+  "md5": "205caa19de044c23ab7f5f1226c387d2",
+  "mtime": 1793003850.0477786,
+  "size": 82262
+ },
+ "cutoff_epoch": 1796507253.5947351,
+ "files_unchanged": true,
+ "lane_log": {
+  "md5": "ad779cf0f044fbe81141650a61f680a9",
+  "mtime": 1794955725.4176683,
+  "size": 453054
+ },
+ "last_run_local": "2026-12-05 15:46:32 CST",
+ "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_changed": false,
+ "main_commit_date": "2026-12-05T02:59:21Z",
+ "main_commit_message": "Merge pull request #432 from mhvnsnt/docs/workshop-studio-system\n\nDocs: workshop/studio system (7 docs)",
+ "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "material_sprite_art_change": false,
+ "memory": {
+  "md5": "6b3810e1b81bec85f7ddad5b87c23f4e",
+  "mtime": 1795315821.8907619,
+  "size": 1952228
+ },
+ "new_sprite_files_list": [],
+ "new_sprite_files_since_last": 0,
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "open_prs_changed": false,
+ "open_prs_count": 14,
+ "open_prs_previous": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "pages_http": 404,
+ "run_local": "2026-12-05 15:56:32 CST",
+ "v2verif": {
+  "md5": "420767fb8e0ee0ce84b6955276463ab0",
+  "mtime": 1793081951.2731137,
+  "size": 12879
+ },
+ "vm_reboot_since_last_run": false
+}

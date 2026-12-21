@@ -1,0 +1,16 @@
+# Sprite Art show-and-tell — 2026-10-28 16:36 CDT run: NEW LANE-RELEVANT MERGE (PR #76, Gabu 148 → 150)
+
+- Live main head MOVED since the 16:26 run: 84011c1ff7b631722be477fd09279257024f55e6 -> 08b3b9415db15b46392a3e39acf6873d4a9734b5, verified via GitHub API branches/main. Compare from prior head: 3 commits, 37 files (PR #75 + PR #76 combined).
+- REPORTABLE — PR #76 MERGED 2026-10-28T21:34:53Z: "Gabu dex 148 → 150 — owner canonical ruling 2026-10-28 (Dorowani stays 147; 148/149 vacant)", merge commit 08b3b9415db15b46392a3e39acf6873d4a9734b5, 10 files, +24/-21, branch feature/gabu-150-owner-ruling-20261028.
+  - src/data/core/species.json (+4/-4) and src/data/core/learnsets.json (+2/-2): Gabu record moved 148 -> 150; Dorowani stays 147; 148/149 now vacant. Species count stays 49 (this is a renumber, not a new species).
+  - Also touched: src/lib/species.ts, src/lib/learnsets-loader.ts, src/lib/learnsets-live.test.ts, src/lib/trainerTeams.ts, src/lib/trainers-region2.ts, tools/validate_data_core.py, show/production/species-data-system/TBD-REGISTER.md, show/production/agent-commons/CLAIMS.md.
+  - Verified on main (species.json contents API): source note reads "Gabu moved from dex 148 to dex 150 by the owner's canonical ruling"; Gabu record note reads "move Gabu up two spots to 150; 148/149 now vacant"; count 49; '"150"' occurs once, '"148"' zero times in the file.
+  - 0 sprite paths in PR #76 — DATA record change only, no new sprite image landed, so no new art image to attach for this batch.
+  - LANE IMPACT (flag, not acted on): the sprite lane's local rig/bake/sheet labels all still say Gabu #148 (rigged bake, sheets-rigged, 2D sheets). A future lane pass must relabel Gabu 148 -> 150 in lane records/sheets or explicitly record that 148-era filenames are historical; do NOT silently rename files in this run.
+- Also merged in the same interval, NON-sprite: PR #75 (Episode Foundry — continuous clip factory for EP01, 27 files, +9,208/-0, merge 0b93e6dcd187c8bc050d34786e44be5b3871ec7d) — show/production work, not a sprite-lane result on its own.
+- Open PRs: 23 (unchanged count from 16:26; #75/#76 left the open list, no new open PR appeared). PR #4 "[UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier" still open, unchanged.
+- Local lane files unchanged: lane log mtime 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; find for files modified since 16:26 in sprite-art/ and sprites-bake/ = 0 files.
+- Bake/render counts unchanged: sprites-bake total 10,561 files, rigged/v2-proof 67 files, sheets-rigged dorowani 27 / gabu 31 (non-recursive render dirs, matching the 2026-10-27 verified counts).
+- No Blender/bake process running (pgrep -x blender exit 1); no direct subagents active or recent.
+- No continuation spawned: owed items (Wispkin V1-as-main restore, Phase A gate definition, Gabu 148->150 relabel) remain Mars-decision-gated or are a future relabel pass, so the 2+ run idle-spawn rule does not trigger. Bytes cleaned: 0.
+- Sources: GitHub API checks saved as sprite-art-show-and-tell-2026-10-28-1636-check.out and -1636-pr76.out in hidden_files; local mtime/find/render-count/process checks this run. Run also appended to ~/memory/2026-10-28.md. Goal timeline entry added for the PR #76 renumber.

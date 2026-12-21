@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-27 20:46 CDT run: NOTHING NEW FOR THE SPRITE ART LANE
+
+- Live main head moved since 20:36: 4744109d → bd8941c5 ("Merge PR #408: Correction — Kittember stance doctrine (#401 label superseded)", 2026-10-28T01:46:37Z).
+- Window compare 4744109d..bd8941c5 = 10 commits, 30 files, 0 sprite-art/ or sprites-bake/ paths. Files: show-lane Kittember canon-pass bundles (public/assets/show-bundles/gen-retry-2026-10-27/kittember-fire_stream*), show/production world-systems + species-data docs, show/shared cast/clip-index, and src/data/core spawn/route/schema JSON. Merges in window: #405 (world-systems teardown), #399 (Kittember canon-pass tail+mouth bundles, PENDING_GATE), #401 (Kittember gen-retry → unused_draft_special_case), #408 (stance-doctrine correction) — all show-lane, none sprite-art lane.
+- Open PRs still 16: #399/#401 merged since 20:36; newly open #407 (canon sweep show) and #406 (canon sweep game) are not sprite-art lane. All 12 tracked sprite-art PRs still open: 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186 (plus 392, 372 other lanes).
+- Lane files unchanged: 0 files newer than 20:36 in sprite-art/ or sprites-bake/. Lane log mtime still 2026-10-27 09:19; CHECKPOINT-V2-VERIFICATION still 2026-10-27 01:19; CHECKPOINT-COORDINATOR still 2026-10-26 03:37.
+- Bake counts identical: sheets-rigged v2-proof 67 files, no new renders; dorowani/gabu sheet dirs unchanged.
+- No Blender process running, no subagents running.
+- No continuation spawned: Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent — restore system libEGL or pick another renderer path before any f15/f22 resume); the other owed items (B2/B3 batch confirmations, 17-row template pick, WHIRLPOOL supplement) are Mars-decision-gated, not worker-spawnable. Spawning into a known-dead launcher would repeat a proven failure, not progress.
+- Stayed silent for this lane this run: literally nothing new for the sprite art lane.

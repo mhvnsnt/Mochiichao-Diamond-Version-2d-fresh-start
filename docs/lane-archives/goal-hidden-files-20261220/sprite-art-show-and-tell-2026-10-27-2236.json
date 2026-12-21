@@ -1,0 +1,80 @@
+{
+ "main_sha": "d714036db6aec0e188a046f5b5ccb5ab05a35616",
+ "main_msg": "Merge pull request #449 from mhvnsnt/feature/registrations-1",
+ "main_date": "2026-10-28T03:28:15Z",
+ "compare_files": [
+  "docs/human-characters/FALK-CANON-RECORD-2026-10-27.md",
+  "show/bible/SHOW-BIBLE.md",
+  "show/production/PRODUCTION-LOG-2026-10-27.md",
+  "show/production/SEASON-CANON-MAP.md",
+  "show/production/pipeline/ORCHESTRATOR.md",
+  "show/production/species-data/EVOLUTION-EDGES-VERIFICATION-NOTE.md",
+  "show/shared/parts-catalog.json"
+ ],
+ "compare_commits": 3,
+ "merges": [
+  "d714036d Merge pull request #449 from mhvnsnt/feature/registrations-1"
+ ],
+ "open_prs": [
+  [
+   407,
+   "Canon sweep #2 (show): EP02 tablet + sweep record"
+  ],
+  [
+   406,
+   "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  ],
+  [
+   372,
+   "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  ],
+  [
+   337,
+   "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  ],
+  [
+   336,
+   "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)"
+  ],
+  [
+   335,
+   "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  ],
+  [
+   328,
+   "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row"
+  ],
+  [
+   327,
+   "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  ],
+  [
+   326,
+   "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  ],
+  [
+   323,
+   "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  ],
+  [
+   322,
+   "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)"
+  ],
+  [
+   296,
+   "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  ],
+  [
+   282,
+   "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  ],
+  [
+   256,
+   "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  ],
+  [
+   186,
+   "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  ]
+ ]
+}

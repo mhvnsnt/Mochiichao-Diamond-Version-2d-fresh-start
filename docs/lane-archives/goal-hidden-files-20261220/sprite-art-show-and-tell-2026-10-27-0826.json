@@ -1,0 +1,223 @@
+{
+ "main_sha": "60b5e62d475664d3cca8edc43b44641e742ae574",
+ "main_commit_date": "2026-10-27T13:07:04Z",
+ "recent_commits": [
+  {
+   "sha": "60b5e62d475664d3cca8edc43b44641e742ae574",
+   "msg": "Environment tiles step 3 (#289)",
+   "date": "2026-10-27T13:07:04Z"
+  },
+  {
+   "sha": "3640439b0d9820e2ebcd6f485de6517a98df1056",
+   "msg": "Merge pull request #286 from mhvnsnt/feature/human432-artship-20261027",
+   "date": "2026-10-27T13:03:38Z"
+  },
+  {
+   "sha": "26b07913286bba7627ffcd17e1ba56a91abc04cb",
+   "msg": "World lane batch 1 (#287)",
+   "date": "2026-10-27T13:02:00Z"
+  },
+  {
+   "sha": "9250f05427dae7d970e99db2a796a8938bbccda8",
+   "msg": "Human 432 art-ship manifest (115 files)",
+   "date": "2026-10-27T12:45:00Z"
+  },
+  {
+   "sha": "7f1167025b06feb68616cd23c370b26b28721533",
+   "msg": "World: Phase B group 2 maps + regions 1-5 dialogue content (#279)",
+   "date": "2026-10-27T12:43:36Z"
+  },
+  {
+   "sha": "40deea22df47cb2ee9cebedff8a359608ac077e4",
+   "msg": "Human 432 art-ship: add media-generation-npc-ferry-captain-v1-0-5973361d-6fd3-4645-958b-48ebf3bd4545.webp",
+   "date": "2026-10-27T12:42:18Z"
+  },
+  {
+   "sha": "93913a31f5e319f0136111f1584f4353961126cd",
+   "msg": "Human 432 art-ship: add media-generation-canon-master-terra-waist-warp-A-TEST.webp",
+   "date": "2026-10-27T12:42:15Z"
+  },
+  {
+   "sha": "4a289ac35ab137b3dc2043da9fb829007f8f36fb",
+   "msg": "Human 432 art-ship: add media-generation-townsperson-racing-stripes-v2-0-a9512a54-4da8-442b-8313-140a0a09c630.webp",
+   "date": "2026-10-27T12:42:11Z"
+  },
+  {
+   "sha": "42e7687f85575f79d592fdf7d87076d821910a03",
+   "msg": "Human 432 art-ship: add media-generation-npc-pc-clerk-v1-0-58b996fa-2efe-4748-9d83-6e88ae53b3e4.webp",
+   "date": "2026-10-27T12:42:07Z"
+  },
+  {
+   "sha": "8a21c23d91624a21eacb63f09915e42af4795d7c",
+   "msg": "Human 432 art-ship: add media-generation-townsperson-logo-tee-v1-0-2fde7fd3-fe5e-4056-882e-9203f9233bc6.webp",
+   "date": "2026-10-27T12:42:03Z"
+  },
+  {
+   "sha": "13024fe356fb0cfcfef9109c0fd0c37c6820a2d0",
+   "msg": "Human 432 art-ship: add media-generation-canon-master-lin-v2-layered-0-09db850c-3c9f-4b32-9639-c46a1a7efa75.webp",
+   "date": "2026-10-27T12:42:00Z"
+  },
+  {
+   "sha": "08671bf441bd214d5839d21fc330177fad9849e3",
+   "msg": "Human 432 art-ship: add media-generation-fashion-deconstructed-white-v1-0-b793712c-5700-4da1-b94a-e0121b0a609f.webp",
+   "date": "2026-10-27T12:41:56Z"
+  }
+ ],
+ "open_prs": [
+  {
+   "number": 288,
+   "title": "Human 432 wiring: wire remaining 16 characters (128 steps) into humanSheets.ts",
+   "merged_at": null
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "merged_at": null
+  },
+  {
+   "number": 261,
+   "title": "UI Art: cloud exact-target + emblem slow speed + field + logo hearts",
+   "merged_at": null
+  },
+  {
+   "number": 260,
+   "title": "UI Art: Menu Editor \u2014 edit everything from inside the game (live preview, templates, pause + Mochioteka)",
+   "merged_at": null
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "merged_at": null
+  },
+  {
+   "number": 249,
+   "title": "Phase 4: every other system + workspace mods (additions only, not merged)",
+   "merged_at": null
+  },
+  {
+   "number": 233,
+   "title": "Cloud shape fix: calibrated frame lands original puffy cloud on locked box (transform only)",
+   "merged_at": null
+  },
+  {
+   "number": 215,
+   "title": "Section O: logo orbit fix + side stars + stale comment (new dated logo asset, old asset untouched)",
+   "merged_at": null
+  },
+  {
+   "number": 214,
+   "title": "Formula symbols v2 + logo emblems (Mars: stop cheating, follow the formula)",
+   "merged_at": null
+  },
+  {
+   "number": 212,
+   "title": "UI Art: day/night menu variants wiring (stacks on #153, DO NOT merge to main)",
+   "merged_at": null
+  },
+  {
+   "number": 206,
+   "title": "UI Art: panel text exact \u2014 left margins, measured sizes, derived spacing",
+   "merged_at": null
+  },
+  {
+   "number": 199,
+   "title": "UI Art: title-screen presets selectable \u2014 wiring only, stacks on #157",
+   "merged_at": null
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "merged_at": null
+  },
+  {
+   "number": 167,
+   "title": "UI Art: Persona-mode dialogue presentation, Tier 1 only (presentation only, opt-in)",
+   "merged_at": null
+  },
+  {
+   "number": 157,
+   "title": "UI Art: interchangeable title-screen preset assembly (definitions only, 10 presets)",
+   "merged_at": null
+  },
+  {
+   "number": 155,
+   "title": "Creator Phase 2: video export + open-source asset wiring for intro/start creators",
+   "merged_at": null
+  },
+  {
+   "number": 154,
+   "title": "docs: UI lane research finish \u2014 Yellow intro + Diamond title logic + color lab studies",
+   "merged_at": null
+  },
+  {
+   "number": 153,
+   "title": "UI Art: day/night menu spec + variants sketch (spec only, not wired)",
+   "merged_at": null
+  },
+  {
+   "number": 98,
+   "title": "Data-driven JSON core: species/moves/learnsets/evolutions/trainers/encounters + schemas (additions only)",
+   "merged_at": null
+  },
+  {
+   "number": 96,
+   "title": "Add music system + 35-45-track soundtrack plan (plan section 5)",
+   "merged_at": null
+  },
+  {
+   "number": 92,
+   "title": "Pull-everything-then-swap rule (Mars standing rule, 2026-10-25)",
+   "merged_at": null
+  }
+ ],
+ "pr282": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "6345002cd29801ec11af1ba1badbfb6724fba71d",
+  "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+  "additions": 494,
+  "deletions": 1,
+  "changed_files": 11
+ },
+ "pr285": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T12:40:24Z",
+  "merge_sha": "383d8fb59126f1694b2a0c67ed46820c50a265f5",
+  "title": "Remove PRESS ANY KEY text from main title screens (Mars 2026-10-27)",
+  "additions": 62,
+  "deletions": 25,
+  "changed_files": 3
+ },
+ "pr286": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T13:03:39Z",
+  "merge_sha": "3640439b0d9820e2ebcd6f485de6517a98df1056",
+  "title": "Human 432 art-ship: staged 16 characters to main (115 files + manifest, 0 deletions)",
+  "additions": 2018,
+  "deletions": 0,
+  "changed_files": 116
+ },
+ "pr287": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T13:02:00Z",
+  "merge_sha": "26b07913286bba7627ffcd17e1ba56a91abc04cb",
+  "title": "World lane batch 1: boot M2 + select M3, Ringcade locked, Dorowani/Gabu stats",
+  "additions": 64,
+  "deletions": 6,
+  "changed_files": 3
+ },
+ "pr288": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "c86120612f609dcc59e6e25d2cb078ed73bef5dd",
+  "title": "Human 432 wiring: wire remaining 16 characters (128 steps) into humanSheets.ts",
+  "additions": 133,
+  "deletions": 3,
+  "changed_files": 1
+ }
+}

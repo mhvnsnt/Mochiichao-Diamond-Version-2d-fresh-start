@@ -1,0 +1,41 @@
+PR 76 | merged: 2026-10-28T21:34:53Z | merge_sha: 08b3b9415db15b46392a3e39acf6873d4a9734b5 | files(changed reported): 10 | + 24 /- 21 | head: feature/gabu-150-owner-ruling-20261028 | base: main
+  title: Gabu dex 148 → 150 — owner canonical ruling 2026-10-28 (Dorowani stays 147; 148/149 vacant)
+    modified show/production/agent-commons/CLAIMS.md +1/-0
+    modified show/production/species-data-system/TBD-REGISTER.md +1/-1
+    modified src/data/core/learnsets.json +2/-2
+    modified src/data/core/species.json +4/-4
+    modified src/lib/learnsets-live.test.ts +2/-2
+    modified src/lib/learnsets-loader.ts +1/-1
+    modified src/lib/species.ts +3/-3
+    modified src/lib/trainerTeams.ts +2/-2
+    modified src/lib/trainers-region2.ts +2/-2
+    modified tools/validate_data_core.py +6/-4
+PR 75 | merged: 2026-10-28T21:32:30Z | merge_sha: 0b93e6dcd187c8bc050d34786e44be5b3871ec7d | files(changed reported): 27 | + 9208 /- 0 | head: feature/episode-foundry-1 | base: main
+  title: Episode Foundry — continuous clip factory for EP01 (107-cut manifest, batch kernel, gate/stitch)
+    modified show/production/PRODUCTION-LOG-2026-10-27.md +8/-0
+    added show/production/episode-foundry/CAP-ANALYSIS.md +309/-0
+    added show/production/episode-foundry/MANIFEST.md +69/-0
+    added show/production/episode-foundry/README.md +127/-0
+    added show/production/episode-foundry/THROUGHPUT-ARCH.md +331/-0
+    added show/production/episode-foundry/accel/AB-PROTOCOL.md +113/-0
+    added show/production/episode-foundry/accel/ACCEL-TEARDOWN.md +465/-0
+    added show/production/episode-foundry/accel/test_accel_profile.py +77/-0
+    added show/production/episode-foundry/data/cut-manifest-summary.md +352/-0
+    added show/production/episode-foundry/data/cut-manifest.json +2194/-0
+    added show/production/episode-foundry/flow-recipe/FLOW-RECIPE.md +163/-0
+    added show/production/episode-foundry/flow-recipe/PROOF-PLAN.md +117/-0
+    added show/production/episode-foundry/flow-recipe/REPLICA-MAP.md +131/-0
+    added show/production/episode-foundry/kernel/accel_profile.py +206/-0
+    added show/production/episode-foundry/kernel/foundry_kernel.py +1189/-0
+    added show/production/episode-foundry/launch/code-dataset/accel_profile.py +206/-0
+    added show/production/episode-foundry/launch/code-dataset/comfy_wait.py +229/-0
+    added show/production/episode-foundry/launch/code-dataset/dataset-metadata.json +1/-0
+    added show/production/episode-foundry/launch/code-dataset/queue-v3-078.json +27/-0
+    added show/production/episode-foundry/launch/kernel-push/foundry_kernel.py +1189/-0
+    added show/production/episode-foundry/launch/kernel-push/kernel-metadata.json +1/-0
+    added show/production/episode-foundry/launch/queue-v3-078.json +27/-0
+    added show/production/episode-foundry/src/comfy_wait.py +229/-0
+    added show/production/episode-foundry/src/gate.py +465/-0
+    added show/production/episode-foundry/src/keyframe_feed.py +288/-0
+    added show/production/episode-foundry/src/stitch.py +387/-0
+    added show/production/episode-foundry/tests/test_comfy_wait.py +308/-0

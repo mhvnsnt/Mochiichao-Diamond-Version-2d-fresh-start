@@ -1,0 +1,293 @@
+{
+ "main_sha": "dd4072926f0be58703a638fc847b2c006bb84068",
+ "main_commit_date": "2026-10-27T17:53:55Z",
+ "recent_commits": [
+  {
+   "sha": "dd4072926f0be58703a638fc847b2c006bb84068",
+   "msg": "Merge pull request #333 from mhvnsnt/feature/title-lane-work-archive-20261027",
+   "date": "2026-10-27T17:53:55Z"
+  },
+  {
+   "sha": "3afb9846313404afbe0e11f456063df0f8c45ad9",
+   "msg": "Scene map: FULL_WORLD key -> SceneId (no call-site) (#332)",
+   "date": "2026-10-27T17:50:36Z"
+  },
+  {
+   "sha": "d26b1ff9e3113b56c896a74ea5d30ee0143daab1",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/yogiferno-white-speck-clean-v3-show-20261026.png (additions only)",
+   "date": "2026-10-27T17:49:52Z"
+  },
+  {
+   "sha": "85050a239be83ea86b4b2076e2351ec844e7c2ae",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/yogiferno-white-speck-clean-v2-show-20261026.png (additions only)",
+   "date": "2026-10-27T17:49:49Z"
+  },
+  {
+   "sha": "591bce79e1b8908f43729a10bebc4cba4ea4751e",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/yogiferno-white-speck-clean-show-20261026.png (additions only)",
+   "date": "2026-10-27T17:49:46Z"
+  },
+  {
+   "sha": "40e2834dbcd0c88e26e393e66faabcadfeb5721f",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/yogiferno-v2-show-20261026.png (additions only)",
+   "date": "2026-10-27T17:49:43Z"
+  },
+  {
+   "sha": "2c5b42323d476fa45a42f3480cad9d5d8cffd561",
+   "msg": "Merge pull request #330 from mhvnsnt/feature/player-vfx-bw2-30-use-these-20261027",
+   "date": "2026-10-27T17:49:40Z"
+  },
+  {
+   "sha": "3e113a55cb2bfaf44e0f511d8a40287596918409",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/yogiferno-v2-choice.png (additions only)",
+   "date": "2026-10-27T17:49:39Z"
+  },
+  {
+   "sha": "8786b24447e3bd759c9f16b6d05d0e36b8c95791",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/wispkin-shadow-choice.png (additions only)",
+   "date": "2026-10-27T17:49:35Z"
+  },
+  {
+   "sha": "cea601ae65e76b79a4641236a3d2cb8e7b55b8fb",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/razorgater-eyes-show-20261026.png (additions only)",
+   "date": "2026-10-27T17:49:32Z"
+  },
+  {
+   "sha": "64db566a52b086bf5b2b3dff4e26c3d8aa6b4d85",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/razorgater-eyes-choice.png (additions only)",
+   "date": "2026-10-27T17:49:28Z"
+  },
+  {
+   "sha": "340bd7caa922d2aed0da7e45c24b2b7d530e4791",
+   "msg": "Archive title-lane work leftovers: docs/title-lane-archive/work-creatures-9/work/show-100/mythar-white-removed-v3-show-20261026.png (additions only)",
+   "date": "2026-10-27T17:49:23Z"
+  }
+ ],
+ "open_prs": [
+  {
+   "number": 334,
+   "title": "Dialogue: add Cave guide NPC to cave_of_echoes (R1-BEAT5)",
+   "merged_at": null
+  },
+  {
+   "number": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+   "merged_at": null
+  },
+  {
+   "number": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+   "merged_at": null
+  },
+  {
+   "number": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+   "merged_at": null
+  },
+  {
+   "number": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+   "merged_at": null
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+   "merged_at": null
+  },
+  {
+   "number": 320,
+   "title": "Show research: five-series production research layer (docs only)",
+   "merged_at": null
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "merged_at": null
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "merged_at": null
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "merged_at": null
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "merged_at": null
+  }
+ ],
+ "pr186": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "98f8e7bcbcc6d6f308200153fda3373fb97a178d",
+  "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+  "additions": 0,
+  "deletions": 0,
+  "changed_files": 0
+ },
+ "pr256": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "043aac259bb29807dc75dbb5d1579b1bb940574c",
+  "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+  "additions": 2,
+  "deletions": 2,
+  "changed_files": 1
+ },
+ "pr282": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "9dc155f1a7c4f3bfa75f4c605f1785298c5dc6ee",
+  "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+  "additions": 676,
+  "deletions": 2,
+  "changed_files": 14
+ },
+ "pr296": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "114a6d0ef96cf3a4af941f6054d34e72cbb87976",
+  "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+  "additions": 727,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr320": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "64bae7ec3c4764cd3335e0d3a176294fad22ebc8",
+  "title": "Show research: five-series production research layer (docs only)",
+  "additions": 2701,
+  "deletions": 0,
+  "changed_files": 47
+ },
+ "pr321": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:16:17Z",
+  "merge_sha": "977bbb357d89a75004efe0de91d3827c14787672",
+  "title": "Docs: record DISC-TO-REPO RULE in repo AGENTS.md (Mars, 2026-10-27)",
+  "additions": 10,
+  "deletions": 0,
+  "changed_files": 1
+ },
+ "pr322": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": null,
+  "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+  "additions": 268,
+  "deletions": 33,
+  "changed_files": 8
+ },
+ "pr323": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "fb4b0faa0b2e2ce5a460e0d0797aeb5c5b5f18cc",
+  "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+  "additions": 14,
+  "deletions": 11,
+  "changed_files": 1
+ },
+ "pr325": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:41:31Z",
+  "merge_sha": "e63ac0017fea86c2ab3c00cd4adc0306d368454c",
+  "title": "Environment tiles step 4: brown dirt PATH, cave stone CAVE",
+  "additions": 26,
+  "deletions": 4,
+  "changed_files": 4
+ },
+ "pr326": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "b89be3dcf35c075f85152aec486791d8f7c70440",
+  "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+  "additions": 216,
+  "deletions": 15,
+  "changed_files": 3
+ },
+ "pr327": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "6b483de57c32de7ff75db48d1f31ae7f741f679d",
+  "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+  "additions": 82,
+  "deletions": 0,
+  "changed_files": 3
+ },
+ "pr328": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "e9d56e4fc839121eb0c661985969cdc1304e57cc",
+  "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+  "additions": 506,
+  "deletions": 0,
+  "changed_files": 3
+ },
+ "pr329": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:46:20Z",
+  "merge_sha": "da665b20dc9e65345d5c54549f6d63e54f942c9f",
+  "title": "Dialogue attribution Region 1 (no display change)",
+  "additions": 140,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr330": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:49:41Z",
+  "merge_sha": "2c5b42323d476fa45a42f3480cad9d5d8cffd561",
+  "title": "Player VFX BW2 code-true 30\u00b0 set (confirmed 2026-10-27)",
+  "additions": 27800,
+  "deletions": 0,
+  "changed_files": 1234
+ },
+ "pr331": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:47:16Z",
+  "merge_sha": "94eb6806d9faffce6c487615904804a63961576b",
+  "title": "Add working method statement",
+  "additions": 3,
+  "deletions": 0,
+  "changed_files": 1
+ },
+ "pr332": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:50:37Z",
+  "merge_sha": "3afb9846313404afbe0e11f456063df0f8c45ad9",
+  "title": "Scene map: FULL_WORLD key -> SceneId (no call-site)",
+  "additions": 112,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr333": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T17:53:56Z",
+  "merge_sha": "dd4072926f0be58703a638fc847b2c006bb84068",
+  "title": "Archive title-lane work leftovers (seg-test/show-100/dark/kittember-bubbles + lane logs, additions only)",
+  "additions": 3258,
+  "deletions": 0,
+  "changed_files": 98
+ }
+}

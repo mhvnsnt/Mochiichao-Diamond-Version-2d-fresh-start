@@ -1,0 +1,22 @@
+{
+  "run": "sprite-art-show-and-tell 2026-11-23 17:06 CST",
+  "watermark": "16:56 run",
+  "new_landing": "2650 DANCE",
+  "land_file": "western-heart-anims/BATCH-2650-DANCE-LAND-SUMMARY.md",
+  "land_md5": "f24d46979325a3e23233c467bbb7efc0",
+  "land_bytes": 12419,
+  "land_mtime_cst": "17:09:11",
+  "counts": {"batch_summaries": 2514, "land_only": 103},
+  "already_delivered_by": "animation-wiring-continue 17:07 run (lane reply ~17:10:09 CST)",
+  "duplicate_lane_message_sent": false,
+  "main_head": "9d97e90949c6fe49ffa09e1d58f1147c7fac8399",
+  "open_prs": [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429],
+  "pages": "API 404, gh-pages 404, live 404 (per autonomous-continue browser check ~17:07 CST)",
+  "bake": {"dorowani": "27/27", "gabu": "31/31", "v2_proof_files": 67},
+  "boot_btime": 1795474919,
+  "boot_cst": "17:01:59",
+  "gate_probes": "FULL-OK both paths + 5500B bulk md5 23350b3e",
+  "disk": "76% / 37G free",
+  "no_2672_or_2674_file": true,
+  "goal_entry": "none (goal_update_533815af3e42 already recorded by animation-wiring run)"
+}

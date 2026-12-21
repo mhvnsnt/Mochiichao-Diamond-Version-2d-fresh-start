@@ -1,0 +1,33 @@
+MAIN: 00d22a48bd53335c883a7317db12ccd715cb28e8 Owner ruling 2026-10-28: registry conflict resolved — both variants (#502) 2026-10-28T15:16:44Z
+COMPARE: 2 commits, 6 files
+PATHS: ['public/assets/show-bundles/gen-retry-2026-10-27/kittember-fire_stream/manifest.json', 'show/production/CANON-CONSISTENCY.md', 'show/production/PRODUCTION-LOG-2026-10-27.md', 'show/production/species-data/80-INDIVIDUAL-VARIATION.md', 'show/production/species-data/RULED-DEVIATION-REGISTRY.json', 'show/shared/clip-index.json']
+OPEN_PRS: 14
+ PR: 501 Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line) 2026-10-28T15:14:24Z
+ PR: 499 Lint fix: binary-woods placeName apostrophe in places.ts (1 line) 2026-10-28T15:07:36Z
+ PR: 468 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong) 2026-10-28T05:31:15Z
+ PR: 465 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2) 2026-10-28T05:05:03Z
+ PR: 464 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456) 2026-10-28T04:48:48Z
+ PR: 456 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built 2026-10-28T04:08:17Z
+ PR: 407 Canon sweep #2 (show): EP02 tablet + sweep record 2026-10-28T01:43:53Z
+ PR: 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive) 2026-10-28T00:32:14Z
+ PR: 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first) 2026-10-27T18:17:13Z
+ PR: 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first) 2026-10-27T17:22:54Z
+ PR: 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27 2026-10-27T14:52:52Z
+ PR: 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons 2026-10-27T11:27:52Z
+ PR: 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT 2026-10-27T03:12:38Z
+ PR: 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift) 2026-10-26T19:12:39Z
+CLOSED: [{"number": 502, "title": "Owner ruling 2026-10-28: registry conflict resolved \u2014 both variants (Verdilance restored; #389 Kittember = Region 4 variant)", "merged_at": "2026-10-28T15:16:45Z"}, {"number": 500, "title": "Reconcile Dorowani eye-whites attribution (owner correction 2026-10-28)", "merged_at": "2026-10-28T15:09:53Z"}, {"number": 498, "title": "Canon Consistency framework \u2014 complete text (corrects truncated #497 landing)", "merged_at": "2026-10-28T15:06:28Z"}, {"number": 497, "title": "Canon Consistency framework \u2014 DRAFT FOR OWNER LOCK", "merged_at": "2026-10-28T15:04:58Z"}, {"number": 496, "title": "Fix Dorowani eye ruling attribution (not the avatar)", "merged_at": "2026-10-28T15:01:32Z"}, {"number": 495, "title": "Dorowani pack: eye-whites fixed per individual (owner ruling refinement, 2026-10-28)", "merged_at": "2026-10-28T14:59:40Z"}, {"number": 494, "title": "Reference packs: owner canon rulings 2026-10-28 (Dorowani eyes, Wispkin horns)", "merged_at": "2026-10-28T14:59:17Z"}, {"number": 493, "title": "V8 walk proof staged: Mochiko profile sheet + walk (19 files)", "merged_at": "2026-10-28T14:47:35Z"}, {"number": 492, "title": "Open-implementations follow-up: studios/prompt engines verified, LTX eval slot, free-test rotation, owner-locked method", "merged_at": "2026-10-28T14:47:22Z"}, {"number": 491, "title": "Platform wiring: reference packs, verified profiles, production pattern, free equivalents", "merged_at": "2026-10-28T14:38:27Z"}]
+ DETAIL: 501 created 2026-10-28T15:14:24Z mergeable True files 1 add 1 del 1
+ DETAIL: 499 created 2026-10-28T15:07:36Z mergeable True files 1 add 1 del 1
+ DETAIL: 468 created 2026-10-28T05:31:15Z mergeable True files 2 add 55 del 3
+ DETAIL: 465 created 2026-10-28T05:05:03Z mergeable True files 2 add 36 del 4
+ DETAIL: 464 created 2026-10-28T04:48:48Z mergeable True files 2 add 25 del 1
+ DETAIL: 456 created 2026-10-28T04:08:17Z mergeable None files 4 add 124 del 3
+ DETAIL: 407 created 2026-10-28T01:43:53Z mergeable None files 6 add 18 del 7
+ DETAIL: 372 created 2026-10-28T00:32:14Z mergeable None files 3 add 225 del 0
+ DETAIL: 336 created 2026-10-27T18:17:13Z mergeable True files 9 add 1317 del 92
+ DETAIL: 322 created 2026-10-27T17:22:54Z mergeable None files 8 add 268 del 33
+ DETAIL: 296 created 2026-10-27T14:52:52Z mergeable True files 2 add 727 del 0
+ DETAIL: 282 created 2026-10-27T11:27:52Z mergeable None files 14 add 676 del 2
+ DETAIL: 256 created 2026-10-27T03:12:38Z mergeable True files 1 add 2 del 2
+ DETAIL: 186 created 2026-10-26T19:12:39Z mergeable True files 0 add 0 del 0
