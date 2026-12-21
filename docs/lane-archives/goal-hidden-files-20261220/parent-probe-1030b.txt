@@ -1,0 +1,2 @@
+probe-1030b hidden_files post-reboot20
+append-1030b

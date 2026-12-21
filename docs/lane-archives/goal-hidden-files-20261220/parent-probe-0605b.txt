@@ -1,0 +1,2 @@
+parent probe 0605b — autonomous-continue run 06:05 CST
+append line 0605b

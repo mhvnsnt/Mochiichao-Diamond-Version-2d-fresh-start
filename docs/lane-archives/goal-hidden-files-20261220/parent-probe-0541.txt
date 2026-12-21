@@ -1,0 +1,1 @@
+[PARENT PROBE 0541] 0541 CST clearance-hold check after 05:40 status

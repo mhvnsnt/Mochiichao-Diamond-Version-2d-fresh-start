@@ -1,0 +1,2 @@
+[0830a] gate probe create ~08:31 CST
+[0830b] gate probe append ~08:31 CST
