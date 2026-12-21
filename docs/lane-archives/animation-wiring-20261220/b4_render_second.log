@@ -1,0 +1,49 @@
+=== Farm_Watering 0.25
+ACTION_FRANGE: (0.0, 91.19999694824219)
+FRAME 22
+WROTE previews/b4-ual2-Farm_Watering-0_25.png
+=== Farm_Watering 0.75
+ACTION_FRANGE: (0.0, 91.19999694824219)
+FRAME 68
+WROTE previews/b4-ual2-Farm_Watering-0_75.png
+=== Idle_No_Loop 0.25
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 15
+WROTE previews/b4-ual2-Idle_No_Loop-0_25.png
+=== Idle_No_Loop 0.75
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 45
+WROTE previews/b4-ual2-Idle_No_Loop-0_75.png
+=== Idle_Shield_Break 0.25
+ACTION_FRANGE: (0.0, 25.60000228881836)
+FRAME 6
+WROTE previews/b4-ual2-Idle_Shield_Break-0_25.png
+=== Idle_Shield_Break 0.75
+ACTION_FRANGE: (0.0, 25.60000228881836)
+FRAME 19
+WROTE previews/b4-ual2-Idle_Shield_Break-0_75.png
+=== Melee_Hook 0.25
+ACTION_FRANGE: (0.0, 11.199999809265137)
+FRAME 2
+WROTE previews/b4-ual2-Melee_Hook-0_25.png
+=== Melee_Hook 0.75
+ACTION_FRANGE: (0.0, 11.199999809265137)
+FRAME 8
+WROTE previews/b4-ual2-Melee_Hook-0_75.png
+=== TreeChopping_Loop 0.25
+ACTION_FRANGE: (0.0, 23.19999885559082)
+FRAME 5
+WROTE previews/b4-ual2-TreeChopping_Loop-0_25.png
+=== TreeChopping_Loop 0.75
+ACTION_FRANGE: (0.0, 23.19999885559082)
+FRAME 17
+WROTE previews/b4-ual2-TreeChopping_Loop-0_75.png
+=== Yes 0.25
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 15
+WROTE previews/b4-ual2-Yes-0_25.png
+=== Yes 0.75
+ACTION_FRANGE: (0.0, 60.0)
+FRAME 45
+WROTE previews/b4-ual2-Yes-0_75.png
+DONE

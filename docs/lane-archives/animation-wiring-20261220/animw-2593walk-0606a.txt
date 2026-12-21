@@ -1,0 +1,3 @@
+PROBE animw-2593walk-0606a create
+PROBE animw-2593walk-0606a append
+PROBE animw-2593walk-0606a end-append

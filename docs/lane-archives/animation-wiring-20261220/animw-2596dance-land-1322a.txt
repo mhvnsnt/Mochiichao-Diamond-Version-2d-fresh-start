@@ -1,0 +1,3 @@
+gate probe 2596dance-land-1322a create
+gate probe 2596dance-land-1322a append
+[WORKER PROBE animw-2596dance-land-1322a] end-of-run append — land written, btime re-check follows
