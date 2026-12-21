@@ -1,0 +1,6 @@
+# Sprite Art show-and-tell — 2026-12-12 00:36 CST
+Compared with previous run 2026-12-12 00:26 CST.
+- NEW (non-sprite): PR #435 merged 2026-12-12T06:29:04Z (00:29 CST) "Fix browser tab title: Mochiichao: Diamond Version", merge SHA 64f78a4aece6db0c79a0eee6dae9e797f63c0bae, 2 files +8/-13 (index.html, tests/e2e/gates.spec.ts), 0 sprite-art files, 0 file deletions. Main 291d65fc -> 64f78a4a. Open PRs 15 -> 14 (47,48,49,51,52,53,54,55,56,57,58,312,428,429).
+- Also since last run (autonomous lane, per daily memory 00:30 CST): deeper playtest 5/6 steps PASS (NEW GAME -> slots -> professor intro -> name/rival -> Moving Truck -> movement); PRESS START bottom cutoff + font glyph issues noted; phone-size playtest still owed. No full playable claim.
+- Sprite lane unchanged: lane files md5-identical (ad779cf0 453054 B; 420767fb 12879 B; 205caa19 82262 B), 0 new files in sprite-art/ + sprites-bake/ since 00:26 CST, bake unchanged dorowani 63/61 PNG, gabu 68/66, renders-v2 44/44, sheets-v2 56/54, v2-proof 67/66. Blender not running, no active workers.
+- Owed unchanged: Phase A gated on Mars gate-definition decision (32/46 = 69% matrix; 46/46 distinct-art). No continuation spawned — would presume definition. NEXT-PLAN not triggered.

@@ -1,0 +1,13 @@
+# Sprite Art show-and-tell — 2026-11-16 02:16 CST — NOTHING NEW, stayed silent
+
+- Main head unchanged: 76adf22da68c (PR #427 merge, 2026-11-13T16:43:40Z); verified via GitHub API this run.
+- Open PRs unchanged: 12, same set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]; no merges since 02:06 run.
+- Pages still 404 (curl this run: 404, 9,115 B, md5 1eb970ce identical to 0206). No repeat browser check spawned.
+- Local counts identical to 02:06 baseline: webp 250 (whole sprite-art), bake PNG 534, rigged PNG 206, v2-proof 67, sheets-v2 28/28 (dorowani 28, gabu 28), renders-v2 22/22 (22 each), sheets-rigged renders 27/31 (dorowani 27, gabu 31). Zero files modified in sprite-art/sprites-bake since 02:06; checkpoint mtimes unchanged (lane log Nov 13 07:11, coordinator Oct 26 08:37, V2 verification Oct 27 06:19).
+- No workers in flight (subagent.list active: []); no Blender running.
+- Quota #48 clearance (~23:26 2026-11-15) holding: home probe 0216 FULL-OK (create .parent-probe-0216 + append to .parent-probe-1825.txt + read-back verified), disk 76% / 37G free, clearance ~2h50m. No EDQUOT.
+- No new /tmp wipe since wipe #21 (~01:20-01:25): this run's curl wrote /tmp/pages-0216.html successfully; 17 pages-*.html present; 0 run-log md files in /tmp. Wipe count stays TWENTY-ONE; quota widening count stays SIX.
+- Delivery: nothing new, so no chat message sent per the show-and-tell rule; no Goals timeline entry (no change, no game-progress impact).
+- Sync carried 1,156/1,888 = 61.2%, 732 remain. Attempt-33 dispatch stays with the parallel parents.
+- Checks: hidden_files/sprite_art_check_0216_fixed.py + sprite-art-check-20261116-0216.json; probe hidden_files/.parent-probe-0216.
+- Note: sprite_art_check_0216.py (copied from the stale 0206 script) returned -1s for sheets-v2/renders-v2/sheets-rigged and webp 170; the corrected fixed script was used for the counts above. Future runs: use sprite_art_check_0216_fixed.py as the base.

@@ -1,0 +1,8 @@
+# Sprite Art show-and-tell — 2026-12-12 05:56 CST
+Compared with previous sprite-art run 05:46 CST: 1 PR merged (follower sprite wiring, 0 sprite art files), sprite lane/bake unchanged.
+- PR #450 merged 05:56 CST: "Follower: stand behind the player on load instead of appearing after the first step", 1 file src/world/WorldEngine.tsx +15/-2, 0 sprite files, 0 file deletions, merge 2531264fc4ddcc4d54f6695ee2d7d75a74a217ab = live main head (verified via GitHub API). Main 6c5d1623 -> 2531264f. Blob 4d76e6fe.
+- Why: 05:47-05:51 playtest found follower not visible at spawn, appearing only after first step; trailing in 4/4 directions PASS. Fix seeds trail with player tile + tile behind facing. Pages deploy was in progress at autonomous check; visual re-check at spawn still owed 0/1 = 0%.
+- Squash finding (autonomous 05:45 log): follower 76x65 standing, 76x45 squashed / 55x80 stretched in walk frames; stationary NPC alternates identically, no squash code — walk-frame figure height inside 64x64 cells. Art/cell decision needed, not a blind scale fix. Player bulk/cell-width decision also still open.
+- Open PRs 14 unchanged (429,428,312,58,57,56,55,54,53,52,51,49,48,47; #428/#429 pending Mars).
+- Sprite lane unchanged: md5 ad779cf0 sprite-art-lane-log.md, 420767fb CHECKPOINT-V2-VERIFICATION.md, 205caa19 CHECKPOINT-COORDINATOR.md; 0 new files in sprite-art/ + sprites-bake/ since 05:46; bake renders-v2 44, sheets-v2 54, sheets-rigged 127, rigged 206 PNG. No new art to show.
+- Active workers: none in direct list at check; no duplicate spawned. Phase A still gated on Mars gate-definition decision (32/46 = 69%). Phone-size playtest still owed; no playable claim. NEXT-PLAN not triggered.

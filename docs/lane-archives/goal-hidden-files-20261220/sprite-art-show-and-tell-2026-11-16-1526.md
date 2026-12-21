@@ -1,0 +1,13 @@
+# Sprite Art show-and-tell — 2026-11-16 15:26 CST run (NEW EVENT: collapse cleared + /tmp wipe #28)
+
+- NEW EVENT since the 15:16 lane message: quota collapse CLEARED ~15:31-15:32 + /tmp WIPE #28.
+- Collapse: onset ~15:04-15:07 CST (found by the 15:06 run, confirmed still down by the 15:16 run and by this run's probe pairs 1526/1526b FULL-FAIL ~15:27-15:28, home root + hidden_files, EDQUOT; /tmp writable throughout). Block lasted ~24-28 min.
+- Clearance: probe 1526c create-OK ~15:31, then two consecutive FULL-OK pairs 1526d + 1526e (create + append + tail-verified) ~15:32. Home writes working again.
+- The ~13:32 clearance held ~1h32m-1h35m (13:32 -> ~15:04-15:07), within the usual ~1h17m-1h35m range. Collapse count stays SIX (same incident #48, seventh collapse in the incident by the 12:36 worker's count — do NOT use the rejected "#49" label).
+- /tmp WIPE #28 hit ~15:28-15:30, at the collapse/clearance boundary: /tmp 193 files at 15:28 -> 0, then regrowth (my 3 check files landed 15:30, 5 files after probe 1526c). Wipe count TWENTY-EIGHT.
+- Destroyed as files by wipe #28: all /tmp-only records since wipe #27 (~13:29-13:32), including gh_check 1346-1511, BATCH-2240-SUMMARY.md + BATCH-2240-SUPPLEMENT-run3.md, and the 15:06/15:16 show-and-tell /tmp-only run records. NO SUBSTANCE LOST: the 15:16 collapse is preserved in the lane chat message; lane state below is freshly verified this run; check JSON + script survived (written to /tmp at 15:30, after the wipe).
+- Lane otherwise UNCHANGED: main head freshly verified via GitHub API 76adf22d (2026-11-13T16:43:40Z, Merge PR #427, Regions 3-5 NPC wiring). Open PRs 12, same set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]. Pages 404 three ways (API 404, gh-pages branch 404, live curl 404 / 9,115 B / md5 1eb970ce5a18bec7165f016df8238566, identical to known 404 page).
+- Bake counts identical: sprites-bake PNGs 534; sheets-rigged PNGs 127; Dorowani renders 27 / manifest 27 frames; Gabu renders 31 / manifest 28 frames. (Note: inherited check script's sheets-rigged/<creature>.manifest-v2.json path does not exist; real manifests are sheets-rigged/dorowani/dorowani_rigged_sheets_manifest.json and gabu equivalent, verified this run.)
+- Zero sprite-art/sprites-bake files modified since 2026-11-16 11:56. Checkpoints unchanged: sprite-art-lane-log.md (last entry 2026-11-11), CHECKPOINT-V2-VERIFICATION.md, CHECKPOINT-COORDINATOR.md.
+- No Blender running, no active subagents/workers for this lane; no worker spawned (owed rigged-bake-sheets PR still dispatch-gated with the parallel parents, Attempt-33).
+- Run record landed on home now that quota cleared: this md + sprite-art-check-20261116-1526.json + sprite_art_check_1526.py in hidden_files. Daily-memory entry appended.

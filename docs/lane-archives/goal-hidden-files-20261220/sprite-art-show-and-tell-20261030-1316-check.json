@@ -1,0 +1,99 @@
+{
+ "main": "923f237f85553d22be3dfcd5105292e5e1f0828e",
+ "tree_entries": 21538,
+ "sprites_2d_paths": 233,
+ "open": [
+  {
+   "n": 10,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "d5d7bf9cf7c1c2d35caee582e01a4c33f3e41383"
+  },
+  {
+   "n": 6,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "1a3b06fd1824d5c0466aa14e0e2e31c960295088"
+  },
+  {
+   "n": 5,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "e60ca4a87160075312af79c20fba3b6ae2616252"
+  },
+  {
+   "n": 4,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "5b62a46412afef587bb7c5171ccf7dd0b0ca8018"
+  },
+  {
+   "n": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "1a9dd5077ff9b14640680989e432a98d27d0ec12"
+  },
+  {
+   "n": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "4120551a066812835c78ee89afbdb2d04a8a699b"
+  }
+ ],
+ "closed_recent": [
+  {
+   "n": 46,
+   "title": "Land local-only piles: core moves data, editor backups, EP01 script + Tier-2 templates",
+   "merged_at": "2026-10-30T17:58:23Z",
+   "updated_at": "2026-10-30T17:59:46Z"
+  },
+  {
+   "n": 12,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "merged_at": "2026-10-30T17:54:13Z",
+   "updated_at": "2026-10-30T17:54:14Z"
+  },
+  {
+   "n": 11,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "merged_at": "2026-10-30T17:53:04Z",
+   "updated_at": "2026-10-30T17:53:04Z"
+  },
+  {
+   "n": 9,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "merged_at": "2026-10-30T17:52:37Z",
+   "updated_at": "2026-10-30T17:52:37Z"
+  },
+  {
+   "n": 8,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "merged_at": "2026-10-30T17:52:23Z",
+   "updated_at": "2026-10-30T17:52:23Z"
+  },
+  {
+   "n": 7,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "merged_at": "2026-10-30T17:51:44Z",
+   "updated_at": "2026-10-30T17:51:44Z"
+  },
+  {
+   "n": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "merged_at": "2026-10-30T17:51:27Z",
+   "updated_at": "2026-10-30T17:51:27Z"
+  },
+  {
+   "n": 45,
+   "title": "Gap-fill S6 step 6: battle convergence \u2014 PP write-back on the live path",
+   "merged_at": "2026-10-30T17:25:03Z",
+   "updated_at": "2026-10-30T17:26:27Z"
+  },
+  {
+   "n": 44,
+   "title": "Gap-fill S6 step 5: battle convergence \u2014 poison/burn end-turn tick on the live path",
+   "merged_at": "2026-10-30T16:39:17Z",
+   "updated_at": "2026-10-30T16:40:43Z"
+  },
+  {
+   "n": 40,
+   "title": "UI template kit + menu flesh-out (owner order 2026-10-30)",
+   "merged_at": null,
+   "updated_at": "2026-10-30T16:33:46Z"
+  }
+ ]
+}

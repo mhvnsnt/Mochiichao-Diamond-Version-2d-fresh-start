@@ -1,0 +1,5 @@
+PR69 200 Gap-fill S7 slice 2: old-save backfill of the individual record on load True 89e29b835c18e17edd211214c994b6b3feb75802 files? 4 121 7
+FILES [('src/lib/individual.test.ts', 'modified'), ('src/lib/individual.ts', 'modified'), ('src/lib/types.ts', 'modified'), ('src/store/gameStore.ts', 'modified')]
+HEADCOMMIT 200 Merge pull request #69 from mhvnsnt/feature/gapfill-s7slice2-20261030
+
+Gap-fill S7 slice 2: old-save backfill of the individual record on load

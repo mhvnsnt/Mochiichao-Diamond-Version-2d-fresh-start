@@ -1,0 +1,94 @@
+{
+ "main": "84e2a2a778155b11d17b4bd091436ea91374b37b",
+ "closed": [
+  [
+   67,
+   "2026-10-31T01:43:00Z",
+   "Owner directive: M1 ONLY \u2014 all game work to M1 + Crystal"
+  ],
+  [
+   66,
+   "2026-10-31T01:33:14Z",
+   "Gap-fill S7 slice 1: the #80 individual record, rolled at creation"
+  ],
+  [
+   65,
+   "2026-10-30T23:50:09Z",
+   "CANON: Diamond is the 2D old-school line (owner law 2026-10-30)"
+  ],
+  [
+   3,
+   null,
+   "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild"
+  ],
+  [
+   63,
+   "2026-10-30T22:22:42Z",
+   "perf(pixi): cache static tile layer \u2014 port of PR #3 (supersedes #3)"
+  ]
+ ],
+ "open": [
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  ],
+  [
+   6,
+   "M1: playable start (Mochiichao)"
+  ]
+ ],
+ "main_before": "17e7161f436ca1d29ad158558e43048ade4fb6cf",
+ "main_move": "PR #67 merged 2026-10-31T01:43:00Z, 1 file M1-OWNER-DIRECTIVE.md, 0 sprite paths",
+ "local_new_files_since_2036": 0,
+ "renders_v2": 44,
+ "sheets_v2": 56,
+ "v2_proof": 67,
+ "bake_processes": 0,
+ "subagents_active": 0,
+ "continuation_spawned": false,
+ "continuation_reason": "Gabu #150 relabel authorization-gated; Dorowani walk/hurt version call Mars-only; Crystal port routing decision still owed (M1 directive wording noted, not treated as settling it)"
+}

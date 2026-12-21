@@ -1,0 +1,129 @@
+{
+ "main": "a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+ "tree_entries": 21515,
+ "sprites_2d_paths": 233,
+ "open": [
+  {
+   "n": 12,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "e60576ffb3bd20e53932cdb9282623025bd23a6d"
+  },
+  {
+   "n": 11,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "65ea12fad2d3668865ba0eaefdc6a67ad68cd778"
+  },
+  {
+   "n": 10,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "d5d7bf9cf7c1c2d35caee582e01a4c33f3e41383"
+  },
+  {
+   "n": 9,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "879462a7a1c76cb5642a57d9df3b5c0d8b4dd540"
+  },
+  {
+   "n": 8,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "ff3ae1d3cb8aadf1c05840fbb295f5c83906ec42"
+  },
+  {
+   "n": 7,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "80b1bb95b1ded1be99f2c29b1d78196f89299c30"
+  },
+  {
+   "n": 6,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "842b5f67f808da2ca0aa47c537ea18f9372ba175"
+  },
+  {
+   "n": 5,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "e60ca4a87160075312af79c20fba3b6ae2616252"
+  },
+  {
+   "n": 4,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "5b62a46412afef587bb7c5171ccf7dd0b0ca8018"
+  },
+  {
+   "n": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "1a9dd5077ff9b14640680989e432a98d27d0ec12"
+  },
+  {
+   "n": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "ffbf78bf3b16eee0f5d9d14b071ba671711abc8a"
+  },
+  {
+   "n": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "4120551a066812835c78ee89afbdb2d04a8a699b"
+  }
+ ],
+ "closed_recent": [
+  {
+   "n": 39,
+   "title": "Gap-fill S6 step 1: battle convergence \u2014 damage core inside the WorldEngine host",
+   "merged_at": "2026-10-30T14:32:44Z",
+   "updated_at": "2026-10-30T14:32:44Z"
+  },
+  {
+   "n": 38,
+   "title": "Wire the Harmony + settei addendum CURRENT \u2014 registries + production log (BlairWitch v0.4.0)",
+   "merged_at": "2026-10-30T14:20:21Z",
+   "updated_at": "2026-10-30T14:20:21Z"
+  },
+  {
+   "n": 37,
+   "title": "Register cast-gaps build-out (PR #35) as CURRENT cast artifacts",
+   "merged_at": "2026-10-30T14:11:57Z",
+   "updated_at": "2026-10-30T14:11:58Z"
+  },
+  {
+   "n": 35,
+   "title": "Cast gaps build: human model sheets, \u00a72 palettes, height charts, shared hands library v1",
+   "merged_at": "2026-10-30T14:07:29Z",
+   "updated_at": "2026-10-30T14:07:29Z"
+  },
+  {
+   "n": 36,
+   "title": "Gap-fill S5: encounter binding \u2014 bundle selector, duplicate seed rows retired",
+   "merged_at": "2026-10-30T14:03:44Z",
+   "updated_at": "2026-10-30T14:03:45Z"
+  },
+  {
+   "n": 34,
+   "title": "docs(show): donor hunt addendum \u2014 Harmony rig kit + settei/design-rules kit (2026-10-30)",
+   "merged_at": "2026-10-30T14:01:22Z",
+   "updated_at": "2026-10-30T14:01:23Z"
+  },
+  {
+   "n": 33,
+   "title": "Wire the rig-and-sheet spec (PR #145) into the registries + BlairWitch implementation pointers",
+   "merged_at": "2026-10-30T13:56:34Z",
+   "updated_at": "2026-10-30T13:56:35Z"
+  },
+  {
+   "n": 32,
+   "title": "Gap-fill S4: Habitat Landing 4 (place.ts) + Landing 5 (sound-ecology check)",
+   "merged_at": "2026-10-30T13:31:24Z",
+   "updated_at": "2026-10-30T13:31:24Z"
+  },
+  {
+   "n": 31,
+   "title": "Gap-fill S2: Habitat Landings 1-3 (slot binding, enum alignment, zone + biome records), re-based onto main 2a12b798",
+   "merged_at": "2026-10-30T12:30:37Z",
+   "updated_at": "2026-10-30T12:30:37Z"
+  },
+  {
+   "n": 30,
+   "title": "fix(battle): remove stale enemy-turn setBattleAnim that black-screened battles",
+   "merged_at": "2026-10-30T12:29:38Z",
+   "updated_at": "2026-10-30T12:29:39Z"
+  }
+ ]
+}

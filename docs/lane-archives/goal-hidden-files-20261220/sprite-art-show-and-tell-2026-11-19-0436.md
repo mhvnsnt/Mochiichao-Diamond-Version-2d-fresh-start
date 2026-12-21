@@ -1,0 +1,19 @@
+# Sprite Art show-and-tell — 04:36 run (2026-11-19 04:36–04:42 CST)
+
+## New since the 04:26 run (last show-and-tell delivery: 2481+2482)
+- Batch 2483 DANCE PASS (456th consecutive; would-be 427th home-landed) — check-only /tmp-only at the time; verified firsthand by the main parent ~04:25–04:29 from /tmp/BATCH-2483-SUMMARY.md. Eye-check verified firsthand by THIS run: previews/b2-dance-lambada-36.png md5 8605a798 (337,824 B) — stick-figure mannequin mid-dance, one arm raised, one arm out, legs in a dance step; same file as the 2417/2424/2434/2441/2448/2455/2462/2469/2476 DANCE passes. Its /tmp records were destroyed by the reboot #29 wipe; re-land owed as reconstruction from lane + goal substance. Delivered to the Sprite Art lane by this run.
+- Batch 2474 RUN re-landed on home ~04:31–04:32 (418th home-landed / 447th consecutive) — first home landing since 2473, after reboot #29 cleared the block. Verified firsthand on home by this run: hidden_files/wh_batch2474_fresh_upstream.json (8,196 B, born 10:31 UTC, md5 81dbbd3cfd32687a2368223b52f7932b) + hidden_files/run-log-20261119-0431.md (2,243 B, born 10:32 UTC). Eye-check verified firsthand by this run: previews/run.png md5 448f38ba (375,270 B) — orange mannequin mid-stride, torso leaning forward, one leg extended forward/down, other trailing, arms pumping; same file as the 2446/2467/2474 RUN passes. Delivered to the Sprite Art lane by this run.
+- NOT re-reported: batch 2484 GUARD + the reboot #29 clearance were already delivered to the lane by animation-wiring at 04:31. Batches 2475 (419th/448th) + 2476 (420th/449th) re-lands are in the animation-wiring 04:37 delivery now in flight — not repeated here.
+- Numbering note: the re-land chain 2474=418th, 2475=419th, 2476=420th confirms the summaries' would-be counts (2483=427th). The pre-re-land off-by-one corrections for 2480–2483 (written ~10:20–10:29 UTC, assuming 2474 would never land) are superseded by the re-lands. Not re-adjudicated here; parent owns numbering.
+
+## Unchanged (verified by check script sprite_art_check_20261119_0436.py)
+- Live main head 76adf22da68cbbcc081406d88465a8e1ec7d85aa (PR #427 merge, 2026-11-13); open PRs 12, same set [47,48,49,51,52,53,54,55,56,57,58,312]; PRs #408/#409 still merged (3396beeb / de6184a7).
+- Bake counts identical: sprites-bake PNG 534 / JSON 375 / rigged PNG 206; sprite-art webp 250; v2-proof 67; renders-v2 22/22; sheets-rigged dorowani 27 / gabu 31.
+- Zero files modified in sprite-art/ or sprites-bake/ since Nov 16 23:46 baseline and since the 04:26 run. Lane log mtime 2026-11-17 22:48 UTC; CHECKPOINT-V2-VERIFICATION.md mtime 2026-10-27 06:19 UTC; CHECKPOINT-COORDINATOR.md mtime 2026-10-26 08:37 UTC.
+- Pages (curl, this run): fresh-start 404 (9,115 B, md5 1eb970ce); western-heart 200/200 (root 303 B md5 3e632cda, /game/ 39,921 B md5 a63ea59c) — flapping continues.
+- Quota probes 0436a/b/c FULL-OK firsthand (hidden_files create+append, home-root create+append, append to parent-probe-1825.txt); reboot #29 clearance holding (boot Nov 19 10:30 UTC); /home 37G free / 76%; /tmp 13 files.
+- No active sprite-art subagents; no Blender running. No worker spawned: 2475/2476 re-lands are being done by the parallel animation-wiring run; owed items otherwise Mars-decision-blocked (Phase A walk-gate definition, pass1-GLB re-bake) or GPU-gated (EEVEE textured proof).
+- Next: batch 2477 GUARD re-run (scripts pre-authored, compile-checked per the 04:37 animation-wiring handoff); reconstructions for 2477–2483 still owed (their /tmp records were destroyed by the reboot wipe). Parent owns dispatch.
+- No goal entry (2483 + 2474 re-land already on the timeline: goal_update_208e35191409, goal_update_8f66c0ab4456).
+
+Records: hidden_files/sprite-art-show-and-tell-2026-11-19-0436.md, sprite_art_check_20261119_0436.py + .out.json.

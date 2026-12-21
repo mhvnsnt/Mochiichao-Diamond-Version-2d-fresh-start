@@ -1,0 +1,7 @@
+# Sprite Art show-and-tell — 2026-12-12 00:06 CST
+Compared with previous run 2026-12-11 23:56 CST (sprite-art-show-and-tell-2026-12-11-2356.md).
+- No new sprite art: lane files md5-identical (sprite-art-lane-log.md ad779cf0 453054 B; CHECKPOINT-V2-VERIFICATION.md 420767fb 12879 B; CHECKPOINT-COORDINATOR.md 205caa19 82262 B). New files in sprite-art/ and sprites-bake/ since 23:56 CST: 0/0.
+- Bake unchanged: sheets-rigged dorowani 63 files, gabu 68; renders-v2 44/44 PNG; sheets-v2 56 files/54 PNG; rigged/v2-proof 67/66. Blender not running; active subagent workers: none at check.
+- GitHub API (custom.github-api): main unchanged 277164566d8266129ead9bf7825da28df746d805 (PR #433 merge, 2026-12-06). Open PRs 14 -> 15: new PR #434 "Deploy playable build to GitHub Pages via Actions (+ preserved boot-sounds in public/)" opened 2026-12-12T06:06:18Z, 6 files +503/-0, mergeable True / unstable — deploy/boot-sounds only, 0 sprite-art files, not merged. Other 14 unchanged [47,48,49,51,52,53,54,55,56,57,58,312,428,429].
+- Owed unchanged: Phase A gated on Mars gate-definition decision (Region 1 walk 32/46=69% under matrix definition; 46/46 under distinct-art gate, per 23:56 log). No continuation spawned — spawning would presume definition (a) or (b). NEXT-PLAN not triggered (owed list not 100%).
+- Result: nothing new to show in Sprite Art; no playable claim (Pages deploy is PR #434, unmerged).
