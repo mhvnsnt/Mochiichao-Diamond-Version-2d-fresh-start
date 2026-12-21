@@ -1,0 +1,2 @@
+probe 0832b create+append test
+probe 0832b append ok

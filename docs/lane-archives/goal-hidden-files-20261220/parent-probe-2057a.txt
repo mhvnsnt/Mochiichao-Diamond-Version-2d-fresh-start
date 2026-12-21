@@ -1,0 +1,2 @@
+[PARENT PROBE 2057] 2057 CST event-18 clearance-hold check (autonomous-continue 20:56 run)
+append line 2057a ok

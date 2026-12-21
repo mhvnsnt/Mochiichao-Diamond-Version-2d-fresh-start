@@ -1,0 +1,2 @@
+gate run0220 create line1
+gate run0220 append line2

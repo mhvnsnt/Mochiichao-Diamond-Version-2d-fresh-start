@@ -1,0 +1,2 @@
+probe 4943a autonomous-continue 2026-11-23 04:40 CST gate
+append 4943a rc-check tail verify
