@@ -1,0 +1,18 @@
+{
+  "run": "sprite-art-show-and-tell 2026-11-08 01:56 CST",
+  "vs_watermark": "2026-11-08 01:46",
+  "main_head": "ff0ce628bcfcf54d83df61f5ca1930c2a2a71190",
+  "main_changed": false,
+  "last_merge": "PR #388, 2026-11-08T07:47:12Z (already recorded at 01:46)",
+  "open_prs": 13,
+  "open_pr_numbers": [312, 58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47],
+  "open_pr_heads_unchanged": true,
+  "lane_sources_unchanged": true,
+  "new_files_sprite_art_sprites_bake_since_0146": 0,
+  "bake_counts": {"sprites_bake_pngs": 534, "v2_proof_files": 67, "sheets_v2_dorowani": 28, "sheets_v2_gabu": 28, "sheets_rigged_pngs": 127},
+  "blender_running": false,
+  "active_sprite_art_worker": false,
+  "continuation_spawned": false,
+  "lane_message_sent": false,
+  "verdict": "no new Sprite Art progress since 01:46"
+}
