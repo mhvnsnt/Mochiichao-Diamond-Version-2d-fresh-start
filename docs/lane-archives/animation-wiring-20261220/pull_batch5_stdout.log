@@ -1,0 +1,14 @@
+DIR 3d-assets/animation/mocap-cmu: ['02_01.bvh', '02_03.bvh', '07_01.bvh', '13_01.bvh', '13_05.bvh', '13_09.bvh', '13_14.bvh', '13_26.bvh', '13_29.bvh', '140_06.bvh', '140_07.bvh', '18_08.bvh', '18_10.bvh', 'MANIFEST.md']
+DIR 3d-assets/animation/mocap-sit: ['113_15.fbx', 'README.md']
+OK 3d-assets/animation/mocap-cmu/02_01.bvh 260091 (expected 260091)
+OK 3d-assets/animation/mocap-cmu/07_01.bvh 241649 (expected 241649)
+OK 3d-assets/animation/mocap-cmu/02_03.bvh 135012 (expected 135012)
+OK 3d-assets/animation/mocap-cmu/140_06.bvh 2692800 (expected 2692800)
+OK 3d-assets/animation/mocap-cmu/140_07.bvh 933574 (expected 933574)
+OK 3d-assets/animation/mocap-cmu/13_05.bvh 3335785 (expected 3335785)
+OK 3d-assets/animation/mocap-cmu/13_01.bvh 1747390 (expected 1747390)
+OK 3d-assets/animation/mocap-cmu/13_29.bvh 3450144 (expected 3450144)
+OK 3d-assets/animation/mocap-cmu/18_08.bvh 1567012 (expected 1567012)
+OK 3d-assets/animation/mocap-cmu/13_09.bvh 822966 (expected 822966)
+CAPE-JONES 113_15: NO .bvh match in mocap-cmu listing; non-BVH matches: []
+DONE
