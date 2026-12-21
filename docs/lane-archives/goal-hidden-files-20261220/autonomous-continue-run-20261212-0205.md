@@ -1,0 +1,7 @@
+# Autonomous-continue run 2026-12-12 02:05 CST
+
+- No workers in flight at start. Live verified: main 3b284f15 (PR #442), 14 open PRs [429,428,312,58,57,56,55,54,53,52,51,49,48,47], Pages 200 (JS index-DDTGmjlA.js).
+- Next queued defect: walking TitleScene creature crossing in front of baked-in PRESS START. Measured first: shipped preset videos 1280x720; PRESS START y658-683 in 8/9 presets frame-checked (Mythar bright body masks row scan, same template) = prompt top 62/720 = 8.61% of displayed video height above video bottom.
+- PR #443 merged (main a9c16412): TitleStartScreen.tsx only, +31/-3, 0 file deletions, guard/playwright/budgets green, mergeable clean, blob 6df1d02b size 15405 verified on main. While video shows, 180px strip raised by max(0, min(letterbox + 8.61% contained video height - 10px, 12dvh)); video-failure fallback strip at host bottom; locked default untouched.
+- Pages redeployed JS index-BqAliU31.js, boot-sounds 200. Visual re-check 1920x959 PASS 3/3: creature + shadow pass above PRESS START, letters never covered (blink is intended), no logo overlap, PRESS START fully in viewport (~20-25px margin). Minor pre-existing preset collage seams noted, no tofu.
+- Playtest defect queue: title occlusion fixed. Next: A-glyph in-game prompt check, sprite scale, dialogue clipping, follower disappear, follower-prompt discoverability, Route spawn, Bag header. Phone-size 390x844 still owed (browser not resizable). Mars pending: PR #428/#429, disk cleanup, held show-first items unchanged.

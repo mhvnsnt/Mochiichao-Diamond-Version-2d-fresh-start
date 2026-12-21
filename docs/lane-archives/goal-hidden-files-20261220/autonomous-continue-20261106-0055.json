@@ -1,0 +1,27 @@
+{
+  "run": "mochiichao-autonomous-continue",
+  "time_cst": "2026-11-06 00:55:40",
+  "mode": "check-only",
+  "main_head": "0e5dfbfd9683a3fd2dabcf31b749f9341e2128f3",
+  "main_head_changed_since_2355": true,
+  "prev_head": "d573104597c032f02db93e21249bd6d9b534ae8b",
+  "merged_since_2355": [
+    {"pr": 354, "merged_at": "2026-11-06T06:37:51Z", "title": "gap-fill S14 slice 256: garden outing bundle + current-home reading"}
+  ],
+  "open_prs": 14,
+  "open_pr_numbers": [312, 223, 58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47],
+  "pr_223_status": "still open, awaiting Mars merge decision",
+  "mergeable_state": "None for all open PRs (known lazy-compute transient)",
+  "repo_api": {"private": false, "fork": false, "has_pages": false, "default_branch": "main", "visibility": "public"},
+  "visibility_discrepancy": "still open vs recorded 2026-10-28 private-standalone swap",
+  "pages": {"url": "https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/", "http": 404, "bytes": 9115, "status": "GitHub Pages 404, no live build"},
+  "v53_playtest": "still blocked (no live Pages build)",
+  "pages_rebuild": "still held on Mars public-vs-private repo call",
+  "disk": {"home_free": "39G", "home_used_pct": 75, "tmp_free": "512M", "tmp_used_pct": 1},
+  "workers_in_flight": 0,
+  "new_lane_files_since_2355": 0,
+  "pr_batch_started": false,
+  "next_step": "audit-plan coding PR once gate-verified; v5.3 fixes 0/6 = 0% until v5.3 lands and re-playtests",
+  "lanes": "Human lane: atlases 11/11 done, Shopkeeper next. No new files in any lane since 23:55.",
+  "artifacts": ["hidden_files/autonomous-continue-20261106-0055.json", "hidden_files/autonomous-20261106-0055-check.py", "hidden_files/autonomous-20261106-0055-log.md", "hidden_files/pages-0055.html"]
+}

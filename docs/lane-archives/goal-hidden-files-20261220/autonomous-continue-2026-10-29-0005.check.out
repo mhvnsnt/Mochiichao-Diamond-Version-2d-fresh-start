@@ -1,0 +1,12 @@
+REPO True False main False
+MAIN_COMMITS [('93114e0d', 'Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references', '2026-10-29T03:35:37Z', 0)]
+MAIN_TREE_COUNT 2 TOP ['docs'] SPRITES 0
+OPEN_COUNT 6
+ PR 101 8915d89e True clean Sequence build 1 — SEQUENCE-PLAN + Sequences 1–2 playable
+ PR 100 ba0e84e8 True unstable Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line
+ PR 99 220850ee True unstable Restore full repo tree on top of current main + staged Vocaloid / music-wave stack
+ PR 12 b8794163 True unstable Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting 
+ PR 11 6e365451 True unstable Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ PR 10 40122af0 True unstable Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+GH_PAGES_INDEX_JS ['assets/index-hSqu3Sll.js']
+done

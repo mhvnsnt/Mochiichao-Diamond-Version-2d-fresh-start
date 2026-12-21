@@ -1,0 +1,101 @@
+{
+  "main_sha": "00d22a48bd53335c883a7317db12ccd715cb28e8",
+  "main_message": "Owner ruling 2026-10-28: registry conflict resolved \u2014 both variants (#502)\n\nVerdilance: maskless Verdilance restored to RULED-DEVIATION-REGISTRY.json as a RULED canon variation with its own likeness lock; occurrence rate recorded OWNER-TBD (never invented).\nKittember: PR #389 render superseded from unused_draft_special_case to canon Region 4 regional variant (registry id kittember-region-4-variant, RULED); seven base-form deviations are the regional form's locked traits; blast performance per owner's blast-source rule. Manifest + clip-index statuses updated. CANON-CONSISTENCY Box 1 case marked RESOLVED 2026-10-28. Production log appended per its convention. Base (Region 1) Kittember canon unchanged.",
+  "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "open_prs": [
+    501,
+    499,
+    468,
+    465,
+    464,
+    456,
+    407,
+    372,
+    336,
+    322,
+    296,
+    282,
+    256,
+    186
+  ],
+  "recent_merged": [
+    [
+      502,
+      "2026-10-28T15:16:45Z",
+      "Owner ruling 2026-10-28: registry conflict resolved \u2014 both v"
+    ],
+    [
+      500,
+      "2026-10-28T15:09:53Z",
+      "Reconcile Dorowani eye-whites attribution (owner correction "
+    ],
+    [
+      498,
+      "2026-10-28T15:06:28Z",
+      "Canon Consistency framework \u2014 complete text (corrects trunca"
+    ],
+    [
+      497,
+      "2026-10-28T15:04:58Z",
+      "Canon Consistency framework \u2014 DRAFT FOR OWNER LOCK"
+    ],
+    [
+      496,
+      "2026-10-28T15:01:32Z",
+      "Fix Dorowani eye ruling attribution (not the avatar)"
+    ],
+    [
+      495,
+      "2026-10-28T14:59:40Z",
+      "Dorowani pack: eye-whites fixed per individual (owner ruling"
+    ],
+    [
+      494,
+      "2026-10-28T14:59:17Z",
+      "Reference packs: owner canon rulings 2026-10-28 (Dorowani ey"
+    ],
+    [
+      493,
+      "2026-10-28T14:47:35Z",
+      "V8 walk proof staged: Mochiko profile sheet + walk (19 files"
+    ],
+    [
+      492,
+      "2026-10-28T14:47:22Z",
+      "Open-implementations follow-up: studios/prompt engines verif"
+    ],
+    [
+      491,
+      "2026-10-28T14:38:27Z",
+      "Platform wiring: reference packs, verified profiles, product"
+    ]
+  ],
+  "pr499": {
+    "state": "open",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "5b39946838e889c44a29e6f39a1917a1fd6d56be",
+    "base": "121f2ec8bf9ed75c9d0ffb6967dbabab70007f00",
+    "files": [
+      [
+        "src/lib/tilesets/places.ts",
+        1,
+        1
+      ]
+    ]
+  },
+  "pr501": {
+    "state": "open",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "f9c93f620ea744a5079a773a44422f6acf461dcb",
+    "base": "ba7157f0dced94aaaf819883fd9b2edd2d708914",
+    "files": [
+      [
+        "src/components/IntroSequence.tsx",
+        1,
+        1
+      ]
+    ]
+  }
+}

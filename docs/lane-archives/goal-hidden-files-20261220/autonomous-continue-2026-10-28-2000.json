@@ -1,0 +1,455 @@
+{
+ "main": [
+  {
+   "sha": "6aa6c60434578ff61a79b1a9740c39fe2d4ed849",
+   "node_id": "C_kwDOVauLddoAKDZhYTZjNjA0MzQ1NzhmZjYxYTc5YjFhOTc0MGMzOWZlMmQ0ZWQ4NDk",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-29T00:51:22Z"
+    },
+    "committer": {
+     "name": "GitHub",
+     "email": "noreply@github.com",
+     "date": "2026-10-29T00:51:22Z"
+    },
+    "message": "Merge pull request #97 from mhvnsnt/feature/wielder-parity-2\n\nWielder parity round 2 (rebased onto current main \u2014 Grok seats preserved)",
+    "tree": {
+     "sha": "9ea28c711185a2bdf4839a8a9323b8792ae17ceb",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/9ea28c711185a2bdf4839a8a9323b8792ae17ceb"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/6aa6c60434578ff61a79b1a9740c39fe2d4ed849",
+    "comment_count": 0,
+    "verification": {
+     "verified": true,
+     "reason": "valid",
+     "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq4piKCRC1aQ7uu5UhlAAAJGwQAJIKoI55ZV7JipCp96MxDtiF\ngLo/cX1MyHA62wfYMh5pQs6Zm2+Xv7P1iiuzB+ERS0AYSRZpAO15UDcqS5Bk/v43\nnNGdkzQqDMszV6aEiQiIZbi76slcHRMRwgngIJRUqBwS3teaPhZmEL4UhT861wEH\ndUh7VT4PPJWFh979q5DcZDwrlb0fnqNczdlZkaqXJl2EccEcJw1fbZkpNlQZF/cs\nvlFNgBeR6HNPjTjfwr+WHPcIb12z7+soWr+RPfqhnHRAkfhsImVWDVV1W7C6EuOA\nKtR114eyPD7LG+fcyBLh+1PC6BBB4Ojg8iIqPjb2UPGIopwc1OxY9mLgE6u5SHl+\nwWJKB0ElPN71dLKB87aDmDh1NmoTlAgWBNvOkUUJZe76IVI4EQauRMdIepeOaGmt\n5BOVUPqVXn24HULWBc3rZOrfxvjXKH99D4Wi+Tebd1MUBWePWO9zCMldxIESWJZe\nR+e/H3GCb6X0RJsqgOEHMlLHvAEKBT1Bv4+yk5Jya6IuPcsQlnqpsXCukTvR7JWe\nAHUmtT9MQlUI7BVKmMY2JMFUDW3qJFE+ksMorXUfFXSrMk1BfNbFeerLdiYJXkIZ\nzHI1+xpOeClKSjG6EGeIr3U1wLAVsa2d3BQ9kMMfbmAcNHKXSqQBgr54IqHtBUNg\nYMVjERz5kuT9K+jhptNI\n=1pha\n-----END PGP SIGNATURE-----\n",
+     "payload": "tree 9ea28c711185a2bdf4839a8a9323b8792ae17ceb\nparent 3bad734db34c35544256e594a7c7f912d52c6c8a\nparent 44ca6c2b16322f4effdcf689e17b6afb089b952c\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793235082 -0500\ncommitter GitHub <noreply@github.com> 1793235082 -0500\n\nMerge pull request #97 from mhvnsnt/feature/wielder-parity-2\n\nWielder parity round 2 (rebased onto current main \u2014 Grok seats preserved)",
+     "verified_at": "2026-10-29T00:51:23Z"
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/6aa6c60434578ff61a79b1a9740c39fe2d4ed849",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/6aa6c60434578ff61a79b1a9740c39fe2d4ed849",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/6aa6c60434578ff61a79b1a9740c39fe2d4ed849/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": [
+    {
+     "sha": "3bad734db34c35544256e594a7c7f912d52c6c8a",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/3bad734db34c35544256e594a7c7f912d52c6c8a",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/3bad734db34c35544256e594a7c7f912d52c6c8a"
+    },
+    {
+     "sha": "44ca6c2b16322f4effdcf689e17b6afb089b952c",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/44ca6c2b16322f4effdcf689e17b6afb089b952c",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/44ca6c2b16322f4effdcf689e17b6afb089b952c"
+    }
+   ]
+  },
+  {
+   "sha": "44ca6c2b16322f4effdcf689e17b6afb089b952c",
+   "node_id": "C_kwDOVauLddoAKDQ0Y2E2YzJiMTYzMjJmNGVmZmRjZjY4OWUxN2I2YWZiMDg5Yjk1MmM",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-29T00:51:15Z"
+    },
+    "committer": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-29T00:51:15Z"
+    },
+    "message": "Wielder parity round 2 \u2014 rebased onto current main (Grok seats preserved)\n\nRound 2 (seatpool, skill_import, telemetry/Langfuse exporter, edit_txn, code_search,\nbrowser_seat, interface upgrades, PARITY-MATRIX-2) rebased onto main @ 3bad734d.\nbrain.py is a three-way merge keeping BOTH the Grok seat registrations\n(xai-grok + grok-local) and the round-2 seatpool routing. PROVENANCE.md rebuilt:\nround-2 section-C hashes + Grok rows + current constitution.py hash.\nCombined suite on the rebased tree: 215 passed (182 round-2 + 33 Grok), 0 failed.",
+    "tree": {
+     "sha": "9ea28c711185a2bdf4839a8a9323b8792ae17ceb",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/9ea28c711185a2bdf4839a8a9323b8792ae17ceb"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/44ca6c2b16322f4effdcf689e17b6afb089b952c",
+    "comment_count": 0,
+    "verification": {
+     "verified": false,
+     "reason": "unsigned",
+     "signature": null,
+     "payload": null,
+     "verified_at": null
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/44ca6c2b16322f4effdcf689e17b6afb089b952c",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/44ca6c2b16322f4effdcf689e17b6afb089b952c",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/44ca6c2b16322f4effdcf689e17b6afb089b952c/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": [
+    {
+     "sha": "3bad734db34c35544256e594a7c7f912d52c6c8a",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/3bad734db34c35544256e594a7c7f912d52c6c8a",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/3bad734db34c35544256e594a7c7f912d52c6c8a"
+    }
+   ]
+  },
+  {
+   "sha": "3bad734db34c35544256e594a7c7f912d52c6c8a",
+   "node_id": "C_kwDOVauLddoAKDNiYWQ3MzRkYjM0YzM1NTQ0MjU2ZTU5NGE3YzdmOTEyZDUyYzZjOGE",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-28T23:25:24Z"
+    },
+    "committer": {
+     "name": "GitHub",
+     "email": "noreply@github.com",
+     "date": "2026-10-28T23:25:24Z"
+    },
+    "message": "Merge pull request #94 from mhvnsnt/feature/disk-guard-1\n\nDisk-guard \u2014 countermeasure for the Errno 122 disk-quota failure (preflight gate, verify-then-evict, classed reaper)",
+    "tree": {
+     "sha": "51a0c22b60292d1886b2a9b5f706f272b000a571",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/51a0c22b60292d1886b2a9b5f706f272b000a571"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/3bad734db34c35544256e594a7c7f912d52c6c8a",
+    "comment_count": 0,
+    "verification": {
+     "verified": true,
+     "reason": "valid",
+     "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq4oRkCRC1aQ7uu5UhlAAAy68QAG+lZzA4dDoBQWragrCFK+o5\n/yflmAnQak6/pHyPaEROQWsFvnWGnW34MDyGiKqii8eqg7AF1YSJAZuB4zXuHVOL\nHdX0Y9Ro2nM8pJhWPUp6glukZuVjEvQkOYw5eVK2y+LyOXFnhBmgWDvj9UD+TOqg\nAW+FrtXQE/PXKR7LT/GxAT3n+L6lookB5ydKAwNi39JUykYo/jyD3+xxx0+iJkzn\n2NbMORYVjlRIbppmqMcmr5kBwUvbrlsnkLpp2G2pwOX/awNCWVWHcIxnJvfnbQ+F\nEvdpwGdNTUOLsD+2qsm7pMXrFMWqWJS1dja9Cb/msCuynjZ2qGPDnj7yWQ6lLOOi\nsAWrJx1UvQmm8ERZ/pRR73goEeXn4ITxAdgk41jrYQqFRx2qXsRMBs5cv9zrN8Gh\ni1lHoJt2CuwoMP6phgYcQqW87BacvIGe90+nozUZxkdO36pzh0SP0MYcL6WZ3x4o\nJMAUhdL2cChVkOKveLP2eVEBMzS4bUsAWygZ9S3ukn8wi2Y4+XDemb7pwTc4NHwb\nO3t17No8AUM4u25sZa5hDVzfEL6KG/3Y+2/4AtC+iKzlVZ+4Uq6rKJm6b3LT8Mh1\nQ8Otp/uAOSMaDi6yadczPHb9ryon6BCwYvZRseY4ULFL7YzL+pEBwWWVtGPqUUus\nuP+TCK8bsfIEjnBxd4pW\n=KRzU\n-----END PGP SIGNATURE-----\n",
+     "payload": "tree 51a0c22b60292d1886b2a9b5f706f272b000a571\nparent 97441605c03a2c4f97a10e3d2a4d6ace6440ac16\nparent 00640e3b52e09862815d14e84b3fce3350012006\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793229924 -0500\ncommitter GitHub <noreply@github.com> 1793229924 -0500\n\nMerge pull request #94 from mhvnsnt/feature/disk-guard-1\n\nDisk-guard \u2014 countermeasure for the Errno 122 disk-quota failure (preflight gate, verify-then-evict, classed reaper)",
+     "verified_at": "2026-10-28T23:25:24Z"
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/3bad734db34c35544256e594a7c7f912d52c6c8a",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/3bad734db34c35544256e594a7c7f912d52c6c8a",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/3bad734db34c35544256e594a7c7f912d52c6c8a/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": [
+    {
+     "sha": "97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/97441605c03a2c4f97a10e3d2a4d6ace6440ac16"
+    },
+    {
+     "sha": "00640e3b52e09862815d14e84b3fce3350012006",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/00640e3b52e09862815d14e84b3fce3350012006",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/00640e3b52e09862815d14e84b3fce3350012006"
+    }
+   ]
+  },
+  {
+   "sha": "97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+   "node_id": "C_kwDOVauLddoAKDk3NDQxNjA1YzAzYTJjNGY5N2ExMGUzZDJhNGQ2YWNlNjQ0MGFjMTY",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-28T23:21:36Z"
+    },
+    "committer": {
+     "name": "GitHub",
+     "email": "noreply@github.com",
+     "date": "2026-10-28T23:21:36Z"
+    },
+    "message": "Goddgachuu (400): types Mythic + Neon + rarest wiring \u2014 sealed habitat, no spawn row (#96)\n\nOwner rulings 2026-10-28 (~18:04 CT rarest, wired like Pokemon's rarest; ~18:06 CT Mythic + Neon). species.json record 400 types + provenance + rarity note (validator PASSED); sealing-records.json instances Goddgachuu SEALED per #163 (no spawn-table row anywhere, verified); research note on the Pokemon Mythical pattern beside the brief; brief rarity + typing section with specced-not-wired gaps flagged; README rows; CLAIMS row.",
+    "tree": {
+     "sha": "4b59b2014c47a12c1017292b5ec1a9a7a11a8bc0",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/4b59b2014c47a12c1017292b5ec1a9a7a11a8bc0"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+    "comment_count": 0,
+    "verification": {
+     "verified": true,
+     "reason": "valid",
+     "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq4oOACRC1aQ7uu5UhlAAAPKcQAEnzOo6IQGsqzk2KpoFArnuZ\n9raL5PPQmx7J+GWIhyKpsZh/DiBVU/lSJcE/I3bKX6wmpX7GesD7te5GIcxHk6xX\nZk8txAk5M2xs9b1BVvtiLK6mBWHUpiRxXjvfgmBrogj0JIDetpm/r6x0eM0kvlJQ\nYxJGr3/N0+ExB52nxuwdTzBOijBllDKMXjEKtrv+vWeJg13vnkR2ozzU2e2Drmu8\n9nOThYmV1SP5ZILzu+5HWH/A9qeRl/q0ptzHxVOrlN5r/llxi+fYgPIf5ZcHPU2P\nf2Vg71m7lTD+Nz0Ofem/1jgM3gye6p+Zd4zv90iM66uVf7TvkTX4UpfVVZQ4skMG\nLKfGIPyp992NKcBCCyQTpZZm1h18csAXeCal90U8xRXX8flC4cAtJ8C8xUAwVTB3\nPM35u5pDEAf3sI57lHGQaNesXTDlrzCOBY0TvGOiTd/Up3nWHZNCucPHQUvsxAFL\n5HzZgAzsyNEdHyMQGh7zwPFjDB3QInkeFx8hWCH4ieqGQB0NvA/8Rx1JqIR7472P\neZKh6swWwAIy0p1NJm74XdNvItw5mBlbdsIrgHSVxZFHzeifnwamCUg6hpprlrgh\n4NWhyqGMGM441QwIYL5VyY5BkS2jq3Tiivc7YehkDkvKSn4AZlarEQAT7iOAGnBF\nWjhPH5G89GRboq3Rf0jV\n=Lmw9\n-----END PGP SIGNATURE-----\n",
+     "payload": "tree 4b59b2014c47a12c1017292b5ec1a9a7a11a8bc0\nparent 24d99211d17d6702133827d8210b71a39b0bc6ef\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793229696 -0500\ncommitter GitHub <noreply@github.com> 1793229696 -0500\n\nGoddgachuu (400): types Mythic + Neon + rarest wiring \u2014 sealed habitat, no spawn row (#96)\n\nOwner rulings 2026-10-28 (~18:04 CT rarest, wired like Pokemon's rarest; ~18:06 CT Mythic + Neon). species.json record 400 types + provenance + rarity note (validator PASSED); sealing-records.json instances Goddgachuu SEALED per #163 (no spawn-table row anywhere, verified); research note on the Pokemon Mythical pattern beside the brief; brief rarity + typing section with specced-not-wired gaps flagged; README rows; CLAIMS row.",
+     "verified_at": "2026-10-28T23:21:36Z"
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/97441605c03a2c4f97a10e3d2a4d6ace6440ac16/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": [
+    {
+     "sha": "24d99211d17d6702133827d8210b71a39b0bc6ef",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/24d99211d17d6702133827d8210b71a39b0bc6ef",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/24d99211d17d6702133827d8210b71a39b0bc6ef"
+    }
+   ]
+  },
+  {
+   "sha": "00640e3b52e09862815d14e84b3fce3350012006",
+   "node_id": "C_kwDOVauLddoAKDAwNjQwZTNiNTJlMDk4NjI4MTVkMTRlODRiM2ZjZTMzNTAwMTIwMDY",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-28T23:11:23Z"
+    },
+    "committer": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-28T23:11:23Z"
+    },
+    "message": "feat(show): disk-guard \u2014 preflight headroom gate, verify-then-evict publishing, classed reaper\n\nCountermeasure for the 2026-10-28 disk-quota failure: the selective pull of the Wispkin SDXL LoRA product (456,488,264 bytes) died with OSError Errno 122 (Disk quota exceeded) while df showed ~48 GB free on the volume \u2014 a per-user quota wall, which minutes later also blocked the kaggle-keep-busy checker's daily-log append. Per the owner's standing auto-counter order, the industry-standard countermeasure is wired in as a tool: show/production/tooling/disk-guard/disk_guard.py \u2014 a preflight headroom gate with a canary write probe (a pull that cannot finish is never started), verify-then-evict publishing (sha256-verify, publish to the durable home, confirm, only then evict the local transit copy), and a classed reaper (orphaned partials and verified duplicates only; held transit masters and dataset sources are never reaped). 20/20 tests passed at build; the tool's own check caught this machine's live quota exhaustion during the build. WORKING-RULES-ADDITION.md lands as a package file and its full text is appended verbatim to WORKING-RULES.md as a dated section (exact byte prefix preserved). One append-only production-log entry records the failure, the order, and this landing. Deletions: NONE.",
+    "tree": {
+     "sha": "9096fb65c8ade5af0a442c1c717a4310d060eb75",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/9096fb65c8ade5af0a442c1c717a4310d060eb75"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/00640e3b52e09862815d14e84b3fce3350012006",
+    "comment_count": 0,
+    "verification": {
+     "verified": false,
+     "reason": "unsigned",
+     "signature": null,
+     "payload": null,
+     "verified_at": null
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/00640e3b52e09862815d14e84b3fce3350012006",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/00640e3b52e09862815d14e84b3fce3350012006",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/00640e3b52e09862815d14e84b3fce3350012006/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": [
+    {
+     "sha": "24d99211d17d6702133827d8210b71a39b0bc6ef",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/24d99211d17d6702133827d8210b71a39b0bc6ef",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/24d99211d17d6702133827d8210b71a39b0bc6ef"
+    }
+   ]
+  }
+ ],
+ "open": [
+  95,
+  91,
+  82,
+  80,
+  79,
+  78,
+  69,
+  66,
+  65,
+  64,
+  63,
+  62,
+  60,
+  52,
+  44,
+  38,
+  19,
+  12,
+  11,
+  10,
+  9,
+  8,
+  7,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1
+ ]
+}

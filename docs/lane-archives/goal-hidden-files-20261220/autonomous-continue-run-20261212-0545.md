@@ -1,0 +1,8 @@
+# Autonomous continue 2026-12-12 05:45 CST
+- Start: main 6c5d1623 (PR #449), Pages 200 JS index-Bba0epQa.js, 14 open PRs (#428/#429 pending Mars), no workers in flight.
+- Clock: rate is explicit OWNER SLOT in src/lib/worldClock.ts (gameMinutesPerRealSecond 4 = 1 game hour/15s, preserving current behaviour; Pokemon real-RTC = 1/60). Not changed silently — Mars decision needed. Playtest confirmed ~1 game hour per 15-20s.
+- Follower playtest 05:47-05:51 CST, 1920x959, CONTINUE Slot 3 Route 1.0: load PASS; follower Mochii NOT visible at spawn, appeared after moving south (FAIL); north/east/west/south trailing PASS, never same tile/hidden/wrong facing; blocked-into-NPC PASS (no creep/disappear).
+- Squash: follower 76x65 standing, 76x45 squashed / 55x80 stretched during walk; stationary NPC Mochii alternates identically and no squash code exists in PixiWorldCanvas — walk-frame art figure height inside 64x64 cells, not a code collapse. Art/cell decision, not blind scale fix.
+- Fix shipped: PR #450 merged, main 2531264f, WorldEngine.tsx +15/-2, 0 file deletions, guard/playwright/budgets success, mergeable clean, blob 4d76e6fe size 222591 verified on main. Seeds empty trail buffer with player tile + tile behind facing so follower stands behind player on load/map entry.
+- Pages deploy for 2531264f in_progress at last check, live JS still index-Bba0epQa.js — visual re-check owed next run (follower visible at spawn without moving).
+- Queue: follower-at-spawn re-check, player bulk/cell width, follower-prompt discoverability, encounter rate (held), phone-size playtest owed. Mars pending: PR #428/#429, disk cleanup, clock rate.

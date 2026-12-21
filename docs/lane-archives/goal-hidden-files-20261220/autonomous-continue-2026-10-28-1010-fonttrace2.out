@@ -1,0 +1,136 @@
+
+== src/lib/menuEditor.ts blob 242620cb 580 lines ==
+  L38: import { PINNED_SUBTITLE_FONT } from "./fonts";
+  L359:   if (cfg.title.subFont === "pinned") return PINNED_SUBTITLE_FONT;
+  -- first 40 lines (imports) --
+  L1: /**
+  L2:  * Menu Editor — the working menu as data (Mars, 2026-10-26 19:59 CDT,
+  L3:  * expanded 20:32 + 20:34 CDT).
+  L4:  *
+  L5:  * What this is: the WHOLE editable menu (main menu + title slots +
+  L6:  * pause menu + Mochioteka look) as one data object the game loads.
+  L7:  * Editing NEVER overwrites the locked v32 default: LOCKED_V32_MENU
+  L8:  * stays a constant, and this module only ever reads it to build
+  L9:  * the starting draft. An edit lives in the WORKING preset
+  L10:  * (localStorage, named) until Mars locks a version himself — only
+  L11:  * a lock makes a preset the default, and no lock is performed here.
+  L12:  *
+  L13:  * Pokemon structure first (see docs/menu-editor-trace-20261026.md):
+  L14:  * FireRed option_menu.c is a dedicated full screen with a header
+  L15:  * window, a list window (label left / value right), a help bar,
+  L16:  * UP/DOWN cursor wrap, LEFT/RIGHT value cycling, and CANCEL =
+  L17:  * save + exit. The editor keeps that ROW structure inside its
+  L18:  * panels; Mars's 20:32 CDT call adds the Mochiichao panel form on
+  L19:  * top: submenu panels are movable, draggable, and minimizable
+  L20:  * layers over a LIVE preview of the menu being edited. The game
+  L21:  * menus themselves stay full screens — the draggable layers are
+  L22:  * the editor tool's own pattern, asked for by Mars in his own
+  L23:  * words, not a change to how the game menus render.
+  L24:  *
+  L25:  * Live preview: the editor preview renders FROM the unsaved draft,
+  L26:  * so every change shows immediately. Saving writes the draft to
+  L27:  * the working preset; the real main menu reads the working preset
+  L28:  * on its next render (getActiveMenuConfig), so SAVE + BACK shows
+  L29:  * the change on the real menu with no reload.
+  L30:  *
+  L31:  * Guards: logo stays the PNG image, never font text. The original
+  L32:  * puffy-cloud.svg is never edited here (only its frame box is).
+  L33:  * The traced mochiichao-main-cloud-v32.svg is BANNED and appears
+  L34:  * nowhere in this module. 0 file deletions anywhere in this PR.
+  L35:  */
+  L36: import { LOCKED_V32_MENU } from "./lockedV32Menu";
+  L37: import { MAIN_MENU_SYMBOLS } from "./mainMenuSymbols";
+  L38: import { PINNED_SUBTITLE_FONT } from "./fonts";
+  L39: 
+  L40: export type PanelKey = "CONTINUE" | "NEW GAME" | "SETTINGS" | "BACK TO TITLE";
+
+== src/components/game/TitleStartScreen.tsx blob 932e99f3 267 lines ==
+  L4: import { PINNED_SUBTITLE_FONT } from '../../lib/fonts';
+  L236:             style={{ left: 322, top: 698, width: 556, height: 74, fontSize: 44, letterSpacing: 4, animation: 'title-slide-up 0.6s ease-out 0.4s both', fontFamily: PINNED_SUBTITLE_FONT }}
+  -- first 40 lines (imports) --
+  L1: import React, { useEffect, useState } from 'react';
+  L2: import LockedStage from './LockedStage';
+  L3: import TitleScene from './TitleScene';
+  L4: import { PINNED_SUBTITLE_FONT } from '../../lib/fonts';
+  L5: import { TITLE_BIOMES } from '../../lib/titleBiomes';
+  L6: import heavensentLogo from '../../assets/ui/m-heavensent-studios-logo.png';
+  L7: import mochiichaoLogo from '../../assets/ui/mochiichao-main-logo.png';
+  L8: import {
+  L9:   loadTitleStartVideo,
+  L10:   setSelectedTitleStartScreenId,
+  L11:   type TitleStartScreenPreset,
+  L12: } from '../../lib/titleStartScreens';
+  L13: 
+  L14: /**
+  L15:  * TitleStartScreen — one selected interchangeable start screen.
+  L16:  *
+  L17:  * FILE-HEADER SYNC WARNING: the locked overlay below is a copy of
+  L18:  * the locked default TITLE render in src/components/IntroSequence.tsx
+  L19:  * (logo PNG import, subtitle font constant, press prompt + blink CSS,
+  L20:  * studio logo, and their exact stage coordinates). If the locked
+  L21:  * default ever changes, THIS copy must be re-synced by hand — it is
+  L22:  * not imported from IntroSequence, deliberately, so the locked
+  L23:  * default code path itself stays untouched (IntroSequence's TITLE
+  L24:  * branch renders the locked stage exactly as before when no preset
+  L25:  * is selected). Do NOT "improve" the copy's coordinates: a drift
+  L26:  * here is a silent divergence from the locked title, not a fix.
+  L27:  *
+  L28:  * Layer order (bottom -> top):
+  L29:  *  -1. painted background image — the SAME preset's painted
+  L30:  *      background, always rendered. It guarantees the screen is
+  L31:  *      never black: if the video fails to load AND the Pixi canvas
+  L32:  *      fails, the painting is still there behind everything.
+  L33:  *   0. video (when it loads) — autoplay, loop, muted, playsInline,
+  L34:  *      object-cover, full host. Only the selected preset's video
+  L35:  *      chunk is lazy-loaded (titleStartScreens.ts loaders).
+  L36:  *   1. TitleScene canvas — biome drift/weather/figure/effects.
+  L37:  *      hideBackground=true while the video plays, so the video
+  L38:  *      shows through the transparent Pixi canvas; on video error
+  L39:  *      (load failure OR <video> onError) the component falls back
+  L40:  *      to hideBackground=false, so TitleScene's painted background
+
+== src/components/IntroSequence.tsx blob f309f2a4 1113 lines ==
+  L471:                       style={{ left: 322, top: 698, width: 556, height: 74, fontSize: 44, letterSpacing: 4, animation: 'title-slide-up 0.6s ease-out 0.4s both', fontFamily: PINNED_SUBTITLE_FONT }}
+  L522:     const subFont = subtitleFontStack(getActiveMenuConfig());
+  L575:             style={{ left: titleCfg.subX, top: titleCfg.subY, width: titleCfg.subW, height: titleCfg.subH, fontSize: 44, letterSpacing: 4, animation: 'title-slide-up 0.6s ease-out 0.4s both', fontFamily: subFont }}
+  -- first 40 lines (imports) --
+  L1: import React, { useState, useEffect } from "react";
+  L2: import { useGameStore } from "../store/gameStore";
+  L3: import { getSlotSummaries, getSaves, loadGame } from "../lib/saveSystem";
+  L4: import HumanPortrait from "./game/HumanPortrait";
+  L5: import StdWindow from "./game/StdWindow";
+  L6: import DialogueBox from "./game/DialogueBox";
+  L7: import SettingsScreen from "./game/SettingsScreen";
+  L8: import { frameAccent } from "../lib/gameSettings";
+  L9: import { isConfirmKey, shoulderKey } from "../lib/buttonMode";
+  L10: import { fontById } from "../lib/fonts";
+  L11: import { getActiveMenuConfig, subtitleFontStack } from "../lib/menuEditor";
+  L12: import { pickRotation, readLastTitleCreature, writeLastTitleCreature, type TitleCreature } from "../lib/titleRotation";
+  L13: import YogifernoTitleWalk from "./game/YogifernoTitleWalk";
+  L14: import TitleCreatureFigure from "./game/TitleCreatureFigure";
+  L15: import LockedStage from "./game/LockedStage";
+  L16: import { LOCKED_V32_MENU } from "../lib/lockedV32Menu";
+  L17: import { playerSlot, HUMAN_SLOTS } from "../lib/humanSheets";
+  L18: import { playBootSound, playPressStartSound } from "../lib/bootAudio";
+  L19: import heavensentLogo from "../assets/ui/m-heavensent-studios-logo.png";
+  L20: import mochiichaoLogo from "../assets/ui/mochiichao-main-logo.png";
+  L21: import mochiichaoMenuLogo from "../assets/ui/mochiichao-main-logo-v32-orbitfix-20261026.png";
+  L22: import MainMenuBackground from "./game/MainMenuBackground";
+  L23: import puffyCloud from "../assets/ui/puffy-cloud.svg";
+  L24: import mochiiCutout from "../assets/title/mochii-walk-cutout.png";
+  L25: import { playMusic, stopMusic } from "../lib/music";
+  L26: import { playUiMove, playUiConfirm, playUiBack } from "../lib/audioRouting";
+  L27: import TitleStartScreen from "./game/TitleStartScreen";
+  L28: import PresetTitleErrorBoundary from "./game/PresetTitleErrorBoundary";
+  L29: import { TITLE_BIOMES } from "../lib/titleBiomes";
+  L30: import { getSelectedTitleStartScreenId, resolveTitleStartScreen, setSelectedTitleStartScreenId } from "../lib/titleStartScreens";
+  L31: 
+  L32: /**
+  L33:  * NamePad — the on-screen letter keyboard shared by NAME_ENTRY and
+  L34:  * RIVAL_NAME (v4: one name-entry component, not two different ones).
+  L35:  * Defaults are the pre-existing ones (Netrunner / Lucy), not new
+  L36:  * names invented in v4.
+  L37:  */
+  L38: function NamePad({ title, slot, value, setValue, confirmLabel, onConfirm, note }: {
+  L39:   title: string;
+  L40:   slot: any;

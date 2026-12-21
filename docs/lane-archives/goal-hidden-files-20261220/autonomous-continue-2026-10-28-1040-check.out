@@ -1,0 +1,8 @@
+MAIN: 1bbe1555935e2da7921007991bf864f387ef4929 Rented-GPU startup package for the avatar stack (prep only) (#504)
+
+README (instance spec, derived 56.9 GB weights total, honest episode-cost maths), setup.sh (
+GH-PAGES: 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a
+OPEN PRs: [(501, 'Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx ('), (499, 'Lint fix: binary-woods placeName apostrophe in places.ts (1 '), (468, 'Outro Credit Gag Number One v4 — foot-orientation fix (owner'), (465, 'Outro Credit Gag Number One v3 — leg-phase fix (owner-flagge'), (464, 'Outro Credit Gag Number One — v2 animation upgrade registere'), (456, "ED gag format 'the chibi walk' — standing record + EP01 reco"), (407, 'Canon sweep #2 (show): EP02 tablet + sweep record'), (372, 'show/production: Tartakovsky method + CRAFT-EP01 mirror (Jac'), (336, 'Menu Editor expansion follow-up: pinch/scale, preview-behind'), (322, 'Menu stack follow-up: pink heart mirrored, panel labels whit'), (296, '[UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo '), (282, 'CI + test budgets: atlas, bundle gate, Vitest scaffolding, P'), (256, 'Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) '), (186, '[HELD] Batch 2: moves/learnsets/evolutions staged data — DO ')]
+PR499: open True clean head: 5b399468 base: 121f2ec8 files: [('src/lib/tilesets/places.ts', 1, 1)]
+PR501: open True clean head: f9c93f62 base: ba7157f0 files: [('src/components/IntroSequence.tsx', 1, 1)]
+WROTE /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/autonomous-continue-2026-10-28-1040-check.json

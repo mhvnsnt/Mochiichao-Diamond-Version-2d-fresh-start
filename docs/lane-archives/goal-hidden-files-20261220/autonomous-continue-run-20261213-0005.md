@@ -1,0 +1,6 @@
+# Autonomous continue run 2026-12-13 00:05 CST
+- Start: main ba936194 (PR #513), Pages 200 index-DzPyDuLp.js, 14 open PRs incl #428/#429 pending Mars, no active subagents.
+- PR #514 merged: PC keyboard Deposit path when box empty (arrows/WASD cycle party cursor with ring + ►, Enter/Z opens Deposit confirm, never-empty-party guard same as button) + Enter/Z on selected box slot opens Withdraw confirm. PcView.tsx +37/-6, 0 file deletions, checks guard/playwright/budgets success, mergeable clean, main f98c81df, blob 3ca9997a/21928 verified on main.
+- Pages 200, new bundle index-MS9MwE-W.js. Live keyboard playtest dispatched browser-task:536fa811-4a80-52fa-b3e5-2b3ae18ddca8 (cancel confirm with N, no deposit/withdraw).
+- Queued next: Dex list layout; PC Deposit keyboard when box non-empty still mouse-only. Phone human playtest 0/1 = 0%, PRESS START clipping + #428/#429 pending Mars.
+- Retest PR #514 PASS 4/4 applicable (1 N/A): empty Box 1 (0/30), party 1/6 Tyrage shows ► cursor, arrows stay (1 member), Enter correctly blocked by never-empty-party guard (Deposit disabled, no confirm, nothing moved); Escape to pause (cursor kept) then overworld. Deposit-confirm dialog + Withdraw branch untestable with this 1-member/empty-box save — queued for a save with 2+ party or non-empty box.

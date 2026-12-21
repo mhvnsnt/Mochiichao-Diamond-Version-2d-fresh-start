@@ -1,0 +1,49 @@
+{
+  "main_sha": "7e5145683c403cffc90cd441dafa20e48490affc",
+  "main_message": "Lustre shadow sweep 2026-10-28 + Sproutle likeness correction (owner rulings) (#505)",
+  "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "open_prs": [
+    501,
+    499,
+    468,
+    465,
+    464,
+    456,
+    407,
+    372,
+    336,
+    322,
+    296,
+    282,
+    256,
+    186
+  ],
+  "pr499": {
+    "state": "open",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "5b39946838e889c44a29e6f39a1917a1fd6d56be",
+    "base": "121f2ec8bf9ed75c9d0ffb6967dbabab70007f00",
+    "files": [
+      [
+        "src/lib/tilesets/places.ts",
+        1,
+        1
+      ]
+    ]
+  },
+  "pr501": {
+    "state": "open",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "f9c93f620ea744a5079a773a44422f6acf461dcb",
+    "base": "ba7157f0dced94aaaf819883fd9b2edd2d708914",
+    "files": [
+      [
+        "src/components/IntroSequence.tsx",
+        1,
+        1
+      ]
+    ]
+  }
+}

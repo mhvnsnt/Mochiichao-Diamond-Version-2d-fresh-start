@@ -1,0 +1,7 @@
+# Autonomous-continue run 2026-12-12 00:40 CST
+
+- No workers in flight at start. Live verified: main 8bc88dc3 (PR #436), Pages HTTP 200, title "Mochiichao: Diamond Version", 14 open PRs [429,428,312,58,57,56,55,54,53,52,51,49,48,47]. PR #428/#429 pending Mars (0/2 merged).
+- Step done: title re-playtest of PR #436 fix at 1920x959 (browser 00:45-00:46 CST). 3/3 named steps PASS = 100% for this check: (1) load + tab title PASS, boot splash -> title unaided; (2) PRESS START crop PASS — full letter height inside viewport, baseline ~40-50px above bottom edge, no top/bottom letterbox, ~100px darker pillarbox bands each side with seams (contained video); (3) Enter -> main menu PASS (CONTINUE/NEW GAME/SETTINGS/BACK TO TITLE), save untouched.
+- New defect found (not cropping): centered "M Heavensent Studios" logo + small yeti overlay sits directly on PRESS START, hiding "P" fully and partly covering "RESS"/"S"; only "TART" clearly readable. Also: tofu boxes flanking DIAMOND VERSION and in RESET TITLE pill; horizontal seam across background mountain band; large yeti rectangular edge at feet. Menu screen clean.
+- No code changed this run. Next step: investigate logo-overlay vs PRESS START positions in TitleStartScreen.tsx (is logo a movable overlay or baked into preset video?) and fix overlap without touching locked title art; then tofu glyph fix (diamond/star characters missing from font). Phone-size 390x844 playtest still owed (browser window not resizable).
+- Mars decisions pending: PR #428/#429, disk cleanup approval, held show-first items unchanged.

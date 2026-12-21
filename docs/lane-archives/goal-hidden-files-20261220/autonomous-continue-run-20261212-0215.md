@@ -1,0 +1,7 @@
+# Autonomous-continue run 2026-12-12 02:15 CST
+
+- No workers in flight at start. Live verified: main a9c16412 (PR #443), 14 open PRs [429,428,312,58,57,56,55,54,53,52,51,49,48,47], Pages 200 (JS index-BqAliU31.js).
+- A-glyph in-game prompt check (1920x959, CONTINUE Slot 3, no NEW GAME/save): load PASS, CONTINUE PASS, pill found PASS ("A — TALK TO STREET RANGER"), A legibility FAIL — in the saved display font the standalone A is a rounded arch/lambda, no crossbar (tiny interior tick only at 6x crop); round B read like a 3. Default dialogue font (Pokemon Base/Trebuchet) unaffected; code traced: pill + A/B buttons in src/world/WorldEngine.tsx inherit --game-font, effective font = saved dialogueFont role.
+- PR #444 merged (main a902956e): WorldEngine.tsx only, +13/-3, 0 file deletions, guard/playwright/budgets green, mergeable clean, blob 2a6c91d4 size 220706 verified on main. Key letters only (pill leading A, round A/B buttons) pinned to PINNED_SUBTITLE_FONT; label text + font-row choices untouched.
+- Pages redeployed JS index-MqmsApKP.js. Visual re-check PASS 3/3 = 100%: pill A clear capital with crossbar, label keeps display font; teal A clear, red B solid stem, no longer reads as 3.
+- Playtest defect queue: A-glyph fixed. Next: sprite scale, dialogue clipping, follower disappear, follower-prompt discoverability, Route spawn, Bag header. Phone-size 390x844 still owed (browser not resizable). Mars pending: PR #428/#429, disk cleanup, held show-first items unchanged.

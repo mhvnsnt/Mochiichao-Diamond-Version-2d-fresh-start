@@ -1,0 +1,91 @@
+{
+ "repo_private": true,
+ "has_pages": false,
+ "main_commits": [
+  [
+   "93114e0dd7729c7032dc0992b44cad6866d6d745",
+   "Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references",
+   "2026-10-29T03:35:37Z"
+  ]
+ ],
+ "open_details": {
+  "101": {
+   "number": 101,
+   "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+   "head": "8915d89e",
+   "mergeable": true,
+   "mergeable_state": "clean",
+   "additions": 11307,
+   "deletions": 0,
+   "changed_files": 43,
+   "created_at": "2026-10-29T05:05:57Z",
+   "updated_at": "2026-10-29T05:05:57Z",
+   "state": "open"
+  },
+  "100": {
+   "number": 100,
+   "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+   "head": "ba0e84e8",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 33,
+   "deletions": 0,
+   "changed_files": 21,
+   "created_at": "2026-10-29T04:13:09Z",
+   "updated_at": "2026-10-29T04:13:09Z",
+   "state": "open"
+  },
+  "99": {
+   "number": 99,
+   "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+   "head": "220850ee",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 4591272,
+   "deletions": 0,
+   "changed_files": 23287,
+   "created_at": "2026-10-29T03:50:07Z",
+   "updated_at": "2026-10-29T03:50:07Z",
+   "state": "open"
+  },
+  "12": {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "b8794163",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 55,
+   "deletions": 3,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:55Z",
+   "updated_at": "2026-10-28T16:02:55Z",
+   "state": "open"
+  },
+  "11": {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "6e365451",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 36,
+   "deletions": 4,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:52Z",
+   "updated_at": "2026-10-28T16:02:52Z",
+   "state": "open"
+  },
+  "10": {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "40122af0",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 25,
+   "deletions": 1,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:50Z",
+   "updated_at": "2026-10-28T16:02:50Z",
+   "state": "open"
+  }
+ }
+}

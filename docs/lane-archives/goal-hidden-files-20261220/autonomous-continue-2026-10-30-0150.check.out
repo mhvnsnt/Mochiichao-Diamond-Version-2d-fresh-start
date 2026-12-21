@@ -1,0 +1,19 @@
+MAIN_COMMITS [('7769803b', 'Merge PR #145: donor rig-and-sheet extraction — spec + provenance + open-movie kit', '2026-10-30T05:06:30Z'), ('04fd18b1', 'docs(show): donor rig-and-sheet extraction — measured spec, provenance, CC-BY constraint scripts', '2026-10-30T05:03:53Z'), ('0c6a36d2', 'Merge pull request #144 from mhvnsnt/sweep/horsepower-report-s7-fix-20261029', '2026-10-30T01:52:16Z'), ('595ed203', 'Fix HORSEPOWER-REPORT §7 stale wording (follow-through sweep 2026-10-29):', '2026-10-30T01:50:30Z'), ('f72b9b3e', 'Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall', '2026-10-30T01:01:28Z')]
+OPEN_COUNT 15
+  143 4e158eee True unstable fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+  141 883772e4 True unstable fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)
+  140 42c4e242 True unstable fix(world): cache static tile+label layer — kills the 300ms flicker rebuild
+  130 e34c8fa8 False dirty docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan
+  129 652408e1 True unstable M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)
+  128 4843e559 False dirty docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29)
+  127 b4eb9d3f True unstable Show pipeline spec + V3-072 multi-cut camera/acting layer test
+  126 bd0fdc8a False dirty M1: playable start (Mochiichao)
+  125 b07454f6 False dirty CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)
+  124 4adac978 True unstable docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)
+  123 d83623c8 True unstable Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay
+  122 c6e74a65 False dirty Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)
+  121 a3df5d9e True unstable docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao
+  108 1ea822c8 True unstable clipgen accel: Colab T4 notebook for the V3-072 A/B
+  102 2db7153c True unstable clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)
+GH_PAGES_INDEX_JS ['assets/index-hSqu3Sll.js']
+done

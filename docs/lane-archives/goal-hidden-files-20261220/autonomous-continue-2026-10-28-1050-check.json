@@ -1,0 +1,50 @@
+{
+  "main_sha": "1bbe1555935e2da7921007991bf864f387ef4929",
+  "main_message": "Rented-GPU startup package for the avatar stack (prep only) (#504)\n\nREADME (instance spec, derived 56.9 GB weights total, honest episode-cost maths), setup.sh (full bootstrap: repo + ComfyUI + WanVideoWrapper, weights from existing Kaggle staging, non-scaled UMT5 fix, size asserts, loud stops), RUNBOOK (locked job pattern, gates, staging-law return path), PROVIDERS (RunPod vs Vast.ai, checked 2026-10-28).\n\nNo accounts created, no purchases, no instances started.",
+  "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "open_prs": [
+    505,
+    501,
+    499,
+    468,
+    465,
+    464,
+    456,
+    407,
+    372,
+    336,
+    322,
+    296,
+    282,
+    256,
+    186
+  ],
+  "pr499": {
+    "state": "open",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "5b39946838e889c44a29e6f39a1917a1fd6d56be",
+    "base": "121f2ec8bf9ed75c9d0ffb6967dbabab70007f00",
+    "files": [
+      [
+        "src/lib/tilesets/places.ts",
+        1,
+        1
+      ]
+    ]
+  },
+  "pr501": {
+    "state": "open",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "f9c93f620ea744a5079a773a44422f6acf461dcb",
+    "base": "ba7157f0dced94aaaf819883fd9b2edd2d708914",
+    "files": [
+      [
+        "src/components/IntroSequence.tsx",
+        1,
+        1
+      ]
+    ]
+  }
+}

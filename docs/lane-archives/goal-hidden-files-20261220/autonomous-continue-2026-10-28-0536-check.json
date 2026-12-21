@@ -1,0 +1,129 @@
+{
+ "main_sha": "4b54e032033118d292eb92e3aab20dc0a90cfe71",
+ "main_date": "2026-10-28T10:00:53Z",
+ "main_msg": "Merge pull request #335 from mhvnsnt/feature/menu-live-wiring-1",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_date": "2026-10-27T12:53:38Z",
+ "live_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "boot_sounds": [
+  "boot-sound-option-a-two-note-chime.wav",
+  "boot-sound-option-b-rising-arpeggio.wav",
+  "boot-sound-option-c-melodic-logo.wav",
+  "index.html"
+ ],
+ "open_prs": [
+  {
+   "number": 468,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, rig",
+   "head": "b8794163",
+   "draft": false,
+   "updated_at": "2026-10-28T05:31:15Z"
+  },
+  {
+   "number": 465,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "6e365451",
+   "draft": false,
+   "updated_at": "2026-10-28T05:05:04Z"
+  },
+  {
+   "number": 464,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "40122af0",
+   "draft": false,
+   "updated_at": "2026-10-28T04:48:48Z"
+  },
+  {
+   "number": 456,
+   "title": "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instance 1 built",
+   "head": "ef3e2799",
+   "draft": false,
+   "updated_at": "2026-10-28T04:09:50Z"
+  },
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record",
+   "head": "62ba425e",
+   "draft": false,
+   "updated_at": "2026-10-28T01:46:17Z"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)",
+   "head": "7c5566da",
+   "draft": false,
+   "updated_at": "2026-10-28T00:35:08Z"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U",
+   "head": "8c89efcd",
+   "draft": false,
+   "updated_at": "2026-10-27T18:18:53Z"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M",
+   "head": "d334b644",
+   "draft": false,
+   "updated_at": "2026-10-27T18:00:40Z"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "head": "0b3916ef",
+   "draft": false,
+   "updated_at": "2026-10-27T14:54:06Z"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "head": "aa6812a1",
+   "draft": false,
+   "updated_at": "2026-10-27T16:27:41Z"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "head": "069c23cd",
+   "draft": true,
+   "updated_at": "2026-10-27T04:17:38Z"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "head": "fe884233",
+   "draft": false,
+   "updated_at": "2026-10-27T16:33:11Z"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "4b54e032",
+   "date": "2026-10-28T10:00:53Z",
+   "msg": "Merge pull request #335 from mhvnsnt/feature/menu-live-wiring-1"
+  },
+  {
+   "sha": "a92fbf7e",
+   "date": "2026-10-28T09:58:52Z",
+   "msg": "Merge main into feature/menu-live-wiring-1 (Mochi #335)"
+  },
+  {
+   "sha": "df36fed9",
+   "date": "2026-10-28T09:49:45Z",
+   "msg": "Merge pull request #326 from mhvnsnt/feature/menu-custom-painted-backgrounds-20261027"
+  },
+  {
+   "sha": "941096e1",
+   "date": "2026-10-28T09:49:21Z",
+   "msg": "Merge pull request #328 from mhvnsnt/feature/locked-v32-full-snapshot-20261027"
+  },
+  {
+   "sha": "ba22a853",
+   "date": "2026-10-28T09:48:49Z",
+   "msg": "Merge pull request #327 from mhvnsnt/feature/mysterious-figure-slot-20261027"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# Autonomous-continue run 2026-12-12 01:35 CST
+
+- No workers in flight at start. Live verified: main b5986a48 (PR #440), 14 open PRs, repo public, Pages 200 (JS index-CD0aRhcY.js, boot-sounds 200). PR #428/#429 pending Mars.
+- Visual re-playtest (1920x959, CONTINUE Slot 3, no manual save; game autosaved position/time): title PASS, word spacing PASS ("CHOOSE A SAVE TO CONTINUE...", HUD "YOUR HOUSE — 1F", "2 IN TEAM"), Team PASS (names, ATK/DEF/SPE/SP. ATK/SP. DEF, footer real name, no undefined), no tofu. PR #440 verified live.
+- Companion prompt defect confirmed: "A — TALK TO MOCHII" pill effectively always on (adjacency-gated in WorldEngine.tsx, follower trails 1 tile behind), top-center overlaying playfield frame. Faced NPC correctly took priority.
+- Step done: PR #441 merged, main 89ff836f. Prompt display only: follower prompt requires facing follower tile (same as NPC/door/sign); interact() untouched so A-press talk to adjacent follower from any direction still works; anchor top-center 5.5rem -> bottom-center 6.5rem. 1 file +11/-5, 0 file deletions, guard/playwright/budgets success, mergeable clean, blob f093adfc size 219960 verified on main.
+- Pages redeployed: JS index-BcwZ_yQs.js, Pages 200, boot-sounds 200. Visual prompt re-playtest still owed.
+- New minor defects queued: CONTINUE button timestamp third line spills below button edge; on-screen B glyph renders like 3 (01 Digitall); player sprite smaller than Mom/follower and overlaps heads; "SECTOR0—BOOT HARBOR" tight dash spacing; "1000 CR" tight.
+- Next run: visual re-playtest companion prompt (absent when not facing, present bottom-center when facing follower/NPC); then CONTINUE timestamp spill. Phone-size 390x844 playtest still owed (browser not resizable). Mars decisions pending: PR #428/#429, disk cleanup approval, held show-first items unchanged.

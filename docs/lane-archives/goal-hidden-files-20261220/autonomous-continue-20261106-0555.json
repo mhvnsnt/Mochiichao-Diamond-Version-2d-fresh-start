@@ -1,0 +1,20 @@
+{
+  "run": "2026-11-06 05:55 CST",
+  "type": "check-only",
+  "main_head": "989f946264fd4244313c43f6139c213826e10032",
+  "main_head_verified": "authenticated GitHub API (custom.github-api)",
+  "main_head_changed": false,
+  "open_prs": [47,48,49,50,51,52,53,54,55,56,57,58,223,312],
+  "open_prs_count": 14,
+  "repo_private": false,
+  "repo_fork": false,
+  "repo_has_pages": false,
+  "pages_status": "HTTP 404 (curl, this run)",
+  "v53_playtest_blocked": true,
+  "unauth_api_rate_limit": "exhausted (core remaining 0)",
+  "auth_helper_read_subcommand_added": true,
+  "workers_in_flight": 0,
+  "pr_batch_started": false,
+  "disk_home_free_gb": 39,
+  "flag_repo_visibility_vs_memory": "authenticated read says repo is PUBLIC; MEMORY 2026-10-28 swap record says private standalone — needs Mars call"
+}

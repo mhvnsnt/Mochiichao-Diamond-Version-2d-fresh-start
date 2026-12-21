@@ -1,0 +1,92 @@
+{
+ "main_sha": "2b2012e4899c73cd81643a711c01d1762ae8b187",
+ "main_commit_date": "2026-10-28T12:56:33Z",
+ "main_message": "Merge pull request #485 from mhvnsnt/feature/likeness-gate-correction-1",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_commit_date": "2026-10-27T12:53:38Z",
+ "gh_pages_index_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "open_pr_count": 13,
+ "open_prs": [
+  {
+   "number": 484,
+   "title": "Avatar-stack corrective pass: failure log, pre-flight abort gate, frame-1 gate, locked-run + harvest"
+  },
+  {
+   "number": 468,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, rig"
+  },
+  {
+   "number": 465,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)"
+  },
+  {
+   "number": 464,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)"
+  },
+  {
+   "number": 456,
+   "title": "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instance 1 built"
+  },
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "2b2012e4",
+   "date": "2026-10-28T12:56:33Z",
+   "msg": "Merge pull request #485 from mhvnsnt/feature/likeness-gate-correction-1"
+  },
+  {
+   "sha": "cb4c1623",
+   "date": "2026-10-28T12:55:58Z",
+   "msg": "Likeness gate: Gap 15 activated in the record + verify_proof.py --likeness wired"
+  },
+  {
+   "sha": "1eb548a9",
+   "date": "2026-10-28T12:26:50Z",
+   "msg": "Merge pull request #483 from mhvnsnt/feature/rangers-term-amendment-1"
+  },
+  {
+   "sha": "cf63c1be",
+   "date": "2026-10-28T12:26:14Z",
+   "msg": "Rangers term amendment: close the open term in Law 8 + arena spec \u00a79"
+  },
+  {
+   "sha": "e598c5c8",
+   "date": "2026-10-28T12:23:04Z",
+   "msg": "Merge PR #482: Above the floor \u2014 beat map, gag chart set, checker conformance, method v1.2"
+  }
+ ]
+}

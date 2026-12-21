@@ -1,0 +1,28 @@
+{
+  "repo_private": false,
+  "repo_fork": false,
+  "repo_has_pages": false,
+  "repo_pushed_at": "2026-11-03T06:07:04Z",
+  "repo_open_issues": 12,
+  "main_sha": "17eb933ce4db70429f62e6793d16dbe76c048666",
+  "main_commit_msg": "Merge pull request #211 from mhvnsnt/feature/gapfill-s14slice115-20261102\n\ngap-fill S14 slice 115: garden outing bundle + check-in news",
+  "open_prs": [
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ],
+  "pages_status": null,
+  "pages_error": 404,
+  "pages_live": "404 Site not found - GitHub Pages, no app content, no JS bundle (live-browser read-only check completed 00:31 CST)",
+  "subagents": "none active/recent",
+  "action": "check-only, no PR batch started"
+}

@@ -1,0 +1,13 @@
+# Autonomous continue — check run, 2026-10-28 17:00 CDT
+
+- Main head UNCHANGED since the 16:55 check: bfd91cc2754ce3dae68c40ca9029964996395f4c (2026-10-28T21:44:08Z, PR #77 merged). No new merge since 16:55.
+- Open PRs: 26, UP from 25 at 16:55. One NEW PR opened by another lane in the last ~5 minutes, none closed: #80 (Agents wave: MCP wired first-class + ecosystem teardowns, head 41ef1d3e). Still open and flagged by title: #4 UNGATED — DO NOT MERGE, #1 HELD — DO NOT MERGE (species-ID drift), #2 DRAFT. No merge attempted this run.
+- Canonical repo verified private=True, fork=False, has_pages=False.
+- gh-pages branch UNCHANGED: 1d4e5b78 (2026-10-27T12:53:38Z, publish of old main 383d8fb5).
+- Live Pages: https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ — text fetch HTTP 404 again this run (9,115 bytes, "Site not found · GitHub Pages"). No live-browser re-confirmation this run; the 404 matches the eight prior live-browser confirmations, and no cause is claimed here. Live Pages 404 persists and is the outstanding deploy alert.
+- Species-stats unblocker re-verified on main this run (src/data/core/species.json, Contents API, sha ed7d76fccd648d9ab8296fa6f608354dd25d77e7, count 49, ids zero-padded strings parsed via int(id) — check script patched for this): Dorowani 147 present, Gabu 150 present, 148/149 vacant — BUT baseStats all null for both, dexText null for both, hpStatus "pending-decision" for both. Step (f) trainer wiring is therefore still NOT unblocked: SPECIES_DB promotion exists as records, but 147/150 stats remain a Mars decision, never guessed.
+- Workers in flight for this job: none (subagent direct list empty; no worker spawned this run). Other lanes active in the window: PR #80 newly opened since 16:55.
+- Decision: CHECK-ONLY run. No new PR batch started (10-min cadence rule; no main change since 16:55, step (f) still blocked on 147/150 stats, other lanes actively opening PRs — duplicating their work is banned by step 2). No deletions, no pushes, no merges, no Pages publish, no Netlify touch (endearing-scone-b3d816 untouched), no disc cleanup.
+- Next step (unchanged): verify SPECIES_DB promotion + 147/150 stats (still pending-decision) and prior steps (a)-(e) status before any trainer-wiring batch; standing deploy step remains Pages rebuild from latest main + playtest once unblocked.
+- Raw API snapshot: hidden_files/autonomous-continue-2026-10-28-1700-check.json (+ check.py, now with the int(id) species lookup fix).
+- Delivery note: per the execution-phase fence, this run's status is returned as the internal result for resolution, not sent directly to main or Human-lane chats by this worker.

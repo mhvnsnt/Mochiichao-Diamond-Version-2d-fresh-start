@@ -1,0 +1,148 @@
+{
+ "repo": {
+  "private": true,
+  "fork": false,
+  "default_branch": "main",
+  "has_pages": false
+ },
+ "main_commits": [
+  {
+   "sha": "93114e0dd7729c7032dc0992b44cad6866d6d745",
+   "node_id": "C_kwDOVauLddoAKDkzMTE0ZTBkZDc3MjljNzAzMmRjMDk5MmI0NGNhZDY4NjZkNmQ3NDU",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-29T03:35:37Z"
+    },
+    "committer": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-29T03:35:37Z"
+    },
+    "message": "Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references",
+    "tree": {
+     "sha": "ddbade06f91eb4ae521c2c014590330137e487a3",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/ddbade06f91eb4ae521c2c014590330137e487a3"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/93114e0dd7729c7032dc0992b44cad6866d6d745",
+    "comment_count": 0,
+    "verification": {
+     "verified": false,
+     "reason": "unsigned",
+     "signature": null,
+     "payload": null,
+     "verified_at": null
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/93114e0dd7729c7032dc0992b44cad6866d6d745",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/93114e0dd7729c7032dc0992b44cad6866d6d745",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/93114e0dd7729c7032dc0992b44cad6866d6d745/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": []
+  }
+ ],
+ "open_details": {
+  "100": {
+   "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+   "head": "ba0e84e8",
+   "base": "feature/restore-full-tree-from-orphan-20261028",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 33,
+   "deletions": 0,
+   "changed_files": 21,
+   "created_at": "2026-10-29T04:13:09Z",
+   "updated_at": "2026-10-29T04:13:09Z"
+  },
+  "99": {
+   "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+   "head": "220850ee",
+   "base": "main",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 4591272,
+   "deletions": 0,
+   "changed_files": 23287,
+   "created_at": "2026-10-29T03:50:07Z",
+   "updated_at": "2026-10-29T03:50:07Z"
+  },
+  "12": {
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "b8794163",
+   "base": "feature/ed-gag-v3-1",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 55,
+   "deletions": 3,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:55Z",
+   "updated_at": "2026-10-28T16:02:55Z"
+  },
+  "11": {
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "6e365451",
+   "base": "feature/ed-gag-v2-1",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 36,
+   "deletions": 4,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:52Z",
+   "updated_at": "2026-10-28T16:02:52Z"
+  },
+  "10": {
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "40122af0",
+   "base": "feature/ed-gag-format-1",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 25,
+   "deletions": 1,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:50Z",
+   "updated_at": "2026-10-28T16:02:50Z"
+  }
+ }
+}

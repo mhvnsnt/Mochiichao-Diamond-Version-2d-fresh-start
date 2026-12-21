@@ -1,0 +1,11 @@
+# Autonomous continue 2026-12-12 05:35 CST
+- Live main 6c5d1623 (PR #449 merged 05:13 CST, held Enter/Space auto-repeat no longer re-opens dialogue); deploy-pages success on 6c5d1623; 14 open PRs (#428/#429 pending Mars, rest old teardown/stage). No workers in flight at run start.
+- Pages live via deploy workflow; browser.open text fetch was a stale crawl (06:15 UTC), not used as evidence.
+- Code check: dialogue text wraps (whitespace-pre-wrap, flex-1 min-w-0, no overflow clamp in StdWindow/.std-window); sprite nominal sizes player 1.3 tile > NPC 1.25 > follower 1.2 > wild 1.1 (PixiWorldCanvas.tsx).
+- Visual playtest 05:41-05:44 CST, 1920x959, CONTINUE Slot 3 (TEST3, Route 1.0): load PASS.
+  - Dialogue clipping PASS 3/3 pages (Hiker Dan): no right-edge clipping, lines use left ~35% of box. Queue item cleared as not reproduced on current build (likely pre-#440 word-spacing era observation).
+  - Sprite scale measured: heights ~equal (player ~75px, follower ~63-72px, NPC ~71-75px) but widths unequal (player ~32px, follower ~57px, NPC ~70-88px). Player reads smallest by bulk, not height. Cause is figure width inside atlas cells, not render size; fix needs cell-content decision, not a blind scale bump.
+  - Follower squashes flat then disappears behind player walking north into conversation (follower-disappear defect confirmed live).
+  - Clock raced 20:00 -> 05:00 in ~2 min play (clock-jump defect confirmed live).
+- Defect queue now: follower squash/disappear, clock rate, player bulk/cell width, follower-prompt discoverability, encounter rate (numbers held), phone-size playtest owed (browser not resizable).
+- Mars pending: PR #428/#429, disk cleanup per-item approval, held show-first items unchanged.

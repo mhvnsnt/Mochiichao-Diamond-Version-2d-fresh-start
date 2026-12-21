@@ -1,0 +1,13 @@
+# Autonomous continue — check run, 2026-10-28 17:28 CDT
+
+- Main head MOVED since the 17:21 check: f44b6d5e8aeac36bb1d29448b2b57cefcb1d4317 -> 318f5a5b9af52b36fd48726f10bbb02b19d4e578. New head commit stages the owner-graded Dorowani-with-Manual key image (EP01 V3-005, PASS, 80% likeness, #85 in its message); parent is the previous head. Other lanes' notes describe the ff87de0a -> 318f5a5b advance as PRs #83/#84/#85 collectively — this run's delta is the final #85 step.
+- Open PRs: 27, UNCHANGED since 17:21 — identical open list (no PR opened or closed in this window). Still flagged: #4 UNGATED — DO NOT MERGE, #1 HELD — DO NOT MERGE (species-ID drift), #2 DRAFT. No merge attempted this run.
+- Canonical repo verified private=True, fork=False, has_pages=False.
+- gh-pages branch UNCHANGED: 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a (2026-10-27 publish of old main).
+- Live Pages: https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ — browser.open this run returned HTTP 404; the read-only live-browser recovery check (ran 17:30 CDT) confirmed it live: page title "Site not found · GitHub Pages", visible "404 / There isn't a GitHub Pages site here.", no game app content, no index-*.js asset. No clicks, sign-in, or changes made. Live Pages 404 remains the outstanding deploy alert; no cause is claimed here.
+- Species-stats unblocker re-verified on main this run (src/data/core/species.json, Contents API, sha 5b27b26d66b5be0d6e904da6f1ab19f183f77023, count still 50): Dorowani 147 present, Gabu 150 present, 148/149 vacant — baseStats all null for both, dexText null for both, hpStatus "pending-decision" for both. Step (f) trainer wiring is therefore still NOT unblocked: 147/150 stats remain a Mars decision, never guessed.
+- Workers in flight for this job: none (subagent direct list empty at run start; no worker spawned this run).
+- Decision: CHECK-ONLY run. No new PR batch started (10-min cadence rule; step (f) still blocked on 147/150 stats, the #85 landing is another lane's show-animatic work, not a game-playable step). No deletions, no pushes, no merges, no Pages publish, no Netlify touch (endearing-scone-b3d816 untouched), no disc cleanup.
+- Next step (unchanged): verify SPECIES_DB promotion + 147/150 stats (still pending-decision) and prior steps (a)-(e) status before any trainer-wiring batch; standing deploy step remains Pages rebuild from latest main + playtest once unblocked.
+- Raw API snapshot: hidden_files/autonomous-continue-2026-10-28-1728-check.json (+ check.py, copied from the 17:21 run).
+- Delivery note: per the execution-phase fence, this run's status is returned as the internal result for resolution, not sent directly to main or Human-lane chats by this worker.

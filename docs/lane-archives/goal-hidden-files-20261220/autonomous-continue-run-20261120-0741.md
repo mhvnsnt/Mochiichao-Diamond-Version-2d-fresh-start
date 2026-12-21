@@ -1,0 +1,35 @@
+# Autonomous-continue run — Fri 2026-11-20 ~07:41–07:47 CST / 13:41–13:47 UTC
+
+## Verified firsthand this run
+- Gate OPEN: parent probes 0741a FULL-OK (hidden_files create + append rc=0, tail verified) and 0741b FULL-OK (/tmp create rc=0). Bulk write 5,500 B landed at hidden_files/parent-bulk-0741.txt, md5 4d7369bf5176fd1ae39bb78d2f56c7e7. Boot Nov 20 11:42 UTC (reboot #40) still current. /home 37G free / 76%.
+- FLAP: parallel-lane check-only workers for slots 2540–2554 reported home-create FULL-FAIL ("Disk quota exceeded") ~12:59–13:31 UTC, framing it as collapse event 46. Parent probes FULL-OK again 13:41–13:42 UTC; parallel parent's own probe file parent-probe-0737.txt (07:37 CST) is a "clearance holding check". The flap cleared between ~13:31 and ~13:37 UTC WITHOUT a new reboot (boot unchanged at 11:42 UTC). The 2528 worker brief carries this as a warning: its own gate probes decide, land only if they pass, otherwise check-only, no retry loop.
+- Main head (gh_check_0741.py, EXIT 0): 76adf22da68cbbcc081406d88465a8e1ec7d85aa, 2026-11-13T16:43:40Z, merge PR #427 — unchanged. Repo pushed_at 2026-11-19T20:12:18Z (metadata only).
+- Open PRs: 13 — [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428] — unchanged, no merges.
+- Live Pages: HTTP 404 — confirmed twice: live-browser task 07:31 CST ("Site not found", no JS asset) and this run's browser.open 13:42 UTC (HTTP 404). Pages API 404; gh-pages branch 404. Standing blocker unchanged. No redundant third browser task spawned — the status was already established by two independent checks.
+- Prior landings re-verified firsthand by parent read-back (size + md5 exact match to the 06:10 handoff): 2523 SIT 14,268 B md5 355cbe3f; 2524 WALK 12,459 B md5 6b61bbe2; 2525 IDLE 12,237 B md5 5142b731; 2526 RUN 12,601 B md5 969135ed; 2527 SIT 12,969 B md5 28775b03, header "# BATCH 2527 — SIT — RE-RUN + LAND SUMMARY".
+- Lane home located: /home/hatch/workspace/mochiichao-work/western-heart-anims/ — holds 2,391 BATCH-*-SUMMARY.md files (matches the 06:10 handoff count). Chain 2482–2527 fully present, missing=0. Only duplicate number is 2522 (known 2522 IDLE + 2522-GUARD pair, adopted-by-action precedent — not new, untouched).
+- CORRECTION (own check, this run): my first recount ran in hidden_files (56 BATCH-*-SUMMARY.md files) — wrong directory; the landing home is western-heart-anims, not hidden_files. /tmp holds 0 BATCH files (workers' /tmp copies are not visible from this parent's /tmp). Future runs: recount in western-heart-anims.
+- No worker in flight at this run's start (subagent.list active empty, re-checked before dispatch; last worker 2554 GUARD done ~13:37 UTC, check-only, step 7 /tmp summary NOT DONE — interrupted by cron timeout).
+
+## Dispatched (one step this run)
+- Batch 2528 WALK re-run + land worker (agent fa81bbfb-fb17-435f-aeac-5e083748fdc6). Brief carries: duplicate-stop guard (no BATCH-2528 file anywhere at dispatch — verified firsthand in lane home, /tmp, hidden_files), gate-probes-first with check-only fallback on any FULL-FAIL, action verification from upstream before landing (2528 = WALK settled label; stop + report if upstream says otherwise — 2556 mis-dispatch lesson), ordinal-collision flag (this lane's frame 2528 WALK = 473rd home / 502nd consecutive; parallel frame differs; firsthand numbers decide), upstream md5 note (624099ff vs 81dbbd3c = record-format only; per-entry identity is the check), reference numbers to re-verify firsthand (manifest a0ae2efd / 127 clips, staging 58 / 115,629,453 B, previews 205, vocab 83), WALK reference BATCH-2524-SUMMARY.md, hard limits (no push/PR/merge/rebuild/deploy).
+
+## Owed
+- Re-land queue after 2528 lands: 2529 IDLE, 2530 RUN, 2531 ATTACK-PUNCH, 2532 DANCE, 2534–2544, 2547–2567 = 36 batches. Chain 2482–2567 = 86 slots.
+- Pages 404 standing blocker: gh-pages republish from latest main owed (Mars's decision).
+- PR #428 still open, unmerged — Mars's call.
+- Parallel-lane check-only workers (2540–2554) all PASS on verification steps; their slots stay OWED until a land run verifies each on home — the land queue above is the order.
+
+## Status reports sent this run
+- Main chat (via run result) + Human Characters lane chat (chat 0dbbe749-cc70-4ef5-9a8b-0d18f2abbeba): short status (gate re-open verified firsthand after the 12:59–13:31 flap, main head unchanged, Pages 404, 2528 WALK in flight, next 2529 IDLE).
+
+## Handoff ~07:51 CST — batch 2528 WALK LANDED (parallel worker), my worker CHECK-ONLY
+
+- Worker fa81bbfb completed 13:50:49 UTC with verdict CHECK-ONLY, DUPLICATE-STOP triggered: a parallel worker landed 2528 mid-run (13:48:57 /tmp, 13:49:03 lane home). My worker wrote nothing — no summary, no probe files; all its actions were read-only.
+- Parent firsthand verification of the parallel landing: lane-home BATCH-2528-SUMMARY.md 11,027 B, md5 89fa190411fa72a5c4c5463cdacb80c3, header "# BATCH 2528 — WALK — RE-RUN + LAND SUMMARY"; /tmp copy identical size + md5. Chain 2482–2528 fully present, missing=0. Home now holds 2,392 BATCH-*-SUMMARY.md files (+1). Only duplicate remains 2522 (known).
+- Landed file's recorded numbers (read firsthand by the worker from the file; parent did not re-verify each): reboot #41, event 46 cleared; gate probes 2528a/b rc=0 + 5,500 B bulk md5 aea4136523edd9484b1cd6bf5f95a022; upstream 13/16/11/15/2/5, fresh JSON md5 81dbbd3cfd32687a2368223b52f7932b, entry-identical vs 1498 and 2533 baselines; manifest a0ae2efd / 127 clips; staging 58 / 115,629,453 B; previews 205; vocab 83; loader bun exit 0, walk => quat-walk / Walk_Loop frames 0-32; eye-check walk.png 378,836 B md5 2cadfb9aca0e68e8d3acdf7b2654cd9b PASS; main head 76adf22d; open PRs 13; Pages 404.
+- TIMING NOTE (flagged, not adjudicated): this parent observed boot 11:42 UTC (reboot #40, up 1:58) at 13:41:02 UTC, and boot 13:40 UTC (reboot #41, up 10 min) at 13:51:10 UTC — so the reboot fell after 13:41:02 UTC in this parent's clock, while the landed file records reboot #41 at 13:40:44 UTC. Possible clock skew between sandboxes. Event 46 is cleared either way (gate FULL-OK before and after).
+- DF NOTE (flagged, not adjudicated): the landed file's df line reads "overlay 7.5G, 204M used, 7.3G free"; this parent's firsthand df on /home shows 150G / 112G used / 37G free (76%) — likely a different mount/path read.
+- DOUBLE-DISPATCH FLAG: this run's dispatch (~13:44 UTC) was made after two subagent.list checks showed no worker in flight for 2528; the parallel worker ran 13:45–13:53 UTC. The duplicate-stop guard worked as designed — no double-land, no clobber. Next dispatching run must re-check for a parallel 2529 worker before dispatching.
+- ORDINAL COLLISION still unresolved (bookkeeping only): this lane's frame 2528 WALK = 473rd home / 502nd consecutive; the landed file asserts only the raw file-count basis (2,392nd BATCH file). Neither adopted beyond reporting both.
+- Next owed: 2529 IDLE. Re-land queue after 2528: 2529 IDLE, 2530 RUN, 2531 ATTACK-PUNCH, 2532 DANCE, 2534–2544, 2547–2567 = 36 batches. Chain 2482–2567 = 86 slots.
