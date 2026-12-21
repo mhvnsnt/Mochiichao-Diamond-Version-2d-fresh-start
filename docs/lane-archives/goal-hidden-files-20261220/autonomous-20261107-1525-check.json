@@ -1,0 +1,35 @@
+{
+ "check_time_cst": "2026-11-07 15:25:40",
+ "main_sha_short": "01d83fa80f",
+ "main_sha": "01d83fa80f8c5695d936f5f109580f2947bf575e",
+ "open_prs": [
+  363,
+  312,
+  223,
+  58,
+  57,
+  56,
+  55,
+  54,
+  53,
+  52,
+  51,
+  50,
+  49,
+  48,
+  47
+ ],
+ "open_prs_count": 15,
+ "pages": {
+  "http": 404,
+  "body_bytes": 9115,
+  "has_pages": false
+ },
+ "pr_380_merged_cst": "2026-11-07 14:08:49",
+ "disk_home_free_gb": 40.2,
+ "disk_home_used_pct": 74,
+ "tmp_free_mb": 420,
+ "workers_in_flight": 0,
+ "unchanged_since": "2026-11-07 15:20 CST",
+ "note": "Check-only run. Main, open PRs, Pages status all identical to 15:20 run. No workers in flight. No PR batch started (blocked on Pages/Netlify + Mars public-vs-private call)."
+}

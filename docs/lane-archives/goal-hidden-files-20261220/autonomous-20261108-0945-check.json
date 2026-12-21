@@ -1,0 +1,20 @@
+{
+ "run": "2026-11-08 09:45 CST",
+ "main_head": "8bf1643ca72e777328be2098b7c0c905ee1cf6f4",
+ "main_head_msg": "Merge pull request #393 from mhvnsnt/feature/gapfill-s14slice293-20261108",
+ "main_head_time": "2026-11-08T14:55:00Z",
+ "main_changed_since_0930": false,
+ "open_prs": 13,
+ "open_pr_heads": {"312":"708e1e8f","58":"3064b291","57":"ea12ce75","56":"0f518cf6","55":"6dfecf3d","54":"3353b19f","53":"10802004","52":"c0e0d1a0","51":"87d79d64","50":"a0dabe92","49":"a199b1d1","48":"3ac3cf87","47":"b9073460"},
+ "pages_http": 404,
+ "pages_bytes": 9115,
+ "pages_md5": "1eb970ce5a18bec7165f016df8238566",
+ "workers_in_flight": 0,
+ "new_lane_files_since_0930": false,
+ "disk_home_free": "38G of 150G",
+ "disk_tmp_free": "485M of 512M",
+ "quota_new_file_blocked": true,
+ "gate": "check-only, no PR batch started",
+ "next_step": "(a) v5.3 playtest + fixes, then audit-plan coding PR",
+ "blocker": "v5.3 playtest + Pages publish await Mars public-vs-private call"
+}
