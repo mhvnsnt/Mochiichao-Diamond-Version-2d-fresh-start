@@ -1,0 +1,20 @@
+repo_status: 200 private: False visibility: public fork: False
+main_status: 200 sha: 03aa4fdde681c2e2f133e1e030be9e6defc7aaa4
+main_message: Merge pull request #268 from mhvnsnt/feature/gapfill-s14slice171-20261104
+
+gap-fill S14 slice 171: garden outing bundle + autonomous change
+open_prs_status: 200 count: 13
+  PR 223 Day/night per-menu variant table (additive only, no wiring, locked default exempt) | head: bc6a5fb3
+  PR 58 teardown-top10: programme ledger (10 teardown repos + wiring index) | head: 3064b291
+  PR 57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves | head: ea12ce75
+  PR 56 teardown-bw2 T-B4: Habitat List derivation core | head: 0f518cf6
+  PR 55 teardown-fallout: companion affinity fragment (patterns only) | head: 6dfecf3d
+  PR 54 teardown-yakuza PR-Y3: civic help effects table | head: 3353b19f
+  PR 53 teardown-persona5 PR-P1+P3: register types/data + schedules schema | head: 10802004
+  PR 52 teardown-spore T1/T2: part grammar + derivation core | head: c0e0d1a0
+  PR 51 teardown-shadow-of-war N1/N2: rivalry module + trait schema | head: 87d79d64
+  PR 50 teardown-hgss T-H1: follower mood + findState on individual schema | head: a0dabe92
+  PR 49 records: battle-payoff lane records (audit, spec, in-game proof) | head: a199b1d1
+  PR 48 stage: 3D world full-tree snapshot — composition order 2 of 2 | head: 3ac3cf87
+  PR 47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 | head: b9073460
+pages_status: 404 None

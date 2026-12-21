@@ -1,0 +1,60 @@
+{
+  "repo_status": 200,
+  "default_branch": "main",
+  "private": false,
+  "fork": false,
+  "has_pages": false,
+  "description": "Cleaned-history copy of Mochiichao-Diamond-Version-2d-fresh-start (dialogue-kit removed) \u2014 Stage B build 2026-10-29, pre-swap.",
+  "main_status": 200,
+  "main_sha": "6d9697195eb9c3af892915cb303458ffabd2688f",
+  "main_msg": "Merge pull request #321 from mhvnsnt/feature/gapfill-s14slice223-20261105\n\ngap-fill S14 slice 223: garden outing bundle ",
+  "main_date": "2026-11-05T13:32:54Z",
+  "open_prs_status": 200,
+  "open_prs": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    223,
+    312
+  ],
+  "open_pr_count": 14,
+  "pages_api_status": 404,
+  "gh_pages_branch_status": 404,
+  "closed_status": 200,
+  "recent_closed": [
+    {
+      "n": 321,
+      "merged": "2026-11-05T13:32:55Z",
+      "title": "gap-fill S14 slice 223: garden outing bundle + current home"
+    },
+    {
+      "n": 320,
+      "merged": "2026-11-05T13:02:23Z",
+      "title": "gap-fill S14 slice 222: garden outing bundle + bonds for creature"
+    },
+    {
+      "n": 319,
+      "merged": "2026-11-05T12:32:15Z",
+      "title": "gap-fill S14 slice 221: garden outing bundle + individual bond summary"
+    },
+    {
+      "n": 318,
+      "merged": "2026-11-05T12:01:28Z",
+      "title": "gap-fill S14 slice 220: garden outing bundle + garden unlocks evaluation"
+    },
+    {
+      "n": 317,
+      "merged": "2026-11-05T11:32:51Z",
+      "title": "gap-fill S14 slice 219: garden outing bundle + comfort-after-day reading"
+    }
+  ]
+}
