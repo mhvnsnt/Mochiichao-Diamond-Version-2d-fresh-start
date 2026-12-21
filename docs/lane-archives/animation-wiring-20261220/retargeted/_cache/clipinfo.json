@@ -1,0 +1,162 @@
+{
+ "cmu-attack-punch-14-01": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-punch-144-20": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-punch-144-13": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-karate-kick-135-11": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-block-144-26": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-block-144-07": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-mixed-86-06": {
+  "src_fps": null,
+  "step": 1
+ },
+ "fbx-attack-punch-144-20": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-punch-144-13": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-mixed-86-01": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-mixed-86-06": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "cmu-attack-front-kick-144-05": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-front-kick-144-09": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-guard-13-17": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-front-kick-135-04": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-roundhouse-kick-135-07": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-punch-17-10": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-punch-143-23": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-punch-135-09": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-attack-knee-143-24": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cmu-dance-lambada": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-wave-13-26": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-reaction-anger-18-10": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-reaction-laugh-13-14": {
+  "src_fps": null,
+  "step": 1
+ },
+ "fbx-attack-front-kick-144-05": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-front-kick-144-09": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-spin-144-28": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-spin-kick-88-06": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "fbx-attack-jump-kick-90-05": {
+  "src_fps": 30,
+  "step": 1
+ },
+ "cj-walk-02-01": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-walk-07-01": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-run-02-03": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-idle-140-06": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-idle-140-07": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-sit-13-05": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-sit-stand-13-01": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-sit-stand-13-29": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-talk-18-08": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-drink-13-09": {
+  "src_fps": null,
+  "step": 1
+ },
+ "cj-sit-couch-113-15": {
+  "src_fps": 30,
+  "step": 1
+ }
+}

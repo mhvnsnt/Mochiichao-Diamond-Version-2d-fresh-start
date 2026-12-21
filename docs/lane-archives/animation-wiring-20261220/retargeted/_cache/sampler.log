@@ -1,0 +1,264 @@
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/14_01.bvh'...	zero length node found: Hips
+1.2154
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 16.1388
+
+WROTE retargeted/_cache/bvh-14_01.bvh.json frames 1399 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_20.bvh'...	zero length node found: Hips
+0.8208
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 3.2620
+
+WROTE retargeted/_cache/bvh-144_20.bvh.json frames 568 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_13.bvh'...	zero length node found: Hips
+0.6147
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 3.0952
+
+WROTE retargeted/_cache/bvh-144_13.bvh.json frames 487 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_11.bvh'...	zero length node found: Hips
+0.2549
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 2.5133
+
+WROTE retargeted/_cache/bvh-135_11.bvh.json frames 612 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_26.bvh'...	zero length node found: Hips
+0.3368
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 3.7498
+
+WROTE retargeted/_cache/bvh-144_26.bvh.json frames 837 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_07.bvh'...	zero length node found: Hips
+0.8415
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 2.5258
+
+WROTE retargeted/_cache/bvh-144_07.bvh.json frames 613 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/86_06.bvh'...	zero length node found: Hips
+3.4199
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 12.6233
+
+WROTE retargeted/_cache/bvh-86_06.bvh.json frames 2485 bones 22 missing ['Spine2']
+FBX version: 7400
+WROTE retargeted/_cache/fbx-144_20.fbx.json frames 568 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-144_13.fbx.json frames 487 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-86_01.fbx.json frames 1145 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-86_06.fbx.json frames 2485 bones 19 missing []
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_05.bvh'...	zero length node found: Hips
+0.8883
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 3.0865
+
+WROTE retargeted/_cache/bvh-144_05.bvh.json frames 697 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_09.bvh'...	zero length node found: Hips
+0.3968
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 3.6336
+
+WROTE retargeted/_cache/bvh-144_09.bvh.json frames 846 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh'...	zero length node found: Hips
+1.4910
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 8.1587
+
+WROTE retargeted/_cache/bvh-13_17.bvh.json frames 31 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_04.bvh'...	zero length node found: Hips
+0.3832
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 1.8628
+
+WROTE retargeted/_cache/bvh-135_04.bvh.json frames 330 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_07.bvh'...	zero length node found: Hips
+0.1725
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 1.4304
+
+WROTE retargeted/_cache/bvh-135_07.bvh.json frames 369 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/17_10.bvh'...	zero length node found: Hips
+0.4745
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 2.6561
+
+WROTE retargeted/_cache/bvh-17_10.bvh.json frames 696 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/143_23.bvh'...	zero length node found: Hips
+0.1818
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 1.6095
+
+WROTE retargeted/_cache/bvh-143_23.bvh.json frames 204 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_09.bvh'...	zero length node found: Hips
+0.1634
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 2.0431
+
+WROTE retargeted/_cache/bvh-135_09.bvh.json frames 538 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/143_24.bvh'...	zero length node found: Hips
+0.1279
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 1.2206
+
+WROTE retargeted/_cache/bvh-143_24.bvh.json frames 252 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh'...	zero length node found: Hips
+0.0088
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 0.1034
+
+WROTE retargeted/_cache/bvh-cmu_55_02_lambada_loop.bvh.json frames 72 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_26.bvh'...	zero length node found: Hips
+0.3917
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 3.8084
+
+WROTE retargeted/_cache/bvh-13_26.bvh.json frames 758 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/18_10.bvh'...	zero length node found: Hips
+0.5364
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 4.0994
+
+WROTE retargeted/_cache/bvh-18_10.bvh.json frames 452 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_14.bvh'...	zero length node found: Hips
+0.7055
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 4.2549
+
+WROTE retargeted/_cache/bvh-13_14.bvh.json frames 607 bones 22 missing ['Spine2']
+FBX version: 7400
+WROTE retargeted/_cache/fbx-144_05.fbx.json frames 697 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-144_09.fbx.json frames 846 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-144_28.fbx.json frames 572 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-88_06.fbx.json frames 58 bones 19 missing []
+FBX version: 7400
+WROTE retargeted/_cache/fbx-90_05.fbx.json frames 129 bones 19 missing []
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/02_01.bvh'...	zero length node found: Hips
+0.1327
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 0.6517
+
+WROTE retargeted/_cache/bvh-02_01.bvh.json frames 86 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/07_01.bvh'...	zero length node found: Hips
+0.0486
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 0.4818
+
+WROTE retargeted/_cache/bvh-07_01.bvh.json frames 80 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/02_03.bvh'...	zero length node found: Hips
+0.0308
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 0.1785
+
+WROTE retargeted/_cache/bvh-02_03.bvh.json frames 44 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/140_06.bvh'...	zero length node found: Hips
+0.7339
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 5.0012
+
+WROTE retargeted/_cache/bvh-140_06.bvh.json frames 891 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/140_07.bvh'...	zero length node found: Hips
+0.3020
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 1.9884
+
+WROTE retargeted/_cache/bvh-140_07.bvh.json frames 309 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_05.bvh'...	zero length node found: Hips
+0.9855
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 13.9256
+
+WROTE retargeted/_cache/bvh-13_05.bvh.json frames 1101 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_01.bvh'...	zero length node found: Hips
+1.5630
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 5.2245
+
+WROTE retargeted/_cache/bvh-13_01.bvh.json frames 579 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_29.bvh'...	zero length node found: Hips
+2.0853
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 14.4169
+
+WROTE retargeted/_cache/bvh-13_29.bvh.json frames 1149 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/18_08.bvh'...	zero length node found: Hips
+0.8734
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 6.6878
+
+WROTE retargeted/_cache/bvh-18_08.bvh.json frames 522 bones 22 missing ['Spine2']
+	parsing bvh '/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_09.bvh'...	zero length node found: Hips
+0.6134
+	importing to blender...	zero length bone found: Spine1
+	zero length bone found: LeftHand
+	zero length bone found: RightHand
+Done in 4.2150
+
+WROTE retargeted/_cache/bvh-13_09.bvh.json frames 276 bones 22 missing ['Spine2']
+FBX version: 7400
+WROTE retargeted/_cache/fbx-113_15.fbx.json frames 239 bones 19 missing []
+SAMPLER DONE
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+
+Blender quit

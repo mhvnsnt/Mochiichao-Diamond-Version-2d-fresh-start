@@ -1,0 +1,126 @@
+BUILT quat-idle rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=61 proof_t=1.25
+BUILT quat-walk rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=33 proof_t=0.67
+BUILT quat-run rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=17 proof_t=0.33
+BUILT quat-talk rigs=['human-canonical22'] frames=71 proof_t=1.46
+BUILT quat-sit rigs=['human-canonical22'] frames=41 proof_t=0.83
+BUILT quat-hit rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=9 proof_t=0.17
+BUILT quat-faint rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=58 proof_t=1.21
+BUILT quat-attack-punch rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=21 proof_t=0.42
+BUILT cmu-attack-punch-14-01 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=1399 proof_t=23.30
+BUILT cmu-attack-punch-144-20 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=568 proof_t=9.47
+BUILT cmu-attack-punch-144-13 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=487 proof_t=8.10
+BUILT cmu-attack-karate-kick-135-11 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=612 proof_t=10.20
+BUILT cmu-attack-block-144-26 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=837 proof_t=13.93
+BUILT cmu-attack-block-144-07 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=613 proof_t=10.20
+BUILT cmu-attack-mixed-86-06 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=2485 proof_t=41.40
+BUILT fbx-attack-punch-144-20 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=568 proof_t=9.47
+BUILT fbx-attack-punch-144-13 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=487 proof_t=8.10
+BUILT fbx-attack-mixed-86-01 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=1145 proof_t=19.07
+BUILT fbx-attack-mixed-86-06 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=2485 proof_t=41.40
+BUILT cmu-attack-front-kick-144-05 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=697 proof_t=6.67
+BUILT cmu-attack-front-kick-144-09 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=846 proof_t=16.30
+BUILT cmu-guard-13-17 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=31 proof_t=0.50
+BUILT cmu-attack-front-kick-135-04 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=330 proof_t=4.83
+BUILT cmu-attack-roundhouse-kick-135-07 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=369 proof_t=3.67
+BUILT cmu-attack-punch-17-10 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=696 proof_t=17.97
+BUILT cmu-attack-punch-143-23 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=204 proof_t=1.87
+BUILT cmu-attack-punch-135-09 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=538 proof_t=8.17
+BUILT cmu-attack-knee-143-24 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=252 proof_t=2.43
+BUILT cmu-dance-lambada rigs=['human-canonical22'] frames=72 proof_t=1.46
+BUILT cj-wave-13-26 rigs=['human-canonical22'] frames=758 proof_t=11.23
+BUILT cj-reaction-anger-18-10 rigs=['human-canonical22'] frames=452 proof_t=12.67
+BUILT cj-reaction-laugh-13-14 rigs=['human-canonical22'] frames=607 proof_t=9.70
+BUILT fbx-attack-front-kick-144-05 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=697 proof_t=4.83
+BUILT fbx-attack-front-kick-144-09 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=846 proof_t=16.33
+BUILT fbx-attack-spin-144-28 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=572 proof_t=3.00
+BUILT fbx-attack-spin-kick-88-06 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=58 proof_t=0.67
+BUILT fbx-attack-jump-kick-90-05 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=129 proof_t=2.33
+BUILT quat-crouch-walk rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=49 proof_t=1.00
+BUILT quat-crouch rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=71 proof_t=1.46
+BUILT quat-dance rigs=['human-canonical22'] frames=25 proof_t=0.50
+BUILT quat-drive rigs=['human-canonical22'] frames=41 proof_t=0.83
+BUILT quat-kneel rigs=['human-canonical22'] frames=125 proof_t=2.58
+BUILT quat-hit-head rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=11 proof_t=0.21
+BUILT quat-idle-hold rigs=['human-canonical22'] frames=31 proof_t=0.62
+BUILT quat-interact rigs=['human-canonical22'] frames=49 proof_t=1.00
+BUILT quat-jog rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=23 proof_t=0.46
+BUILT quat-jump-land rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=31 proof_t=0.62
+BUILT quat-jump rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=61 proof_t=1.25
+BUILT quat-jump-start rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=33 proof_t=0.67
+BUILT quat-pickup rigs=['human-canonical22'] frames=21 proof_t=0.42
+BUILT quat-attack-pistol-aim-down rigs=['human-canonical22'] frames=2 proof_t=0.17
+BUILT quat-attack-pistol-aim-neutral rigs=['human-canonical22'] frames=2 proof_t=0.17
+BUILT quat-attack-pistol-aim-up rigs=['human-canonical22'] frames=2 proof_t=0.17
+BUILT quat-attack-pistol-idle rigs=['human-canonical22'] frames=41 proof_t=0.83
+BUILT quat-attack-pistol-reload rigs=['human-canonical22'] frames=41 proof_t=0.83
+BUILT quat-attack-punch-cross rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=25 proof_t=0.50
+BUILT quat-guard-enter rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=21 proof_t=0.42
+BUILT quat-push rigs=['human-canonical22'] frames=65 proof_t=1.33
+BUILT quat-roll rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=36 proof_t=0.75
+BUILT quat-roll-rm rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=36 proof_t=0.75
+BUILT quat-sit-enter rigs=['human-canonical22'] frames=32 proof_t=0.67
+BUILT quat-sit-exit rigs=['human-canonical22'] frames=25 proof_t=0.50
+BUILT quat-talk-seated rigs=['human-canonical22'] frames=71 proof_t=1.46
+BUILT quat-attack-spell-enter rigs=['human-canonical22'] frames=13 proof_t=0.25
+BUILT quat-attack-spell-exit rigs=['human-canonical22'] frames=11 proof_t=0.21
+BUILT quat-attack-spell-idle rigs=['human-canonical22'] frames=51 proof_t=1.04
+BUILT quat-attack-spell-shoot rigs=['human-canonical22'] frames=13 proof_t=0.25
+BUILT quat-swim rigs=['human-canonical22'] frames=33 proof_t=0.67
+BUILT quat-swim-idle rigs=['human-canonical22'] frames=81 proof_t=1.67
+BUILT quat-attack-sword rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=37 proof_t=0.75
+BUILT quat-attack-sword-rm rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=37 proof_t=0.75
+BUILT quat-attack-sword-idle rigs=['human-canonical22'] frames=41 proof_t=0.83
+BUILT quat-walk-formal rigs=['human-canonical22'] frames=33 proof_t=0.67
+BUILT ual2-chest-open rigs=['human-canonical22'] frames=42 proof_t=0.70
+BUILT ual2-climb rigs=['human-canonical22'] frames=21 proof_t=0.33
+BUILT ual2-consume rigs=['human-canonical22'] frames=41 proof_t=0.67
+BUILT ual2-farm-harvest rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-farm-plant rigs=['human-canonical22'] frames=84 proof_t=1.40
+BUILT ual2-farm-water rigs=['human-canonical22'] frames=115 proof_t=1.90
+BUILT ual2-hit-knockback rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=26 proof_t=0.43
+BUILT ual2-idle-foldarms rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-idle-lantern rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-call rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-idle-lean rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-shield-break rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=33 proof_t=0.53
+BUILT ual2-idle-shield rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-talk-phone rigs=['human-canonical22'] frames=89 proof_t=1.47
+BUILT ual2-rise rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=47 proof_t=0.77
+BUILT ual2-attack-hook rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=15 proof_t=0.23
+BUILT ual2-attack-hook-recover rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=19 proof_t=0.30
+BUILT ual2-idle-ninja rigs=['human-canonical22'] frames=61 proof_t=1.00
+BUILT ual2-jump-land-ninja rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=39 proof_t=0.63
+BUILT ual2-jump-start-ninja rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=30 proof_t=0.50
+BUILT ual2-throw rigs=['human-canonical22'] frames=41 proof_t=0.67
+BUILT ual2-shield-dash rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=34 proof_t=0.57
+BUILT ual2-attack-shield-bash rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=26 proof_t=0.43
+BUILT ual2-slide-exit rigs=['human-canonical22'] frames=16 proof_t=0.27
+BUILT ual2-slide rigs=['human-canonical22'] frames=61 proof_t=1.00
+BUILT ual2-slide-start rigs=['human-canonical22'] frames=26 proof_t=0.43
+BUILT ual2-guard-sword rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=38 proof_t=0.63
+BUILT ual2-attack-sword-dash rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=48 proof_t=0.80
+BUILT ual2-attack-sword-heavy rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=131 proof_t=2.17
+BUILT ual2-attack-sword-a rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=14 proof_t=0.23
+BUILT ual2-attack-sword-a-recover rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=30 proof_t=0.50
+BUILT ual2-attack-sword-b rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=17 proof_t=0.27
+BUILT ual2-attack-sword-b-recover rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=32 proof_t=0.53
+BUILT ual2-attack-sword-c rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=61 proof_t=1.00
+BUILT ual2-attack-sword-combo rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=91 proof_t=1.50
+BUILT ual2-farm-chop rigs=['human-canonical22'] frames=30 proof_t=0.50
+BUILT ual2-walk-carry rigs=['human-canonical22'] frames=61 proof_t=1.00
+BUILT ual2-reaction-yes rigs=['human-canonical22'] frames=76 proof_t=1.27
+BUILT ual2-idle-zombie rigs=['human-canonical22'] frames=41 proof_t=0.67
+BUILT ual2-attack-zombie-scratch rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=55 proof_t=0.90
+BUILT ual2-walk-zombie rigs=['human-canonical22'] frames=41 proof_t=0.67
+BUILT cj-walk-02-01 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=86 proof_t=1.43
+BUILT cj-walk-07-01 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=80 proof_t=1.33
+BUILT cj-run-02-03 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=44 proof_t=0.73
+BUILT cj-idle-140-06 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=891 proof_t=14.83
+BUILT cj-idle-140-07 rigs=['human-canonical22', 'dorowani-v1', 'gabu-v1'] frames=309 proof_t=5.13
+BUILT cj-sit-13-05 rigs=['human-canonical22'] frames=1101 proof_t=18.33
+BUILT cj-sit-stand-13-01 rigs=['human-canonical22'] frames=579 proof_t=9.63
+BUILT cj-sit-stand-13-29 rigs=['human-canonical22'] frames=1149 proof_t=19.13
+BUILT cj-talk-18-08 rigs=['human-canonical22'] frames=522 proof_t=8.70
+BUILT cj-drink-13-09 rigs=['human-canonical22'] frames=276 proof_t=4.60
+BUILT cj-sit-couch-113-15 rigs=['human-canonical22'] frames=239 proof_t=3.50
+DONE rows=125 warnings=[] renders=267

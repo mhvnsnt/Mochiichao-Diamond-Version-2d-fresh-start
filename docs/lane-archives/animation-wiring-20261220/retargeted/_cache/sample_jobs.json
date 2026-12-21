@@ -1,0 +1,1562 @@
+[
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/14_01.bvh",
+  "kind": "bvh",
+  "cache": "bvh-14_01.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-punch-14-01",
+    "start": 1,
+    "end": 5595,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_20.bvh",
+  "kind": "bvh",
+  "cache": "bvh-144_20.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-punch-144-20",
+    "start": 1,
+    "end": 2271,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_13.bvh",
+  "kind": "bvh",
+  "cache": "bvh-144_13.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-punch-144-13",
+    "start": 1,
+    "end": 1947,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_11.bvh",
+  "kind": "bvh",
+  "cache": "bvh-135_11.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-karate-kick-135-11",
+    "start": 1,
+    "end": 2447,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_26.bvh",
+  "kind": "bvh",
+  "cache": "bvh-144_26.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-block-144-26",
+    "start": 1,
+    "end": 3348,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_07.bvh",
+  "kind": "bvh",
+  "cache": "bvh-144_07.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-block-144-07",
+    "start": 1,
+    "end": 2449,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/86_06.bvh",
+  "kind": "bvh",
+  "cache": "bvh-86_06.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-mixed-86-06",
+    "start": 1,
+    "end": 9940,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/144_20.fbx",
+  "kind": "fbx",
+  "cache": "fbx-144_20.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-punch-144-20",
+    "start": null,
+    "end": null,
+    "step": 1,
+    "fps": 30,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/144_13.fbx",
+  "kind": "fbx",
+  "cache": "fbx-144_13.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-punch-144-13",
+    "start": null,
+    "end": null,
+    "step": 1,
+    "fps": 30,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/86_01.fbx",
+  "kind": "fbx",
+  "cache": "fbx-86_01.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-mixed-86-01",
+    "start": null,
+    "end": null,
+    "step": 1,
+    "fps": 30,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/86_06.fbx",
+  "kind": "fbx",
+  "cache": "fbx-86_06.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-mixed-86-06",
+    "start": null,
+    "end": null,
+    "step": 1,
+    "fps": 30,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_05.bvh",
+  "kind": "bvh",
+  "cache": "bvh-144_05.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-front-kick-144-05",
+    "start": 1,
+    "end": 2787,
+    "step": 4,
+    "fps": 120,
+    "preview": 802
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/144_09.bvh",
+  "kind": "bvh",
+  "cache": "bvh-144_09.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-front-kick-144-09",
+    "start": 1,
+    "end": 3383,
+    "step": 4,
+    "fps": 120,
+    "preview": 1960
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_17.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-guard-13-17",
+    "start": 3176,
+    "end": 3296,
+    "step": 4,
+    "fps": 120,
+    "preview": 3236
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_04.bvh",
+  "kind": "bvh",
+  "cache": "bvh-135_04.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-front-kick-135-04",
+    "start": 1,
+    "end": 1317,
+    "step": 4,
+    "fps": 120,
+    "preview": 582
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_07.bvh",
+  "kind": "bvh",
+  "cache": "bvh-135_07.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-roundhouse-kick-135-07",
+    "start": 1,
+    "end": 1473,
+    "step": 4,
+    "fps": 120,
+    "preview": 443
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/17_10.bvh",
+  "kind": "bvh",
+  "cache": "bvh-17_10.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-punch-17-10",
+    "start": 1,
+    "end": 2784,
+    "step": 4,
+    "fps": 120,
+    "preview": 2160
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/143_23.bvh",
+  "kind": "bvh",
+  "cache": "bvh-143_23.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-punch-143-23",
+    "start": 1,
+    "end": 815,
+    "step": 4,
+    "fps": 120,
+    "preview": 227
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/135_09.bvh",
+  "kind": "bvh",
+  "cache": "bvh-135_09.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-punch-135-09",
+    "start": 1,
+    "end": 2151,
+    "step": 4,
+    "fps": 120,
+    "preview": 984
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/assets/free-pull-1/cmu-mocap/fighting/143_24.bvh",
+  "kind": "bvh",
+  "cache": "bvh-143_24.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-attack-knee-143-24",
+    "start": 1,
+    "end": 1006,
+    "step": 4,
+    "fps": 120,
+    "preview": 295
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh",
+  "kind": "bvh",
+  "cache": "bvh-cmu_55_02_lambada_loop.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cmu-dance-lambada",
+    "start": 1,
+    "end": 72,
+    "step": 1,
+    "fps": 24,
+    "preview": 36
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_26.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_26.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-wave-13-26",
+    "start": 1,
+    "end": 3029,
+    "step": 4,
+    "fps": 120,
+    "preview": 1350
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/18_10.bvh",
+  "kind": "bvh",
+  "cache": "bvh-18_10.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-reaction-anger-18-10",
+    "start": 1,
+    "end": 1806,
+    "step": 4,
+    "fps": 120,
+    "preview": 1522
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_14.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_14.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-reaction-laugh-13-14",
+    "start": 1,
+    "end": 2425,
+    "step": 4,
+    "fps": 120,
+    "preview": 1168
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/144_05.fbx",
+  "kind": "fbx",
+  "cache": "fbx-144_05.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-front-kick-144-05",
+    "start": 1,
+    "end": 697,
+    "step": 1,
+    "fps": 30,
+    "preview": 146
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/144_09.fbx",
+  "kind": "fbx",
+  "cache": "fbx-144_09.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-front-kick-144-09",
+    "start": 1,
+    "end": 846,
+    "step": 1,
+    "fps": 30,
+    "preview": 491
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/144_28.fbx",
+  "kind": "fbx",
+  "cache": "fbx-144_28.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-spin-144-28",
+    "start": 1,
+    "end": 572,
+    "step": 1,
+    "fps": 30,
+    "preview": 91
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/88_06.fbx",
+  "kind": "fbx",
+  "cache": "fbx-88_06.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-spin-kick-88-06",
+    "start": 1,
+    "end": 58,
+    "step": 1,
+    "fps": 30,
+    "preview": 21
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging/game/assets/anim/oss/community/90_05.fbx",
+  "kind": "fbx",
+  "cache": "fbx-90_05.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "fbx-attack-jump-kick-90-05",
+    "start": 1,
+    "end": 129,
+    "step": 1,
+    "fps": 30,
+    "preview": 71
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/02_01.bvh",
+  "kind": "bvh",
+  "cache": "bvh-02_01.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-walk-02-01",
+    "start": 1,
+    "end": 344,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/07_01.bvh",
+  "kind": "bvh",
+  "cache": "bvh-07_01.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-walk-07-01",
+    "start": 1,
+    "end": 317,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/02_03.bvh",
+  "kind": "bvh",
+  "cache": "bvh-02_03.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-run-02-03",
+    "start": 1,
+    "end": 174,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/140_06.bvh",
+  "kind": "bvh",
+  "cache": "bvh-140_06.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-idle-140-06",
+    "start": 1,
+    "end": 3563,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/140_07.bvh",
+  "kind": "bvh",
+  "cache": "bvh-140_07.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-idle-140-07",
+    "start": 1,
+    "end": 1236,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_05.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_05.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-sit-13-05",
+    "start": 1,
+    "end": 4404,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_01.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_01.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-sit-stand-13-01",
+    "start": 1,
+    "end": 2314,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_29.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_29.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-sit-stand-13-29",
+    "start": 1,
+    "end": 4593,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/18_08.bvh",
+  "kind": "bvh",
+  "cache": "bvh-18_08.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-talk-18-08",
+    "start": 1,
+    "end": 2087,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-cmu/13_09.bvh",
+  "kind": "bvh",
+  "cache": "bvh-13_09.bvh.json",
+  "bones": [
+   "Hips",
+   "LowerBack",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "clips": [
+   {
+    "id": "cj-drink-13-09",
+    "start": 1,
+    "end": 1103,
+    "step": 4,
+    "fps": 120,
+    "preview": null
+   }
+  ]
+ },
+ {
+  "file": "/home/hatch/workspace/mochiichao-work/western-heart-anims/staging-cape-jones/3d-assets/animation/mocap-sit/113_15.fbx",
+  "kind": "fbx",
+  "cache": "fbx-113_15.fbx.json",
+  "bones": [
+   "hip",
+   "abdomen",
+   "chest",
+   "neck",
+   "head",
+   "lCollar",
+   "lShldr",
+   "lForeArm",
+   "lHand",
+   "rCollar",
+   "rShldr",
+   "rForeArm",
+   "rHand",
+   "lThigh",
+   "lShin",
+   "lFoot",
+   "rThigh",
+   "rShin",
+   "rFoot"
+  ],
+  "clips": [
+   {
+    "id": "cj-sit-couch-113-15",
+    "start": 1,
+    "end": 239,
+    "step": 1,
+    "fps": 30,
+    "preview": 106
+   }
+  ]
+ }
+]
