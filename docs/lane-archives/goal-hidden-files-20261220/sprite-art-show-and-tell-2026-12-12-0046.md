@@ -1,0 +1,6 @@
+# Sprite Art show-and-tell — 2026-12-12 00:46 CST
+Compared with previous run 2026-12-12 00:36 CST.
+- NEW (non-sprite): PR #436 merged 2026-12-12T06:43:00Z (00:43 CST) "Title preset video object-contain: stop PRESS START cropping on wide screens", merge SHA 8bc88dc358c21c929a95e0dacce54362156a6763, 1 file +5/-2 (src/components/game/TitleStartScreen.tsx, modified), 0 sprite-art files, 0 file deletions. Main 64f78a4a -> 8bc88dc3 (verified live via GitHub API). Open PRs 14 unchanged (47,48,49,51,52,53,54,55,56,57,58,312,428,429; #428/#429 pending Mars).
+- Also since last run (autonomous lane, daily memory 00:40 CST): title re-playtest 3/3 PASS, PRESS START no longer cropped; new defect logo overlay covers PRESS START, tofu boxes by DIAMOND VERSION, background seam; phone-size playtest still owed. No full playable claim.
+- Sprite lane unchanged: lane files md5-identical (ad779cf0 453054 B; 420767fb 12879 B; 205caa19 82262 B), 0 new files in sprite-art/ + sprites-bake/ since 00:36 CST, bake unchanged dorowani 63, gabu 68, renders-v2 44, sheets-v2 56, v2-proof 67. No active workers (subagent list active=[]).
+- Owed unchanged: Phase A gated on Mars gate-definition decision (32/46 = 69% matrix; 46/46 distinct-art). No continuation spawned — would presume definition, and autonomous lane is already on title defects. NEXT-PLAN not triggered.

@@ -1,0 +1,221 @@
+sprites-2d blob count: 177
+sprites-2d all entries: 233
+sprites-2d on crystal-main blobs: 177
+  src/assets/sprites-2d/: fresh 177
+  src/assets/sprites/: fresh 8
+  src/assets/sprite-atlases/: fresh 534
+  public/assets/sprites-2d/: fresh 0
+  src/assets/walk-frames/: fresh 438
+all fresh paths containing 'sprites-2d': 177
+
+== src/assets/sprites/: 8 ==
+  crystal-main: match 2/8 = 25.00%  mismatch 2  missing 4
+      MISSING src/assets/sprites/gearkid/gearkid-back-cut.png
+      MISSING src/assets/sprites/gearkid/gearkid.manifest.json
+      MISSING src/assets/sprites/mechapion/mechapion-back-cut.png
+      MISSING src/assets/sprites/mechapion/mechapion.manifest.json
+      DIFF src/assets/sprites/dorowani/dorowani.manifest.json fresh eee838626bc2(2440) -> 17984090b592(1932)
+      DIFF src/assets/sprites/gabu/gabu.manifest.json fresh b8f4f0d7ce23(2370) -> fa2aabd07b9e(1884)
+  crystal-playable: match 2/8 = 25.00%  mismatch 2  missing 4
+      MISSING src/assets/sprites/gearkid/gearkid-back-cut.png
+      MISSING src/assets/sprites/gearkid/gearkid.manifest.json
+      MISSING src/assets/sprites/mechapion/mechapion-back-cut.png
+      MISSING src/assets/sprites/mechapion/mechapion.manifest.json
+      DIFF src/assets/sprites/dorowani/dorowani.manifest.json fresh eee838626bc2(2440) -> 17984090b592(1932)
+      DIFF src/assets/sprites/gabu/gabu.manifest.json fresh b8f4f0d7ce23(2370) -> fa2aabd07b9e(1884)
+  crystal-dojo1: match 2/8 = 25.00%  mismatch 2  missing 4
+      MISSING src/assets/sprites/gearkid/gearkid-back-cut.png
+      MISSING src/assets/sprites/gearkid/gearkid.manifest.json
+      MISSING src/assets/sprites/mechapion/mechapion-back-cut.png
+      MISSING src/assets/sprites/mechapion/mechapion.manifest.json
+      DIFF src/assets/sprites/dorowani/dorowani.manifest.json fresh eee838626bc2(2440) -> 17984090b592(1932)
+      DIFF src/assets/sprites/gabu/gabu.manifest.json fresh b8f4f0d7ce23(2370) -> fa2aabd07b9e(1884)
+  crystal-cover: match 2/8 = 25.00%  mismatch 2  missing 4
+      MISSING src/assets/sprites/gearkid/gearkid-back-cut.png
+      MISSING src/assets/sprites/gearkid/gearkid.manifest.json
+      MISSING src/assets/sprites/mechapion/mechapion-back-cut.png
+      MISSING src/assets/sprites/mechapion/mechapion.manifest.json
+      DIFF src/assets/sprites/dorowani/dorowani.manifest.json fresh eee838626bc2(2440) -> 17984090b592(1932)
+      DIFF src/assets/sprites/gabu/gabu.manifest.json fresh b8f4f0d7ce23(2370) -> fa2aabd07b9e(1884)
+
+== sprite-art/overworld/: 381 ==
+  crystal-main: match 381/381 = 100.00%  mismatch 0  missing 0
+  crystal-playable: match 381/381 = 100.00%  mismatch 0  missing 0
+  crystal-dojo1: match 381/381 = 100.00%  mismatch 0  missing 0
+  crystal-cover: match 381/381 = 100.00%  mismatch 0  missing 0
+
+== sprite-art/icons+vfx: 21 ==
+  crystal-main: match 21/21 = 100.00%  mismatch 0  missing 0
+  crystal-playable: match 21/21 = 100.00%  mismatch 0  missing 0
+  crystal-dojo1: match 21/21 = 100.00%  mismatch 0  missing 0
+  crystal-cover: match 21/21 = 100.00%  mismatch 0  missing 0
+
+== sprite-art/animation: 9078 ==
+  crystal-main: match 9078/9078 = 100.00%  mismatch 0  missing 0
+  crystal-playable: match 9078/9078 = 100.00%  mismatch 0  missing 0
+  crystal-dojo1: match 9078/9078 = 100.00%  mismatch 0  missing 0
+  crystal-cover: match 9078/9078 = 100.00%  mismatch 0  missing 0
+
+== pixiSheet.ts ==
+  fresh-main: bfd5fa3c79bcfc3f8295f128828857fccafd1616 size=5412
+  crystal-main: 2366884e943fbda130bee2dc693488437fb09280 size=2414
+  crystal-playable: bc3aee9077c3c3005816db819924689efd677d59 size=3815
+  crystal-dojo1: bc3aee9077c3c3005816db819924689efd677d59 size=3815
+  crystal-cover: bc3aee9077c3c3005816db819924689efd677d59 size=3815
+
+== dorowani walk/hurt (fresh-main paths with walk|hurt in name) ==
+  count 88
+  docs/title-lane-archive/staging/title-creatures-9-staging/src/assets/title/dorowani-walk-cutout.png fresh 02a4a58417ba(127859) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/3d-checkpoint-2026-10-26/rigged/dorowani/v2-fixed/previews/walk_front.png fresh 7a35ec1edfcb(217835) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/3d-checkpoint-2026-10-26/rigged/dorowani/v2-fixed/previews/walk_side.png fresh c40a6765a9c4(225864) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame00-cell00-use-these-new-edit-20261027.png fresh e88ca44137e7(5504) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame01-cell10-use-these-new-edit-20261027.png fresh d15d0e94e325(5985) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame02-cell06s-use-these-new-edit-20261027.png fresh 022f4f17253e(5915) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame03-down0-use-these-new-edit-20261027.png fresh fe0bf662ca0f(4680) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame04-down1-use-these-new-edit-20261027.png fresh 86511ccadcd6(4652) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame05-cell06s-use-these-new-edit-20261027.png fresh 022f4f17253e(5915) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame06-cell10-use-these-new-edit-20261027.png fresh d15d0e94e325(5985) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-frame07-cell00-use-these-new-edit-20261027.png fresh e88ca44137e7(5504) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/A-clean-use-these-new-edit/A_clean-use-these-new-edit-20261027.gif fresh 6accce96ea65(13681) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/B-clean-use-these-new-edit/B_clean-frame00-down0-use-these-new-edit-20261027.png fresh fe0bf662ca0f(4680) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/B-clean-use-these-new-edit/B_clean-frame01-down1-use-these-new-edit-20261027.png fresh 86511ccadcd6(4652) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/B-clean-use-these-new-edit/B_clean-frame02-cell06s-use-these-new-edit-20261027.png fresh 022f4f17253e(5915) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/B-clean-use-these-new-edit/B_clean-frame03-down1-use-these-new-edit-20261027.png fresh 86511ccadcd6(4652) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/B-clean-use-these-new-edit/B_clean-frame04-down0-use-these-new-edit-20261027.png fresh fe0bf662ca0f(4680) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/B-clean-use-these-new-edit/B_clean-use-these-new-edit-20261027.gif fresh 2b6a8704aab1(6079) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/BUILD-USE-THESE-20261027.py fresh 90fb2ff9082d(12665) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/C-clean-fixed-use-these-new-edit/C_clean_fixed-frame00-cell00-use-these-new-edit-20261027.png fresh e88ca44137e7(5504) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/C-clean-fixed-use-these-new-edit/C_clean_fixed-frame01-hurt_fixed-use-these-new-edit-20261027.png fresh 80239a61b618(4033) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/C-clean-fixed-use-these-new-edit/C_clean_fixed-frame02-cell10-use-these-new-edit-20261027.png fresh d15d0e94e325(5985) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/C-clean-fixed-use-these-new-edit/C_clean_fixed-frame03-cell00-use-these-new-edit-20261027.png fresh e88ca44137e7(5504) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/C-clean-fixed-use-these-new-edit/C_clean_fixed-use-these-new-edit-20261027.gif fresh 5cb8dd628eb9(7710) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/D-clean-use-these-new-edit/D_clean-frame00-cell10-use-these-new-edit-20261027.png fresh d15d0e94e325(5985) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/D-clean-use-these-new-edit/D_clean-frame01-cell06s-use-these-new-edit-20261027.png fresh 022f4f17253e(5915) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/D-clean-use-these-new-edit/D_clean-frame02-down0-use-these-new-edit-20261027.png fresh fe0bf662ca0f(4680) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/D-clean-use-these-new-edit/D_clean-frame03-cell06s-use-these-new-edit-20261027.png fresh 022f4f17253e(5915) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/D-clean-use-these-new-edit/D_clean-frame04-cell10-use-these-new-edit-20261027.png fresh d15d0e94e325(5985) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/D-clean-use-these-new-edit/D_clean-use-these-new-edit-20261027.gif fresh 565cdcb6ca35(8582) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/MANIFEST-use-these-new-edit-20261027.json fresh 8396c78b3c78(9571) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/README-USE-THESE-NEW-EDIT-20261027.md fresh 1001dcd9910a(969) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/hurt-use-these-new-edit/dorowani_hurt_fixed_lightblue-20261026-use-these-new-edit-20261027.png fresh 80239a61b618(4033) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/pivot-2d-20261026/dorowani/dorowani-hurt-pivot-2d-20261026.gif fresh cf35721815c8(30668) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/expanded-scope/pivot-2d-20261026/dorowani/dorowani-hurts-pivot-2d-20261026-CARRY.gif fresh cdbbac2ce066(142832) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/hurt/dorowani/dorowani.hurt.json fresh 59194e86c96c(1907) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/hurt/dorowani/dorowani_hurt_cell_00.png fresh bbd95de0867c(4567) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/animation/hurt/dorowani/media-generation-dorowani-hurt-v1-0-2ecf7d88-3542-4a13-9eec-e17ad88b3ef5.png fresh 3e61d3c83f17(748380) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/overworld/dorowani.walk.json fresh c2067fdb77b4(3221) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/overworld/walk/dorowani/dorowani_walk_down_transform_step1.png fresh 179230acabb7(4943) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/overworld/walk/dorowani/dorowani_walk_left_transform_step1.png fresh 0219ac3f7c52(4305) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/overworld/walk/dorowani/dorowani_walk_left_transform_step2.png fresh b81c925d6d4d(4305) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/overworld/walk/dorowani/dorowani_walk_right_stand.png fresh cb38a02a63e9(5507) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/overworld/walk/dorowani/dorowani_walk_up_transform_step1.png fresh 4432bb7c9ea5(4311) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani.walk.json fresh 8383289cdbd1(1637) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_down_0.png fresh 52654b68d3d4(5493) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_down_1.png fresh 276004c7f9a9(5520) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_left_0.png fresh 369a66f0a45e(6070) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_left_1.png fresh 21a923e9b1e3(6292) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_right_0.png fresh bf70ef1e9743(6061) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_right_1.png fresh 3fa8f87b08f5(6328) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_up_0.png fresh 5b2d8b5e9b6a(5601) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/dorowani_walk_up_1.png fresh f9a3d497a687(5465) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/media-generation-dorowani-walk-v1-0-5c349c1a-1993-4e79-a0c4-254083bb1434.webp fresh 1f3468cdc649(223872) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/media-generation-dorowani-walk-v1-1792976085.json fresh f9b189426e68(631) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprite-art/walk-frames/dorowani/media-generation-last-upload-handles.json fresh e11b34c19702(47) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_front_00_2d-use-these-new-edit.png fresh a54d2aee72a7(4685) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_front_01_2d-use-these-new-edit.png fresh 92fc4ccc6689(5880) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_front_02_2d-use-these-new-edit.png fresh 2fa331f9673b(4658) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_front_03_2d-use-these-new-edit.png fresh 92fc4ccc6689(5880) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_front_strip_2d-use-these-new-edit.png fresh 7297e20173e8(7530) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_side_00_2d-use-these-new-edit.png fresh db6e970e81d5(4057) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_side_01_2d-use-these-new-edit.png fresh 5b3dc757c9f7(5465) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_side_02_2d-use-these-new-edit.png fresh 4823fc28e757(4026) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_side_03_2d-use-these-new-edit.png fresh 5b3dc757c9f7(5465) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/dorowani_walk_side_strip_2d-use-these-new-edit.png fresh dce0b60c3ac7(7263) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/sprite-atlases/animation/hurt/dorowani/dorowani.animation-reconciled.json fresh 2eb97866aa17(1582) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/sprite-atlases/animation/hurt/dorowani/dorowani.hurt.json fresh 2003250f5645(2021) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/sprite-atlases/animation/hurt/dorowani/dorowani_hurt_cell_00.png fresh bbd95de0867c(4567) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/title/dorowani-walk-cutout.png fresh d73eb2264ca1(123418) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani-walkfix.walk.json fresh d08dbf5d2586(1389) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_down_0_downgap-20261026.png fresh 394ffaf8b081(4682) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_down_1_downgap-20261026.png fresh fe825edba33f(4655) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_left_0_rebuilt-20261026.png fresh db6e970e81d5(4057) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_left_1_rebuilt-20261026.png fresh d468bfb89749(4026) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_right_0_rebuilt-20261026.png fresh d144094473d7(4533) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_right_1_rebuilt-20261026.png fresh e6a0b52d171f(4520) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_up_0_rebuilt-20261026.png fresh 078c118116e0(4117) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani-walkfix-20261026/dorowani_walk_up_1_rebuilt-20261026.png fresh cbc440ea4081(4095) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani.walk.json fresh 8383289cdbd1(1637) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_down_0.png fresh 52654b68d3d4(5493) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_down_1.png fresh 276004c7f9a9(5520) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_left_0.png fresh 369a66f0a45e(6070) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_left_1.png fresh 21a923e9b1e3(6292) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_right_0.png fresh bf70ef1e9743(6061) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_right_1.png fresh 3fa8f87b08f5(6328) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_up_0.png fresh 5b2d8b5e9b6a(5601) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+  src/assets/walk-frames/dorowani/dorowani_walk_up_1.png fresh f9a3d497a687(5465) :: crystal-main:MATCH crystal-playable:MATCH crystal-dojo1:MATCH crystal-cover:MATCH
+
+== dorowani/gabu sprite manifests ==
+  src/assets/sprites/dorowani/dorowani.manifest.json: eee838626bc20d5080287b794639892b50de7b98 size=2440
+      crystal-main: 17984090b59243051792577ab3a763a3dec70aef size=1932 DIFF
+      crystal-playable: 17984090b59243051792577ab3a763a3dec70aef size=1932 DIFF
+      crystal-dojo1: 17984090b59243051792577ab3a763a3dec70aef size=1932 DIFF
+      crystal-cover: 17984090b59243051792577ab3a763a3dec70aef size=1932 DIFF
+  src/assets/sprites/gabu/gabu.manifest.json: b8f4f0d7ce23c34c781bb9944bc1e99957d9470f size=2370
+      crystal-main: fa2aabd07b9e736fc8120cd1ff7808ec91023087 size=1884 DIFF
+      crystal-playable: fa2aabd07b9e736fc8120cd1ff7808ec91023087 size=1884 DIFF
+      crystal-dojo1: fa2aabd07b9e736fc8120cd1ff7808ec91023087 size=1884 DIFF
+      crystal-cover: fa2aabd07b9e736fc8120cd1ff7808ec91023087 size=1884 DIFF
+  src/assets/sprite-atlases/dorowani/dorowani.manifest.locked.json: 3459df546d9e988695ee587fb27d4f4895d19448 size=4997
+      crystal-main: 092581e5d44cff50b62e26391273cb7a9e45ac69 size=4361 DIFF
+      crystal-playable: 092581e5d44cff50b62e26391273cb7a9e45ac69 size=4361 DIFF
+      crystal-dojo1: 092581e5d44cff50b62e26391273cb7a9e45ac69 size=4361 DIFF
+      crystal-cover: 092581e5d44cff50b62e26391273cb7a9e45ac69 size=4361 DIFF
+  src/assets/sprite-atlases/gabu/gabu.manifest.locked.json: fbf2f28f5f0be004e96e9796163de76c973455ba size=6871
+      crystal-main: 5233491f4a0d7cec14305c9c74f972782afea905 size=6177 DIFF
+      crystal-playable: 5233491f4a0d7cec14305c9c74f972782afea905 size=6177 DIFF
+      crystal-dojo1: 5233491f4a0d7cec14305c9c74f972782afea905 size=6177 DIFF
+      crystal-cover: 5233491f4a0d7cec14305c9c74f972782afea905 size=6177 DIFF
+
+== gearkid/mechapion back-cut PNGs ==
+  src/assets/sprites/gearkid/gearkid-back-cut.png: cdfe0f1f03a03713ec804f95455e58192932990a size=78763
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT
+  src/assets/sprites/mechapion/mechapion-back-cut.png: 59e7e2754edbc696c366342043e21de03db3191d size=155124
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT
+  src/assets/sprites/gearkid/gearkid.manifest.json: 58cf93ed3e94a0ef4738ada0f9a915f514fcdb90 size=679
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT
+  src/assets/sprites/mechapion/mechapion.manifest.json: 0520f9c01e13db4faf5afa46fa4ad8f574c75541 size=676
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT
+
+== backSpriteGate wiring ==
+  src/lib/backSpriteGate.ts: ABSENT on fresh-main
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT
+  src/lib/backSpriteGate.test.ts: b0ceb555875a8b90c7082c24c2259a6c6a5a8188 size=20774
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT
+  src/lib/spriteSheets.ts: 90a1c77fccbb92b933d9fb423196ce10d2367343 size=32495
+      crystal-main: 7c32b745083045b1c1a0472f7769b564281a7c5c size=28180 DIFF
+      crystal-playable: 7c32b745083045b1c1a0472f7769b564281a7c5c size=28180 DIFF
+      crystal-dojo1: 7c32b745083045b1c1a0472f7769b564281a7c5c size=28180 DIFF
+      crystal-cover: 7c32b745083045b1c1a0472f7769b564281a7c5c size=28180 DIFF
+  src/lib/spriteSheets.test.ts: 5cb82ffa74503d27e3ea4a955c1456384d73d6d8 size=4422
+      crystal-main: ABSENT
+      crystal-playable: ABSENT
+      crystal-dojo1: ABSENT
+      crystal-cover: ABSENT

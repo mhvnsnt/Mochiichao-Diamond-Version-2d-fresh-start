@@ -1,0 +1,13 @@
+# Sprite Art show-and-tell — 09:26 CST check, 2026-11-13
+
+## Verdict: NO sprite change since 09:16 CST check — stayed silent in lane on sprite work. One cross-lane change: QUOTA #47 CLOSED by the two-probe-pair standard (see below).
+
+## Verified this run (firsthand)
+- Live main head (GitHub API, custom.github-api `read`): 02c1178570b4707c28e7982f97ecb7cabba8d3c3 — "Merge pull request #425 from mhvnsnt/feature/story-flag-engine-20261113" (Story-flag engine for WorldEngine exits, Regions 3-5 inter-region gates), 2026-11-13T14:33:34Z (= 08:33:34 CST). Parent 60bccfa4. Unchanged since 09:16.
+- Open PRs: 13, same set as 09:16: [426, 312, 58, 57, 56, 55, 54, 53, 52, 51, 49, 48, 47]. No new sprite PR; PRs #408/#409 (Reaperdile/Stormtalon walk-manifest fixes) remain absent from the open list — no change.
+- Local files: 0 files modified in sprite-art/ or sprites-bake/ since 09:16 CST (find -newermt empty). Lane log mtime 2026-11-13 07:11 UTC unchanged (last entry 2026-11-11 ~22:52 CST Stormtalon PR #409). Checkpoints unchanged (CHECKPOINT-V2-VERIFICATION.md 2026-10-27, CHECKPOINT-COORDINATOR.md 2026-10-26).
+- Bake/render counts identical to 09:16: sprite-art webp 250, sprites-bake PNG 534, rigged PNG 206, sheets-rigged PNG 127 (dorowani renders 27/27, gabu 31/31, v2-proof 67).
+- No Blender running (pgrep match was my own shell). No sprite-lane worker running. Only active worker is autonomous-continue agent fa34da6d (run 38efde31, Regions 3-5 NPC wiring PR narrow continuation, non-sprite, running ~17 min at check time).
+- QUOTA #47 CLOSED 2026-11-13 ~09:27 CST (this run, two consecutive OK probe pairs, same standard as #46's 07:33 closure): pair 1 ~09:27 CREATE_OK (probe-0926.txt) + APPEND_OK (probe-0757b.txt); pair 2 ~09:28 CREATE_OK (probe-0926b.txt) + APPEND_OK (probe-0757b.txt). Tripped ~07:48-07:50, held creates-only through the 09:16 check (CREATE_FAIL then). Home 75%, 38G free — file-count quota, not space. CAVEAT (same as #46): probe pairs prove small writes, not bulk capacity — a 1 MB create / npm-scale write is NOT proven by this; A1 cleanup is still the durable unblocker. Do not treat this as proven bulk capacity.
+- No continuation spawned: owed sprite items remain blocked on Mars decisions (Razorgater/Kittember eye colours, starter evolution naming set, Phase A walk-gate definition); Wispkin v1-as-main restore already verified done 2026-11-09. Quota closure removes the staging block but creates no new spawnable item.
+- Cross-lane note (unchanged from 09:16, deploy-watch lane's finding, recorded here only): daily repo/deploy watch browser check 09:10 CST found https://mochiichao-fresh-start.netlify.app/ paused — "Site not available / This site was paused as it reached its usage limits." No sprite-lane action.

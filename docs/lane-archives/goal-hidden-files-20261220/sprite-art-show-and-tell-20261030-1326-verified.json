@@ -1,0 +1,89 @@
+{
+ "main": "a6b79abf7f5c4dab2a15d2dcc89362e8e079c5ba",
+ "tree_entries": 21553,
+ "sprites_2d_paths": 233,
+ "open": [
+  {
+   "n": 47,
+   "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "head": "ccc86b372ff038ae5cdc14278a55fc0bf8fe6f81"
+  },
+  {
+   "n": 6,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "1a3b06fd1824d5c0466aa14e0e2e31c960295088"
+  },
+  {
+   "n": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "1a9dd5077ff9b14640680989e432a98d27d0ec12"
+  },
+  {
+   "n": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "4120551a066812835c78ee89afbdb2d04a8a699b"
+  }
+ ],
+ "closed_recent": [
+  {
+   "n": 4,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "merged_at": "2026-10-30T18:25:01Z",
+   "updated_at": "2026-10-30T18:26:22Z"
+  },
+  {
+   "n": 5,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "merged_at": "2026-10-30T18:23:04Z",
+   "updated_at": "2026-10-30T18:24:22Z"
+  },
+  {
+   "n": 10,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "merged_at": "2026-10-30T18:20:50Z",
+   "updated_at": "2026-10-30T18:21:18Z"
+  },
+  {
+   "n": 46,
+   "title": "Land local-only piles: core moves data, editor backups, EP01 script + Tier-2 templates",
+   "merged_at": "2026-10-30T17:58:23Z",
+   "updated_at": "2026-10-30T17:59:46Z"
+  },
+  {
+   "n": 12,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "merged_at": "2026-10-30T17:54:13Z",
+   "updated_at": "2026-10-30T17:54:14Z"
+  },
+  {
+   "n": 11,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "merged_at": "2026-10-30T17:53:04Z",
+   "updated_at": "2026-10-30T17:53:04Z"
+  },
+  {
+   "n": 9,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "merged_at": "2026-10-30T17:52:37Z",
+   "updated_at": "2026-10-30T17:52:37Z"
+  },
+  {
+   "n": 8,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "merged_at": "2026-10-30T17:52:23Z",
+   "updated_at": "2026-10-30T17:52:23Z"
+  },
+  {
+   "n": 7,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "merged_at": "2026-10-30T17:51:44Z",
+   "updated_at": "2026-10-30T17:51:44Z"
+  },
+  {
+   "n": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "merged_at": "2026-10-30T17:51:27Z",
+   "updated_at": "2026-10-30T17:51:27Z"
+  }
+ ]
+}
