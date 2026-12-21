@@ -1,0 +1,2 @@
+sprite-art show-and-tell probe 0516a 2026-12-05 create
+append ok

@@ -1,0 +1,2 @@
+probe 0426 create+append test
+probe 0426 append ok

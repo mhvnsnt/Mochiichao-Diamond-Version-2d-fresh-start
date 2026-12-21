@@ -1,0 +1,3 @@
+run0555-2780 probe A line1
+run0555-2780 probe A line2 appended
+run0555-2780 probe A line3 second-append

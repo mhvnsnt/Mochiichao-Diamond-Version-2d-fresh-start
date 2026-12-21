@@ -1,0 +1,2 @@
+sprite-art-probe-1046a create
+sprite-art-probe-1046a append

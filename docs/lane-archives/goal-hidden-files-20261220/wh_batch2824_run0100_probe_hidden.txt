@@ -1,0 +1,2 @@
+gate probe run0100 create hidden_files
+gate probe run0100 append hidden_files

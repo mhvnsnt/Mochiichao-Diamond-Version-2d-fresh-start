@@ -1,0 +1,2 @@
+sprite-art probe 0836a create
+sprite-art probe 0836a create-append

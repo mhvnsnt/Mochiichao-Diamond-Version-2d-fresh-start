@@ -1,0 +1,2 @@
+sprite-art probe 0556: hidden_files create OK
+sprite-art probe 0556 append OK

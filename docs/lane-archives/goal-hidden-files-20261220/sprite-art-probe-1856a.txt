@@ -1,0 +1,2 @@
+[PROBE 1856a] sprite-art show-and-tell 18:56 CST gate create
+[PROBE 1856b] append check 18:56 CST

@@ -1,0 +1,2 @@
+ui-art probe 1008a FULL-OK check
+append check 1008a

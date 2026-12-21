@@ -1,0 +1,3 @@
+run2732 probe B create 2026-11-28 02:15 CST
+run2732 probe B append1
+run2732 probe B append2 tail-OK-B

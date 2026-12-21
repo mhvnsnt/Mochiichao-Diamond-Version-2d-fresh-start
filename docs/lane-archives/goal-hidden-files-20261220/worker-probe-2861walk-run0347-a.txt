@@ -1,0 +1,2 @@
+probe 2861-walk run0347 hidden a create
+probe 2861-walk run0347 hidden a append

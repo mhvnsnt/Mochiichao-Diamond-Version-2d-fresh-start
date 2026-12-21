@@ -1,0 +1,2 @@
+probe
+15:30 check-only run: main 76adf22d unchanged, 12 open PRs, Pages 404 (curl + live browser 15:24), no workers in flight, home writes OK, reports sent to main + Human lane.

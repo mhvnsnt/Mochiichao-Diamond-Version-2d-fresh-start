@@ -1,0 +1,2 @@
+sprite-art 0826 probe hidden create
+sprite-art 0826 probe hidden append

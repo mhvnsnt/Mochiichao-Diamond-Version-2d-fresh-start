@@ -1,0 +1,3 @@
+run0507-2770 gate probe hidden_files create
+run0507-2770 gate probe hidden_files append1
+run0507-2770 gate probe hidden_files append2

@@ -1,0 +1,2 @@
+[WORKER PROBE 2481a] 2481 CST home-write check
+[WORKER PROBE 2481a] append OK

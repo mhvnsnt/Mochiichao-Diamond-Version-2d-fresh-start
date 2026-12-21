@@ -1,0 +1,2 @@
+probe-2526 hidden_files gate
+probe-2526 append 2
