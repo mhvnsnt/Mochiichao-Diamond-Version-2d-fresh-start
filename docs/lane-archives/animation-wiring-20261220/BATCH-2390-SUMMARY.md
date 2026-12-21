@@ -1,0 +1,12 @@
+# BATCH 2390 — upstream check + local re-verification (2026-11-18 ~04:20 CST)
+
+- Upstream: **359th consecutive upstream-identical check**, md5 `81dbbd3cfd32687a2368223b52f7932b`, all 6 dirs identical vs 2389 (name/sha/size/type). Entry counts unchanged: western-heart anims/show/cape-jones 13, cmu-mocap/fighting 16, game/assets/anim/oss/community 11, cape-jones mocap-cmu 15, mocap-sit 2, AshLane UAL 5.
+- Manifest: md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview. Counts identical to 2367–2389.
+- Loader PASS: `hidden_files/wh_batch2390_loader_check.mts` (node v24.22.1) — idle → quat-idle, attack-punch → quat-attack-punch, sit-couch → cj-sit-couch-113-15, guard → cmu-guard-13-17, dance → cmu-dance-lambada; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; vocab 83. Same resolutions as 2367–2389.
+- Eye-check RUN PASS: `previews/b5-run-0203-88-side.png` (sha256 `f181f997…`, 332,679 B) — side-view FK stick render, mid-stride run: one leg extended forward with toe down, one leg trailing with bent knee, arms bent and pumping, torso leaning slightly forward. Distinct from walk (upright, foot flat, 2389), idle (feet planted), guard (fists up), dance (arms wide). Viewed firsthand.
+- GitHub state (Mochiichao repo, verified 04:19–04:20 by this run): main head UNCHANGED — `76adf22d` (PR #427, 2026-11-13T16:43:40Z), open PRs still 12, same set [47,48,49,51,52,53,54,55,56,57,58,312]. Pages API returns 404 (not enabled), same as before; restore decision still pending Mars (asked 2026-11-17 21:28 CST).
+- Collapse EVENT 22 — corrected record adopted (onset (02:37:59, 02:38:5x], block ~1h33m–1h35m, clearance ~04:11–04:13 via reboot #17). Reboot #17 holding (uptime 8 min at run end); disk 37G free / 76%.
+- Gate probes 0420a/b FULL-OK (create + append, tail-verified, home root + hidden_files); cleaned after verification.
+- No workers spawned; no PR batch started; no push; no new files pulled. All batch-2390 records landed on home.
+- Next: batch 2391, eye-check DANCE (`previews/b2-dance-lambada-36.png`); scripts pre-authored on home (`hidden_files/wh_batch2391_check_run.py`, PREV head 2390, py_compile OK; loader check copied).
+- Still owed from event-21 arc (other parents' items, not started here): (a) HF [2692]-[2720] reconstruction, (b) daily-log event-21 entries reconstruction. Record gap noted: BATCH-2374/2375/2377/2379/2381/2382 summaries still missing on home.

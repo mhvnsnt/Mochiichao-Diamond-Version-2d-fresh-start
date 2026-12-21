@@ -1,0 +1,23 @@
+# BATCH 2502 — RUN — PASS (re-run + land, collapse event 38 clearance)
+
+- **Batch:** 2502 RUN — **446th home-landed / 475th consecutive**
+- **Run:** 2026-11-19 ~16:07–16:10 CST (22:07–22:10 UTC), LAND run (home writes working). Full re-run from upstream: batch 2502 was already run once as CHECK-ONLY during event 36 (summary /tmp only, per parent); that /tmp record was destroyed by the reboot #31 /tmp wipe, so it was re-run fully and landed on home. Rotation: 2501 IDLE -> 2502 RUN. Check scripts adapted on home from the 2501 scripts (`wh_batch2502_check_run.py`, `wh_batch2502_loader_check.mts`, `gh_check_2502.py` copied + adapted; run added to the loader's resolved-actions loop; script docstring corrected to event 38 / reboot #33 / 2502 RUN). DIRS line verified by hand before running (cape-jones sit dir `3d-assets/animation/mocap-sit` intact, no mocap-walk rewrite — the 2500 lesson).
+- **Collapse event 38:** CLEARED via VM reboot #33 (boot Nov 19 22:00 UTC, still current). Parent gate probes FULL-OK ~16:02 CST; worker probes 2502a/b FULL-OK this run (see below). Disk 76% used, 37G free; /tmp 1% used.
+
+## Step results (all PASS, verified firsthand)
+
+1. **Duplicate check — PASS.** No `BATCH-2502-SUMMARY.md` existed in `western-heart-anims/` or `/tmp` before this run (checked first); re-checked immediately before writing (~22:10 UTC) — still absent. No other 2502 worker running (`ps` clean). New file written by this run only.
+2. **Gate probes — PASS.** `hidden_files/wh_batch2502_gate_a.txt` create rc=0 + append rc=0, tails verified by read-back (own firsthand lines 2026-11-19T22:08:40Z); `hidden_files/wh_batch2502_bulk.txt` 5,536 B bulk write rc=0.
+3. **Upstream re-list — PASS.** `hidden_files/wh_batch2502_check_run.py` rc=0. Fresh upstream JSON `hidden_files/wh_batch2502_fresh_upstream.json`, md5 `81dbbd3cfd32687a2368223b52f7932b` — identical to `wh_batch2501_fresh_upstream.json` (unchanged). Counts 13/16/11/15/2/5, ALL 6 DIRS IDENTICAL vs `wh_batch2501_fresh_upstream.json` (name/sha/size/type).
+4. **Manifest + staging + previews — PASS.** Manifest `wiring-manifest.json` md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired — identical to 2501. Staging 58 files / 115,629,453 B — identical to 2501. Previews 205 files — identical to 2501. 0 missing staged_path, 0 missing preview. No differences from 2501.
+5. **Loader check — PASS.** `hidden_files/wh_batch2502_loader_check.mts` via bun, EXIT 0. Vocab 83. idle / walk / run / attack-punch / sit / sit-couch / guard / dance all resolve; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; attack-punch pendingReason null. `run` resolves to `quat-run`, clip `Sprint_Loop`, preview `previews/run.png`, verification `verified-direct-preview`, frames `0-16`, notes "Forward-leaning sprint stride. Jog_Fwd_Loop not wired (not previewed)."
+6. **Eye-check RUN — PASS firsthand.** Loader-named `run` preview `previews/run.png`, md5 `448f38ba530accb837cbf80d920beece`, 375,270 B, 640x640 RGBA. Orange mannequin figure in a forward-leaning sprint stride on a light grey floor plane, three-quarter front view: torso pitched forward, head bowed, one leg driving forward with the foot off the ground plane, the other leg trailing back with the foot lifted, arms bent and pumping at the sides with fists clenched near chest/hip. Unambiguously running — not idle (legs split in stride, feet off the ground, torso leaned), not walk (deep forward lean, both feet airborne, bent-arm pump), not sit (standing/airborne, hips high), not guard (no fists raised in front of face), not dance (no raised arm or hip step), not attack-punch (no fist extended forward).
+7. **GitHub + Pages — PASS (state unchanged).** `hidden_files/gh_check_2502.py` rc=0. Main head `76adf22d` (PR #427 merge, 2026-11-13T16:43:40Z). 13 open PRs [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428] — same as 2501. Pages API 404 (not enabled, same as before). Live site text-fetch only: fresh-start Pages HTTP 404, Netlify mochiichao-fresh-start.netlify.app HTTP 503 (paused/usage-exceeded, same as before). **Pages/site still down.** PR #428 ("Docs: sourcing rule", Mars, 2026-11-19) noted ONLY — NOT merged, NOT adopted (conflicts with the standing no-commercial-files / no-leaked-source boundary; needs Mars's direct confirmation). No browser task started.
+
+## What was NOT done
+
+- No push, no PR, no merge, no Pages rebuild, no force-push, no deletions, no hand edits to sheets. Check + re-run + land only. Batch 2503 NOT started.
+
+## Next
+
+- **Next batch: 2503 ATTACK-PUNCH** (447th home-landed / 476th consecutive if it lands). Re-land queue after this batch: 2503–2530 = 28 batches. 2531–2536 remain UNVERIFIED — do not adopt as passed without a summary.

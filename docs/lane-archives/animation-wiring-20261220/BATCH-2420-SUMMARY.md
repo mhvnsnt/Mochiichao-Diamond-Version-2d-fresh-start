@@ -1,0 +1,12 @@
+# Batch 2420 summary — animation-wiring check-only (2026-11-18 ~16:57-17:02 CST)
+
+- Upstream check (6 dirs, GitHub Contents API): entry counts 13/16/11/15/2/5; md5 81dbbd3cfd32687a2368223b52f7932b; ALL 6 DIRS IDENTICAL vs 2419. Consecutive-count lineage: 384th home-landed / 393rd (md5 chain incl. /tmp-only during-block runs).
+- Local re-verification: manifest md5 a0ae2efdfd3e18ffa7ce28066f7a1baf, 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview.
+- Loader check (wh_batch2420_loader_check.mts, bun): PASS, same resolutions as 2367-2419 (idle quat-idle, attack-punch quat-attack-punch, sit-couch cj-sit-couch-113-15, guard cmu-guard-13-17, dance cmu-dance-lambada; intro/attack-kick null; vocab 83).
+- Eye-check WALK PASS firsthand: previews/walk.png, md5 2cadfb9aca0e68e8d3acdf7b2654cd9b, 378,836 B — Quaternius rigged figure mid-stride: one leg forward extended with foot off the ground plane, one leg back, arms swinging at sides, torso upright — a walk stride, not a stand, run, or idle, matching the manifest note (quat-walk, Walk_Loop, frames 0-32).
+- GitHub check (gh_check_2420.py, live API): main head 76adf22d (PR #427, 2026-11-13T16:43:40Z), open PRs 12 same set [47,48,49,51,52,53,54,55,56,57,58,312], Pages API 404 (not enabled). No new live-browser re-check this run — Pages 404 was confirmed by live browser at 12:48 and by fetch at ~14:35, and head/PRs/Pages API are unchanged since. Restore decision still pending Mars (asked 2026-11-17 21:28 CST).
+- Gate: attempt-33 gate OPEN — probe 2420a create+append FULL-OK, tail-verified 22:58Z; home writes working post-clearance; disk 37G free / 76%. No quota recurrence this run.
+- Scripts: 2420 scripts pre-authored on home by the 2419 run (check_run / loader_check / gh_check), ran as-is this run; no re-authoring needed.
+- No push, no PR, no new files pulled, no workers spawned. Check-only run.
+- Records landed on home: wh_batch2420_fresh_upstream.json (8,196 B), wh_batch2420_check_run.py, wh_batch2420_loader_check.mts, gh_check_2420.py, wh_probe_2420a.txt (38 B, gate evidence, kept) (hidden_files), BATCH-2420-SUMMARY.md (western-heart-anims), run-log-20261118-1657.md (hidden_files), daily-log entry.
+- Next: batch 2421, eye-check IDLE (previews/idle.png) — rotation SIT→WALK→IDLE→RUN→ATTACK-PUNCH→DANCE→GUARD. Scripts pre-authored (wh_batch2421_check_run.py py_compile OK, PREV head 2420; loader check + gh_check copied).

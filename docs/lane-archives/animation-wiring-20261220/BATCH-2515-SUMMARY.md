@@ -1,0 +1,25 @@
+# BATCH 2515 — IDLE — PASS (re-run + land, collapse event 40 clearance)
+
+- **Batch:** 2515 IDLE — **459th home-landed / 488th consecutive**
+- **Run:** 2026-11-19 ~20:11–20:13 CST (2026-11-20 02:11–02:13 UTC), LAND run (home writes working). Full re-run from upstream: batch 2515 was already run once as CHECK-ONLY during event 40 (summary /tmp only, 12,754 B md5 `17fa12ef`, per parent); that /tmp record was destroyed by the reboot #35 /tmp wipe, so it was re-run fully and landed on home. Rotation: 2514 WALK -> 2515 IDLE. Check scripts adapted on home from the 2514 scripts (`wh_batch2515_check_run.py`, `wh_batch2515_loader_check.mts`, `gh_check_2510.py` reused — batch-generic; idle already in the loader's resolved-actions loop; script docstring corrected to event 40 / reboot #35 / 2515 IDLE, and the sed-introduced `os.idle(` typo fixed back to `os.walk(`).
+- **Collapse event 40:** CLEARED via VM reboot #35 (boot Nov 20 02:02 UTC, still current). Parent gate probes 2010a/b FULL-OK ~20:09 + 5,500 B bulk write rc=0; worker probes 2012a/b FULL-OK this run (see below). Disk 75% used, 38G free; /tmp OK. (MEMORY.md event-40 entry landed during this run — external update, noted, not re-litigated.)
+- **Anchor:** BATCH-2514-SUMMARY.md on home, 4,946 B, md5 `9db6f4ebad7ed219562342184ce44e9b` (verified firsthand this run).
+- **Numbering note:** Settled record followed — 2514 WALK landed, next is 2515 IDLE (parent settled record this run). No re-litigation of numbering or the lane-parent adjudication dispute in this run.
+
+## Step results (all PASS, verified firsthand)
+
+1. **Duplicate check — PASS.** No `BATCH-2515-SUMMARY.md` existed in `western-heart-anims/` or `/tmp` before this run (checked first); re-checked immediately before writing (~02:12 UTC) — still absent. No other 2515 worker running (`ps` clean). New file written by this run only.
+2. **Gate probes — PASS.** `~/gate-probe-2012a.txt` (home-root) create rc=0 + append rc=0, content read back (own firsthand lines 2026-11-19 20:12 CST); `hidden_files/gate-probe-2012b.txt` create rc=0 + append rc=0; `hidden_files/wh_batch2515_bulk.txt` 5,500 B bulk write rc=0, md5 `aea4136523edd9484b1cd6bf5f95a022`. Boot Nov 20 02:02 UTC (reboot #35) verified by `who -b`.
+3. **Upstream re-list — PASS.** `hidden_files/wh_batch2515_check_run.py` rc=0. Fresh upstream JSON `hidden_files/wh_batch2515_fresh_upstream.json`, md5 `81dbbd3cfd32687a2368223b52f7932b` — identical to `wh_batch2514_fresh_upstream.json` (unchanged). Counts 13/16/11/15/2/5, ALL 6 DIRS IDENTICAL vs `wh_batch2514_fresh_upstream.json` (name/sha/size/type).
+4. **Manifest + staging + previews — PASS.** Manifest `wiring-manifest.json` md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired — identical to 2514. Staging 58 files / 115,629,453 B — identical to 2514. Previews 205 files — identical to 2514. 0 missing staged_path, 0 missing preview. No differences from 2514.
+5. **Loader check — PASS.** `hidden_files/wh_batch2515_loader_check.mts` via bun, EXIT 0. Vocab 83. idle / walk / run / attack-punch / sit / sit-couch / guard / dance all resolve; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; attack-punch pendingReason null. `idle` resolves to `quat-idle`, clip `Idle_Loop`, preview `previews/idle.png`, verification `verified-direct-preview`, frames `0-60`, notes "Standing idle, arms relaxed."
+6. **Eye-check IDLE — PASS firsthand.** Loader-named `idle` preview `previews/idle.png`, md5 `7805f8f2dfd9ce1098ca8c436e633457`, 379,394 B, 640x640 RGBA. Orange mannequin render, three-quarter front view, standing upright: both feet planted on the ground plane, legs together (no stride), arms relaxed at sides with hands loosely closed, head slightly tilted forward, torso upright. Unambiguously idle — not walk (no stride, both feet planted), not run (upright torso, no forward lean, no sprint arm pump), not sit (standing, hips high), not guard (no fists at face), not dance (no raised arm / hip step), not attack-punch (no fist extended forward).
+7. **GitHub + Pages — PASS (state unchanged).** `hidden_files/gh_check_2510.py` rc=0. Main head `76adf22d` (PR #427 merge, 2026-11-13T16:43:40Z). 13 open PRs [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428] — same as 2514. Pages API 404 (not enabled, same as before). Live site text-fetch per parent ~20:10: fresh-start Pages HTTP 404. **Pages/site still down.** PR #428 ("Docs: sourcing rule", Mars, 2026-11-19) noted ONLY — NOT merged, NOT adopted (conflicts with the standing no-commercial-files / no-leaked-source boundary; needs Mars's direct confirmation). No browser task started.
+
+## What was NOT done
+
+- No push, no PR, no merge, no Pages rebuild, no force-push, no deletions, no hand edits to sheets. Check + re-run + land only. Batch 2516 NOT started.
+
+## Next
+
+- **Next batch: 2516 RUN** (460th home-landed / 489th consecutive if it lands), per the rotation recorded in BATCH-2509-SUMMARY.md line 79. Re-land queue after this batch: 2516–2530 = 15 batches. 2531–2536 remain UNVERIFIED — do not adopt as passed without a summary.

@@ -1,0 +1,11 @@
+# BATCH 2369 — upstream check + local re-verification (2026-11-18 ~01:12 CST)
+
+- Upstream: **338th consecutive upstream-identical check**, md5 `81dbbd3cfd32687a2368223b52f7932b`, all 6 dirs identical vs batch 2368 (name/sha/size/type). Entry counts unchanged: western-heart anims/show/cape-jones 13, cmu-mocap/fighting 16, game/assets/anim/oss/community 11, cape-jones mocap-cmu 15, mocap-sit 2, AshLane UAL 5.
+- Manifest: md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview. Counts identical to 2367/2368.
+- Loader PASS: `wh_batch2369_loader_check.mts` (node) — idle → quat-idle, attack-punch → quat-attack-punch, sit-couch → cj-sit-couch-113-15, guard → cmu-guard-13-17, dance → cmu-dance-lambada; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; vocab 83. Same resolutions as 2367/2368.
+- Eye-check SIT PASS: `previews/b5-sit-1305-2501-side.png` (640x640 RGBA, md5 `0d80b1223d095039c203291bd270aa94`, clip cj-sit-13-05, CMU 13_05 frame 2501) — side-view stick figure seated: hips low, thighs forward horizontal, shins vertical to the floor plane, torso upright, arms forward; distinct from idle/walk/guard. Viewed firsthand.
+- GitHub state (this run): live main head unchanged (`76adf22d`, merge PR #427, Regions 3-5 NPC wiring, 2026-11-13T16:43:40Z); open PRs 12, same set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]; Pages still HTTP 404 firsthand via curl (ETag `6abd0db9-239b`, same as prior runs). Restore decision still pending Mars.
+- Gate probes 0112a/b FULL-OK ~01:12 (home root + hidden_files create+append, tail-verified; probe files removed by exact name after verification). Reboot #15 HOLDING (boot ~06:55 UTC, uptime 17 min); disk 37G free / 76%; no new collapse.
+- No workers active; no PR batch started; no push; no new files pulled.
+- Next: batch 2370, eye-check GUARD (`previews/b2-guard-1317-3236.png`), script pre-authored (`hidden_files/wh_batch2370_check_run.py`, py_compile OK, PREV head 2369).
+- Still owed from event-21 arc (other parents' items, not started here): (a) HF [2692]-[2720] reconstruction, (b) daily-log event-21 entries reconstruction.

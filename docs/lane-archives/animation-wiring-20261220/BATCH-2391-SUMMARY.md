@@ -1,0 +1,12 @@
+# BATCH 2391 — upstream check + local re-verification (2026-11-18 ~04:27 CST)
+
+- Upstream: **360th consecutive upstream-identical check**, md5 `81dbbd3cfd32687a2368223b52f7932b`, all 6 dirs identical vs 2390 (name/sha/size/type). Entry counts unchanged: western-heart anims/show/cape-jones 13, cmu-mocap/fighting 16, game/assets/anim/oss/community 11, cape-jones mocap-cmu 15, mocap-sit 2, AshLane UAL 5.
+- Manifest: md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview. Counts identical to 2367–2390.
+- Loader PASS: `hidden_files/wh_batch2391_loader_check.mts` (node) — idle → quat-idle, attack-punch → quat-attack-punch, sit-couch → cj-sit-couch-113-15, guard → cmu-guard-13-17, dance → cmu-dance-lambada; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; vocab 83. Same resolutions as 2367–2390.
+- Eye-check DANCE PASS: `previews/b2-dance-lambada-36.png` (sha256 `ed1b10a0…`, 337,824 B) — FK stick render, mid-frame 36 of the 72-frame lambada loop: one arm raised high, other arm extended out to the side, legs in a stepping dance pose with one leg bent/lifted, torso upright with a slight lean. Distinct from run (mid-stride, arms pumping, 2390), walk (upright, foot flat, 2389), idle (feet planted), guard (fists up), sit (seated). Viewed firsthand.
+- GitHub state (Mochiichao repo, verified 04:28 by this run): main head UNCHANGED — `76adf22d` (PR #427, 2026-11-13T16:43:40Z), open PRs still 12, same set [47,48,49,51,52,53,54,55,56,57,58,312]. Pages API returns 404 (not enabled), same as before; restore decision still pending Mars (asked 2026-11-17 21:28 CST).
+- Collapse EVENT 22 clearance holding (reboot #17, uptime 16 min at run end); disk 37G free / 76%. No new collapse observed this run.
+- Gate probes 0427a/b FULL-OK (create + append, tail-verified, home root + hidden_files); cleaned after verification.
+- No workers spawned; no PR batch started; no push; no new files pulled. All batch-2391 records landed on home.
+- Next: batch 2392, eye-check IDLE (`previews/idle.png`); scripts pre-authored on home (`hidden_files/wh_batch2392_check_run.py`, PREV head 2391, py_compile OK; loader check copied).
+- Still owed from event-21 arc (other parents' items, not started here): (a) HF [2692]-[2720] reconstruction, (b) daily-log event-21 entries reconstruction. Record gap noted: BATCH-2374/2375/2377/2379/2381/2382 summaries still missing on home.

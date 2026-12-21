@@ -1,0 +1,11 @@
+# Batch 2362 Summary — 2026-11-18 ~00:32 CST
+
+- Upstream: ALL 6 DIRS IDENTICAL vs batch 2361 (name/sha/size/type), md5 81dbbd3c — 331st consecutive upstream-identical check.
+- Dir entry counts: cape-jones show 13, cmu fighting 16, oss/community 11, cape-jones mocap-cmu 15, mocap-sit 2, AshLane UAL 5.
+- Manifest a0ae2efd, 127 clips wired, staging 58 files / 115,629,453 B exact, previews 205, pending 4, batch4_not_wired 1 (A_TPose). 0 missing staged_path, 0 missing preview. Counts identical to batches 2350-2361.
+- Loader check PASS (wh_batch2362_loader_check.mts, node, vocab 83): idle -> quat-idle, attack-punch -> quat-attack-punch, sit-couch -> cj-sit-couch-113-15, guard -> cmu-guard-13-17, dance -> cmu-dance-lambada; intro/attack-kick null; pendingReason Pistol_Shoot / A_TPose unchanged.
+- Eye-check DANCE PASS (rotation family for this batch): previews/b2-dance-lambada-36.png (640x640, 337,824 B, md5 8605a798974b15b0f1d8233aeb517660) — joint figure mid-dance-step: one arm raised high, other arm out to the side, legs stepping with hips angled; reads as a dance, distinct from idle (feet together, arms relaxed), walk (mid-stride, arms swinging), and guard (fists up). Clip cmu-dance-lambada, CMU 55_02 frame 36 (TRIM per manifest). Viewed firsthand.
+- GitHub state firsthand (gh_check_0032.py): live main head 76adf22d (PR #427, 2026-11-13) unchanged; open PRs 12, same set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]. Pages API 404, gh-pages branch 404. Live Pages HTTP 404, 9,115 B, md5 1eb970ce (/tmp/pages2362.html) — identical body to prior runs. Restore decision pending Mars, not re-asked.
+- Event-21 clearance HOLDING: gate probes 0032a/b FULL-OK ~00:32 (home root + hidden_files, create+append, tail-verified, probe files removed after verification); disk 37G free / 76%; uptime 22 min, boot 06:09:55 UTC (00:09:55 CST, reboot #14), no new reboot.
+- No push, no work-clone git changes, no src/assets/ changes. No new files pulled (upstream identical). Check-only no-op; no goal entry, no chat post per the stay-silent rule.
+- Next: batch 2363, eye-check WAVE (rotation PUNCH, TALK, WALK, SIT, DANCE, WAVE, REACT, RUN). Script pre-authored on home (wh_batch2363_check_run.py, py_compile OK, PREV resolves to landed wh_batch2362_fresh_upstream.json, md5 81dbbd3c).
