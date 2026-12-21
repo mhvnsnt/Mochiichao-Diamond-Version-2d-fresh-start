@@ -1,0 +1,2 @@
+probe sprite 0346a hidden
+append ok

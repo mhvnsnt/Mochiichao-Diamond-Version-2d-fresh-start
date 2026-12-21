@@ -1,0 +1,2 @@
+probe-2592a run 06:00 CST parent gate
+append-2592a ok

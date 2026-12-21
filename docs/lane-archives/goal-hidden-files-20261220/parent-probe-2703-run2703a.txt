@@ -1,0 +1,3 @@
+create 2703-run2703a 2026-11-28 00:10 CST batch2703 GUARD
+append-ok
+second-append-check

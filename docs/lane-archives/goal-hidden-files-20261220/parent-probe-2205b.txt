@@ -1,0 +1,1 @@
+probe 2205b 22:05 CST clearance-hold check

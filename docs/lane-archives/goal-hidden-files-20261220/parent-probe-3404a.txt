@@ -1,0 +1,2 @@
+[PROBE 3404a] 1731 UTC boot #79 home writes healthy hidden_files create
+[PROBE 3404a] append

@@ -1,0 +1,2 @@
+[4327b] parent probe 4327b create 2026-11-22T02:49:00Z post-reboot-56 gate
+[4327b] append line post-reboot-56 gate probe 4327b
