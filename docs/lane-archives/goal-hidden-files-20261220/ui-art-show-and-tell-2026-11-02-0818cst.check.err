@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-show-and-tell-2026-11-02-0818cst.check.py", line 37, in <module>
+    json.dump({"open_details": details, "merged_prs": merged}, open("/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-show-and-tell-2026-11-02-0818cst.json","w"), indent=1)
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-show-and-tell-2026-11-02-0818cst.json'

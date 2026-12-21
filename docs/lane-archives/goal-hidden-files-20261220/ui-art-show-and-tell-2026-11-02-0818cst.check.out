@@ -1,0 +1,23 @@
+  58 3064b291 True unstable teardown-top10: programme ledger (10 teardown repos + wiring index)
+  57 ea12ce75 True unstable teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+  56 0f518cf6 True unstable teardown-bw2 T-B4: Habitat List derivation core
+  55 6dfecf3d True unstable teardown-fallout: companion affinity fragment (patterns only)
+  54 3353b19f True unstable teardown-yakuza PR-Y3: civic help effects table
+  53 10802004 True unstable teardown-persona5 PR-P1+P3: register types/data + schedules schema
+  52 c0e0d1a0 True unstable teardown-spore T1/T2: part grammar + derivation core
+  51 87d79d64 True unstable teardown-shadow-of-war N1/N2: rivalry module + trait schema
+  50 a0dabe92 True unstable teardown-hgss T-H1: follower mood + findState on individual schema
+  49 a199b1d1 True unstable records: battle-payoff lane records (audit, spec, in-game proof)
+  48 3ac3cf87 False dirty stage: 3D world full-tree snapshot — composition order 2 of 2
+  47 b9073460 False dirty stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+OPEN_COUNT 12
+MERGED_PR 134 gap-fill S14 slice 38: B3 outing + records + check-in beats bundle True ['src/lib/garden-outing-checkin.test.ts', 'src/lib/garden-outing-checkin.ts']
+MERGED_PR 135 gap-fill S14 slice 39: B3 outing + check-ins + snapshot lenses bundle True ['src/lib/garden-outing-snapshot.test.ts', 'src/lib/garden-outing-snapshot.ts']
+MERGED_PR 136 gap-fill S14 slice 40: B3 outing + snapshots + journey visits bundle True ['src/lib/garden-outing-journey.test.ts', 'src/lib/garden-outing-journey.ts']
+MERGED_PR 137 gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle True ['src/lib/garden-outing-unlocks.test.ts', 'src/lib/garden-outing-unlocks.ts']
+MERGED_PR 138 gap-fill S14 slice 42: B3 outing + unlocks + individual bond summaries bundle True ['src/lib/garden-outing-individual.test.ts', 'src/lib/garden-outing-individual.ts']
+MERGED_PR 139 gap-fill S14 slice 43: B3 outing + individuals + journey teachers bundle True ['src/lib/garden-outing-teachers.test.ts', 'src/lib/garden-outing-teachers.ts']
+MERGED_PR 140 gap-fill S14 slice 44: B3 outing + teachers + doorway movement bundle True ['src/lib/garden-outing-movement.test.ts', 'src/lib/garden-outing-movement.ts']
+MERGED_PR 141 gap-fill S14 slice 45: B3 outing + movement + Garden arrival readings bundle True ['src/lib/garden-outing-arrivals.test.ts', 'src/lib/garden-outing-arrivals.ts']
+MERGED_PR 142 gap-fill S14 slice 46: B3 outing + arrivals + per-species research readings bundle True ['src/lib/garden-outing-research.test.ts', 'src/lib/garden-outing-research.ts']
+MERGED_PR 151 gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bundle True ['src/lib/garden-outing-attraction-spawn-composition-story.test.ts', 'src/lib/garden-outing-attraction-spawn-composition-story.ts']

@@ -1,0 +1,46 @@
+MAIN_COMMITS [('f61a8d44', 'Merge pull request #239 from mhvnsnt/feature/gapfill-s14slice142-20261103', '2026-11-03T20:07:08Z'), ('71f36916', 'gap-fill S14 slice 142: g-o-at-sp-cp-st-ar-lb-hn-r-p-cl-zn-h-p-sm-br-ra-s-i-eg-ht-sc-n-rt-rb-co-tk-p-v-pc-rv-rc-u-em-fr-', '2026-11-03T20:07:02Z'), ('1cc34ece', 'gap-fill S14 slice 142: g-o-at-sp-cp-st-ar-lb-hn-r-p-cl-zn-h-p-sm-br-ra-s-i-eg-ht-sc-n-rt-rb-co-tk-p-v-pc-rv-rc-u-em-fr-', '2026-11-03T20:06:59Z'), ('edfa4388', 'Merge pull request #238 from mhvnsnt/feature/gapfill-s14slice141-20261103', '2026-11-03T19:37:40Z'), ('420ae6d4', 'gap-fill S14 slice 141: g-o-at-sp-cp-st-ar-lb-hn-r-p-cl-zn-h-p-sm-br-ra-s-i-eg-ht-sc-n-rt-rb-co-tk-p-hv-pc-rv-rc-u-em-fr', '2026-11-03T19:37:34Z')]
+OPEN_COUNT 13
+OPEN 223 bc6a5fb3 Day/night per-menu variant table (additive only, no wiring, locked default exempt) 2026-11-03T12:16:12Z
+OPEN 58 3064b291 teardown-top10: programme ledger (10 teardown repos + wiring index) 2026-10-30T19:38:12Z
+OPEN 57 ea12ce75 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves 2026-10-30T19:36:57Z
+OPEN 56 0f518cf6 teardown-bw2 T-B4: Habitat List derivation core 2026-10-30T19:35:48Z
+OPEN 55 6dfecf3d teardown-fallout: companion affinity fragment (patterns only) 2026-10-30T19:30:51Z
+OPEN 54 3353b19f teardown-yakuza PR-Y3: civic help effects table 2026-10-30T19:29:46Z
+OPEN 53 10802004 teardown-persona5 PR-P1+P3: register types/data + schedules schema 2026-10-30T19:28:38Z
+OPEN 52 c0e0d1a0 teardown-spore T1/T2: part grammar + derivation core 2026-10-30T19:27:35Z
+OPEN 51 87d79d64 teardown-shadow-of-war N1/N2: rivalry module + trait schema 2026-10-30T19:26:31Z
+OPEN 50 a0dabe92 teardown-hgss T-H1: follower mood + findState on individual schema 2026-10-30T19:23:34Z
+OPEN 49 a199b1d1 records: battle-payoff lane records (audit, spec, in-game proof) 2026-10-30T19:18:49Z
+OPEN 48 3ac3cf87 stage: 3D world full-tree snapshot — composition order 2 of 2 2026-10-30T19:12:27Z
+OPEN 47 b9073460 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 2026-10-30T19:09:41Z
+CLOSED_RECENT [(239, 'gap-fill S14 slice 142: garden outing bundle + edge discoveries', '2026-11-03T20:07:09Z'), (238, 'gap-fill S14 slice 141: garden outing bundle + needs satisfied', '2026-11-03T19:37:41Z'), (237, 'gap-fill S14 slice 140: garden outing bundle + effective bond', '2026-11-03T19:06:36Z'), (236, 'gap-fill S14 slice 139: garden outing bundle + axes taught by', '2026-11-03T18:32:45Z'), (235, 'gap-fill S14 slice 138: garden outing bundle + taught axes', '2026-11-03T18:00:34Z'), (234, 'gap-fill S14 slice 137: garden outing bundle + spawn rows', '2026-11-03T17:31:58Z'), (233, 'gap-fill S14 slice 136: garden outing bundle + attraction richness', '2026-11-03T17:01:05Z'), (232, 'gap-fill S14 slice 135: garden outing bundle + arrivals list', '2026-11-03T16:29:25Z'), (231, 'gap-fill S14 slice 134: garden outing bundle + home recognised', '2026-11-03T15:58:55Z'), (230, 'gap-fill S14 slice 133: garden outing bundle + register summary', '2026-11-03T15:28:58Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed None
+KEYFILE src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 None
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f None
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c None
+KEYFILE docs/research/color-neurochemistry-design.md 48172 b0259362d287fe0ce28dbb53835578f03b99ca05 None
+REPO False public main
+TREE total 21876 blobs 19869
+TREE_PAT day-night 4 ['docs/ui-art/day-night-activation-overlay-plan-20261027.md', 'docs/ui-art/day-night-activation-overlay-spec-20261027.md', 'docs/ui-art/day-night-menu-spec.md', 'docs/ui-art/day-night-menu-variants.json']
+TREE_PAT day_night 1 ['docs/decomp_black2_system_day_night_time_seasons_reference.json']
+TREE_PAT preset 21 ['docs/title-creatures/logs/gates-preset-shadow.log', 'docs/title-creatures/logs/gates-preset-shadow2.log', 'docs/title-lane-archive/repro/phone-repro/phone-lantern-preset.png', 'docs/title-lane-archive/repro/phone-repro/phone-snow-preset.png', 'docs/title-lane-archive/repro/phone-repro/reduced-snow-preset.png', 'docs/title-lane-archive/scripts/publish_preset_pages.py', 'docs/title-lane-archive/scripts/push_title_preset_wiring_pr.py', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow2.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/pr-preset-shadow-body.md', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow.py', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow_fixup.py', 'docs/ui-art-options/phone-repro/phone-lantern-preset.png', 'docs/ui-art-options/phone-repro/phone-snow-preset.png', 'docs/ui-art-options/phone-repro/reduced-snow-preset.png', 'docs/ui-art/title-screen-presets-seam.md', 'src/components/game/PresetTitleErrorBoundary.tsx', 'src/lib/startScreenPreset.ts', 'src/lib/titleScreenPresetSelection.ts', 'src/lib/titleScreenPresets.json']
+TREE_PAT title-screen 8 ['docs/title-lane-archive/docs-lane/title-screen-animated-demo.gif', 'docs/title-lane-archive/docs-lane/title-screen-pull-100pct.md', 'docs/title-lane-archive/docs-lane/title-screen-spec.md', 'docs/ui-art-options/title-screen-animated-demo.gif', 'docs/ui-art-options/title-screen-heavensent-logo.png', 'docs/ui-art-options/title-screen-pull-100pct.md', 'docs/ui-art-options/title-screen-spec.md', 'docs/ui-art/title-screen-presets-seam.md']
+TREE_PAT creator 19 ['docs/sound-music-creators.md', 'docs/start-screen-creator-batch-e.md', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-base-359dbe1d-20261027.tsx', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-blink-60-30-30-20261026.tsx', 'docs/ui-art-options/intro-video-start-screen-creator-spec.md', 'docs/ui-art-options/settings-menu-creator-mock.png', 'docs/ui-art-options/settings-menu-creator-pokemon-style.png', 'docs/ui-art-options/settings-menu-creator-spec.md', 'docs/ui-art-options/ui-creator-pokemon-style.png', 'src/components/game/IntroVideoCreatorScreen.tsx', 'src/components/game/MusicCreatorScreen.tsx', 'src/components/game/SoundCreatorScreen.tsx', 'src/components/game/StartScreenCreator.tsx', 'src/lib/creator', 'src/lib/creator/index.ts', 'src/lib/creator/soundCreator.ts', 'src/lib/introVideoCreator.ts', 'src/lib/introVideoCreatorLockedDefault.json', 'tests/sound-creator.test.ts']
+TREE_PAT skin 23 ['docs/RHUBARB-AND-ONION-SKIN-RESEARCH.md', 'docs/ui-art-options/skins-wiring-20261027-report.md', 'docs/ui-art/menu-skins', 'docs/ui-art/menu-skins/README.md', 'docs/ui-art/menu-skins/bag.y2k-skins.json', 'docs/ui-art/menu-skins/battle.y2k-skins.json', 'docs/ui-art/menu-skins/dialogue.y2k-skins.json', 'docs/ui-art/menu-skins/main-menu.y2k-skins.json', 'docs/ui-art/menu-skins/menu-skins.css', 'docs/ui-art/menu-skins/party.y2k-skins.json', 'docs/ui-art/menu-skins/pause.y2k-skins.json', 'docs/ui-art/menu-skins/pc.y2k-skins.json', 'docs/ui-art/menu-skins/save-slots.y2k-skins.json', 'docs/ui-art/menu-skins/settings.y2k-skins.json', 'docs/ui-art/menu-skins/shop.y2k-skins.json', 'docs/ui-art/menu-skins/skins.json', 'docs/ui-art/skins-wiring-20261027-report.md', 'src/assets/sprites-2d/wispkin-variant-skinny-armed', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-lighting.webp', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-top-diagonal.webp']
+TREE_PAT painted 1 ['docs/menu-custom-painted-backgrounds-20261027.md']
+TREE_PAT menu-background 3 ['docs/ui-art-options/menu-background-animation-spec.md', 'docs/ui-art-options/menu-background-flow-actual-menu.gif', 'docs/ui-art-options/menu-background-flow-demo.gif']
+TREE_HAS src/lib/lockedV32Menu.ts True
+TREE_HAS src/lib/fonts.ts True
+TREE_HAS src/lib/menuSkins.ts True
+TREE_HAS src/lib/dayNight.ts False
+TREE_HAS docs/ui/day-night-menu-spec.md False
+TREE_HAS docs/ui-art/day-night-menu-spec.md True
+GH_PAGES_BRANCH None 404
+PR 137 gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle closed True 2026-11-01T15:29:33Z
+PR 151 gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bundle closed True 2026-11-01T22:33:11Z
+CRYSTAL_MAIN 3546e812
+CRYSTAL_OPEN_COUNT 22
+done
+PR223 open True False bc6a5fb3 d2aa7194 Day/night per-menu variant table (additive only, no wiring, locked default exempt)
+PR223_FILES [('src/lib/dayNight.test.ts', 'added', 100, 0), ('src/lib/dayNight.ts', 'added', 218, 0)]
+PR223_CHECKS [('guard', 'success'), ('budgets', 'success')]
