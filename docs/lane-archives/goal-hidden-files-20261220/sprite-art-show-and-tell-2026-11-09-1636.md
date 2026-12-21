@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell check — 2026-11-09 16:36 CST (no new Sprite Art progress)
+
+- Vs 2026-11-09 14:56 watermark: main UNCHANGED at cce252c3 (PR #406 garden-only merge, 2026-11-09T09:06:05Z); no merges since 14:56. Most recently merged PRs remain #406/#405/#404/#403 (gap-fill S14 slices, not sprite-art).
+- Open PRs still 12, same set (#312, #58–#47), same head SHAs as 14:56 (verified by direct per-head comparison: 312=708e1e8, 47=b907346, 48=3ac3cf8, 49=a199b1d, 51=87d79d6, 52=c0e0d1a, 53=1080200, 54=3353b19, 55=6dfecf3, 56=0f518cf, 57=ea12ce7, 58=3064b29).
+- Lane sources unchanged since 14:56 (MEMORY.md 2026-11-09 03:56 UTC; lane log mtime 2026-11-09 13:22 UTC, last entry Wispkin re-check, already reported; coordinator 2026-10-26 08:37 UTC; V2 verification 2026-10-27 06:19); 0 new files in sprite-art/ or sprites-bake/ since 14:56 (newest file anywhere in sprites-bake/ is 2026-10-29).
+- Bake counts unchanged (sprites-bake PNGs 534; rigged PNGs 206; sprite-art webp total 250).
+- No Blender process running (pgrep -a blender empty); no active Sprite Art worker (subagent.list active: []); recent entries only other lanes' Pages-404 liveness checks (#60–#64) and a Netlify paused-site check, not Sprite Art. No continuation spawned (Wispkin V1 restore already closed as complete on live main at 07:20; other owed items remain decision-gated under show-first rule: Phase A gate definition, Megalochrome ripple question, starter-evolution naming set).
+- Quota note: first hidden_files write this run failed "Disk quota exceeded"; retry minutes later succeeded. Intermittent quota failure, same class as 2026-11-01/02. df shows /home/hatch 75% used, 38G avail — not plain disk-full.
+- No lane message sent — literally nothing Sprite Art changed. Check JSON: sprite-art-check-20261109-1636.json; summary: sprite-art-check-20261109-1636-summary.json; script: sprite-art-check-20261109-1636.py.

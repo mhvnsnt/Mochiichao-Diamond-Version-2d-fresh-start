@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell check — 2026-10-31 20:36 CDT scheduled run (silent for the Sprite Art lane)
+
+- No new Sprite Art lane progress since the 20:26 run: lane log 2026-10-27 09:19, V2 checkpoint 2026-10-27 01:19, coordinator 2026-10-26 03:37, all unchanged; 0 files newer than 20:26 CDT under sprite-art/ + sprites-bake/ (targeted find returned nothing).
+- Bake/render counts unchanged: rigged/v2-proof 67 files; sheets-rigged dir 136 files total (27 Dorowani + 31 Gabu renders, both complete, per prior runs).
+- Live GitHub main CHANGED since 20:26, but NOT a Sprite Art lane item: PR #110 merged (merge SHA e647f5af29401910dfed8a46a7be4003812d0465, 2026-11-01T01:34:32Z), "gap-fill S14 slice 14: B3 §2.7 bond decay read (pure library)", 2 files added, 0 deletions: src/lib/garden-decay.ts + src/lib/garden-decay.test.ts. Tree 21,618 -> 21,620 entries, sprites-2d blobs unchanged at 177. Open PRs unchanged: still 12, #47–#58, same teardown/stage titles, none sprite-art. Most recent closed PR now #110 (was #109).
+- MEMORY.md changed in the window (up to ~20:37 CDT) but only with Cape Jones / human-character items (bars preset upgraded + ground rule expanded, crystal form V1 identified, shading preset question answered) — nothing landed in the Sprite Art lane sources, so no lane report.
+- No sprite-art worker running (subagent list empty). No Blender process found. No continuation spawned: bake counts are complete and remaining staged items are Mars decisions, per prior runs; PR #110 belongs to the garden-decay/gap-fill work, not a new Sprite Art continuation here.
+- No lane message sent: no sprite-art result landed, so the stay-silent-if-nothing-changed rule applies to this lane.
+- Check script + JSON: sprite-art-show-and-tell-2026-10-31-2036-check.py / .json in this hidden_files dir.

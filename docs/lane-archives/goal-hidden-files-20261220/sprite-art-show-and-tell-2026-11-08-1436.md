@@ -1,0 +1,8 @@
+# Sprite Art show-and-tell check — 2026-11-08 14:36 CST (no new progress)
+
+- Main head UNCHANGED since 14:26: feddb2356f3d234dab056d887148b39bb95ea277 (PR #399 merge, "gap-fill S14 slice 297: garden outing bundle + garden-residency reading", 2026-11-08T20:19:07Z). Open PRs still 12, same set (#47-#49, #51-#58, #312) with identical heads (verified by JSON diff of 1416 vs 1436 raw; 1416 main differs only because it predates the #399 merge). No Sprite Art PR among them. Live check: sprite-art-check-20261108-1436.py / -raw.json.
+- Lane sources unchanged; 0 new or modified files in sprite-art/ or sprites-bake/ since 14:06 CST (find -newermt 20:06 UTC and 20:26 UTC both empty). Bake counts re-verified, all identical to 14:26: sprites-bake PNGs 534, sheets-v2 files 56 in canonical dirs (28 Dorowani + 28 Gabu; a 57th file counted by a broad glob is a pre-existing staging duplicate under relabel-gabu-150-staging-20261029/, not new), sprite-art webp 250. Sheets-rigged PNG files Dorowani 61 / Gabu 66 (file count incl. strips/cells; prior runs' 27/31 was the bake render count from the resume log — unchanged, no files touched). Lane log + checkpoints unmodified (lane log last touched 2026-11-06).
+- Wispkin on main still v2-only; V1-as-main restore still owed, still decision-gated under show-first rule — no continuation spawned, same as 14:06/14:16/14:26 runs.
+- No Blender running (pgrep hit was only this run's own shell command line), no active Sprite Art worker (subagent list: no active agents; recent entries are done liveness checks from other schedules).
+- NO lane message sent (nothing changed since 14:26 — stay silent per standing rule).
+- Disk 38G free (75% used), unchanged. No push, no work-clone changes, no src/assets/ changes.

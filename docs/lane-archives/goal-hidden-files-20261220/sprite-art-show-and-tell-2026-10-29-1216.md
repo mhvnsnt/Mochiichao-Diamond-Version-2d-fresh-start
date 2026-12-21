@@ -1,0 +1,11 @@
+# Sprite Art show-and-tell — 2026-10-29 12:16 CDT run: NO NEW SPRITE-ART PROGRESS
+
+- Live main MOVED since the 12:06 run watermark, on an other-lane merge only: 846741249a16d0866d30ca8ba651153183abb1d3 (PR #117) → d7d1ccef25f6e9b1eef51f5716457537820fcaae, verified via GitHub API this run. Commit d7d1ccef is "Merge pull request #119 … Held patches: Hex pose + Zephling id + Dojo 8 door gate (rebased onto main 84674124)", parents 84674124 + 612cab12, commit date 2026-10-29T17:09:39Z (12:09 CDT).
+- That merge touched 5 files, 0 sprite-art files: src/components/game/PixiWorldCanvas.tsx (modified), src/lib/doorGate.test.ts (added), src/lib/doorGate.ts (added), src/world/FullWorldMaps.ts (modified), src/world/WorldEngine.tsx (modified). No src/assets/sprites-2d/ file added, modified, or removed.
+- Main tree: 26,541 → 26,543 entries (+2, matching the 2 added files), truncated=false, sprites-2d files unchanged 233/233 = 100%, sprites-2d contents 53 entries, Dorowani 11 paths — all unchanged from 12:06.
+- Open PRs UNCHANGED: 5 — #108, #102, #12, #11, #10, same head SHAs as 12:06. #99/#100 still merged, #101/#4 still closed unmerged. No sprite-art PR opened, merged, or touched. #119 was opened and merged between the 12:06 and 12:16 checks; it is not a sprite-art PR by its file list.
+- Local lane UNCHANGED: lane log 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; no sprite-art/sprites-bake file modified since 12:06.
+- Bake/render counts unchanged: sheets-rigged renders dorowani 27, gabu 31; rigged v2-proof 67 files; sprite-art webp 250. No new sprite art image produced this interval, so no art to attach.
+- No worker running (subagent.list direct: active none, recent none); no Blender/bake process running. No continuation spawned: the remaining sprite-lane step (Gabu #150 relabel 10-file PR) is authorization-gated, not an autonomous spawn.
+- Still owed / not decided: relabel 10-file PR (ready, pending authorization); Dorowani walk/hurt version call for #100; #99 Vocaloid/music-wave stack audit. Playable NOT claimed.
+- Sources: GitHub API check-only, no writes. Check JSON + scripts: sprite-art-show-and-tell-2026-10-29-1216.json / -1216-check.py in this directory.

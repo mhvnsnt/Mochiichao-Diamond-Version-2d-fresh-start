@@ -1,0 +1,158 @@
+{
+ "repo": {
+  "status": 200,
+  "private": false,
+  "fork": false,
+  "created_at": "2026-10-30T02:56:19Z",
+  "pushed_at": "2026-10-30T09:55:22Z",
+  "has_pages": false
+ },
+ "main": {
+  "status": 200,
+  "sha": "f6c121f588f6fa0cac8c6eb4be3d337007163ada",
+  "commit_date": "2026-10-30T09:55:22Z"
+ },
+ "open_prs": [
+  {
+   "number": 12,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "head_sha": "e60576ffb3bd20e53932cdb9282623025bd23a6d",
+   "base": "feat/m1-playable-start"
+  },
+  {
+   "number": 11,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "head_sha": "65ea12fad2d3668865ba0eaefdc6a67ad68cd778",
+   "base": "main"
+  },
+  {
+   "number": 10,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "head_sha": "d5d7bf9cf7c1c2d35caee582e01a4c33f3e41383",
+   "base": "main"
+  },
+  {
+   "number": 9,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "head_sha": "879462a7a1c76cb5642a57d9df3b5c0d8b4dd540",
+   "base": "main"
+  },
+  {
+   "number": 8,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "head_sha": "ff3ae1d3cb8aadf1c05840fbb295f5c83906ec42",
+   "base": "main"
+  },
+  {
+   "number": 7,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "head_sha": "80b1bb95b1ded1be99f2c29b1d78196f89299c30",
+   "base": "main"
+  },
+  {
+   "number": 6,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "head_sha": "842b5f67f808da2ca0aa47c537ea18f9372ba175",
+   "base": "main"
+  },
+  {
+   "number": 5,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "head_sha": "e60ca4a87160075312af79c20fba3b6ae2616252",
+   "base": "main"
+  },
+  {
+   "number": 4,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29",
+   "head_sha": "5b62a46412afef587bb7c5171ccf7dd0b0ca8018",
+   "base": "main"
+  },
+  {
+   "number": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "head_sha": "1a9dd5077ff9b14640680989e432a98d27d0ec12",
+   "base": "main"
+  },
+  {
+   "number": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "head_sha": "ffbf78bf3b16eee0f5d9d14b071ba671711abc8a",
+   "base": "main"
+  },
+  {
+   "number": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "head_sha": "4120551a066812835c78ee89afbdb2d04a8a699b",
+   "base": "main"
+  }
+ ],
+ "open_pr_count": 12,
+ "pr_99": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "merge_commit_sha": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_100": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "merge_commit_sha": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_101": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "merge_commit_sha": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_4": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "merge_commit_sha": "6d66b53fb9c1168d340f253bfaeaf28ec8e025b4",
+  "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+  "head_sha": "5b62a46412afef587bb7c5171ccf7dd0b0ca8018"
+ },
+ "main_tree": {
+  "total_entries": 21415,
+  "truncated": false,
+  "sprite_files": 233
+ },
+ "dorowani_on_main": [
+  "src/assets/sprites-2d/dorowani",
+  "src/assets/sprites-2d/dorowani/angles-lighting.webp",
+  "src/assets/sprites-2d/dorowani/angles-top-diagonal.webp",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_64.png",
+  "src/assets/sprites-2d/dorowani/main.webp"
+ ],
+ "dorowani_count": 11,
+ "sprites2d_contents": {
+  "status": 200,
+  "type": "list",
+  "count": 53
+ }
+}

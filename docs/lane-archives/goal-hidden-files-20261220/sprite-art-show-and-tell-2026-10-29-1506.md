@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-29 15:06 CDT run: NO NEW SPRITE-ART PROGRESS
+
+- Live main UNCHANGED since the 14:56 run watermark: da313e3ca1af0d063c691bd1904c46366477655f, verified via GitHub API this run (commit date 2026-10-29T17:23:40Z). No merge since 14:56.
+- Main tree unchanged: 26,543 entries, truncated=false, sprites-2d files unchanged 233/233 = 100%, Dorowani 11 paths, sprites-2d contents 53 — all unchanged from 14:56.
+- Open PRs 8 → 9, sole delta PR #127 (opened 2026-10-29T20:03:27Z): "Show pipeline spec + V3-072 multi-cut camera/acting layer test", head grok/show-pipeline-2026-10-29, base grok/clipgen-2026-10-28 (NOT main), 13 files, +248/−0, all under show/production/show-pipeline/ + show/production/SHOW-PIPELINE.md (spec, render_camera_layer.py, shotplan_V3-072.json, proof mp4/pngs). NOT merged, NOT against main, NOT a sprite-art sprites-2d/bake change — recorded here as an adjacent-lane delta only, not as sprite-art progress. Prior open PRs #102, #108, #121–#126 unchanged; #99/#100 still merged, #101/#4 still closed unmerged.
+- Local lane UNCHANGED: 0 sprite-art/sprites-bake files modified since 14:46 (find-newer check empty). Lane log, CHECKPOINT-COORDINATOR.md, and CHECKPOINT-V2-VERIFICATION.md mtimes unchanged (Oct 27 / Oct 26 / Oct 27).
+- Bake/render counts unchanged: renders-v2 44, sheets-v2 56, sheets-rigged 136, sprite-art webp 250, v2-proof 67, relabel staging 60 files (recursive); sheets-rigged renders Dorowani 27/27, Gabu 31/31. No new sprite art image produced this interval, so no art to attach.
+- No worker running (subagent.list direct: active none, recent none); no Blender process running. No continuation spawned: the remaining sprite-lane step (Gabu #150 relabel 10-file PR) is authorization-gated, not an autonomous spawn, and the 2+ run rule does not override that gate.
+- Still owed / not decided: relabel 10-file PR (ready, pending authorization); Dorowani walk/hurt version call for #100; #99 Vocaloid/music-wave stack audit. Playable NOT claimed.
+- Sources: GitHub API check-only, no writes. Check JSON + scripts: sprite-art-show-and-tell-2026-10-29-1506.json / -1506-check.py in this directory.

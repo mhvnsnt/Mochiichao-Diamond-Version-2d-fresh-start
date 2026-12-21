@@ -1,0 +1,8 @@
+# Sprite Art show-and-tell check — 2026-10-31 18:36 CDT scheduled run (silent for the Sprite Art lane)
+
+- No new Sprite Art lane progress since the 18:26 run: lane log 2026-10-27 09:19, V2 checkpoint 2026-10-27 01:19, coordinator 2026-10-26 03:37, MEMORY.md 2026-10-31 15:27, all unchanged; 0 files newer than 18:26 CDT under sprite-art/ + sprites-bake/ (walk, 0).
+- Bake/render counts unchanged: rigged/v2-proof 67 files; sheets-v2 28 Dorowani + 28 Gabu; rigged/dorowani 47 entries, rigged/gabu 45 entries; sheets-rigged renders 27 Dorowani + 31 Gabu (both complete).
+- Live GitHub: fresh-start main DID advance during this check, but NOT by sprite art — 6e737cb862ce897e24a96a0276f3a61398ecd2bb (PR #105) → d06cac28f05133ce772778fd6d5db7d63bb6778f (2026-10-31T23:37:44Z), merge of PR #106 "gap-fill S14 slice 10: X7 thanks-emission presentation read (pure library)", 2 files added, 0 deletions (src/lib/garden-thanks.ts + garden-thanks.test.ts). No sprite-art files in that merge.
+- Open PRs unchanged: still 12, #47–#58, same teardown/stage titles, none sprite-art.
+- No sprite-art worker running (subagent list empty; no real Blender process — ps grep found none). No continuation spawned — bake counts are complete and remaining staged items are Mars decisions, per prior runs. No lane message sent: no sprite-art result landed, so the stay-silent-if-nothing-changed rule applies to this lane; the PR #106 merge is repo-wide, non-sprite news and is recorded here, not reported as a sprite-art result.
+- Check script + JSON: sprite-art-show-and-tell-2026-10-31-1836-check.py / .json in this hidden_files dir.

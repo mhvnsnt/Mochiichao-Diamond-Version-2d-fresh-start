@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell check — 2026-10-30 19:36 CDT (live main UNVERIFIED — GitHub rate limit; local unchanged)
+
+- Live main NOT verified this run: GitHub API returned HTTP 403 "API rate limit exceeded for user ID 197314870" (request ID 45FD:1B33C3:3A0DB5F:BE7D013:6AE53868, timestamp 2026-10-31 00:38:00 UTC), confirmed via the github-api helper `me` read. Per rate-limit stop rule, no retry, no alternate endpoint, no subagent re-check was made this run. Last verified main (19:26 run): 52ce76b677a2d674dbbb82b8b952b5148980188e (PR #65 canon note), tree 21,553 entries, src/assets/sprites-2d/ 233/233 by path, 13 open PRs. Whether main moved after 19:26 is UNKNOWN this run — do not claim it unchanged.
+- Local UNCHANGED since 19:26: no sprite-art or sprites-bake file modified since 19:26 (find -newermt 2026-10-30 19:26 returned none, node_modules excluded); lane log mtime 2026-10-27, coordinator checkpoint 2026-10-26, V2 verification checkpoint 2026-10-27, all unmodified.
+- Bake/render counts unchanged (direct counts): renders-v2 44 files (22 Dorowani + 22 Gabu), sheets-v2 56 files (28 + 28), rigged/v2-proof 67 files, sheets-rigged dorowani 27, gabu 31.
+- No Blender/bake process running (pgrep clean), no subagents in flight (subagent.list: active [], recent []).
+- No continuation spawned: Gabu #150 relabel PR remains authorization-gated (diff base was 52ce76b6 at 19:26, recompute owed before any PR); Dorowani walk/hurt version call remains Mars-only. Authorization gate overrides the 2+-run continuation rule.
+- Playable NOT claimed. No sprite-lane art, PR, or proof file is reported as new this run because none was found locally and the live-main check was blocked.
+- Next run should re-verify live main + open/closed PRs first, once the GitHub rate limit resets, before claiming a silent no-change.

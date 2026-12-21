@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-29 18:56 CDT run: no new sprite-art progress (silent per lane rule)
+
+- Live main unchanged since 18:46 watermark: bff7ee12eaa159d2c0fac076151232063e728001 (commit 2026-10-29T23:02:50Z = 18:02 CDT). API JSON byte-identical to 18:46 check.
+- Main tree unchanged: 26,543 entries, sprites-2d 233/233 = 100%, sprites-2d contents 53.
+- Open PRs still 12 (#102, #108, #121–#130), heads byte-identical; no sprite-art PR opened, merged, or updated. PR #99/#100 still merged, #101/#4 still closed unmerged.
+- Local lane unchanged: renders-v2 44, sheets-v2 56, sheets-rigged 136 files, sprite-art webp 250, Gabu #150 relabel staging 60 files. Zero sprite-art/sprites-bake files modified since 18:46 CDT (0 since 18:06 CDT).
+- Lane logs/checkpoints unchanged: sprite-art-lane-log.md (2026-10-27), CHECKPOINT-COORDINATOR.md (2026-10-26), CHECKPOINT-V2-VERIFICATION.md (2026-10-27).
+- No worker running (subagent list empty, no bake/Blender process); no continuation spawned — Gabu #150 relabel 10-file PR remains authorization-gated, so the 2+-run spawn rule does not override it.
+- Still owed: relabel PR pending authorization; Dorowani walk/hurt version call for #100; #99 Vocaloid/music-wave stack audit. Playable NOT claimed.
+- Check files: sprite-art-show-and-tell-2026-10-29-1856-check.py / .json / .check.out (this directory).
