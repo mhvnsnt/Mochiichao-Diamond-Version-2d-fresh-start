@@ -1,0 +1,16 @@
+{"clips_total":128}
+{"pending_not_wired_count":3,"pending_actions":["intro","attack-kick (from 143_24)","A_TPose"]}
+{"retarget_top_keys":["format","batch","date","source_repo","staging_dir","authority","guardrails_applied","characters","action_vocabulary","bone_mapping","retarget_pending_creatures","index_files_pulled","library_files_pulled","clips","pending_not_wired","restricted_skipped","counts","prior_batch","staging_dir_cape_jones","batch2","counts_note","batch3","retarget_notes","batch4","batch4_not_wired","batch5","retarget"],"retarget_format":"mochiichao-wiring-manifest/1","retarget_batch":"Stage 2 Batch 1 + Batch 2 + Batch 3 + Batch 4 + Batch 5 + Batch 6"}
+{"retarget_clips":125}
+{"wiring_retarget_status_counts":{"pending":128}}
+{"verification_counts":{"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}}
+{"slot":"human-player","actions_count":88,"resolved_count":88}
+{"slot":"human-npc","actions_count":88,"resolved_count":88}
+{"slot":"human-player","guard_first_resolved":{"id":"cmu-guard-13-17","clip_name":"13_17 (Boxing) TRIMMED guard hold","frames":"3176-3296 TRIM (preview 3236)","verification":"verified-direct-preview","preview":"previews/b2-guard-1317-3236.png","path":"staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh"}}
+{"slot":"human-npc","guard_first_resolved":{"id":"cmu-guard-13-17","clip_name":"13_17 (Boxing) TRIMMED guard hold","frames":"3176-3296 TRIM (preview 3236)","verification":"verified-direct-preview","preview":"previews/b2-guard-1317-3236.png","path":"staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh"}}
+{"strict_guard_index":21,"id":"cmu-guard-13-17","clip_name":"13_17 (Boxing) TRIMMED guard hold","frames":"3176-3296 TRIM (preview 3236)","verification":"verified-direct-preview","preview":"previews/b2-guard-1317-3236.png","characters":["human-player","human-npc"],"source_path":"assets/free-pull-1/cmu-mocap/fighting/13_17.bvh","staged_path":"staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh"}
+{"strict_guard_index":56,"id":"quat-guard-enter","clip_name":"Punch_Enter","frames":"0-20","verification":"verified-direct-preview","preview":"previews/b3-quat-Punch_Enter.png","characters":["human-player","human-npc"],"source_path":"assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf","staged_path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+{"action":"intro","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1687}
+{"action":"attack-kick","playClip_player":null,"playClip_npc":null,"pendingReason_present":false,"pendingReason_len":0}
+{"action":"A_TPose","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":143}
+{"action":"attack-kick (from 143_24)","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1227}

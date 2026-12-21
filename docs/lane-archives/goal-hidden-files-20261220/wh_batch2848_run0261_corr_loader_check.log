@@ -1,0 +1,19 @@
+clips_total=128
+pending_not_wired_count=3
+pending_not_wired_actions=intro,attack-kick (from 143_24),A_TPose
+retarget_clips=125
+retarget_counts={"files_pulled":56,"total_bytes":98370872,"clips_wired":124,"clips_verified_direct_preview":111,"clips_verified_joint_render":9,"clips_partial_direct_preview":4,"clips_family_verified":0,"clips_not_visually_verified":0,"pending_actions":2,"previews_rendered":200}
+wiring_retarget_status={"pending":128}
+slot=human-player actions=88 resolved=88
+slot=human-npc actions=88 resolved=88
+GUARD slot=human-player id=cmu-guard-13-17 clip_name=13_17 (Boxing) TRIMMED guard hold frames=3176-3296 TRIM (preview 3236) verification=verified-direct-preview preview=previews/b2-guard-1317-3236.png path=staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh
+GUARD slot=human-npc id=cmu-guard-13-17 clip_name=13_17 (Boxing) TRIMMED guard hold frames=3176-3296 TRIM (preview 3236) verification=verified-direct-preview preview=previews/b2-guard-1317-3236.png path=staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh
+strict_guard index=21 id=cmu-guard-13-17 clip_name=13_17 (Boxing) TRIMMED guard hold frames=3176-3296 TRIM (preview 3236) verification=verified-direct-preview preview=previews/b2-guard-1317-3236.png characters=human-player,human-npc
+strict_guard index=56 id=quat-guard-enter clip_name=Punch_Enter frames=0-20 verification=verified-direct-preview preview=previews/b3-quat-Punch_Enter.png characters=human-player,human-npc
+pending action=intro play_human-player=null play_human-npc=null reason_present=true reason_len=1687
+pending action=attack-kick play_human-player=null play_human-npc=null reason_present=false reason_len=0
+pending action=attack-kick (from 143_24) play_human-player=null play_human-npc=null reason_present=true reason_len=1227
+pending action=A_TPose play_human-player=null play_human-npc=null reason_present=true reason_len=143
+pending_entry action=intro source=assets/free-pull-1/cmu-mocap/fighting/13_17.bvh staged=staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh reason_len=1687
+pending_entry action=attack-kick (from 143_24) source=assets/free-pull-1/cmu-mocap/fighting/143_24.bvh staged=staging/assets/free-pull-1/cmu-mocap/fighting/143_24.bvh reason_len=1227
+pending_entry action=A_TPose source=assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf staged=staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf reason_len=143

@@ -1,0 +1,14 @@
+import { loadManifest, playClip, pendingReason, listActions } from "/home/hatch/workspace/mochiichao-work/western-heart-anims/wiring-loader.ts";
+const m = loadManifest("/home/hatch/workspace/mochiichao-work/western-heart-anims/wiring-manifest.json");
+const sword = playClip(m, "human-player", "attack-sword");
+console.log("attack-sword:", JSON.stringify({id: sword?.clip.id, path: sword?.path}));
+const faint = playClip(m, "human-player", "faint");
+console.log("faint:", JSON.stringify({id: faint?.clip.id}));
+const roll = playClip(m, "human-player", "roll");
+console.log("roll:", JSON.stringify({id: roll?.clip.id, path: roll?.path}));
+console.log("intro null:", playClip(m, "human-player", "intro") === null);
+console.log("attack-kick null:", playClip(m, "human-player", "attack-kick") === null);
+for (const a of ["intro","attack-kick (from 143_24)","Pistol_Shoot","A_TPose"]) console.log("pendingReason", a, "->", pendingReason(m, a) ? "reason present" : "MISSING");
+console.log("pendingReason(attack-sword) null:", pendingReason(m, "attack-sword") === null);
+console.log("pendingReason(roll) null:", pendingReason(m, "roll") === null);
+console.log("actions human-player:", listActions(m, "human-player").length);

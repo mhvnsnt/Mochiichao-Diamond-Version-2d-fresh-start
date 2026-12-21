@@ -1,0 +1,18 @@
+mhvnsnt/western-heart/anims/show/cape-jones: 13 entries
+mhvnsnt/western-heart/assets/free-pull-1/cmu-mocap/fighting: 16 entries
+mhvnsnt/western-heart/game/assets/anim/oss/community: 11 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-cmu: 15 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-sit: 2 entries
+mhvnsnt/AshLane-prototype/public/motion/ual: 5 entries
+written /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batch2429_fresh_upstream.json
+md5 81dbbd3cfd32687a2368223b52f7932b
+diffing vs /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batch2428_fresh_upstream.json
+ALL 6 DIRS IDENTICAL vs prev (name/sha/size/type)
+manifest md5 a0ae2efdfd3e18ffa7ce28066f7a1baf
+manifest clips_wired 127
+manifest counts {'files_pulled': 58, 'total_bytes': 115629453, 'clips_wired': 127, 'clips_verified_direct_preview': 111, 'clips_verified_joint_render': 10, 'clips_partial_direct_preview': 5, 'clips_family_verified': 0, 'clips_not_visually_verified': 0, 'pending_actions': 4, 'previews_rendered': 205, 'clips_verified_fk_stick_render': 1}
+staging totals 58 115629453
+clips checked 127 missing staged_path 0 missing preview 0
+previews files 205
+pending_not_wired 4
+batch4_not_wired 1

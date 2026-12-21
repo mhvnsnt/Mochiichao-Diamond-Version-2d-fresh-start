@@ -1,0 +1,14 @@
+clips: 128
+human-player: actions 88 resolve 88/88
+human-npc: actions 88 resolve 88/88
+human-player walk => quat-walk | Walk_Loop | frames 0-32 | verified-direct-preview | previews/walk.png
+human-npc walk => quat-walk | Walk_Loop | frames 0-32 | verified-direct-preview | previews/walk.png
+strict walk #1 index 1 => quat-walk | Walk_Loop | frames 0-32 | verified-direct-preview | previews/walk.png | chars ["human-player","human-npc"]
+strict walk #2 index 114 => cj-walk-02-01 | 02_01 (cape-jones motion) | frames 1-344 | verified-direct-preview | previews/b5-walk-0201-173-side.png | chars ["human-player","human-npc"]
+strict walk #3 index 115 => cj-walk-07-01 | 07_01 (cape-jones motion) | frames 1-317 | verified-direct-preview | previews/b5-walk-0701-159-side.png | chars ["human-player","human-npc"]
+strict walk total: 3
+pending intro => null | reason: present
+pending attack-kick (from 143_24) => null | reason: present
+pending A_TPose => null | reason: present
+retarget: pending=128
+pending_not_wired count: 3

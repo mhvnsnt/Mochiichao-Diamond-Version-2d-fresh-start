@@ -1,0 +1,16 @@
+{"clips_total":128}
+{"pending_not_wired_count":3,"pending_actions":["intro","attack-kick (from 143_24)","A_TPose"]}
+{"retarget_clips":125}
+{"wiring_retarget_status_counts":{"pending":128}}
+{"verification_counts":{"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}}
+{"slot":"human-player","actions_count":88,"resolved_count":88}
+{"slot":"human-npc","actions_count":88,"resolved_count":88}
+{"slot":"human-player","dance_first_resolved":{"id":"cmu-dance-lambada","clip_name":"cmu_55_02_lambada_loop","frames":"1-72 (preview 36)","verification":"verified-direct-preview","preview":"previews/b2-dance-lambada-36.png","path":"staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh"}}
+{"slot":"human-npc","dance_first_resolved":{"id":"cmu-dance-lambada","clip_name":"cmu_55_02_lambada_loop","frames":"1-72 (preview 36)","verification":"verified-direct-preview","preview":"previews/b2-dance-lambada-36.png","path":"staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh"}}
+{"strict_dance_index":28,"id":"cmu-dance-lambada","clip_name":"cmu_55_02_lambada_loop","frames":"1-72 (preview 36)","verification":"verified-direct-preview","preview":"previews/b2-dance-lambada-36.png","characters":["human-player","human-npc"],"source_path":"tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh","staged_path":"staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh"}
+{"strict_dance_index":39,"id":"quat-dance","clip_name":"Dance_Loop","frames":"0-24","verification":"verified-direct-preview","preview":"previews/b3-quat-Dance_Loop.png","characters":["human-player","human-npc"],"source_path":"assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf","staged_path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+{"strict_dance_index":126,"id":"cj-dance-15-04","clip_name":"15_04 dance loop (multi-activity trial, dance window)","frames":"12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)","verification":"verified-fk-stick-render","preview":"previews/b1073-dance-1504-12800.png","characters":["human-player","human-npc"],"source_path":"3d-assets/animation/mocap-cmu/15_04.bvh","staged_path":"staging-cape-jones/3d-assets/animation/mocap-cmu/15_04.bvh"}
+{"action":"intro","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1687}
+{"action":"attack-kick","playClip_player":null,"playClip_npc":null,"pendingReason_present":false,"pendingReason_len":0}
+{"action":"A_TPose","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":143}
+{"action":"attack-kick (from 143_24)","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1227}

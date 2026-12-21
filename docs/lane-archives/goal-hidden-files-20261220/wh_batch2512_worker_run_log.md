@@ -1,0 +1,11 @@
+# wh_batch2512 worker run log — 2026-11-19 ~18:27-18:33 CST (00:27-00:33 UTC 2026-11-20)
+- Post-clearance re-run + land, collapse event 39 (reboot #34, boot Nov 20 00:00 UTC).
+- Gate probes 2512a/b FULL-OK (create+append rc=0 both paths, 5,500 B bulk rc=0 md5 174dabbb; first bulk attempt 5,250 B, rewritten to 5,500 B).
+- Upstream re-list rc=0, md5 81dbbd3c, all 6 dirs identical vs 2511 (13/16/11/15/2/5).
+- Manifest a0ae2efd, 127 clips; staging 58 files / 115,629,453 B; previews 205; 0 missing.
+- Loader check bun EXIT 0, vocab 83; sit -> quat-sit, Sitting_Idle_Loop, preview sit.png.
+- Eye-check SIT PASS firsthand (md5 e2b5b39e, matches 2506 SIT + event-39 record).
+- GitHub head 76adf22d, 13 open PRs, Pages 404, Netlify 503 (site still down). PR #428 noted only, not adopted.
+- Landed BATCH-2512-SUMMARY.md on home: 456th home-landed / 485th consecutive.
+- Numbering note: 2506-SIT file's +1 renumbering adjudication ("do not land 2510 DANCE") recorded as superseded/disputed per parent's settled rejection; not followed, not re-litigated.
+- Next: 2513 IDLE. Re-land queue 2513-2530 = 18 batches. 2531-2536 unverified.

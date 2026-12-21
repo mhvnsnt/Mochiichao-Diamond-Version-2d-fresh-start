@@ -1,0 +1,15 @@
+total clips 128
+distinct actions 88
+human-player resolve 88/88 actions 88
+human-player sit first-resolved quat-sit | Sitting_Idle_Loop | verified-direct-preview | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf
+human-npc resolve 88/88 actions 88
+human-npc sit first-resolved quat-sit | Sitting_Idle_Loop | verified-direct-preview | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf
+--- sit exhaustive ---
+4 quat-sit Sitting_Idle_Loop 0-40 verified-direct-preview previews/sit.png human-player,human-npc pending WH-Canonical-22 staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf 2459987 CC0 1.0 (Quaternius Universal Animation Library, free standard set)
+119 cj-sit-13-05 13_05 (cape-jones motion) 1-4404 verified-direct-preview previews/b5-sit-1305-2501-side.png human-player,human-npc pending WH-Canonical-22 staging-cape-jones/3d-assets/animation/mocap-cmu/13_05.bvh 3335785 CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)
+121 cj-sit-stand-13-29 13_29 (cape-jones motion) 1-4593 verified-direct-preview previews/b5-sitstand-1329-3951-side.png human-player,human-npc pending WH-Canonical-22 staging-cape-jones/3d-assets/animation/mocap-cmu/13_29.bvh 3450144 CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)
+--- pending_not_wired ---
+intro resolve null reason: No intro-distinct segment found in batch 3 either. Batch 2 sampled 13_17 at frames 100/500/3236/4780 (stance/guard/punch
+attack-kick (from 143_24) resolve null reason: 143_24 is wired as attack-knee (frame 295), not as a kick: its left-leg peak is a knee raise (foot 15.8 units, knee ~85 
+A_TPose resolve null reason: A_TPose is a bind pose, not a clip (present in both the UAL1 glTF mirror and the UAL2 GLB). It is never wired as an acti
+retarget pending 128

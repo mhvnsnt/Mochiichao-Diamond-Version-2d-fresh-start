@@ -1,0 +1,19 @@
+clips_total=128
+pending_not_wired=3 (intro, attack-kick (from 143_24), A_TPose)
+retarget-manifest: clips=125
+verification counts: {"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+wiring retarget_status {"pending":128}
+human-player: 88 actions, 88 resolved
+human-npc: 88 actions, 88 resolved
+RUN first-resolved (human-player): quat-run | Sprint_Loop | frames 0-16 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/run.png | verified-direct-preview
+RUN first-resolved (human-npc): quat-run | Sprint_Loop | frames 0-16 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/run.png | verified-direct-preview
+strict action=="run" clips: 2
+  index 2 quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | preview previews/run.png | characters [human-player, human-npc]
+  index 116 cj-run-02-03 | 02_03 (cape-jones motion) | frames 1-174 | verified-direct-preview | preview previews/b5-run-0203-88-side.png | characters [human-player, human-npc]
+run-variant clips: 1
+  index 45 quat-jog | action jog | Jog_Fwd_Loop | frames 0-22 | verified-direct-preview | preview previews/b3-quat-Jog_Fwd_Loop.png | characters [human-player, human-npc]
+pending check intro -> reason present (len 1687), playClip human-player=null, human-npc=null
+pending check attack-kick -> reason absent (exact-match), playClip human-player=null, human-npc=null
+pending check A_TPose -> reason present (len 143), playClip human-player=null, human-npc=null
+pending check attack-kick (from 143_24) -> reason present (len 1227), playClip human-player=null, human-npc=null
+missing previews=0 missing staged=0

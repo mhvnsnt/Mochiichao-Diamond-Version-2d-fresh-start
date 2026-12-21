@@ -1,0 +1,13 @@
+clips: 128
+human-player: actions 88 resolve 88/88
+human-npc: actions 88 resolve 88/88
+human-player run => quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png
+human-npc run => quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png
+strict run #1 index 2 => quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png | chars ["human-player","human-npc"]
+strict run #2 index 116 => cj-run-02-03 | 02_03 (cape-jones motion) | frames 1-174 | verified-direct-preview | previews/b5-run-0203-88-side.png | chars ["human-player","human-npc"]
+strict run total: 2
+pending intro => null | reason: present
+pending attack-kick (from 143_24) => null | reason: present
+pending A_TPose => null | reason: present
+retarget: pending=128
+pending_not_wired count: 3

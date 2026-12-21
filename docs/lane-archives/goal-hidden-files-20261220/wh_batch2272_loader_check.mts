@@ -1,0 +1,14 @@
+import { readFileSync } from "node:fs";
+import { playClip, pendingReason } from "/home/hatch/workspace/mochiichao-work/western-heart-anims/wiring-loader.ts";
+const m = JSON.parse(readFileSync("/home/hatch/workspace/mochiichao-work/western-heart-anims/wiring-manifest.json", "utf8"));
+const swim = playClip(m, "human-player", "swim");
+console.log("swim:", JSON.stringify(swim && { id: swim.id, path: swim.path }));
+const swimIdle = playClip(m, "human-player", "swim-idle");
+console.log("swim-idle:", JSON.stringify(swimIdle && { id: swimIdle.id }));
+const drive = playClip(m, "human-player", "drive");
+console.log("drive:", JSON.stringify(drive && { id: drive.id }));
+console.log("intro null:", playClip(m, "human-player", "intro") === null);
+console.log("attack-kick null:", playClip(m, "human-player", "attack-kick") === null);
+console.log("pending swim:", pendingReason(m, "swim"));
+console.log("pending Pistol_Shoot:", typeof pendingReason(m, "Pistol_Shoot"));
+console.log("pending A_TPose:", typeof pendingReason(m, "A_TPose"));

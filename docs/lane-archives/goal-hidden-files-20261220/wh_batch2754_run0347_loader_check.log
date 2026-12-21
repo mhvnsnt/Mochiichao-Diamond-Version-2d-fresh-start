@@ -1,0 +1,14 @@
+clips: 128
+human-player actions: 88 resolve: 88/88
+human-npc actions: 88 resolve: 88/88
+dance => cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36) | verified-direct-preview | previews/b2-dance-lambada-36.png
+run => quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png
+walk => quat-walk | Walk_Loop | frames 0-32 | verified-direct-preview | previews/walk.png
+guard => cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | frames 3176-3296 TRIM (preview 3236) | verified-direct-preview | previews/b2-guard-1317-3236.png
+intro => null | pendingReason present: yes
+attack-kick (from 143_24) => null | pendingReason present: yes
+A_TPose => null | pendingReason present: yes
+dance-family actions in clips: ["dance"]
+  clip cmu-dance-lambada action=dance clip_name=cmu_55_02_lambada_loop preview=previews/b2-dance-lambada-36.png verification=verified-direct-preview frames=1-72 (preview 36)
+  clip quat-dance action=dance clip_name=Dance_Loop preview=previews/b3-quat-Dance_Loop.png verification=verified-direct-preview frames=0-24
+  clip cj-dance-15-04 action=dance clip_name=15_04 dance loop (multi-activity trial, dance window) preview=previews/b1073-dance-1504-12800.png verification=verified-fk-stick-render frames=12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)
