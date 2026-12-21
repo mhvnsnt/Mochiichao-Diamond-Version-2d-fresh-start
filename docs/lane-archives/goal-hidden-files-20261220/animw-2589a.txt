@@ -1,0 +1,3 @@
+animw-2589a gate create 2026-11-22 10:2x UTC worker batch 2589 ATTACK-PUNCH
+animw-2589a gate append 2026-11-22 10:2x UTC worker batch 2589 ATTACK-PUNCH end
+animw-2589a end probe append 2026-11-22T10:26:00Z

@@ -1,0 +1,15 @@
+# Autonomous continue — 2026-10-30 20:45 CDT (check-only)
+
+- GitHub API: fresh-start repo 200, private=False, fork=False, default=main, has_pages=False. No 403/429 on this run.
+- Live fresh-start main head MOVED since the 20:40 check: 17e7161f436ca1d29ad158558e43048ade4fb6cf → 84e2a2a778155b11d17b4bd091436ea91374b37b ("Merge pull request #67 from mhvnsnt/docs/m1-owner-directive-20261030 — Owner directive: M1 ONLY — all game work to M1 + Crystal", merged 2026-10-31T01:43:00Z = 20:43 CDT). Most recent merged is now #67, not #66.
+- Main tree: 21,555 → 21,556 entries (+1, consistent with the directive doc landing); blobs under src/assets/sprites-2d/ still 177.
+- Open PRs fresh-start: 14 → 13. #67 is now closed/merged, not open. Remaining open: #58, #57, #56, #55, #54, #53, #52, #51, #50, #49, #48, #47 + #6 (M1: playable start).
+- Live Pages: still absent — GitHub Pages API 404 + has_pages=False, no gh-pages branch (404). No live JS filename to compare; v5.3 Pages playtest still blocked (body step j). Playable NOT claimed. No redundant live-browser re-check: API evidence is definitive.
+- Crystal main head MOVED since the 20:40 check: f106e711f4147790003d1471c42fc9b39517db06 → 39cdf009a384605d809bf646585dca2bce51389b ("Merge pull request #154 from mhvnsnt/docs/m1-owner-directive-20261030 — Owner directive: M1 ONLY"). So the M1-only directive is now merged on BOTH repos.
+- Crystal m1 branches UNCHANGED: feat/m1-playable-start bd0fdc8aa300, feat/m1-dojo1-playthrough 652408e11d6f, feat/m1-cover 652408e11d6f.
+- Crystal open PRs 17 → 19: #154 now merged; new Title Creatures goddgachuu base-cry ports #158 (playable-start), #159 (dojo1-playthrough), #160 (cover) join #157 (main), plus chain #126/#129, #141 white-box fix, and others.
+- Workers in flight: no direct subagents for this run (direct list empty at start). Other lanes are active this evening (Crystal goddgachuu ports opened just now) — per body §2, no heavy PR batch started: check-only run. The newly merged M1-only directive also means the next coding step belongs on the M1 + Crystal chain, not as a fresh-start batch; the main-lane Crystal port re-audit remains owed after these main moves.
+- Fresh-start private=False discrepancy vs the 2026-10-28 private=True swap record remains flagged, not assumed; it strengthens (not weakens) the proprietary hold. Nothing proprietary pushed anywhere by this run.
+- Next owed unchanged: v5.3 playtest result + fixes once Pages exists, then audit-plan coding PR — both now under the merged M1-only directive (fresh-start #67 / Crystal #154). Still gated: Gabu relabel PR (authorization + diff recompute — base is now 84e2a2a7), Dorowani walk/hurt version call (Mars-only), title second-action shots 0/10 = 0%, walk frames 15/50 = 30%.
+- Report routing note: body §8 asks for this status in main chat AND the Human Characters lane chat; this execution-phase result is handed to resolution for that delivery rather than sent as a chat message from this run.
+- Raw check data: autonomous-20261030-2045-check.py + autonomous-check-20261030-2045.json.

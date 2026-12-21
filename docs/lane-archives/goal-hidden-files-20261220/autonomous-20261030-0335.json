@@ -1,0 +1,31 @@
+{
+ "run": "2026-10-30 03:35 CDT check-only",
+ "main_sha": "7769803b72326b8c5dae73b21777c0270600902c",
+ "main_message": "Merge PR #145: donor rig-and-sheet extraction \u2014 spec + provenance + open-movie kit",
+ "main_date": "2026-10-30T05:06:30Z",
+ "unchanged_vs_0330": true,
+ "gh_pages_branch_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_branch_date": "2026-10-27T12:53:38Z",
+ "open_prs_count": 15,
+ "open_prs": [
+  143,
+  141,
+  140,
+  130,
+  129,
+  128,
+  127,
+  126,
+  125,
+  124,
+  123,
+  122,
+  121,
+  108,
+  102
+ ],
+ "mergeable_state": "not returned by list endpoint; no merge gate verified, no merge attempted",
+ "subagents": "none (direct active [], recent [])",
+ "tree_note": "Same main SHA as 03:30 check, so tree unchanged from that check: 26,558 entries, 233/233 src/assets/sprites-2d/ files = 100%",
+ "pages": "404 confirmed by live-browser read-only check 2026-10-30 03:36 CDT: title 'Site not found \u00b7 GitHub Pages', no game content, no JS bundle filename"
+}

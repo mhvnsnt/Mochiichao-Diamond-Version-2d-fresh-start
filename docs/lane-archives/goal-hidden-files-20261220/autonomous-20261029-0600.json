@@ -1,0 +1,56 @@
+{
+  "main_status": 200,
+  "main_sha": "93114e0dd7729c7032dc0992b44cad6866d6d745",
+  "main_message": "Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references",
+  "main_parents": 0,
+  "sprites_status": 404,
+  "sprites_count": null,
+  "doc_status": 200,
+  "doc_size": 23836,
+  "prs_status": 200,
+  "open_prs": [
+    {
+      "number": 101,
+      "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+      "head": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d",
+      "mergeable_state": "clean",
+      "mergeable": true
+    },
+    {
+      "number": 100,
+      "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+      "head": "ba0e84e851dd191252026a0b2def98a7c42050ee",
+      "mergeable_state": "unstable",
+      "mergeable": true
+    },
+    {
+      "number": 99,
+      "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+      "head": "220850ee589fd8dee5f787369d477e735157d953",
+      "mergeable_state": "unstable",
+      "mergeable": true
+    },
+    {
+      "number": 12,
+      "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+      "head": "b879416383ffb8c41a6a445b9ec140696609ad7f",
+      "mergeable_state": "unstable",
+      "mergeable": true
+    },
+    {
+      "number": 11,
+      "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+      "head": "6e365451a8553bb6105009565011bf0f60dabb5e",
+      "mergeable_state": "unstable",
+      "mergeable": true
+    },
+    {
+      "number": 10,
+      "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+      "head": "40122af0f7676e83d4a5ad789578cdb7e4fc4170",
+      "mergeable_state": "unstable",
+      "mergeable": true
+    }
+  ],
+  "open_pr_count": 6
+}

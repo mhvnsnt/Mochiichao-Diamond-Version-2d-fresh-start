@@ -1,0 +1,3 @@
+animw-2579a gate probe 2026-11-22 06:41 UTC batch 2579 GUARD
+animw-2579a append OK
+animw-2579b re-probe hidden_files after EDQUOT

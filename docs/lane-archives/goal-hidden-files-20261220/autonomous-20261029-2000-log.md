@@ -1,0 +1,14 @@
+# Autonomous continue check — 2026-10-29 20:00 CDT (main moved, PR #142 merged)
+
+- Main MOVED vs 19:55 check: 3e359bf3fa1fbab13c1d26c5270e65be51639d32 → f72b9b3ed3c69ce0c4e34a9019ccaec84da25394.
+- PR MERGED since 19:55: #142 "Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall", head 2dbd3bc37d68, merge commit f72b9b3e (main head). Verified via closed-PR list (merged_at 2026-10-30T01:01:29Z) + main commits.
+- Open PRs 12 → 14: new #140 "fix(world): cache static tile+label layer — kills the 300ms flicker rebuild" (head 42c4e242, mergeable_state unstable) and #141 "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)" (head fix/whitebox-sprite-keying-20261029). Previous open set #102, #108, #121–#130 unchanged; #102 still unstable; #101 still closed unmerged.
+- gh-pages branch UNCHANGED: 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a — Gap fixes A, B, C, and now D have NOT been published to Pages yet.
+- Live Pages: browser.open text fetch returned HTTP 404 for https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ in this run. A live-browser read-only recovery task was accepted (browser-task:8f18d70d-7aae-5ef8-af92-eb549aa81474); at log time no browser window was open and its result had not yet been delivered, so the live-browser confirmation is PENDING — do not treat it as confirmed in this log beyond the browser.open 404. Nothing clicked, signed in to, or changed. Playable/deployable NOT claimed; no republish attempted, no Netlify touch.
+- Species data on main unchanged: species.json 42,094 bytes; spriteSheets.ts 28,164 bytes, 8 occurrences of 148, 0 of 150 (Gabu relabel still owed in that file). Gabu id 150 record present; base stats still owner-owed, not invented.
+- No subagents/workers running (direct list empty at run start). No worker spawned, no push/merge/deletion/force-push by this run. This run is check-only per body step 2.
+- Next step pending authorization: 10-file Gabu relabel PR, or gated Pages rebuild + re-playtest (the rebuild is the step that could change the Pages 404, and it now also needs to include Gap fixes A–D — not started on a check run). Open PRs #140/#141 are other lanes' in-flight work, not merged by this run.
+- Delivery intent (per body step 8, via resolution, not sent by this run): status to main chat and Human Characters lane chat.
+- Full API snapshot: hidden_files/autonomous-check-20261029-2000.json (script: autonomous-check-20261029-2000.py).
+
+- ADDENDUM (live-browser result delivered after the 20:00 log): read-only live-browser check 20:02–20:03 CDT confirmed the Pages 404 — title "Site not found · GitHub Pages", heading 404, "There isn't a GitHub Pages site here.", no game content, no /assets/index-*.js. Nothing clicked, signed in to, or changed. The "pending" note above is now resolved as confirmed 404.

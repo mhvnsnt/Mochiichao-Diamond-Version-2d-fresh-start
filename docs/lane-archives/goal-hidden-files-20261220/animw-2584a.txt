@@ -1,0 +1,4 @@
+animw-2584a gate probe create 2026-11-22T09:57Z
+animw-2584a gate probe append 2026-11-22T09:57:00Z
+animw-2584a end probe append 2026-11-22T10:01:00Z
+animw-2584a end probe append CORRECTED 2026-11-22T09:58:57Z (prior line carried a forward-dated 10:01:00Z stamp; actual time is 2026-11-22T09:58:57Z)

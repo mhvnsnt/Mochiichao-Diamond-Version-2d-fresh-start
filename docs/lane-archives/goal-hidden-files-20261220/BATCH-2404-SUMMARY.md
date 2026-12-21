@@ -1,0 +1,11 @@
+# BATCH 2404 SUMMARY (2026-11-18 ~10:47-10:52 CST)
+
+- Check-only no-op, 373rd consecutive upstream-identical (home-landed) / 377th in md5 chain. Upstream md5 81dbbd3cfd32687a2368223b52f7932b, all 6 dirs identical vs 2403 (13/16/11/15/2/5).
+- Manifest a0ae2efdfd3e18ffa7ce28066f7a1baf, 127 clips wired, staging 58 / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview.
+- Loader PASS (node v24.22.1, wh_batch2404_loader_check.mts; vocab 83; same resolutions as 2367-2403: idle quat-idle, attack-punch quat-attack-punch, sit-couch cj-sit-couch-113-15, guard cmu-guard-13-17, dance cmu-dance-lambada; intro/attack-kick null).
+- Eye-check ATTACK-PUNCH PASS firsthand: previews/attack-punch-quaternius.png, md5 9060908c6e8981d004c52834b6462d5e, 378,725 B — render shows a figure in boxing guard, fists up in front of face/chest, one fist forward, matching the manifest note "Fists up in boxing guard, one fist forward at frame 12 of 20" (quat-attack-punch, Punch_Jab).
+- Main head 76adf22d unchanged (PR #427, 2026-11-13T16:43:40Z), open PRs 12 same set [47,48,49,51,52,53,54,55,56,57,58,312], Pages API 404 (not enabled).
+- Event 24 clearance HOLDING: gate probes 1047a/b FULL-OK both paths (create + append, tail-verified) at ~10:49 CST, uptime 20 min (reboot #20), disk 37G free / 76%, /tmp 1%.
+- No workers in flight, no PR batch. No push, no new files pulled. Next: batch 2405, eye-check DANCE (previews/b2-dance-lambada-36.png, md5 8605a798974b15b0f1d8233aeb517660, 337,824 B); scripts pre-authored (wh_batch2405_check_run.py py_compile OK, PREV head 2404; loader check copied; gh_check_2405.py copied, batch-agnostic).
+- Records: hidden_files/wh_batch2404_fresh_upstream.json, hidden_files/gh_check_2404.py, this summary, hidden_files/run-log-20261118-1047.md, daily-log entry in ~/memory/2026-11-18.md. No goal entry (check-only; event-24 record already stands).
+- NOTE: BATCH-2399-SUMMARY.md does not exist on home by shell ls (work dir or hidden_files), though the daily log records a parent firsthand-reading it on home ~08:50-08:59 and this run's first directory listing showed the name. Substance of 2399 (GUARD PASS, 368th) is preserved in the daily log; no file re-created — the listing-vs-shell discrepancy is recorded here, not resolved.

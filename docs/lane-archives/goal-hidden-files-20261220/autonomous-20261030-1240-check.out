@@ -1,0 +1,33 @@
+repo: 200 private= False fork= False default= main has_pages= False
+main: 200 d86c58b2ef62bf3188fafbd25e5b449cec188e3f Merge pull request #45 from mhvnsnt/feature/gapfill-s6step6-20261030
+
+Gap-fill S6 step 6: battle convergence — PP write-back on the live path
+open PRs: 200 12
+  #12 M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough) head=e60576ff mergeable=None
+  #11 docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao head=65ea12fa mergeable=None
+  #10 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) head=d5d7bf9c mergeable=None
+  #9 Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay head=879462a7 mergeable=None
+  #8 docs: PROGRESSION-PLAN — build in player order (Milestone 1 first) head=ff3ae1d3 mergeable=None
+  #7 CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29) head=80b1bb95 mergeable=None
+  #6 M1: playable start (Mochiichao) head=842b5f67 mergeable=None
+  #5 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-2 head=e60ca4a8 mergeable=None
+  #4 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo  head=5b62a464 mergeable=None
+  #3 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild head=1a9dd507 mergeable=None
+  #2 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) head=ffbf78bf mergeable=None
+  #1 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix head=4120551a mergeable=None
+recent commits:
+  d86c58b2 Merge pull request #45 from mhvnsnt/feature/gapfill-s6step6-20261030
+  c930d5c6 Gap-fill S6, step 6 of battle convergence (PP write-back on the live path), onto main 1dc29e34 (programme loop
+  1dc29e34 Merge pull request #44 from mhvnsnt/feature/gapfill-s6step5-20261030
+  34d17f5b Gap-fill S6, step 5 of battle convergence (poison/burn end-turn tick on the live path), onto main 3ca4d42f (pr
+  3ca4d42f Merge pull request #43 from mhvnsnt/feature/gapfill-s6step4-20261030
+recent closed PRs:
+  #45 merged=2026-10-30T17:25:03Z Gap-fill S6 step 6: battle convergence — PP write-back on the live path
+  #44 merged=2026-10-30T16:39:17Z Gap-fill S6 step 5: battle convergence — poison/burn end-turn tick on the live path
+  #40 merged=None UI template kit + menu flesh-out (owner order 2026-10-30)
+  #43 merged=2026-10-30T16:07:52Z Gap-fill S6 step 4: battle convergence — paralysis can-act gate on the live path
+  #42 merged=2026-10-30T15:38:22Z Gap-fill S6 step 3: battle convergence — secondary status infliction on the live path
+pages API: 404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+gh-pages branch: 404 None
+tree: 200 entries= 21515 sprites= 177 truncated= False
+written autonomous-check-20261030-1240.json

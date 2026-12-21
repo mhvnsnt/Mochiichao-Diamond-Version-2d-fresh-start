@@ -1,0 +1,15 @@
+# Animation-wiring continue — scheduled run — 2026-11-24 ~09:47 CST / 15:47 UTC
+
+- Run: scheduled mochiichao-animation-wiring-continue (09:47 CST). Session-firsthand only.
+- Verdict: **NO-OP VERIFICATION RUN** — no unwired batch exists; nothing wired, pulled, or changed by this run. Per body, stay silent on no-op runs (no chat report).
+- Inventory check (firsthand): INVENTORY.md present; §5 pull order re-read — items 1-3 (indexes, 16 CMU fighting BVHs + 9 community FBX, Quaternius UAL) all wired in batches 1-9; item 4 long tail (cape-jones motion re-retarget, owner-bank license check) still blocked on coordinator decisions/new rig target; item 5 do-not-pull respected.
+- Manifest check (firsthand): wiring-manifest.json md5 5fea771be977af36996052af5091355d, 158,555 B — identical to the 00:21, 00:37, 05:57 and 2682-land run values. 128 clips wired (111 direct-preview + 10 joint-render + 5 partial + 2 FK-stick-render); 3 pending actions (intro, attack-kick from 143_24, A_TPose), all closed at full-frame level in prior batches — no bow/walk-in/taunt segment exists in 13_17, no clean kick apex in 143_24, A_TPose is a bind pose, not a clip. No segment invented, none to wire.
+- Loader check (firsthand): wiring-loader.ts md5 e0f9940cc2ec8c0958dcc8f4378d37a9, 10,850 B — identical to prior runs.
+- Staging check (firsthand): staging/ + staging-cape-jones + staging-ual2 = 58 files, previews/ 209 PNGs — counts match manifest.
+- Batch counts (firsthand): BATCH-*.md total 2,552; BATCH-*-LAND-SUMMARY.md 136 — both match the 2682 run's after-counts exactly. No BATCH-2683* exists yet; the 2683 GUARD land belongs to the autonomous-continue lane's dispatch (next in rotation WALK -> RUN -> DANCE -> GUARD), not this run. No duplicate dispatched.
+- Retarget: still blocked on coordinator items per RETARGET-NOTES.md (target-rig bone lists/naming, spine-collapse rule, bind-pose convention, root-motion + finger/toe policy, trim exports, output format/fps/scale, per-clip render proof). Nothing new supplies those decisions.
+- VM REBOOT observed: btime changed 1795528234 (07:50:34 CST, 2682 run) -> 1795535209, boot 2026-11-24 15:46:49 UTC (09:46:49 CST), ~21 seconds before this run's scheduled time. /proc/1 mtime 15:47:03 UTC agrees. Continuing the count from prior runs (#57 at 05:48 CST, #58 at 07:50 CST), this would be reboot #59 — not independently verified beyond btime. Post-reboot state healthy (see gate probes).
+- Gate probes (series animw-0947): lane-home animw-0947a.txt create + append rc=0, tail verified, md5 746a48fd2b7e985b2c99206a4fa19135; goal hidden_files animw-0947b.txt create + append rc=0, tail verified, md5 5c18ebeb11dfba92f144ccfb6d6c25de. FULL-OK.
+- Disk 76% used / 37G free. No collapse observed.
+- Next genuine work: retarget pass (128 clips pending retarget to WH-Canonical-22), still blocked on coordinator items. Nothing else unwired in this inventory.
+- Guardrails kept: local staging only; no push, no PR, no work-clone git changes, no src/assets changes, no repo writes. Nothing overwritten from another session.
