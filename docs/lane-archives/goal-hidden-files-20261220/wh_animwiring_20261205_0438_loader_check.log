@@ -1,0 +1,22 @@
+clips_total=128
+pending_not_wired=3 list=["intro","attack-kick (from 143_24)","A_TPose"]
+retarget_manifest_clips=125
+wiring_retarget_status={"pending":128}
+verification_counts={"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+human-player actions=88 resolved=88
+human-player DANCE_first_resolved=cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36) | staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh | preview previews/b2-dance-lambada-36.png | verified-direct-preview
+human-npc actions=88 resolved=88
+human-npc DANCE_first_resolved=cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36) | staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh | preview previews/b2-dance-lambada-36.png | verified-direct-preview
+strict_dance_count=3
+strict_dance index=28 id=cmu-dance-lambada clip_name=cmu_55_02_lambada_loop frames=1-72 (preview 36) preview=previews/b2-dance-lambada-36.png verification=verified-direct-preview characters=["human-player","human-npc"] staged=staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh retarget=pending
+strict_dance index=39 id=quat-dance clip_name=Dance_Loop frames=0-24 preview=previews/b3-quat-Dance_Loop.png verification=verified-direct-preview characters=["human-player","human-npc"] staged=staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf retarget=pending
+strict_dance index=126 id=cj-dance-15-04 clip_name=15_04 dance loop (multi-activity trial, dance window) frames=12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800) preview=previews/b1073-dance-1504-12800.png verification=verified-fk-stick-render characters=["human-player","human-npc"] staged=staging-cape-jones/3d-assets/animation/mocap-cmu/15_04.bvh retarget=pending
+dance_family_count=3
+dance_family index=28 id=cmu-dance-lambada action=dance clip_name=cmu_55_02_lambada_loop frames=1-72 (preview 36) preview=previews/b2-dance-lambada-36.png verification=verified-direct-preview characters=["human-player","human-npc"]
+dance_family index=39 id=quat-dance action=dance clip_name=Dance_Loop frames=0-24 preview=previews/b3-quat-Dance_Loop.png verification=verified-direct-preview characters=["human-player","human-npc"]
+dance_family index=126 id=cj-dance-15-04 action=dance clip_name=15_04 dance loop (multi-activity trial, dance window) frames=12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800) preview=previews/b1073-dance-1504-12800.png verification=verified-fk-stick-render characters=["human-player","human-npc"]
+pending_check action="intro" reason=present len=1687 playClip_player=null playClip_npc=null
+pending_check action="attack-kick" reason=absent playClip_player=null playClip_npc=null
+pending_check action="A_TPose" reason=present len=143 playClip_player=null playClip_npc=null
+pending_check action="attack-kick (from 143_24)" reason=present len=1227 playClip_player=null playClip_npc=null
+missing_previews=0 missing_staged=0

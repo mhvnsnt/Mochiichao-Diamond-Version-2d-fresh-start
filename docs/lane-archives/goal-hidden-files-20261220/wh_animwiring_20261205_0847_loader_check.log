@@ -1,0 +1,23 @@
+total_clips=128
+human-player actions=88 resolved=88
+human-npc actions=88 resolved=88
+probe idle={"id":"quat-idle","clip_name":"Idle_Loop","frames":"0-60","preview":"previews/idle.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe walk={"id":"quat-walk","clip_name":"Walk_Loop","frames":"0-32","preview":"previews/walk.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe run={"id":"quat-run","clip_name":"Sprint_Loop","frames":"0-16","preview":"previews/run.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe guard={"id":"cmu-guard-13-17","clip_name":"13_17 (Boxing) TRIMMED guard hold","frames":"3176-3296 TRIM (preview 3236)","preview":"previews/b2-guard-1317-3236.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh"}
+probe attack-punch={"id":"quat-attack-punch","clip_name":"Punch_Jab","frames":"0-20","preview":"previews/attack-punch-quaternius.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe attack-front-kick={"id":"cmu-attack-front-kick-144-05","clip_name":"144_05 (Front kick)","frames":"1-2787 (preview 802)","preview":"previews/b2-fk-14405-802-side.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/cmu-mocap/fighting/144_05.bvh"}
+probe hit={"id":"quat-hit","clip_name":"Hit_Chest","frames":"0-8","preview":"previews/hit.png","verification":"partial-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe faint={"id":"quat-faint","clip_name":"Death01","frames":"0-57","preview":"previews/faint.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe talk={"id":"quat-talk","clip_name":"Idle_Talking_Loop","frames":"0-70","preview":"previews/talk.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe wave={"id":"cj-wave-13-26","clip_name":"13_26 (cape-jones motion)","frames":"1-3029 (preview 1350)","preview":"previews/b2-wave-1326-1350.png","verification":"verified-direct-preview","path":"staging-cape-jones/3d-assets/animation/mocap-cmu/13_26.bvh"}
+probe dance={"id":"cmu-dance-lambada","clip_name":"cmu_55_02_lambada_loop","frames":"1-72 (preview 36)","preview":"previews/b2-dance-lambada-36.png","verification":"verified-direct-preview","path":"staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh"}
+probe sit={"id":"quat-sit","clip_name":"Sitting_Idle_Loop","frames":"0-40","preview":"previews/sit.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+probe drink={"id":"cj-drink-13-09","clip_name":"13_09 (cape-jones motion)","frames":"1-1103","preview":"previews/b5-drink-1309-851.png","verification":"verified-direct-preview","path":"staging-cape-jones/3d-assets/animation/mocap-cmu/13_09.bvh"}
+probe reaction-anger={"id":"cj-reaction-anger-18-10","clip_name":"18_10 (cape-jones motion)","frames":"1-1806 (preview 1522)","preview":"previews/b2-anger-1810-1522.png","verification":"verified-direct-preview","path":"staging-cape-jones/3d-assets/animation/mocap-cmu/18_10.bvh"}
+pending_not_wired_count=3
+pending action=intro reason_len=1687 pendingReason_len=1687
+pending action=attack-kick (from 143_24) reason_len=1227 pendingReason_len=1227
+pending action=A_TPose reason_len=143 pendingReason_len=143
+retarget_pending=128/128
+verification_split={"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}

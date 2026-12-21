@@ -1,0 +1,70 @@
+BATCH 2479 BULK WRITE — 2026-11-19 ~04:48 CST (WALK PASS, 423rd home-landed / 452nd consecutive)
+Upstream md5 81dbbd3cfd32687a2368223b52f7932b; 6 dirs 13/16/11/15/2/5 ALL IDENTICAL vs 2478 (unchanged since 2238).
+Manifest md5 a0ae2efdfd3e18ffa7ce28066f7a1baf; 127 clips; staging 58 files / 115629453 B; previews 205; 0 missing staged_path / 0 missing preview; pending_not_wired 4; batch4_not_wired 1.
+Loader bun wh_batch2479_loader_check.mts EXIT 0; vocab 83; intro/attack-kick null; Pistol_Shoot/A_TPose pending reasons unchanged.
+Eye-check WALK PASS firsthand: previews/walk.png md5 2cadfb9aca0e68e8d3acdf7b2654cd9b (378836 B) — rigged figure mid-stride, one leg forward planted, other trailing/lifted, arms counter-swing, torso upright.
+GitHub head 76adf22d (PR 427, 2026-11-13); open PRs 12 [47,48,49,51,52,53,54,55,56,57,58,312]; Pages API 404 (not enabled).
+Live Pages: fresh-start 404 (9115 B, md5 1eb970ce, same); western-heart 200 (303 B, md5 3e632cda, flapping); Netlify 503 usage_exceeded (95 B).
+Home writes HEALTHY: gate probes 3168a/b FULL-OK ~04:48 (create+append home and tmp, tail-verified); boot Nov 19 10:30 UTC (reboot 29); /home 37G free / 76 pct. No new collapse event.
+No push, no PR, no merge. Pages rebuild still on hold (cleanup-list yes/no + repo-visibility decision standing Needs).
+Next: batch 2480 IDLE (previews/idle.png md5 7805f8f2, 379394 B). Rotation SIT -> WALK -> IDLE -> RUN -> ATTACK-PUNCH -> DANCE -> GUARD -> SIT.
+bulk padding line 000: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 001: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 002: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 003: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 004: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 005: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 006: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 007: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 008: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 009: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 010: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 011: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 012: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 013: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 014: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 015: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 016: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 017: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 018: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 019: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 020: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 021: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 022: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 023: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 024: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 025: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 026: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 027: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 028: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 029: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 030: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 031: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 032: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 033: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 034: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 035: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 036: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 037: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 038: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 039: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 040: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 041: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 042: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 043: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 044: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 045: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 046: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 047: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 048: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 049: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 050: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 051: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 052: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 053: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 054: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 055: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 056: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 057: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 058: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
+bulk padding line 059: batch 2479 WALK PASS verified firsthand; upstream identical; manifest unchanged; loader EXIT 0.
