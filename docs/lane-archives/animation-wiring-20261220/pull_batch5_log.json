@@ -1,0 +1,194 @@
+{
+ "files": [
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu",
+   "status": "DIR",
+   "entries": [
+    "02_01.bvh",
+    "02_03.bvh",
+    "07_01.bvh",
+    "13_01.bvh",
+    "13_05.bvh",
+    "13_09.bvh",
+    "13_14.bvh",
+    "13_26.bvh",
+    "13_29.bvh",
+    "140_06.bvh",
+    "140_07.bvh",
+    "18_08.bvh",
+    "18_10.bvh",
+    "MANIFEST.md"
+   ],
+   "entries_full": [
+    {
+     "name": "02_01.bvh",
+     "size": 260091,
+     "type": "file"
+    },
+    {
+     "name": "02_03.bvh",
+     "size": 135012,
+     "type": "file"
+    },
+    {
+     "name": "07_01.bvh",
+     "size": 241649,
+     "type": "file"
+    },
+    {
+     "name": "13_01.bvh",
+     "size": 1747390,
+     "type": "file"
+    },
+    {
+     "name": "13_05.bvh",
+     "size": 3335785,
+     "type": "file"
+    },
+    {
+     "name": "13_09.bvh",
+     "size": 822966,
+     "type": "file"
+    },
+    {
+     "name": "13_14.bvh",
+     "size": 1824950,
+     "type": "file"
+    },
+    {
+     "name": "13_26.bvh",
+     "size": 2288964,
+     "type": "file"
+    },
+    {
+     "name": "13_29.bvh",
+     "size": 3450144,
+     "type": "file"
+    },
+    {
+     "name": "140_06.bvh",
+     "size": 2692800,
+     "type": "file"
+    },
+    {
+     "name": "140_07.bvh",
+     "size": 933574,
+     "type": "file"
+    },
+    {
+     "name": "18_08.bvh",
+     "size": 1567012,
+     "type": "file"
+    },
+    {
+     "name": "18_10.bvh",
+     "size": 1371839,
+     "type": "file"
+    },
+    {
+     "name": "MANIFEST.md",
+     "size": 2990,
+     "type": "file"
+    }
+   ]
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-sit",
+   "status": "DIR",
+   "entries": [
+    "113_15.fbx",
+    "README.md"
+   ],
+   "entries_full": [
+    {
+     "name": "113_15.fbx",
+     "size": 190492,
+     "type": "file"
+    },
+    {
+     "name": "README.md",
+     "size": 2208,
+     "type": "file"
+    }
+   ]
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/02_01.bvh",
+   "status": "downloaded",
+   "size": 260091,
+   "got": 260091
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/07_01.bvh",
+   "status": "downloaded",
+   "size": 241649,
+   "got": 241649
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/02_03.bvh",
+   "status": "downloaded",
+   "size": 135012,
+   "got": 135012
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/140_06.bvh",
+   "status": "downloaded",
+   "size": 2692800,
+   "got": 2692800
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/140_07.bvh",
+   "status": "downloaded",
+   "size": 933574,
+   "got": 933574
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/13_05.bvh",
+   "status": "downloaded",
+   "size": 3335785,
+   "got": 3335785
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/13_01.bvh",
+   "status": "downloaded",
+   "size": 1747390,
+   "got": 1747390
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/13_29.bvh",
+   "status": "downloaded",
+   "size": 3450144,
+   "got": 3450144
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/18_08.bvh",
+   "status": "downloaded",
+   "size": 1567012,
+   "got": 1567012
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "3d-assets/animation/mocap-cmu/13_09.bvh",
+   "status": "downloaded",
+   "size": 822966,
+   "got": 822966
+  },
+  {
+   "repo": "mhvnsnt/cape-jones",
+   "path": "113_15",
+   "status": "NOT_FOUND_BVH_IN_DIR",
+   "non_bvh_matches": []
+  }
+ ]
+}

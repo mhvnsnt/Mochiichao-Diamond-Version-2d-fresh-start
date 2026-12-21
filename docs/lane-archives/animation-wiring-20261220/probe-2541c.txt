@@ -1,0 +1,2 @@
+[2541c-anims] probe 2541 SIT gate
+[2541c-anims] append line

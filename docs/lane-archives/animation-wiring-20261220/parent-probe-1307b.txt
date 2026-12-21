@@ -1,0 +1,2 @@
+parent-probe-1307b batch-2494-IDLE parent verification 2026-11-19 13:07 CST reboot31
+append 1307b ok

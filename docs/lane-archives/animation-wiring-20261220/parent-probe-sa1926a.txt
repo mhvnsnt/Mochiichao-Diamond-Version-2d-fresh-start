@@ -1,0 +1,2 @@
+[GATE PROBE sa1926a] create line 1 - lane-home create OK
+[GATE PROBE sa1926a] append line 2 - lane-home append OK
