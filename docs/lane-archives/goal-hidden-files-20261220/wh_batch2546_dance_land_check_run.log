@@ -1,0 +1,17 @@
+mhvnsnt/western-heart/anims/show/cape-jones: 13 entries
+mhvnsnt/western-heart/assets/free-pull-1/cmu-mocap/fighting: 16 entries
+mhvnsnt/western-heart/game/assets/anim/oss/community: 11 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-cmu: 15 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-sit: 2 entries
+mhvnsnt/AshLane-prototype/public/motion/ual: 5 entries
+written /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batch2546_dance_land_fresh_upstream.json
+md5 81dbbd3cfd32687a2368223b52f7932b
+diffing vs /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batch2545_land_fresh_upstream.json
+ALL 6 DIRS IDENTICAL vs prev (name/sha/size/type)
+main head: main 2026-11-20T21:06:40Z
+main sha: 76adf22da68cbbcc081406d88465a8e1ec7d85aa
+main commit date: 2026-11-13T16:43:40Z
+main commit msg: Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113
+
+Wire Mythar R5-047 — Regions 3-5 NPC wiring
+open PRs: 14 [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429]

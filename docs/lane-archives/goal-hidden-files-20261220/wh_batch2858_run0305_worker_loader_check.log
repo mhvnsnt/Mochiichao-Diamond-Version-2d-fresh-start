@@ -1,0 +1,18 @@
+{"clips_total":128}
+{"pending_not_wired_count":3,"pending_actions":["intro","attack-kick (from 143_24)","A_TPose"]}
+{"retarget_clips":125}
+{"wiring_retarget_status_counts":{"pending":128}}
+{"verification_counts":{"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}}
+{"slot":"human-player","actions_count":88,"resolved_count":88}
+{"slot":"human-npc","actions_count":88,"resolved_count":88}
+{"slot":"human-player","run_first_resolved":{"id":"quat-run","clip_name":"Sprint_Loop","frames":"0-16","verification":"verified-direct-preview","preview":"previews/run.png","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}}
+{"slot":"human-npc","run_first_resolved":{"id":"quat-run","clip_name":"Sprint_Loop","frames":"0-16","verification":"verified-direct-preview","preview":"previews/run.png","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}}
+{"strict_run_index":2,"id":"quat-run","clip_name":"Sprint_Loop","frames":"0-16","verification":"verified-direct-preview","preview":"previews/run.png","characters":["human-player","human-npc"],"source_path":"assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf","staged_path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+{"strict_run_index":116,"id":"cj-run-02-03","clip_name":"02_03 (cape-jones motion)","frames":"1-174","verification":"verified-direct-preview","preview":"previews/b5-run-0203-88-side.png","characters":["human-player","human-npc"],"source_path":"3d-assets/animation/mocap-cmu/02_03.bvh","staged_path":"staging-cape-jones/3d-assets/animation/mocap-cmu/02_03.bvh"}
+{"jog_supporting_index":45,"id":"quat-jog","clip_name":"Jog_Fwd_Loop","frames":"0-22","verification":"verified-direct-preview","preview":"previews/b3-quat-Jog_Fwd_Loop.png","characters":["human-player","human-npc"],"source_path":"assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf","staged_path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+{"slot":"human-player","jog_first_resolved":{"id":"quat-jog","clip_name":"Jog_Fwd_Loop","frames":"0-22","verification":"verified-direct-preview","preview":"previews/b3-quat-Jog_Fwd_Loop.png","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}}
+{"slot":"human-npc","jog_first_resolved":{"id":"quat-jog","clip_name":"Jog_Fwd_Loop","frames":"0-22","verification":"verified-direct-preview","preview":"previews/b3-quat-Jog_Fwd_Loop.png","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}}
+{"action":"intro","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1687}
+{"action":"attack-kick","playClip_player":null,"playClip_npc":null,"pendingReason_present":false,"pendingReason_len":0}
+{"action":"A_TPose","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":143}
+{"action":"attack-kick (from 143_24)","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1227}

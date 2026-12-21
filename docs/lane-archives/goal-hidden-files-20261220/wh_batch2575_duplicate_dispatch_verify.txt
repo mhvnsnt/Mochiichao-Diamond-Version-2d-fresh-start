@@ -1,0 +1,13 @@
+BATCH 2575 WALK — DUPLICATE DISPATCH verification (worker series animw-2575a-r2320)
+Landed file (parallel worker, plain animw-2575a series): BATCH-2575-WALK-LAND-SUMMARY.md
+  size 11076 B, md5 94dc9e901b9d25f971acd2af6b8f3ee6, mtime 2026-11-22 05:29:34 UTC
+  home BATCH-*-SUMMARY.md count 2438 -> 2439 (verified after land)
+This worker did NOT overwrite it: write attempt refused by read-first guard; read then revealed the parallel file.
+My independent re-verification of its contents (fresh loader + upstream runs, own eye-checks):
+  upstream JSON md5 624099ff matches; western-heart head 9f65d26a matches; 47 open PRs (set-identical) match
+  manifest md5 a0ae2efd matches; staging 58 files / 115629453 B matches
+  loader walk => quat-walk | Walk_Loop | 0-32 | verified-direct-preview | previews/walk.png | pendingReason null (own bun run, exit 0)
+  eye-check 7/7 walk-family previews viewed firsthand by me: walk.png 2cadfb9a PASS; b5-walk-0201 c4671378 PASS; b5-walk-0701 1f582443 PASS; crouch 0c72d1fc PASS; formal 6ef02cea PASS; carry f0ca0b02 PASS; zombie 97727848 PASS (md5+size all match on disk)
+  sprite-log grep 2575: 0 matches; Pages curl HTTP 404 9115B; boot #57 btime 1795322557; disk 76% / 37G free
+Discrepancies flagged: (1) parallel file section 1 claims "No concurrent 2575 worker" — FALSE, this worker ran concurrently (r2320 probes 05:26, one minute before its 05:27 probes). (2) Race window: my pre-land check 05:29:12 found no file; parallel landed 05:29:34 (~22 s later). (3) Both workers wrote same script filenames wh_batch2575_check_run.py / wh_batch2575_land_loader_check.mts in lane home — contents sed-identical from same 2574 source, no harm; same for hidden_files upstream/head JSONs (identical md5).
+Verdict: DUPLICATE DISPATCH — batch 2575 WALK is LANDED by the parallel worker; this worker verified the landing instead of re-landing.

@@ -1,0 +1,23 @@
+clips_total=128
+pending_not_wired=3 (intro, attack-kick (from 143_24), A_TPose)
+retarget-manifest: clips=125
+verification counts: {"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+wiring retarget_status {"pending":128}
+human-player: 88 actions, 88 resolved
+human-npc: 88 actions, 88 resolved
+WALK first-resolved (human-player): quat-walk | Walk_Loop | frames 0-32 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/walk.png | verified-direct-preview
+WALK first-resolved (human-npc): quat-walk | Walk_Loop | frames 0-32 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/walk.png | verified-direct-preview
+strict action=="walk" clips: 3
+  index 1 quat-walk | Walk_Loop | frames 0-32 | verified-direct-preview | preview previews/walk.png | characters [human-player, human-npc]
+  index 114 cj-walk-02-01 | 02_01 (cape-jones motion) | frames 1-344 | verified-direct-preview | preview previews/b5-walk-0201-173-side.png | characters [human-player, human-npc]
+  index 115 cj-walk-07-01 | 07_01 (cape-jones motion) | frames 1-317 | verified-direct-preview | preview previews/b5-walk-0701-159-side.png | characters [human-player, human-npc]
+walk-variant clips: 4
+  index 37 quat-crouch-walk | action crouch-walk | Crouch_Fwd_Loop | frames 0-48 | verified-direct-preview | preview previews/b3-quat-Crouch_Fwd_Loop.png | characters [human-player, human-npc]
+  index 72 quat-walk-formal | action walk-formal | Walk_Formal_Loop | frames 0-32 | verified-direct-preview | preview previews/b3-quat-Walk_Formal_Loop.png | characters [human-player, human-npc]
+  index 109 ual2-walk-carry | action walk-carry | Walk_Carry_Loop | frames 0-48 | verified-direct-preview | preview previews/b4-ual2-Walk_Carry_Loop.png | characters [human-player, human-npc]
+  index 113 ual2-walk-zombie | action walk-zombie | Zombie_Walk_Fwd_Loop | frames 0-32 | verified-direct-preview | preview previews/b4-ual2-Zombie_Walk_Fwd_Loop.png | characters [human-player, human-npc]
+pending check intro -> reason present (len 1687), playClip human-player=null, human-npc=null
+pending check attack-kick -> reason absent (exact-match), playClip human-player=null, human-npc=null
+pending check A_TPose -> reason present (len 143), playClip human-player=null, human-npc=null
+pending check attack-kick (from 143_24) -> reason present (len 1227), playClip human-player=null, human-npc=null
+missing previews=0 missing staged=0

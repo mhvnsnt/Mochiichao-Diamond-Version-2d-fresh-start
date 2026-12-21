@@ -1,0 +1,16 @@
+{"clips_total":128}
+{"pending_not_wired_count":3,"pending_actions":["intro","attack-kick (from 143_24)","A_TPose"]}
+{"retarget_clips":125}
+{"wiring_retarget_status_counts":{"pending":128}}
+{"verification_counts":{"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}}
+{"slot":"human-player","actions_count":88,"resolved_count":88}
+{"slot":"human-npc","actions_count":88,"resolved_count":88}
+{"slot":"human-player","walk_first_resolved":{"id":"quat-walk","clip_name":"Walk_Loop","frames":"0-32","verification":"verified-direct-preview","preview":"previews/walk.png","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}}
+{"slot":"human-npc","walk_first_resolved":{"id":"quat-walk","clip_name":"Walk_Loop","frames":"0-32","verification":"verified-direct-preview","preview":"previews/walk.png","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}}
+{"strict_walk_index":1,"id":"quat-walk","clip_name":"Walk_Loop","frames":"0-32","verification":"verified-direct-preview","preview":"previews/walk.png","characters":["human-player","human-npc"],"source_path":"assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf","staged_path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+{"strict_walk_index":114,"id":"cj-walk-02-01","clip_name":"02_01 (cape-jones motion)","frames":"1-344","verification":"verified-direct-preview","preview":"previews/b5-walk-0201-173-side.png","characters":["human-player","human-npc"],"source_path":"3d-assets/animation/mocap-cmu/02_01.bvh","staged_path":"staging-cape-jones/3d-assets/animation/mocap-cmu/02_01.bvh"}
+{"strict_walk_index":115,"id":"cj-walk-07-01","clip_name":"07_01 (cape-jones motion)","frames":"1-317","verification":"verified-direct-preview","preview":"previews/b5-walk-0701-159-side.png","characters":["human-player","human-npc"],"source_path":"3d-assets/animation/mocap-cmu/07_01.bvh","staged_path":"staging-cape-jones/3d-assets/animation/mocap-cmu/07_01.bvh"}
+{"action":"intro","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1687}
+{"action":"attack-kick","playClip_player":null,"playClip_npc":null,"pendingReason_present":false,"pendingReason_len":0}
+{"action":"A_TPose","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":143}
+{"action":"attack-kick (from 143_24)","playClip_player":null,"playClip_npc":null,"pendingReason_present":true,"pendingReason_len":1227}

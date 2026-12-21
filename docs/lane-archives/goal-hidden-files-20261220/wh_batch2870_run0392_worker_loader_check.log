@@ -1,0 +1,20 @@
+clips_total=128
+pending_not_wired=3 list=["intro","attack-kick (from 143_24)","A_TPose"]
+retarget_manifest_clips=125
+wiring_retarget_status={"pending":128}
+verification_counts={"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+human-player actions=88 resolved=88
+human-player RUN_first_resolved=quat-run | Sprint_Loop | frames 0-16 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/run.png | verified-direct-preview
+human-npc actions=88 resolved=88
+human-npc RUN_first_resolved=quat-run | Sprint_Loop | frames 0-16 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/run.png | verified-direct-preview
+strict_run_count=2
+strict_run index=2 id=quat-run clip_name=Sprint_Loop frames=0-16 preview=previews/run.png verification=verified-direct-preview characters=["human-player","human-npc"] staged=staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf retarget=pending
+strict_run index=116 id=cj-run-02-03 clip_name=02_03 (cape-jones motion) frames=1-174 preview=previews/b5-run-0203-88-side.png verification=verified-direct-preview characters=["human-player","human-npc"] staged=staging-cape-jones/3d-assets/animation/mocap-cmu/02_03.bvh retarget=pending
+run_family_count=2
+run_family index=2 id=quat-run action=run clip_name=Sprint_Loop frames=0-16 preview=previews/run.png verification=verified-direct-preview characters=["human-player","human-npc"]
+run_family index=116 id=cj-run-02-03 action=run clip_name=02_03 (cape-jones motion) frames=1-174 preview=previews/b5-run-0203-88-side.png verification=verified-direct-preview characters=["human-player","human-npc"]
+pending_check action="intro" reason=present len=1687 playClip_player=null playClip_npc=null
+pending_check action="attack-kick" reason=absent playClip_player=null playClip_npc=null
+pending_check action="A_TPose" reason=present len=143 playClip_player=null playClip_npc=null
+pending_check action="attack-kick (from 143_24)" reason=present len=1227 playClip_player=null playClip_npc=null
+missing_previews=0 missing_staged=0

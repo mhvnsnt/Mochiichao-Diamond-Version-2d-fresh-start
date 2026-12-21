@@ -1,0 +1,24 @@
+mhvnsnt/western-heart/anims/show/cape-jones: 13 entries
+mhvnsnt/western-heart/assets/free-pull-1/cmu-mocap/fighting: 16 entries
+mhvnsnt/western-heart/game/assets/anim/oss/community: 11 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-cmu: 15 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-sit: 2 entries
+mhvnsnt/AshLane-prototype/public/motion/ual: 5 entries
+written /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batch2546_dance_fresh_upstream.json
+upstream md5 81dbbd3cfd32687a2368223b52f7932b
+prev md5 81dbbd3cfd32687a2368223b52f7932b
+ALL 6 DIRS IDENTICAL vs 2545 land run (name/sha/size/type)
+main default branch: main pushed_at: 2026-11-20T21:06:40Z
+main sha: 76adf22da68cbbcc081406d88465a8e1ec7d85aa
+open PRs: 14 [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429]
+Pages status: 404
+manifest md5 a0ae2efdfd3e18ffa7ce28066f7a1baf
+clips: 127 actions: 83
+staging files: 127 bytes: 519321348
+previews: 127
+missing staged_path: 0 missing preview: 0
+pending actions: 0
+dance family: 3 ['cmu-dance-lambada', 'quat-dance', 'cj-dance-15-04']
+  cmu-dance-lambada clip_name: cmu_55_02_lambada_loop frames: "1-72 (preview 36)" preview: previews/b2-dance-lambada-36.png verification: verified-direct-preview
+  quat-dance clip_name: Dance_Loop frames: "0-24" preview: previews/b3-quat-Dance_Loop.png verification: verified-direct-preview
+  cj-dance-15-04 clip_name: 15_04 dance loop (multi-activity trial, dance window) frames: "12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)" preview: previews/b1073-dance-1504-12800.png verification: verified-fk-stick-render

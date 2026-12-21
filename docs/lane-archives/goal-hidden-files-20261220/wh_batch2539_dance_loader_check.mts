@@ -1,0 +1,12 @@
+import { readFileSync } from "node:fs";
+import { playClip, pendingReason } from "/home/hatch/workspace/mochiichao-work/western-heart-anims/wiring-loader.ts";
+const m = JSON.parse(readFileSync("/home/hatch/workspace/mochiichao-work/western-heart-anims/wiring-manifest.json", "utf8"));
+console.log("dance =>", JSON.stringify(playClip(m, "human-player", "dance")));
+console.log("pendingReason dance =>", JSON.stringify(pendingReason(m, "dance")));
+console.log("actions human-player vocab size:", m.action_vocabulary.length);
+const r = m.clips.find((c: any) => c.id === "quat-dance");
+console.log("quat-dance clip_name:", r.clip_name, "| frames:", JSON.stringify(r.frames), "| bytes:", r.bytes);
+const c2 = m.clips.find((c: any) => c.id === "cmu-dance-lambada");
+console.log("cmu-dance-lambada clip_name:", c2.clip_name, "| frames:", JSON.stringify(c2.frames), "| bytes:", c2.bytes);
+const c3 = m.clips.find((c: any) => c.id === "cj-dance-15-04");
+console.log("cj-dance-15-04 clip_name:", c3.clip_name, "| frames:", JSON.stringify(c3.frames), "| bytes:", c3.bytes);

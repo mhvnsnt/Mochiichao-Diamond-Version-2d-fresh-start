@@ -1,0 +1,12 @@
+dance => {"path":"staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh","clip":{"id":"cmu-dance-lambada","characters":["human-player","human-npc"],"action":"dance","source_repo":"mhvnsnt/western-heart","source_path":"tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh","staged_path":"staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh","bytes":58629,"format":"BVH","license":"CMU Graphics Lab Motion Capture Database, free for commercial use per western-heart free-pull INVENTORY.md (NSF EIA-0196217 credit)","clip_name":"cmu_55_02_lambada_loop","verification":"verified-direct-preview","preview":"previews/b2-dance-lambada-36.png","retarget_status":"pending","retarget_target":"WH-Canonical-22","notes":"Dance loop: arms wide (one raised), stepping legs, hips in a dance step. 72-frame loop at 24 fps (frame time 0.0417), mid-frame 36. New action word 'dance' (social/NPC use, not combat).","frames":"1-72 (preview 36)"}}
+pendingReason dance => null
+actions human-player vocab size: 83
+quat-dance clip_name: Dance_Loop | frames: "0-24" | bytes: 2459987 | preview: previews/b3-quat-Dance_Loop.png | verification: verified-direct-preview | staged_path: staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf
+cmu-dance-lambada clip_name: cmu_55_02_lambada_loop | frames: "1-72 (preview 36)" | bytes: 58629 | preview: previews/b2-dance-lambada-36.png | verification: verified-direct-preview | staged_path: staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh
+cj-dance-15-04 clip_name: 15_04 dance loop (multi-activity trial, dance window) | frames: "12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)" | bytes: 17068089 | preview: previews/b1073-dance-1504-12800.png | verification: verified-fk-stick-render | staged_path: staging-cape-jones/3d-assets/animation/mocap-cmu/15_04.bvh
+dance family count: 3 cmu-dance-lambada, quat-dance, cj-dance-15-04
+npm notice
+npm notice New major version of npm available! 10.9.4 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

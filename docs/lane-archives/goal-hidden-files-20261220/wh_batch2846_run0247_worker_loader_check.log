@@ -1,0 +1,13 @@
+clips total: 128
+human-player resolve: 88/88
+human-player RUN first-resolved: quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png
+human-npc resolve: 88/88
+human-npc RUN first-resolved: quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png
+strict action==run clips: 2
+index 2: quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png | chars ["human-player","human-npc"]
+index 116: cj-run-02-03 | 02_03 (cape-jones motion) | frames 1-174 | verified-direct-preview | previews/b5-run-0203-88-side.png | chars ["human-player","human-npc"]
+pending intro: playClip=null reason=present
+pending attack-kick (from 143_24): playClip=null reason=present
+pending A_TPose: playClip=null reason=present
+retarget pending: 128/128
+pending_not_wired count: 3

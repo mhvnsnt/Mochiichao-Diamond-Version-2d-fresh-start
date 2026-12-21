@@ -1,0 +1,18 @@
+clips_total=128
+pending_not_wired=3 (intro, attack-kick (from 143_24), A_TPose)
+retarget-manifest: clips=125
+verification counts: {"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+wiring retarget_status {"pending":128}
+human-player: 88 actions, 88 resolved
+human-npc: 88 actions, 88 resolved
+DANCE first-resolved (human-player): cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36) | staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh | preview previews/b2-dance-lambada-36.png | verified-direct-preview
+DANCE first-resolved (human-npc): cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36) | staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh | preview previews/b2-dance-lambada-36.png | verified-direct-preview
+strict action=="dance" clips: 3
+  index 28 cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36) | verified-direct-preview | preview previews/b2-dance-lambada-36.png | characters [human-player, human-npc]
+  index 39 quat-dance | Dance_Loop | frames 0-24 | verified-direct-preview | preview previews/b3-quat-Dance_Loop.png | characters [human-player, human-npc]
+  index 126 cj-dance-15-04 | 15_04 dance loop (multi-activity trial, dance window) | frames 12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800) | verified-fk-stick-render | preview previews/b1073-dance-1504-12800.png | characters [human-player, human-npc]
+pending check intro -> reason present (len 1687), playClip human-player=null, human-npc=null
+pending check attack-kick -> reason absent (exact-match), playClip human-player=null, human-npc=null
+pending check A_TPose -> reason present (len 143), playClip human-player=null, human-npc=null
+pending check attack-kick (from 143_24) -> reason present (len 1227), playClip human-player=null, human-npc=null
+missing previews=0 missing staged=0

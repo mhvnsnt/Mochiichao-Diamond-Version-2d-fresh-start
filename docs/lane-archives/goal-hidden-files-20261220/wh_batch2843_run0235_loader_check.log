@@ -1,0 +1,14 @@
+total clips: 128
+distinct actions: 88
+human-player: actions 88, resolve 88/88
+human-player guard first-resolved: cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | 3176-3296 TRIM (preview 3236) | verified-direct-preview | previews/b2-guard-1317-3236.png
+human-npc: actions 88, resolve 88/88
+human-npc guard first-resolved: cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | 3176-3296 TRIM (preview 3236) | verified-direct-preview | previews/b2-guard-1317-3236.png
+guard clips (2):
+  cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | 3176-3296 TRIM (preview 3236) | verified-direct-preview | previews/b2-guard-1317-3236.png
+  quat-guard-enter | Punch_Enter | 0-20 | verified-direct-preview | previews/b3-quat-Punch_Enter.png
+pending_not_wired: 3
+  intro resolve player=null npc=null reason_present=true
+  attack-kick (from 143_24) resolve player=null npc=null reason_present=true
+  A_TPose resolve player=null npc=null reason_present=true
+retarget pending: 128/128

@@ -1,0 +1,24 @@
+clips_total=128
+pending_not_wired=3 (intro, attack-kick (from 143_24), A_TPose)
+retarget-manifest: clips=125
+verification counts: {"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+wiring retarget_status {"pending":128}
+human-player: 88 actions, 88 resolved
+human-npc: 88 actions, 88 resolved
+GUARD first-resolved (human-player): cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | frames 3176-3296 TRIM (preview 3236) | staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh | preview previews/b2-guard-1317-3236.png | verified-direct-preview
+GUARD first-resolved (human-npc): cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | frames 3176-3296 TRIM (preview 3236) | staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh | preview previews/b2-guard-1317-3236.png | verified-direct-preview
+strict action=="guard" clips: 2
+  index 21 cmu-guard-13-17 | 13_17 (Boxing) TRIMMED guard hold | frames 3176-3296 TRIM (preview 3236) | verified-direct-preview | preview previews/b2-guard-1317-3236.png | characters [human-player, human-npc]
+  index 56 quat-guard-enter | Punch_Enter | frames 0-20 | verified-direct-preview | preview previews/b3-quat-Punch_Enter.png | characters [human-player, human-npc]
+guard-sword variant clips: 1
+  index 99 ual2-guard-sword | Sword_Block | frames 0-29 | verified-direct-preview | preview previews/b4-ual2-Sword_Block.png | characters [human-player, human-npc]
+GUARD-SWORD first-resolved (human-player): ual2-guard-sword | Sword_Block | frames 0-29 | staging-ual2/public/motion/ual/UAL2_Standard.glb | preview previews/b4-ual2-Sword_Block.png | verified-direct-preview
+GUARD-SWORD first-resolved (human-npc): ual2-guard-sword | Sword_Block | frames 0-29 | staging-ual2/public/motion/ual/UAL2_Standard.glb | preview previews/b4-ual2-Sword_Block.png | verified-direct-preview
+related attack-block clips: 2
+  index 12 cmu-attack-block-144-26 | 144_26 (Block) | frames 1-3348 | verified-direct-preview | preview previews/attack-block-14426.png | characters [human-player, human-npc]
+  index 13 cmu-attack-block-144-07 | 144_07 (Block) | frames 1-2449 | verified-direct-preview | preview previews/attack-block-14407b.png | characters [human-player, human-npc]
+pending check intro -> reason present (len 1687), playClip human-player=null, human-npc=null
+pending check attack-kick -> reason absent (exact-match), playClip human-player=null, human-npc=null
+pending check A_TPose -> reason present (len 143), playClip human-player=null, human-npc=null
+pending check attack-kick (from 143_24) -> reason present (len 1227), playClip human-player=null, human-npc=null
+missing previews=0 missing staged=0

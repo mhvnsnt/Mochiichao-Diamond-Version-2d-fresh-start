@@ -1,0 +1,16 @@
+clips_total=128
+pending_not_wired=3 actions=intro|attack-kick (from 143_24)|A_TPose
+retarget_clips=125
+wiring_retarget_status={"pending":128}
+verification={"verified-direct-preview":111,"partial-direct-preview":5,"verified-joint-render":10,"verified-fk-stick-render":2}
+human-player actions=88 resolved=88
+human-player walk_first={"id":"quat-walk","clip_name":"Walk_Loop","frames":"0-32","preview":"previews/walk.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+human-npc actions=88 resolved=88
+human-npc walk_first={"id":"quat-walk","clip_name":"Walk_Loop","frames":"0-32","preview":"previews/walk.png","verification":"verified-direct-preview","path":"staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf"}
+strict_walk index=1 id=quat-walk clip_name=Walk_Loop frames=0-32 verification=verified-direct-preview preview=previews/walk.png characters=["human-player","human-npc"]
+strict_walk index=114 id=cj-walk-02-01 clip_name=02_01 (cape-jones motion) frames=1-344 verification=verified-direct-preview preview=previews/b5-walk-0201-173-side.png characters=["human-player","human-npc"]
+strict_walk index=115 id=cj-walk-07-01 clip_name=07_01 (cape-jones motion) frames=1-317 verification=verified-direct-preview preview=previews/b5-walk-0701-159-side.png characters=["human-player","human-npc"]
+pending_check "intro" reason_present=true len=1687 play_player=true play_npc=true
+pending_check "attack-kick" reason_present=false len=0 play_player=true play_npc=true
+pending_check "A_TPose" reason_present=true len=143 play_player=true play_npc=true
+pending_check "attack-kick (from 143_24)" reason_present=true len=1227 play_player=true play_npc=true
