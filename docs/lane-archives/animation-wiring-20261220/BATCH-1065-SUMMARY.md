@@ -1,0 +1,25 @@
+# Batch 1065 — animation-wiring continuation (no-op verification run)
+
+- Scheduled occurrence: 2026-11-03 02:17 CST, attempt 1. Next sequential batch after 1064 (2026-11-03 02:07 CST).
+- Question: is there a next unwired batch? Answer, re-verified from local state this run: no new unwired clip family. Same conclusion as batches 9–1064.
+
+## 1. Local consolidation re-checks (all PASS, re-verified this run)
+
+- Manifest clips: 126, unchanged (counts: files_pulled 57, total_bytes 98,561,364, previews_rendered 204)
+- Staging totals: staging/ + staging-cape-jones/ + staging-ual2/ = 57 staged files, 98,561,364 bytes, exact match
+- Every clip's staged_path resolves: 0 missing; every clip's preview resolves: 0 missing; previews/ holds 204 PNGs
+- Verification split: 111 verified-direct-preview, 10 verified-joint-render, 5 partial-direct-preview, 0 not-visually-verified
+- Distinct clip actions: 87, unchanged
+- Manifest / loader md5 unchanged: manifest 28ad82dc74284f655b74bdfbb320e7b1, loader ff6cdd3d0b538f9cfff71f7ded52ca46 (same as batches 1030–1064)
+- Eye-check (existing verification frame viewed, rotated family): previews/sit.png viewed intact this run (sit family, following batch 1064's run frame): 640x640 RGBA PNG, 391,031 bytes, joint mannequin seated with knees bent and hands resting on knees — matches a sit frame; no new render placed in the game path
+- Retarget status: all 126 clips still pending, 0 non-pending
+
+No upstream re-list was performed this run; the last fresh upstream Contents API re-list was batch 1050, and local state is byte-identical to batches 1050–1064.
+
+Manifest pending_not_wired items (intro, attack-kick from 143_24, Pistol_Shoot, A_TPose) remain previously closed as documented in the manifest itself — not new batches. No completion report issued; this is a no-op verification run per the task's stay-silent-on-no-op rule. Inventory not declared fully complete here because the 4 pending items were closed as unwirable, not wired, and retarget to WH-Canonical-22 remains pending.
+
+## 2. Limits honoured
+
+- Local staging only: no GitHub push, no work-clone git changes, no src/assets/ changes, no clobbering other lanes.
+- Tekken-derived / unclear-origin material stayed local-only and was not staged for any public-repo push.
+- No payments, no Kaggle notebook/dataset creation, no paid tools.
