@@ -1,0 +1,42 @@
+MAIN_COMMITS [('1bcc2e07', 'Merge pull request #218 from mhvnsnt/feature/gapfill-s14slice122-20261103', '2026-11-03T10:00:34Z'), ('85440750', 'gap-fill S14 slice 122: gard-o-at-sp-cp-st-ar-lb-hon-r-pl-cl-zn-h-pl-sm-br-rac-spr-inh-eg-htc-scr-now-crt-reb-co-tk-pl-h', '2026-11-03T10:00:29Z'), ('d8c34b57', 'gap-fill S14 slice 122: gard-o-at-sp-cp-st-ar-lb-hon-r-pl-cl-zn-h-pl-sm-br-rac-spr-inh-eg-htc-scr-now-crt-reb-co-tk-pl-h', '2026-11-03T10:00:25Z'), ('b3e299f7', 'Merge pull request #217 from mhvnsnt/feature/gapfill-s14slice121-20261103', '2026-11-03T09:32:38Z'), ('29dd5421', 'gap-fill S14 slice 121: gard-o-at-sp-cp-st-ar-lb-hon-r-pl-cl-zn-h-pl-sm-br-rac-spr-inh-eg-htc-scr-now-crt-reb-co-tk-pl-h', '2026-11-03T09:32:33Z')]
+OPEN_COUNT 12
+OPEN 58 3064b291 teardown-top10: programme ledger (10 teardown repos + wiring index) 2026-10-30T19:38:12Z
+OPEN 57 ea12ce75 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves 2026-10-30T19:36:57Z
+OPEN 56 0f518cf6 teardown-bw2 T-B4: Habitat List derivation core 2026-10-30T19:35:48Z
+OPEN 55 6dfecf3d teardown-fallout: companion affinity fragment (patterns only) 2026-10-30T19:30:51Z
+OPEN 54 3353b19f teardown-yakuza PR-Y3: civic help effects table 2026-10-30T19:29:46Z
+OPEN 53 10802004 teardown-persona5 PR-P1+P3: register types/data + schedules schema 2026-10-30T19:28:38Z
+OPEN 52 c0e0d1a0 teardown-spore T1/T2: part grammar + derivation core 2026-10-30T19:27:35Z
+OPEN 51 87d79d64 teardown-shadow-of-war N1/N2: rivalry module + trait schema 2026-10-30T19:26:31Z
+OPEN 50 a0dabe92 teardown-hgss T-H1: follower mood + findState on individual schema 2026-10-30T19:23:34Z
+OPEN 49 a199b1d1 records: battle-payoff lane records (audit, spec, in-game proof) 2026-10-30T19:18:49Z
+OPEN 48 3ac3cf87 stage: 3D world full-tree snapshot — composition order 2 of 2 2026-10-30T19:12:27Z
+OPEN 47 b9073460 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 2026-10-30T19:09:41Z
+CLOSED_RECENT [(218, 'gap-fill S14 slice 122: garden outing bundle + creatures for keeper', '2026-11-03T10:00:35Z'), (217, 'gap-fill S14 slice 121: garden outing bundle + keepers for creature', '2026-11-03T09:32:39Z'), (216, 'gap-fill S14 slice 120: garden outing bundle + bond for pair', '2026-11-03T09:02:46Z'), (215, 'gap-fill S14 slice 119: garden outing bundle + bonds for keeper', '2026-11-03T08:48:21Z'), (214, 'gap-fill S14 slice 118: garden outing bundle + bonds for creature', '2026-11-03T08:05:55Z'), (213, 'gap-fill S14 slice 117: garden outing bundle + individual bond summary', '2026-11-03T07:41:42Z'), (212, 'gap-fill S14 slice 116: garden outing bundle + check-in news', '2026-11-03T07:03:37Z'), (211, 'gap-fill S14 slice 115: garden outing bundle + check-in news', '2026-11-03T06:07:05Z'), (210, 'gap-fill S14 slice 114: garden outing bundle + garden unlocks', '2026-11-03T05:39:07Z'), (209, 'gap-fill S14 slice 113: garden outing bundle + comfort after days', '2026-11-03T05:09:47Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed None
+KEYFILE src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 None
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f None
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c None
+KEYFILE docs/research/color-neurochemistry-design.md 48172 b0259362d287fe0ce28dbb53835578f03b99ca05 None
+REPO False public main
+TREE total 21836 blobs 19829
+TREE_PAT day-night 4 ['docs/ui-art/day-night-activation-overlay-plan-20261027.md', 'docs/ui-art/day-night-activation-overlay-spec-20261027.md', 'docs/ui-art/day-night-menu-spec.md', 'docs/ui-art/day-night-menu-variants.json']
+TREE_PAT day_night 1 ['docs/decomp_black2_system_day_night_time_seasons_reference.json']
+TREE_PAT preset 21 ['docs/title-creatures/logs/gates-preset-shadow.log', 'docs/title-creatures/logs/gates-preset-shadow2.log', 'docs/title-lane-archive/repro/phone-repro/phone-lantern-preset.png', 'docs/title-lane-archive/repro/phone-repro/phone-snow-preset.png', 'docs/title-lane-archive/repro/phone-repro/reduced-snow-preset.png', 'docs/title-lane-archive/scripts/publish_preset_pages.py', 'docs/title-lane-archive/scripts/push_title_preset_wiring_pr.py', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow2.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/pr-preset-shadow-body.md', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow.py', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow_fixup.py', 'docs/ui-art-options/phone-repro/phone-lantern-preset.png', 'docs/ui-art-options/phone-repro/phone-snow-preset.png', 'docs/ui-art-options/phone-repro/reduced-snow-preset.png', 'docs/ui-art/title-screen-presets-seam.md', 'src/components/game/PresetTitleErrorBoundary.tsx', 'src/lib/startScreenPreset.ts', 'src/lib/titleScreenPresetSelection.ts', 'src/lib/titleScreenPresets.json']
+TREE_PAT title-screen 8 ['docs/title-lane-archive/docs-lane/title-screen-animated-demo.gif', 'docs/title-lane-archive/docs-lane/title-screen-pull-100pct.md', 'docs/title-lane-archive/docs-lane/title-screen-spec.md', 'docs/ui-art-options/title-screen-animated-demo.gif', 'docs/ui-art-options/title-screen-heavensent-logo.png', 'docs/ui-art-options/title-screen-pull-100pct.md', 'docs/ui-art-options/title-screen-spec.md', 'docs/ui-art/title-screen-presets-seam.md']
+TREE_PAT creator 19 ['docs/sound-music-creators.md', 'docs/start-screen-creator-batch-e.md', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-base-359dbe1d-20261027.tsx', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-blink-60-30-30-20261026.tsx', 'docs/ui-art-options/intro-video-start-screen-creator-spec.md', 'docs/ui-art-options/settings-menu-creator-mock.png', 'docs/ui-art-options/settings-menu-creator-pokemon-style.png', 'docs/ui-art-options/settings-menu-creator-spec.md', 'docs/ui-art-options/ui-creator-pokemon-style.png', 'src/components/game/IntroVideoCreatorScreen.tsx', 'src/components/game/MusicCreatorScreen.tsx', 'src/components/game/SoundCreatorScreen.tsx', 'src/components/game/StartScreenCreator.tsx', 'src/lib/creator', 'src/lib/creator/index.ts', 'src/lib/creator/soundCreator.ts', 'src/lib/introVideoCreator.ts', 'src/lib/introVideoCreatorLockedDefault.json', 'tests/sound-creator.test.ts']
+TREE_PAT skin 23 ['docs/RHUBARB-AND-ONION-SKIN-RESEARCH.md', 'docs/ui-art-options/skins-wiring-20261027-report.md', 'docs/ui-art/menu-skins', 'docs/ui-art/menu-skins/README.md', 'docs/ui-art/menu-skins/bag.y2k-skins.json', 'docs/ui-art/menu-skins/battle.y2k-skins.json', 'docs/ui-art/menu-skins/dialogue.y2k-skins.json', 'docs/ui-art/menu-skins/main-menu.y2k-skins.json', 'docs/ui-art/menu-skins/menu-skins.css', 'docs/ui-art/menu-skins/party.y2k-skins.json', 'docs/ui-art/menu-skins/pause.y2k-skins.json', 'docs/ui-art/menu-skins/pc.y2k-skins.json', 'docs/ui-art/menu-skins/save-slots.y2k-skins.json', 'docs/ui-art/menu-skins/settings.y2k-skins.json', 'docs/ui-art/menu-skins/shop.y2k-skins.json', 'docs/ui-art/menu-skins/skins.json', 'docs/ui-art/skins-wiring-20261027-report.md', 'src/assets/sprites-2d/wispkin-variant-skinny-armed', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-lighting.webp', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-top-diagonal.webp']
+TREE_PAT painted 1 ['docs/menu-custom-painted-backgrounds-20261027.md']
+TREE_PAT menu-background 3 ['docs/ui-art-options/menu-background-animation-spec.md', 'docs/ui-art-options/menu-background-flow-actual-menu.gif', 'docs/ui-art-options/menu-background-flow-demo.gif']
+TREE_HAS src/lib/lockedV32Menu.ts True
+TREE_HAS src/lib/fonts.ts True
+TREE_HAS src/lib/menuSkins.ts True
+TREE_HAS src/lib/dayNight.ts False
+TREE_HAS docs/ui/day-night-menu-spec.md False
+TREE_HAS docs/ui-art/day-night-menu-spec.md True
+GH_PAGES_BRANCH None 404
+PR 137 gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle closed True 2026-11-01T15:29:33Z
+PR 151 gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bundle closed True 2026-11-01T22:33:11Z
+CRYSTAL_MAIN 3546e812
+CRYSTAL_OPEN_COUNT 22
+done

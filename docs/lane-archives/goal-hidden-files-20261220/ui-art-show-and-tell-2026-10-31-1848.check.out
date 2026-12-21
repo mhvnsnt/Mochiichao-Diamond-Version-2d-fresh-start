@@ -1,0 +1,86 @@
+  58 3064b291 True unstable teardown-top10: programme ledger (10 teardown repos + wiring index)
+  57 ea12ce75 True unstable teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+  56 0f518cf6 True unstable teardown-bw2 T-B4: Habitat List derivation core
+  55 6dfecf3d True unstable teardown-fallout: companion affinity fragment (patterns only)
+  54 3353b19f True unstable teardown-yakuza PR-Y3: civic help effects table
+  53 10802004 True unstable teardown-persona5 PR-P1+P3: register types/data + schedules schema
+  52 c0e0d1a0 True unstable teardown-spore T1/T2: part grammar + derivation core
+  51 87d79d64 True unstable teardown-shadow-of-war N1/N2: rivalry module + trait schema
+  50 a0dabe92 True unstable teardown-hgss T-H1: follower mood + findState on individual schema
+  49 a199b1d1 True unstable records: battle-payoff lane records (audit, spec, in-game proof)
+  48 3ac3cf87 False dirty stage: 3D world full-tree snapshot — composition order 2 of 2
+  47 b9073460 False dirty stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+OPEN_COUNT 12
+MERGED_PR 134 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 135 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 136 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 137 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 138 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 139 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 140 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 141 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 142 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+done
+MAIN_COMMITS [('d06cac28', 'Merge pull request #106 from mhvnsnt/feature/gapfill-s14slice10-20261031', '2026-10-31T23:37:44Z'), ('6d64b6d2', 'gap-fill S14 slice 10: src/lib/garden-thanks.test.ts (X7 thanks-emission presentation read, pure library)', '2026-10-31T23:37:40Z'), ('ec4bceba', 'gap-fill S14 slice 10: src/lib/garden-thanks.ts (X7 thanks-emission presentation read, pure library)', '2026-10-31T23:37:38Z'), ('6e737cb8', 'Merge pull request #105 from mhvnsnt/feature/gapfill-s14slice9-20261031', '2026-10-31T23:15:20Z'), ('a6ea8ceb', 'Gap-fill S14 slice 9 — Garden Level aggregation (Pokopia M5, pure library)', '2026-10-31T23:15:16Z'), ('9bd99790', 'Merge PR #104: Gap-fill S14 slice 8 W8 pacing-audit docs', '2026-10-31T22:33:06Z'), ('235fde99', 'Gap-fill S14 slice 8: DQB2 W8 garden pacing-audit docs (docs only)', '2026-10-31T22:33:02Z'), ('81b40bd4', 'Merge pull request #103 from mhvnsnt/feature/gapfill-s14slice7-20261031', '2026-10-31T22:07:23Z'), ('ff314dcf', 'Gap-fill S14 slice 7: W7 labour conditions (pure library form) (src/lib/garden-labour.test.ts)', '2026-10-31T22:07:19Z'), ('c875b340', 'Gap-fill S14 slice 7: W7 labour conditions (pure library form) (src/lib/garden-labour.ts)', '2026-10-31T22:07:17Z')]
+CLOSED_RECENT [(106, 'gap-fill S14 slice 10: X7 thanks-emission presentation read (pure library)', '2026-10-31T23:37:44Z'), (105, 'Gap-fill S14 slice 9 — Garden Level aggregation (Pokopia M5, pure library)', '2026-10-31T23:15:21Z'), (104, 'Gap-fill S14 slice 8: DQB2 W8 garden pacing-audit docs (docs only)', '2026-10-31T22:33:07Z'), (103, 'Gap-fill S14 slice 7: W7 labour conditions (pure library form)', '2026-10-31T22:07:24Z'), (102, 'Gap-fill S14 slice 6: W6 Garden register (pure library form)', '2026-10-31T21:31:10Z'), (101, 'Gap-fill S14 slice 5: W5 comfort + needs daily term', '2026-10-31T21:04:13Z'), (100, 'Gap-fill S14 slice 3: W3 placement records', '2026-10-31T20:37:30Z'), (99, 'Gap-fill S14 slice 3: W3 placement records', '2026-10-31T20:07:39Z'), (98, 'Gap-fill S14 slice 2: habitat composition pass', '2026-10-31T19:34:39Z'), (97, 'Gap-fill S14 slice 1: habitat solver base (DQB2 W2)', '2026-10-31T19:09:06Z'), (96, 'Gap-fill S13 slice 5: battle-pressure writer', '2026-10-31T18:36:59Z'), (95, 'Gap-fill S13 slice 4: roll-site adoption of the S13 transforms', '2026-10-31T18:08:50Z'), (94, 'Gap-fill S13 slice 3: battle-pressure tally', '2026-10-31T17:35:14Z'), (93, 'Gap-fill S13 slice 2: battle-pressure transform', '2026-10-31T17:02:44Z'), (92, 'Gap-fill S13 slice 1: season overlay transform', '2026-10-31T16:29:48Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 fonts.ts
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f yellow-intro-structure-mochiichao-translation.md
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c diamond-deep-title-logic.md
+KEYFILE docs/research/color-neurochemistry-design.md 48172 b0259362d287fe0ce28dbb53835578f03b99ca05 color-neurochemistry-design.md
+PR137 None None None None
+PR151 None None None
+REPO False public main
+TREE total 21612 blobs 19605
+TREE_PREFIX src/assets/sprites-2d/ 233
+TREE_PREFIX src/lib/ 416
+TREE_PREFIX docs/research/ 4
+TREE_PAT day-night 4 ['docs/ui-art/day-night-activation-overlay-plan-20261027.md', 'docs/ui-art/day-night-activation-overlay-spec-20261027.md', 'docs/ui-art/day-night-menu-spec.md', 'docs/ui-art/day-night-menu-variants.json']
+TREE_PAT day_night 1 ['docs/decomp_black2_system_day_night_time_seasons_reference.json']
+TREE_PAT preset 21 ['docs/title-creatures/logs/gates-preset-shadow.log', 'docs/title-creatures/logs/gates-preset-shadow2.log', 'docs/title-lane-archive/repro/phone-repro/phone-lantern-preset.png', 'docs/title-lane-archive/repro/phone-repro/phone-snow-preset.png', 'docs/title-lane-archive/repro/phone-repro/reduced-snow-preset.png', 'docs/title-lane-archive/scripts/publish_preset_pages.py', 'docs/title-lane-archive/scripts/push_title_preset_wiring_pr.py', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow2.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/pr-preset-shadow-body.md', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow.py', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow_fixup.py', 'docs/ui-art-options/phone-repro/phone-lantern-preset.png', 'docs/ui-art-options/phone-repro/phone-snow-preset.png', 'docs/ui-art-options/phone-repro/reduced-snow-preset.png', 'docs/ui-art/title-screen-presets-seam.md', 'src/components/game/PresetTitleErrorBoundary.tsx', 'src/lib/startScreenPreset.ts', 'src/lib/titleScreenPresetSelection.ts', 'src/lib/titleScreenPresets.json']
+TREE_PAT title-screen 8 ['docs/title-lane-archive/docs-lane/title-screen-animated-demo.gif', 'docs/title-lane-archive/docs-lane/title-screen-pull-100pct.md', 'docs/title-lane-archive/docs-lane/title-screen-spec.md', 'docs/ui-art-options/title-screen-animated-demo.gif', 'docs/ui-art-options/title-screen-heavensent-logo.png', 'docs/ui-art-options/title-screen-pull-100pct.md', 'docs/ui-art-options/title-screen-spec.md', 'docs/ui-art/title-screen-presets-seam.md']
+TREE_PAT title_screen 0 []
+TREE_PAT creator 19 ['docs/sound-music-creators.md', 'docs/start-screen-creator-batch-e.md', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-base-359dbe1d-20261027.tsx', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-blink-60-30-30-20261026.tsx', 'docs/ui-art-options/intro-video-start-screen-creator-spec.md', 'docs/ui-art-options/settings-menu-creator-mock.png', 'docs/ui-art-options/settings-menu-creator-pokemon-style.png', 'docs/ui-art-options/settings-menu-creator-spec.md', 'docs/ui-art-options/ui-creator-pokemon-style.png', 'src/components/game/IntroVideoCreatorScreen.tsx', 'src/components/game/MusicCreatorScreen.tsx', 'src/components/game/SoundCreatorScreen.tsx', 'src/components/game/StartScreenCreator.tsx', 'src/lib/creator', 'src/lib/creator/index.ts', 'src/lib/creator/soundCreator.ts', 'src/lib/introVideoCreator.ts', 'src/lib/introVideoCreatorLockedDefault.json', 'tests/sound-creator.test.ts']
+TREE_PAT skin 23 ['docs/RHUBARB-AND-ONION-SKIN-RESEARCH.md', 'docs/ui-art-options/skins-wiring-20261027-report.md', 'docs/ui-art/menu-skins', 'docs/ui-art/menu-skins/README.md', 'docs/ui-art/menu-skins/bag.y2k-skins.json', 'docs/ui-art/menu-skins/battle.y2k-skins.json', 'docs/ui-art/menu-skins/dialogue.y2k-skins.json', 'docs/ui-art/menu-skins/main-menu.y2k-skins.json', 'docs/ui-art/menu-skins/menu-skins.css', 'docs/ui-art/menu-skins/party.y2k-skins.json', 'docs/ui-art/menu-skins/pause.y2k-skins.json', 'docs/ui-art/menu-skins/pc.y2k-skins.json', 'docs/ui-art/menu-skins/save-slots.y2k-skins.json', 'docs/ui-art/menu-skins/settings.y2k-skins.json', 'docs/ui-art/menu-skins/shop.y2k-skins.json', 'docs/ui-art/menu-skins/skins.json', 'docs/ui-art/skins-wiring-20261027-report.md', 'src/assets/sprites-2d/wispkin-variant-skinny-armed', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-lighting.webp', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-top-diagonal.webp']
+TREE_PAT painted 1 ['docs/menu-custom-painted-backgrounds-20261027.md']
+TREE_PAT menu-background 3 ['docs/ui-art-options/menu-background-animation-spec.md', 'docs/ui-art-options/menu-background-flow-actual-menu.gif', 'docs/ui-art-options/menu-background-flow-demo.gif']
+TREE_HAS src/lib/lockedV32Menu.ts True
+TREE_HAS src/lib/fonts.ts True
+TREE_HAS src/lib/menuSkins.ts True
+TREE_HAS src/lib/dayNight.ts False
+TREE_HAS docs/ui/day-night-menu-spec.md False
+TREE_HAS docs/research/yellow-intro-structure-mochiichao-translation.md True
+TREE_HAS docs/research/diamond-deep-title-logic.md True
+TREE_HAS docs/research/color-neurochemistry-design.md True
+GH_PAGES_BRANCH None 404
+CRYSTAL_REPO True False main 1158977
+CRYSTAL_BRANCH main cff56b2b
+CRYSTAL_BRANCH feat/m1-playable-start bd0fdc8a
+CRYSTAL_BRANCH feat/m1-dojo1-playthrough 652408e1
+CRYSTAL_BRANCH feat/m1-cover 652408e1
+CRYSTAL_KEYFILE main src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed None
+CRYSTAL_KEYFILE main src/lib/fonts.ts 11164 3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1 None
+CRYSTAL_KEYFILE main src/lib/menuSkins.ts 14741 cf1e555355668174d09b988050a05632a1c1f07e None
+CRYSTAL_KEYFILE main src/lib/dayNight.ts None None 404
+CRYSTAL_KEYFILE main docs/ui-art/day-night-menu-spec.md 10738 2dd0441da09922b2b92aadcefbba2677a39c3626 None
+CRYSTAL_KEYFILE main docs/ui/day-night-menu-spec.md None None 404
+CRYSTAL_KEYFILE feat/m1-playable-start src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed None
+CRYSTAL_KEYFILE feat/m1-playable-start src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 None
+CRYSTAL_KEYFILE feat/m1-playable-start src/lib/menuSkins.ts 14741 cf1e555355668174d09b988050a05632a1c1f07e None
+CRYSTAL_KEYFILE feat/m1-playable-start src/lib/dayNight.ts None None 404
+CRYSTAL_KEYFILE feat/m1-playable-start docs/ui-art/day-night-menu-spec.md 10738 2dd0441da09922b2b92aadcefbba2677a39c3626 None
+CRYSTAL_KEYFILE feat/m1-playable-start docs/ui/day-night-menu-spec.md None None 404
+CRYSTAL_KEYFILE feat/m1-dojo1-playthrough src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed None
+CRYSTAL_KEYFILE feat/m1-dojo1-playthrough src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 None
+CRYSTAL_KEYFILE feat/m1-dojo1-playthrough src/lib/menuSkins.ts 14741 cf1e555355668174d09b988050a05632a1c1f07e None
+CRYSTAL_KEYFILE feat/m1-dojo1-playthrough src/lib/dayNight.ts None None 404
+CRYSTAL_KEYFILE feat/m1-dojo1-playthrough docs/ui-art/day-night-menu-spec.md 10738 2dd0441da09922b2b92aadcefbba2677a39c3626 None
+CRYSTAL_KEYFILE feat/m1-dojo1-playthrough docs/ui/day-night-menu-spec.md None None 404
+CRYSTAL_KEYFILE feat/m1-cover src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed None
+CRYSTAL_KEYFILE feat/m1-cover src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 None
+CRYSTAL_KEYFILE feat/m1-cover src/lib/menuSkins.ts 14741 cf1e555355668174d09b988050a05632a1c1f07e None
+CRYSTAL_KEYFILE feat/m1-cover src/lib/dayNight.ts None None 404
+CRYSTAL_KEYFILE feat/m1-cover docs/ui-art/day-night-menu-spec.md 10738 2dd0441da09922b2b92aadcefbba2677a39c3626 None
+CRYSTAL_KEYFILE feat/m1-cover docs/ui/day-night-menu-spec.md None None 404
+CRYSTAL_OPEN [(173, 'Port Train PR #16 sprite gap to feat/m1-cover (24 files, 0 deletions)'), (172, 'Port Train PR #16 sprite gap to feat/m1-dojo1-playthrough (24 files, 0 deletions)'), (171, 'Port Train PR #16 sprite gap to feat/m1-playable-start (24 files, 0 deletions)'), (170, 'Q3: Fix 2 party panel behind M1 MOCHII slot (in-battle switching)'), (160, 'Title Creatures: port goddgachuu base cry (feat/m1-cover)'), (159, 'Title Creatures: port goddgachuu base cry (feat/m1-dojo1-playthrough)'), (158, 'Title Creatures: port goddgachuu base cry (feat/m1-playable-start)'), (143, 'fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix'), (141, 'fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)'), (140, 'fix(world): cache static tile+label layer — kills the 300ms flicker rebuild'), (130, 'docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan'), (129, 'M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)'), (128, "docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29)"), (127, 'Show pipeline spec + V3-072 multi-cut camera/acting layer test'), (126, 'M1: playable start (Mochiichao)'), (125, 'CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)'), (124, 'docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)'), (123, 'Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay'), (122, 'Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)'), (121, 'docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao'), (108, 'clipgen accel: Colab T4 notebook for the V3-072 A/B'), (102, 'clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)')]

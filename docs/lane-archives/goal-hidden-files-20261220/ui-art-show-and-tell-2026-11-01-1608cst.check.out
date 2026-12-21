@@ -1,0 +1,30 @@
+  58 3064b291 True unstable teardown-top10: programme ledger (10 teardown repos + wiring index)
+  57 ea12ce75 True unstable teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+  56 0f518cf6 True unstable teardown-bw2 T-B4: Habitat List derivation core
+  55 6dfecf3d True unstable teardown-fallout: companion affinity fragment (patterns only)
+  54 3353b19f True unstable teardown-yakuza PR-Y3: civic help effects table
+  53 10802004 True unstable teardown-persona5 PR-P1+P3: register types/data + schedules schema
+  52 c0e0d1a0 True unstable teardown-spore T1/T2: part grammar + derivation core
+  51 87d79d64 True unstable teardown-shadow-of-war N1/N2: rivalry module + trait schema
+  50 a0dabe92 True unstable teardown-hgss T-H1: follower mood + findState on individual schema
+  49 a199b1d1 True unstable records: battle-payoff lane records (audit, spec, in-game proof)
+  48 3ac3cf87 None unknown stage: 3D world full-tree snapshot — composition order 2 of 2
+  47 b9073460 None unknown stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+OPEN_COUNT 12
+MERGED_PR 134 gap-fill S14 slice 38: B3 outing + records + check-in beats bundle True ['src/lib/garden-outing-checkin.test.ts', 'src/lib/garden-outing-checkin.ts']
+MERGED_PR 135 gap-fill S14 slice 39: B3 outing + check-ins + snapshot lenses bundle True ['src/lib/garden-outing-snapshot.test.ts', 'src/lib/garden-outing-snapshot.ts']
+MERGED_PR 136 gap-fill S14 slice 40: B3 outing + snapshots + journey visits bundle True ['src/lib/garden-outing-journey.test.ts', 'src/lib/garden-outing-journey.ts']
+MERGED_PR 137 gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle True ['src/lib/garden-outing-unlocks.test.ts', 'src/lib/garden-outing-unlocks.ts']
+MERGED_PR 138 gap-fill S14 slice 42: B3 outing + unlocks + individual bond summaries bundle True ['src/lib/garden-outing-individual.test.ts', 'src/lib/garden-outing-individual.ts']
+MERGED_PR 139 gap-fill S14 slice 43: B3 outing + individuals + journey teachers bundle True ['src/lib/garden-outing-teachers.test.ts', 'src/lib/garden-outing-teachers.ts']
+MERGED_PR 140 gap-fill S14 slice 44: B3 outing + teachers + doorway movement bundle True ['src/lib/garden-outing-movement.test.ts', 'src/lib/garden-outing-movement.ts']
+MERGED_PR 141 gap-fill S14 slice 45: B3 outing + movement + Garden arrival readings bundle True ['src/lib/garden-outing-arrivals.test.ts', 'src/lib/garden-outing-arrivals.ts']
+MERGED_PR 142 gap-fill S14 slice 46: B3 outing + arrivals + per-species research readings bundle True ['src/lib/garden-outing-research.test.ts', 'src/lib/garden-outing-research.ts']
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+done
+MAIN_COMMITS [('da36360a', 'Merge pull request #150 from mhvnsnt/feature/gapfill-s14slice54-20261101', '2026-11-01T22:01:13Z'), ('fdd77d8f', 'gap-fill S14 slice 54: B3 outing + attraction + spawn + composition bundle (pure library)', '2026-11-01T22:01:08Z'), ('de20ada2', 'Merge pull request #149 from mhvnsnt/feature/gapfill-s14slice53-20261101', '2026-11-01T21:32:32Z'), ('6ad00da9', 'gap-fill S14 slice 53: B3 outing + attraction + spawn bundle (pure library)', '2026-11-01T21:32:27Z'), ('82a24362', 'Merge pull request #148 from mhvnsnt/feature/gapfill-s14slice52-20261101', '2026-11-01T21:02:36Z'), ('44516847', 'gap-fill S14 slice 52: B3 outing + habitats + attraction bundle (pure library)', '2026-11-01T21:02:31Z'), ('bb0f27c3', 'Merge pull request #147 from mhvnsnt/feature/gapfill-s14slice51-20261101', '2026-11-01T20:34:31Z'), ('f3c0a30e', 'gap-fill S14 slice 51: B3 outing + autonomous + habitats bundle (pure library)', '2026-11-01T20:34:27Z'), ('af8de99e', 'Merge pull request #146 from mhvnsnt/feature/gapfill-s14slice50-20261101', '2026-11-01T20:01:48Z'), ('319a3069', 'gap-fill S14 slice 50: B3 outing + inbound + autonomous bundle (pure library)', '2026-11-01T20:01:43Z')]
+CLOSED_RECENT [(150, 'gap-fill S14 slice 54: B3 outing + attraction + spawn + composition bundle', '2026-11-01T22:01:13Z'), (149, 'gap-fill S14 slice 53: B3 outing + attraction + spawn bundle', '2026-11-01T21:32:32Z'), (148, 'gap-fill S14 slice 52: B3 outing + habitats + attraction bundle', '2026-11-01T21:02:37Z'), (147, 'gap-fill S14 slice 51: B3 outing + autonomous + habitats bundle', '2026-11-01T20:34:32Z'), (146, 'gap-fill S14 slice 50: B3 outing + inbound + autonomous bundle', '2026-11-01T20:01:48Z'), (145, 'gap-fill S14 slice 49: B3 outing + news + journey inbound bundle', '2026-11-01T19:32:28Z'), (144, 'gap-fill S14 slice 48: B3 outing + discovery + Garden news bundle', '2026-11-01T19:02:23Z'), (143, 'gap-fill S14 slice 47: B3 outing + research + Garden-edge discovery candidates bundle', '2026-11-01T18:31:28Z'), (142, 'gap-fill S14 slice 46: B3 outing + arrivals + per-species research readings bundle', '2026-11-01T18:00:18Z'), (141, 'gap-fill S14 slice 45: B3 outing + movement + Garden arrival readings bundle', '2026-11-01T17:30:53Z'), (140, 'gap-fill S14 slice 44: B3 outing + teachers + doorway movement bundle', '2026-11-01T16:59:37Z'), (139, 'gap-fill S14 slice 43: B3 outing + individuals + journey teachers bundle', '2026-11-01T16:28:59Z'), (138, 'gap-fill S14 slice 42: B3 outing + unlocks + individual bond summaries bundle', '2026-11-01T15:59:02Z'), (137, 'gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle', '2026-11-01T15:29:33Z'), (136, 'gap-fill S14 slice 40: B3 outing + snapshots + journey visits bundle', '2026-11-01T15:01:54Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 fonts.ts
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f yellow-intro-structure-mochiichao-translation.md
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c diamond-deep-title-logic.md
