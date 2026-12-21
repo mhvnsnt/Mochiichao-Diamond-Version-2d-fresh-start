@@ -1,0 +1,562 @@
+{
+  "fresh-main": {
+    "src/lib/fonts.ts": {
+      "size": 11164,
+      "sha": "3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1",
+      "saved": "fresh-main__src_lib_fonts.ts",
+      "bytes": 11164
+    },
+    "src/lib/titleScreenPresets.json": {
+      "size": 6957,
+      "sha": "cb4743308214eda24f37ca6c48bdf719bc5abdaf",
+      "saved": "fresh-main__src_lib_titleScreenPresets.json",
+      "bytes": 6957
+    },
+    "src/lib/startScreenPreset.ts": {
+      "size": 11274,
+      "sha": "601f83aefcdeb1051f390ab9331b12311d19f79b",
+      "saved": "fresh-main__src_lib_startScreenPreset.ts",
+      "bytes": 11274
+    },
+    "src/components/game/StartScreenCreator.tsx": {
+      "size": 24806,
+      "sha": "2e6f5d26ca780d1322dbc287e9f4a401bcdfb72e",
+      "saved": "fresh-main__src_components_game_StartScreenCreator.tsx",
+      "bytes": 24806
+    },
+    "docs/ui-art/day-night-menu-variants.json": {
+      "size": 4794,
+      "sha": "e285b74ccc1398e49486ff8583b6248497fb3844",
+      "saved": "fresh-main__docs_ui-art_day-night-menu-variants.json",
+      "bytes": 4794
+    },
+    "docs/ui-art/menu-skins/": [
+      {
+        "name": "README.md",
+        "size": 7553,
+        "sha": "1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13"
+      },
+      {
+        "name": "bag.y2k-skins.json",
+        "size": 1978,
+        "sha": "11d8d424fb3d431185de00734ea6c7c86badeeb3"
+      },
+      {
+        "name": "battle.y2k-skins.json",
+        "size": 2251,
+        "sha": "07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd"
+      },
+      {
+        "name": "dialogue.y2k-skins.json",
+        "size": 2273,
+        "sha": "895f57463e5c3610eb8882fd74146b1a38882ea1"
+      },
+      {
+        "name": "main-menu.y2k-skins.json",
+        "size": 3349,
+        "sha": "26a5bf32083eff5418b9f8ec104c311e9ee3050f"
+      },
+      {
+        "name": "menu-skins.css",
+        "size": 7476,
+        "sha": "5ba6b09284660b78172562f03f8f154e0a48ee1e"
+      },
+      {
+        "name": "party.y2k-skins.json",
+        "size": 2390,
+        "sha": "4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee"
+      },
+      {
+        "name": "pause.y2k-skins.json",
+        "size": 2025,
+        "sha": "3264b759ddf24d839666d04d59a4d37b22208afe"
+      },
+      {
+        "name": "pc.y2k-skins.json",
+        "size": 2371,
+        "sha": "5b23e35db22ddc0f04160cf3e1c5e749be0bbb29"
+      },
+      {
+        "name": "save-slots.y2k-skins.json",
+        "size": 2093,
+        "sha": "ea97a916ec41989dd2bb434eccd6e8c1157d25dd"
+      },
+      {
+        "name": "settings.y2k-skins.json",
+        "size": 2241,
+        "sha": "cdde8ff9f9f6160a0b706915046d6a1025673170"
+      },
+      {
+        "name": "shop.y2k-skins.json",
+        "size": 1985,
+        "sha": "036d696da4103a610a9baf57521c0cbeca9b660a"
+      },
+      {
+        "name": "skins.json",
+        "size": 4595,
+        "sha": "78f5319ff5cbad88cab80bc666694b76d8ce9c63"
+      }
+    ],
+    "src/lib/creator/": [
+      {
+        "name": "index.ts",
+        "size": 32,
+        "sha": "366f1284d69ae6297cb64bcf55b4b966b0b24db5"
+      },
+      {
+        "name": "soundCreator.ts",
+        "size": 14359,
+        "sha": "1d91d177d80a4ea839ee2af09764be5fb0c8cf13"
+      }
+    ],
+    "_head": "17e7161f436ca1d29ad158558e43048ade4fb6cf"
+  },
+  "crystal-main": {
+    "src/lib/fonts.ts": {
+      "size": 11164,
+      "sha": "3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1",
+      "saved": "crystal-main__src_lib_fonts.ts",
+      "bytes": 11164
+    },
+    "src/lib/titleScreenPresets.json": {
+      "size": 6957,
+      "sha": "cb4743308214eda24f37ca6c48bdf719bc5abdaf",
+      "saved": "crystal-main__src_lib_titleScreenPresets.json",
+      "bytes": 6957
+    },
+    "src/lib/startScreenPreset.ts": {
+      "size": 11274,
+      "sha": "601f83aefcdeb1051f390ab9331b12311d19f79b",
+      "saved": "crystal-main__src_lib_startScreenPreset.ts",
+      "bytes": 11274
+    },
+    "src/components/game/StartScreenCreator.tsx": {
+      "size": 24806,
+      "sha": "2e6f5d26ca780d1322dbc287e9f4a401bcdfb72e",
+      "saved": "crystal-main__src_components_game_StartScreenCreator.tsx",
+      "bytes": 24806
+    },
+    "docs/ui-art/day-night-menu-variants.json": {
+      "size": 4794,
+      "sha": "e285b74ccc1398e49486ff8583b6248497fb3844",
+      "saved": "crystal-main__docs_ui-art_day-night-menu-variants.json",
+      "bytes": 4794
+    },
+    "docs/ui-art/menu-skins/": [
+      {
+        "name": "README.md",
+        "size": 7553,
+        "sha": "1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13"
+      },
+      {
+        "name": "bag.y2k-skins.json",
+        "size": 1978,
+        "sha": "11d8d424fb3d431185de00734ea6c7c86badeeb3"
+      },
+      {
+        "name": "battle.y2k-skins.json",
+        "size": 2251,
+        "sha": "07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd"
+      },
+      {
+        "name": "dialogue.y2k-skins.json",
+        "size": 2273,
+        "sha": "895f57463e5c3610eb8882fd74146b1a38882ea1"
+      },
+      {
+        "name": "main-menu.y2k-skins.json",
+        "size": 3349,
+        "sha": "26a5bf32083eff5418b9f8ec104c311e9ee3050f"
+      },
+      {
+        "name": "menu-skins.css",
+        "size": 7476,
+        "sha": "5ba6b09284660b78172562f03f8f154e0a48ee1e"
+      },
+      {
+        "name": "party.y2k-skins.json",
+        "size": 2390,
+        "sha": "4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee"
+      },
+      {
+        "name": "pause.y2k-skins.json",
+        "size": 2025,
+        "sha": "3264b759ddf24d839666d04d59a4d37b22208afe"
+      },
+      {
+        "name": "pc.y2k-skins.json",
+        "size": 2371,
+        "sha": "5b23e35db22ddc0f04160cf3e1c5e749be0bbb29"
+      },
+      {
+        "name": "save-slots.y2k-skins.json",
+        "size": 2093,
+        "sha": "ea97a916ec41989dd2bb434eccd6e8c1157d25dd"
+      },
+      {
+        "name": "settings.y2k-skins.json",
+        "size": 2241,
+        "sha": "cdde8ff9f9f6160a0b706915046d6a1025673170"
+      },
+      {
+        "name": "shop.y2k-skins.json",
+        "size": 1985,
+        "sha": "036d696da4103a610a9baf57521c0cbeca9b660a"
+      },
+      {
+        "name": "skins.json",
+        "size": 4595,
+        "sha": "78f5319ff5cbad88cab80bc666694b76d8ce9c63"
+      }
+    ],
+    "src/lib/creator/": [
+      {
+        "name": "index.ts",
+        "size": 32,
+        "sha": "366f1284d69ae6297cb64bcf55b4b966b0b24db5"
+      },
+      {
+        "name": "soundCreator.ts",
+        "size": 14359,
+        "sha": "1d91d177d80a4ea839ee2af09764be5fb0c8cf13"
+      }
+    ],
+    "_head": "a7c0f9770eb54948d24956030d57f9dc93a350d0"
+  },
+  "crystal-playable": {
+    "src/lib/fonts.ts": {
+      "size": 11414,
+      "sha": "1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8",
+      "saved": "crystal-playable__src_lib_fonts.ts",
+      "bytes": 11414
+    },
+    "src/lib/titleScreenPresets.json": {
+      "size": 6957,
+      "sha": "cb4743308214eda24f37ca6c48bdf719bc5abdaf",
+      "saved": "crystal-playable__src_lib_titleScreenPresets.json",
+      "bytes": 6957
+    },
+    "src/lib/startScreenPreset.ts": {
+      "size": 11274,
+      "sha": "601f83aefcdeb1051f390ab9331b12311d19f79b",
+      "saved": "crystal-playable__src_lib_startScreenPreset.ts",
+      "bytes": 11274
+    },
+    "src/components/game/StartScreenCreator.tsx": {
+      "size": 24806,
+      "sha": "2e6f5d26ca780d1322dbc287e9f4a401bcdfb72e",
+      "saved": "crystal-playable__src_components_game_StartScreenCreator.tsx",
+      "bytes": 24806
+    },
+    "docs/ui-art/day-night-menu-variants.json": {
+      "size": 4794,
+      "sha": "e285b74ccc1398e49486ff8583b6248497fb3844",
+      "saved": "crystal-playable__docs_ui-art_day-night-menu-variants.json",
+      "bytes": 4794
+    },
+    "docs/ui-art/menu-skins/": [
+      {
+        "name": "README.md",
+        "size": 7553,
+        "sha": "1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13"
+      },
+      {
+        "name": "bag.y2k-skins.json",
+        "size": 1978,
+        "sha": "11d8d424fb3d431185de00734ea6c7c86badeeb3"
+      },
+      {
+        "name": "battle.y2k-skins.json",
+        "size": 2251,
+        "sha": "07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd"
+      },
+      {
+        "name": "dialogue.y2k-skins.json",
+        "size": 2273,
+        "sha": "895f57463e5c3610eb8882fd74146b1a38882ea1"
+      },
+      {
+        "name": "main-menu.y2k-skins.json",
+        "size": 3349,
+        "sha": "26a5bf32083eff5418b9f8ec104c311e9ee3050f"
+      },
+      {
+        "name": "menu-skins.css",
+        "size": 7476,
+        "sha": "5ba6b09284660b78172562f03f8f154e0a48ee1e"
+      },
+      {
+        "name": "party.y2k-skins.json",
+        "size": 2390,
+        "sha": "4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee"
+      },
+      {
+        "name": "pause.y2k-skins.json",
+        "size": 2025,
+        "sha": "3264b759ddf24d839666d04d59a4d37b22208afe"
+      },
+      {
+        "name": "pc.y2k-skins.json",
+        "size": 2371,
+        "sha": "5b23e35db22ddc0f04160cf3e1c5e749be0bbb29"
+      },
+      {
+        "name": "save-slots.y2k-skins.json",
+        "size": 2093,
+        "sha": "ea97a916ec41989dd2bb434eccd6e8c1157d25dd"
+      },
+      {
+        "name": "settings.y2k-skins.json",
+        "size": 2241,
+        "sha": "cdde8ff9f9f6160a0b706915046d6a1025673170"
+      },
+      {
+        "name": "shop.y2k-skins.json",
+        "size": 1985,
+        "sha": "036d696da4103a610a9baf57521c0cbeca9b660a"
+      },
+      {
+        "name": "skins.json",
+        "size": 4595,
+        "sha": "78f5319ff5cbad88cab80bc666694b76d8ce9c63"
+      }
+    ],
+    "src/lib/creator/": [
+      {
+        "name": "index.ts",
+        "size": 32,
+        "sha": "366f1284d69ae6297cb64bcf55b4b966b0b24db5"
+      },
+      {
+        "name": "soundCreator.ts",
+        "size": 14359,
+        "sha": "1d91d177d80a4ea839ee2af09764be5fb0c8cf13"
+      }
+    ],
+    "_head": "bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840"
+  },
+  "crystal-dojo": {
+    "src/lib/fonts.ts": {
+      "size": 11414,
+      "sha": "1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8",
+      "saved": "crystal-dojo__src_lib_fonts.ts",
+      "bytes": 11414
+    },
+    "src/lib/titleScreenPresets.json": {
+      "size": 6957,
+      "sha": "cb4743308214eda24f37ca6c48bdf719bc5abdaf",
+      "saved": "crystal-dojo__src_lib_titleScreenPresets.json",
+      "bytes": 6957
+    },
+    "src/lib/startScreenPreset.ts": {
+      "size": 11274,
+      "sha": "601f83aefcdeb1051f390ab9331b12311d19f79b",
+      "saved": "crystal-dojo__src_lib_startScreenPreset.ts",
+      "bytes": 11274
+    },
+    "src/components/game/StartScreenCreator.tsx": {
+      "size": 24806,
+      "sha": "2e6f5d26ca780d1322dbc287e9f4a401bcdfb72e",
+      "saved": "crystal-dojo__src_components_game_StartScreenCreator.tsx",
+      "bytes": 24806
+    },
+    "docs/ui-art/day-night-menu-variants.json": {
+      "size": 4794,
+      "sha": "e285b74ccc1398e49486ff8583b6248497fb3844",
+      "saved": "crystal-dojo__docs_ui-art_day-night-menu-variants.json",
+      "bytes": 4794
+    },
+    "docs/ui-art/menu-skins/": [
+      {
+        "name": "README.md",
+        "size": 7553,
+        "sha": "1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13"
+      },
+      {
+        "name": "bag.y2k-skins.json",
+        "size": 1978,
+        "sha": "11d8d424fb3d431185de00734ea6c7c86badeeb3"
+      },
+      {
+        "name": "battle.y2k-skins.json",
+        "size": 2251,
+        "sha": "07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd"
+      },
+      {
+        "name": "dialogue.y2k-skins.json",
+        "size": 2273,
+        "sha": "895f57463e5c3610eb8882fd74146b1a38882ea1"
+      },
+      {
+        "name": "main-menu.y2k-skins.json",
+        "size": 3349,
+        "sha": "26a5bf32083eff5418b9f8ec104c311e9ee3050f"
+      },
+      {
+        "name": "menu-skins.css",
+        "size": 7476,
+        "sha": "5ba6b09284660b78172562f03f8f154e0a48ee1e"
+      },
+      {
+        "name": "party.y2k-skins.json",
+        "size": 2390,
+        "sha": "4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee"
+      },
+      {
+        "name": "pause.y2k-skins.json",
+        "size": 2025,
+        "sha": "3264b759ddf24d839666d04d59a4d37b22208afe"
+      },
+      {
+        "name": "pc.y2k-skins.json",
+        "size": 2371,
+        "sha": "5b23e35db22ddc0f04160cf3e1c5e749be0bbb29"
+      },
+      {
+        "name": "save-slots.y2k-skins.json",
+        "size": 2093,
+        "sha": "ea97a916ec41989dd2bb434eccd6e8c1157d25dd"
+      },
+      {
+        "name": "settings.y2k-skins.json",
+        "size": 2241,
+        "sha": "cdde8ff9f9f6160a0b706915046d6a1025673170"
+      },
+      {
+        "name": "shop.y2k-skins.json",
+        "size": 1985,
+        "sha": "036d696da4103a610a9baf57521c0cbeca9b660a"
+      },
+      {
+        "name": "skins.json",
+        "size": 4595,
+        "sha": "78f5319ff5cbad88cab80bc666694b76d8ce9c63"
+      }
+    ],
+    "src/lib/creator/": [
+      {
+        "name": "index.ts",
+        "size": 32,
+        "sha": "366f1284d69ae6297cb64bcf55b4b966b0b24db5"
+      },
+      {
+        "name": "soundCreator.ts",
+        "size": 14359,
+        "sha": "1d91d177d80a4ea839ee2af09764be5fb0c8cf13"
+      }
+    ],
+    "_head": "652408e11d6f9cf82e2da9cc6be26ba05f31c699"
+  },
+  "crystal-cover": {
+    "src/lib/fonts.ts": {
+      "size": 11414,
+      "sha": "1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8",
+      "saved": "crystal-cover__src_lib_fonts.ts",
+      "bytes": 11414
+    },
+    "src/lib/titleScreenPresets.json": {
+      "size": 6957,
+      "sha": "cb4743308214eda24f37ca6c48bdf719bc5abdaf",
+      "saved": "crystal-cover__src_lib_titleScreenPresets.json",
+      "bytes": 6957
+    },
+    "src/lib/startScreenPreset.ts": {
+      "size": 11274,
+      "sha": "601f83aefcdeb1051f390ab9331b12311d19f79b",
+      "saved": "crystal-cover__src_lib_startScreenPreset.ts",
+      "bytes": 11274
+    },
+    "src/components/game/StartScreenCreator.tsx": {
+      "size": 24806,
+      "sha": "2e6f5d26ca780d1322dbc287e9f4a401bcdfb72e",
+      "saved": "crystal-cover__src_components_game_StartScreenCreator.tsx",
+      "bytes": 24806
+    },
+    "docs/ui-art/day-night-menu-variants.json": {
+      "size": 4794,
+      "sha": "e285b74ccc1398e49486ff8583b6248497fb3844",
+      "saved": "crystal-cover__docs_ui-art_day-night-menu-variants.json",
+      "bytes": 4794
+    },
+    "docs/ui-art/menu-skins/": [
+      {
+        "name": "README.md",
+        "size": 7553,
+        "sha": "1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13"
+      },
+      {
+        "name": "bag.y2k-skins.json",
+        "size": 1978,
+        "sha": "11d8d424fb3d431185de00734ea6c7c86badeeb3"
+      },
+      {
+        "name": "battle.y2k-skins.json",
+        "size": 2251,
+        "sha": "07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd"
+      },
+      {
+        "name": "dialogue.y2k-skins.json",
+        "size": 2273,
+        "sha": "895f57463e5c3610eb8882fd74146b1a38882ea1"
+      },
+      {
+        "name": "main-menu.y2k-skins.json",
+        "size": 3349,
+        "sha": "26a5bf32083eff5418b9f8ec104c311e9ee3050f"
+      },
+      {
+        "name": "menu-skins.css",
+        "size": 7476,
+        "sha": "5ba6b09284660b78172562f03f8f154e0a48ee1e"
+      },
+      {
+        "name": "party.y2k-skins.json",
+        "size": 2390,
+        "sha": "4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee"
+      },
+      {
+        "name": "pause.y2k-skins.json",
+        "size": 2025,
+        "sha": "3264b759ddf24d839666d04d59a4d37b22208afe"
+      },
+      {
+        "name": "pc.y2k-skins.json",
+        "size": 2371,
+        "sha": "5b23e35db22ddc0f04160cf3e1c5e749be0bbb29"
+      },
+      {
+        "name": "save-slots.y2k-skins.json",
+        "size": 2093,
+        "sha": "ea97a916ec41989dd2bb434eccd6e8c1157d25dd"
+      },
+      {
+        "name": "settings.y2k-skins.json",
+        "size": 2241,
+        "sha": "cdde8ff9f9f6160a0b706915046d6a1025673170"
+      },
+      {
+        "name": "shop.y2k-skins.json",
+        "size": 1985,
+        "sha": "036d696da4103a610a9baf57521c0cbeca9b660a"
+      },
+      {
+        "name": "skins.json",
+        "size": 4595,
+        "sha": "78f5319ff5cbad88cab80bc666694b76d8ce9c63"
+      }
+    ],
+    "src/lib/creator/": [
+      {
+        "name": "index.ts",
+        "size": 32,
+        "sha": "366f1284d69ae6297cb64bcf55b4b966b0b24db5"
+      },
+      {
+        "name": "soundCreator.ts",
+        "size": 14359,
+        "sha": "1d91d177d80a4ea839ee2af09764be5fb0c8cf13"
+      }
+    ],
+    "_head": "652408e11d6f9cf82e2da9cc6be26ba05f31c699"
+  }
+}

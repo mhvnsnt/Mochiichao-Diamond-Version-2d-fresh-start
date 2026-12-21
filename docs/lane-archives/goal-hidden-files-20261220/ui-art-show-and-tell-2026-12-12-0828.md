@@ -1,0 +1,17 @@
+# UI Art show-and-tell run — Sat 2026-12-12 08:28 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — PRs #451-#454 merged since 05:58; UI baseline 26/40 = 65%; no worker spawned, nothing merged by this lane
+
+- Verified firsthand (authenticated GitHub API, rc=0, snapshot ~/ui-art-check-20261212-0828.json, script hidden_files/ui_art_check_20261212_0828.py): main advanced 2531264f -> 7c422540a83fd6438797d2a142fd8b6fd731cd32 (PR #454 merge, 2026-12-12T13:04:01Z / 07:04 CST). Tree 22326 entries, not truncated, UI paths 1073. All 8 key files SHA-identical to 05:58 (lockedV32Menu.ts 052f1859, fonts.ts c8f9cc6d, titleScreenPresets/menuSkins/dayNight/dayNightMenuVariants/menuEditorExport/RosterView unchanged) — locked default title/menu untouched. Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1081 bytes); Netlify still HTTP 401. Disk 76% used, 37G free.
+- MERGED since last run (by autonomous lane, not this lane), 4/4, each 1 file, 0 files deleted:
+  - PR #451 "Follower talk prompt: show after 2s idle beside follower (facing gate was unreachable)" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/451 — +30/-9, merged 06:22 CST, merge 824a8161. UI-relevant.
+  - PR #452 "Dialogue: cap and centre the message window on wide displays" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/452 — +8/-0, merged 06:36 CST, merge 108d6c17. UI-relevant (Dialogue menu/window).
+  - PR #453 "Follower: scale to 0.95 tile so it stops dwarfing the player" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/453 — +12/-2, merged 06:49 CST, merge 6db9af6b. Sprite-scale, other lane — named only.
+  - PR #454 "Creature NPCs: scale to 0.95 tile, matching the follower fix" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/454 — +11/-4, merged 07:04 CST, merge 7c422540 = main head. Sprite-scale, other lane — named only.
+  - No PR #455-#480 yet (404). No new PR in the ~84 minutes since 07:04 CST.
+- Playtest defect queue: PRs #439-#454 now merged = 16/16 = 100% of the counted queue's code fixes landed; visual re-playtest of #451-#454 + phone-size playtest still owed (phone 0/1 = 0%).
+- Open PRs 14 (47,48,49,51,52,53,54,55,56,57,58,312,428,429), unchanged. PR #428/#429 still open pending Mars, 0/2 merged.
+- Drive order unchanged: (1) publish DONE live, title fixes #435-#438 + defect fixes #439-#454 merged + verified, phone test owed 0/1 = 0%; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export 87/87 = 100%, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%. UI systems baseline 26/40 = 65% fully done, 6 partial, 8 not started — unchanged this run (dialogue-window fix is a defect fix inside an already-counted system).
+- Decisions needing Mars unchanged: clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429.
+- Guards: merged/published/opened nothing, no worker spawned (remaining UI owed items are Mars-blocked; phone/visual re-playtest is already in the autonomous lane's queue — spawning here would duplicate it), 0 deletions, other lanes untouched. Landed: snapshot + this log.
+- Next run: diff vs ~/ui-art-check-20261212-0828.json; watch next defect fix PR (#455+), visual re-playtests of #451-#454, phone-size playtest, Mars decisions.

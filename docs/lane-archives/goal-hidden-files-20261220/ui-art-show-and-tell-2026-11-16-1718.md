@@ -1,0 +1,18 @@
+# UI Art show-and-tell run — Mon 2026-11-16 17:18 CST (job mochiichao-ui-art-show-and-tell)
+
+## Verdict: UI Art lane unchanged — silent on UI Art (nothing new since 13:38 run)
+- Fresh check this run (hidden_files `ui-art-check-20261114-0128.py` -> /tmp/ui-art-check-20261116-1718.json, 4,643 B; exit 0, .err empty).
+- Byte-compare vs the clean home copy `hidden_files/ui-art-check-20261116-1338.json`: JSON content IDENTICAL (4,643 B both). Main head unchanged 76adf22da68c ("Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113", 2026-11-13T16:43:40Z). All 7 UI keyfile SHAs identical to the 01:28 Nov 14 baseline. PR #137/#151 still merged. Tree 22,307 entries / 20,294 blobs — IDENTICAL. ui_paths 1,071 — IDENTICAL. Open PRs 12, same numbers: [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]. No new PR opened, none closed, none merged.
+- Baseline stays 26/40 UI systems fully done on main = 65%.
+- Netlify live site https://mochiichao-fresh-start.netlify.app/ re-probed this run: HTTP 503 (still PAUSED, usage_exceeded). Unchanged; blocks drive-order item (1) publish f6205c18 live + phone re-test; Mars account/billing decision. No payments without approval.
+- Blockers/decisions needing Mars — unchanged (Netlify pause, publish go-ahead, painted/title backgrounds show-first only, post-merge call on old #105, fonts remainder 0/73 glyphs = 0%, review of old #126/#129 against locked default, new-lineage confirmation, public-vs-private repo call).
+- Guards honoured: merged/published/opened/closed nothing; API reads (authenticated helper) + one Netlify curl only; default title/menu untouched; 0 deletions; no force-push; other lanes untouched. No worker spawned (stall is Mars-decision-gated / dispatch-gated with the parallel parents under the attempt-33 gate, owned by the autonomous-continue cron; spawning would duplicate that cron's work).
+
+## Quota — RE-COLLAPSED ~17:09-17:15 (this run confirms FULL-FAIL ~17:18)
+- The ~15:31-15:32 clearance held ~1h44m and ended ~17:09-17:15 (already recorded by the 17:15 parent run in /tmp/run-log-20261116-1715.md: probes 1715a/b/c all FULL-FAIL; collapse gate met; collapse count stays SIX, same incident #48).
+- This run, firsthand: `cp` of the snapshot to hidden_files failed EDQUOT; probe create + append both EDQUOT (~17:18), file absent. FULL-FAIL confirmed.
+- Caveat on the 17:17 timestamp: parent-probe-1825.txt mtime 23:17:36 UTC (17:17:36 CST) is most plausibly an OVERWRITE, not a clearance — same-size overwrites succeed during the block (established 2026-11-16). Do not read it as a hold.
+- /tmp at 237 files at ~17:18 — regrowth since wipe #28 (~15:28-15:30), NO new wipe observed this run. Wipe count stays TWENTY-EIGHT. Collapse count stays SIX.
+- No UI Art substance lost: this run's snapshot is byte-identical to the home copy already saved at 13:38, and the /tmp copy /tmp/ui-art-check-20261116-1718.json (4,643 B) is preserved. df 76% used, 37G avail.
+- This log itself is preserved in /tmp (ui-art-show-and-tell-2026-11-16-1718.md) because home writes are blocked; re-land to hidden_files on the next clearance. The 17:15 parent run already delivered the collapse to the lane, so this run sends no duplicate lane message.
+- Next run: same pattern — run the 01:28 Nov 14 check script (`ui-art-check-20261114-0128.py`) from hidden_files WITH stdout redirected to the /tmp snapshot, cmp against the home copy `hidden_files/ui-art-check-20261116-1338.json` (clean, no trailer); if the tree call fails/errors once, retry once before concluding; try the per-run file create first, fall back to appending to the latest existing log on failure; if both fail, preserve the log in /tmp and flag quota state.

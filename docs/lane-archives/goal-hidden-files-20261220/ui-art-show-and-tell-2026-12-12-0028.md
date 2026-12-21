@@ -1,0 +1,12 @@
+# UI Art show-and-tell run — Sat 2026-12-12 00:28 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — 1 new PR opened since 00:18 (tab-title fix #435); UI baseline 26/40 = 65%; no worker spawned
+
+- Verified firsthand (authenticated GitHub API, rc=0, snapshot ~/ui-art-check-20261212-0028.json, script hidden_files/ui_art_check_20261212_0028.py): main unchanged 291d65fca200ec50350e8486f7e1c0a5f0980767 (PR #434 Pages deploy). Tree 22326 entries, not truncated. Open PRs 14 -> 15 (47,48,49,51,52,53,54,55,56,57,58,312,428,429,435).
+- NEW: PR #435 opened 2026-12-12T06:20:01Z (00:20 CST) "Fix browser tab title: Mochiichao: Diamond Version" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/435 — mergeable=true, mergeable_state=clean, 2 files (index.html +2/-3, tests/e2e/gates.spec.ts +6/-10; 0 file deletions, line deletions only). Fixes the "My Google AI Studio App" tab title found in the 00:16 playtest. Owned by autonomous lane; not merged here (lane guard: do not merge on own). PRESS START bottom-edge cutoff fix not yet in a PR (0/1).
+- Live: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1159 bytes), unchanged. Netlify still HTTP 401. Phone-size + deeper gameplay playtest still owed (0/2).
+- UI lane files unchanged: all 7 keyfiles SHA-identical to 00:18 (lockedV32Menu, fonts, dayNight, dayNightMenuVariants, titleScreenPresets, menuSkins, menuEditorExport); PR #137/#151 merged unchanged; default title/menu untouched. Disk 76% used, 37G free.
+- Drive order: (1) publish — DONE live + title/menu playtest, phone re-test owed, tab-title fix PR #435 open/clean; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export on main 87/87, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%.
+- Decisions needing Mars unchanged: clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429.
+- Guards: merged/published/opened nothing, no worker spawned (tab-title fix already in flight via autonomous lane; remaining owed items Mars-blocked or that lane's), 0 deletions, other lanes untouched. Landed: snapshot + this log.
+- Next run: diff vs ~/ui-art-check-20261212-0028.json; watch PR #435 merge, PRESS START fix PR, phone-size playtest, Mars decisions.

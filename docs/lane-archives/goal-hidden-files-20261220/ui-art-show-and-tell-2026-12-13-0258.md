@@ -1,0 +1,14 @@
+# UI Art show-and-tell run — Sun 2026-12-13 02:58 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — NEW since 02:48: PR #525 opened (world-battle command cursor, the #524 playtest-gap fix); #524 playtest result is FAIL in world battle; main unchanged 49a15f61; UI baseline 26/40 = 65%; no worker spawned
+
+- Verified firsthand (authenticated GitHub API, exit 0, script hidden_files/ui_art_check_20261213_0258.py): main 49a15f6132553a196f8d1975a0cec20634f8ee74 unchanged since 02:48 (PR #524 merge). Open PRs 14 -> 15 (new #525). No PR #526+ (404 checked through #549).
+- NEW PR opened by autonomous-continue lane, not this lane: #525 "World battle: main command arrow cursor (moves/Cube/Flee/Bag/Party)" — 1 file, +69/-11, 0 file deletions, updated 2026-12-13T08:57:43Z. https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/525 — merge/playtest still owed 0/1 = 0% merged.
+- Proof update: #524 keyboard playtest (autonomous lane browser task, completed) = FAIL for the arrow-key cursor as tested in a world wild battle (Kittember Lv.2 vs Tyrage Lv.5): no ring/► marker, arrows/WASD did not move a cursor through moves/Luigi Cube/Flee; only Tab browser-focus moved. Continue/encounter/flee PASS, no HP/inventory change. PR #525 targets exactly that world-battle command surface — that is the concrete fix in flight, not yet merged or playtested.
+- PR #428/#429 still open pending Mars, 0/2 = 0% merged.
+- Tree 22327 entries, not truncated, UI paths 1073 (unchanged). Key files 8/8 SHA-identical vs 02:48 (lockedV32Menu.ts, titleScreenPresets.ts, menuSkins.ts, fonts.ts, dayNight.ts, dayNightMenuVariants.ts, menuEditorExport.ts, RosterView.tsx) — locked default title/menu untouched.
+- Live proof: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1791 bytes); Netlify still HTTP 401.
+- Drive order unchanged from 02:48: (1) publish live 100%, visual phone playtest owed 0/1 = 0%; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export 87/87 = 100%, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%. UI systems 26/40 = 65% fully done, 6 partial, 8 not started.
+- Decisions needing Mars unchanged: PRESS START contrast scrim vs art repaint, clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429, atlas cell-content, clock-advances-while-paused.
+- Guards: merged/published/opened nothing in this lane; no worker spawned (#525 opened minutes ago by autonomous lane — not stalled 2+ runs; spawning would duplicate); other lanes untouched.
+- Next run: diff vs main 49a15f61; watch #525 merge + world-battle keyboard re-playtest, visual phone playtest, Mars decisions.
