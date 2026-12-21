@@ -1,0 +1,34 @@
+{
+ "run": "2026-11-09 04:36 CST",
+ "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+ "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle ",
+ "open_pr_count": 12,
+ "open_pr_numbers": [
+  312,
+  58,
+  57,
+  56,
+  55,
+  54,
+  53,
+  52,
+  51,
+  49,
+  48,
+  47
+ ],
+ "newest_merged": [
+  [
+   406,
+   "2026-11-09T09:06:06Z"
+  ]
+ ],
+ "bake_pngs_sprites_bake": 534,
+ "rigged_pngs": 206,
+ "sheets_pngs": 243,
+ "new_files_since_0326": 0,
+ "blender_running": false,
+ "active_sprite_art_workers": 0,
+ "new_progress": false,
+ "lane_message_sent": false
+}

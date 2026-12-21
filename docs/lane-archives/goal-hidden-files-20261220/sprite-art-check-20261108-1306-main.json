@@ -1,0 +1,116 @@
+{
+  "sha": "dfdf92054c2c04829bbcea177371e8318f62e9db",
+  "node_id": "C_kwDOVciJfNoAKGRmZGY5MjA1NGMyYzA0ODI5YmJjZWExNzczNzFlODMxOGY2MmU5ZGI",
+  "commit": {
+    "author": {
+      "name": "mhvnsnt",
+      "email": "fmmg.mars@gmail.com",
+      "date": "2026-11-08T17:20:42Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-11-08T17:20:42Z"
+    },
+    "message": "Merge pull request #396 from mhvnsnt/feature/gapfill-s14slice295-20261108\n\ngap-fill S14 slice 295: garden outing bundle + last-movement reading",
+    "tree": {
+      "sha": "9b7f32b4775b8bdc73582c15a1d72c5eabffefb6",
+      "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/9b7f32b4775b8bdc73582c15a1d72c5eabffefb6"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/dfdf92054c2c04829bbcea177371e8318f62e9db",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8K9qCRC1aQ7uu5UhlAAAyIwQAGRoR/DNtLnNRxKOeuuVg3BH\nr61u6UW97xYJj7mdLrtIp07zLJSxnqCDt+ynJfK6N+T4xwhDZsXU7wk5/hYXdAes\nLL+uUEkE8gT0A/QVALg33/hcPlcsav8zcBWpfUQ+r4SeKmXd/iQ6kv7+4XfYBnLZ\nzU9cNyMHsk9pULTGnLhLxx1RTEhWQs8ELupy1bK5mQFP6oJ/vXxG97aVs8StBbrK\n4iCFV+w7Q1KGcxyQ2dL1jxWcnnA/ko5PaAXhVv4nfzZ5wC6b1xZ9WWmcmbaEwGP4\nU5GLRGK9FbwUpaTYZ+9Yk++tNo/ZFA9kTCwb1uXjCMH3V3lvI2CdJ8AKKlO4ARvu\n0kfxmrkKxgtunFzAWSpkWqgpW6Txh6vRkQwXFmjwGGMdUWKz9X1JmQL+uX4jdQxv\nsuEo9ZsbV3xZQEjhq6/tsNYmUivcMpHOI0M7DUOuNRTTQoliYTPHkg5ybnZWgb7T\ntNbElKhZicq8lVO56Lw+tucT1hGonMqr46M4V8oOXBQGY1pa84q6+IoiUJ3wXGHy\n/mINEnjQPCmHl2RIVVUjT6OQAR5j7P1ciV5oaiVQow9cvFYBwtjCleTQ+v3qYccc\nD5GfRIka+GVzIzEX/CXKMdaTsQAWTTPWnsUcBJO4HBDugbr+8outneIC+VVdl7f8\nQdBhl5laIgZgQGPFo7rk\n=+hrb\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 9b7f32b4775b8bdc73582c15a1d72c5eabffefb6\nparent e4aaa688a8fa22c28ac6b94af924ad7d75225976\nparent cdc712638ac179345d184117130cb7bef2b20515\nauthor mhvnsnt <fmmg.mars@gmail.com> 1794158442 -0600\ncommitter GitHub <noreply@github.com> 1794158442 -0600\n\nMerge pull request #396 from mhvnsnt/feature/gapfill-s14slice295-20261108\n\ngap-fill S14 slice 295: garden outing bundle + last-movement reading",
+      "verified_at": "2026-11-08T17:20:42Z"
+    }
+  },
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/dfdf92054c2c04829bbcea177371e8318f62e9db",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/dfdf92054c2c04829bbcea177371e8318f62e9db",
+  "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/dfdf92054c2c04829bbcea177371e8318f62e9db/comments",
+  "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "e4aaa688a8fa22c28ac6b94af924ad7d75225976",
+      "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/e4aaa688a8fa22c28ac6b94af924ad7d75225976",
+      "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/e4aaa688a8fa22c28ac6b94af924ad7d75225976"
+    },
+    {
+      "sha": "cdc712638ac179345d184117130cb7bef2b20515",
+      "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/cdc712638ac179345d184117130cb7bef2b20515",
+      "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/cdc712638ac179345d184117130cb7bef2b20515"
+    }
+  ],
+  "stats": {
+    "total": 12219,
+    "additions": 12219,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "71f9ff37f8ffaa4c5ff172a61a6ba80ba12cc608",
+      "filename": "src/lib/s14slice295.test.ts",
+      "status": "added",
+      "additions": 12158,
+      "deletions": 0,
+      "changes": 12158,
+      "blob_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/dfdf92054c2c04829bbcea177371e8318f62e9db/src%2Flib%2Fs14slice295.test.ts",
+      "raw_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/raw/dfdf92054c2c04829bbcea177371e8318f62e9db/src%2Flib%2Fs14slice295.test.ts",
+      "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/src%2Flib%2Fs14slice295.test.ts?ref=dfdf92054c2c04829bbcea177371e8318f62e9db"
+    },
+    {
+      "sha": "9969c95a35a1a7ccdb525dbb5984224c72ce0859",
+      "filename": "src/lib/s14slice295.ts",
+      "status": "added",
+      "additions": 61,
+      "deletions": 0,
+      "changes": 61,
+      "blob_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/dfdf92054c2c04829bbcea177371e8318f62e9db/src%2Flib%2Fs14slice295.ts",
+      "raw_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/raw/dfdf92054c2c04829bbcea177371e8318f62e9db/src%2Flib%2Fs14slice295.ts",
+      "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/src%2Flib%2Fs14slice295.ts?ref=dfdf92054c2c04829bbcea177371e8318f62e9db"
+    }
+  ]
+}

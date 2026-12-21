@@ -1,0 +1,109 @@
+{
+ "main": "7013f9794f61e3c7cdd24c3269fe2cc4d1ea38dc",
+ "main_commit_date": "2026-11-09T03:48:08Z",
+ "main_message": "Merge pull request #404 from mhvnsnt/feature/gapfill-s14slice302-20261108",
+ "recent_commits": [
+  [
+   "7013f9794f61",
+   "2026-11-09T03:48:08Z",
+   "Merge pull request #404 from mhvnsnt/feature/gapfill-s14slice302-20261108"
+  ],
+  [
+   "85b3437b90ba",
+   "2026-11-09T03:48:00Z",
+   "gap-fill S14 slice 302: garden outing bundle + labour-statuses reading"
+  ],
+  [
+   "e2d80aa32821",
+   "2026-11-09T01:53:24Z",
+   "Merge pull request #403 from mhvnsnt/feature/gapfill-s14slice301-20261108"
+  ],
+  [
+   "6ab24d18e0a7",
+   "2026-11-09T01:53:18Z",
+   "gap-fill S14 slice 301: garden outing bundle + bio-fill reading"
+  ],
+  [
+   "f6b550532225",
+   "2026-11-09T00:01:32Z",
+   "Merge pull request #402 from mhvnsnt/feature/gapfill-s14slice300-20261108"
+  ],
+  [
+   "942f78683f65",
+   "2026-11-09T00:01:26Z",
+   "gap-fill S14 slice 300: garden outing bundle + research-summary reading"
+  ],
+  [
+   "883772196541",
+   "2026-11-08T22:45:12Z",
+   "Merge pull request #401 from mhvnsnt/feature/gapfill-s14slice299-20261108"
+  ],
+  [
+   "17381ed505d9",
+   "2026-11-08T22:45:06Z",
+   "gap-fill S14 slice 299: garden outing bundle + species-kinds reading"
+  ]
+ ],
+ "open_prs": [
+  [
+   312,
+   "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+   "orchestrator-tier2-preflight-20261105"
+  ],
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "teardown/top10-index-20261030"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "teardown/skyrim-place-marquee-20261030"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core",
+   "teardown/bw2-habitat-20261030"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)",
+   "teardown/fallout-affinity-20261030"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table",
+   "teardown/yakuza-help-table-20261030"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "teardown/persona-register-schedules-20261030"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core",
+   "teardown/spore-part-grammar-20261030"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "teardown/sow-rivalry-20261030"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "stage/battle-payoff-records-20261030"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "stage/world-3d-20261030"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "stage/traversal-build-20261030"
+  ]
+ ]
+}

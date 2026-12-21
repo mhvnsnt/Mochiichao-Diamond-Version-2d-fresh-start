@@ -1,0 +1,21 @@
+{
+  "run": "2026-11-09 03:46 CST",
+  "action": "stayed silent per lane stay-silent rule; no message sent to Sprite Art lane",
+  "change": "none sprite-art; main head unchanged since 03:26 watermark (cce252c3, PR #406 garden-only merge); no new files in sprite-art dirs since 03:26",
+  "previous_main": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_commit_date": "2026-11-09T09:06:05Z",
+  "main_message": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108",
+  "merged_since_watermark": [],
+  "open_prs": "12 open, verified live via GitHub API this run (numbers 312, 58, 57, 56, 55, 54, 53, 52, 51, 49, 48, 47); newest created 2026-11-05, none sprite-art",
+  "lane_log_mtime": "2026-11-06 13:10 UTC",
+  "coordinator_checkpoint_mtime": "2026-10-26 08:37 UTC",
+  "v2_verification_checkpoint_mtime": "2026-10-27 06:19 UTC",
+  "sprites_bake_pngs": 534,
+  "rigged_pngs_total_all_subdirs": 206,
+  "rigged_v2_proof_pngs": 66,
+  "count_note": "Prior 03:36 run recorded rigged 127 / v2-proof 67 under a narrower counting scope; this run counts all PNGs under sprites-bake/rigged (206) and v2-proof/ (66). No file under sprite-art or sprites-bake is newer than the 03:26 watermark, so the difference is counting scope, not new work. Newest rigged PNG mtime is 2026-10-26.",
+  "local_new_files_since_0326": 0,
+  "workers_in_scope": 0,
+  "no_spawn_reason": "Nothing changed since last run; known owed items still Mars-blocked or decision-laden (Wispkin V1-restore needs Mars folder-name call + approval; starter-evolution naming unanswered; Megalochrome ripple separate effect task; Phase A walk-gate is a parent/Mars decision). No worker in scope; no spawn this run, consistent with prior runs."
+}

@@ -1,0 +1,33 @@
+{
+ "run": "2026-11-09 04:46 CST",
+ "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+ "open_prs": 12,
+ "open_pr_numbers": [
+  312,
+  58,
+  57,
+  56,
+  55,
+  54,
+  53,
+  52,
+  51,
+  49,
+  48,
+  47
+ ],
+ "new_merges": 0,
+ "bake_pngs": 534,
+ "rigged_pngs": 206,
+ "sheets_rigged_pngs": 127,
+ "v2_proof_pngs": 66,
+ "v2_proof_files": 67,
+ "dorowani_renders": "27/27",
+ "gabu_renders": "31/31",
+ "new_files_since_0326": 0,
+ "blender_running": false,
+ "active_sprite_art_worker": false,
+ "continuation_spawned": false,
+ "lane_message_sent": false,
+ "change": false
+}

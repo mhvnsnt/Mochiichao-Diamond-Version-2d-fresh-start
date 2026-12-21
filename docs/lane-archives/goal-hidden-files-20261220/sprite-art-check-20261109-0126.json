@@ -1,0 +1,25 @@
+{
+ "run": "2026-11-09 01:26 CST",
+ "main": "b031912917b09638dea8bf5057e3122a31b061b1",
+ "previous_main": "b031912917b09638dea8bf5057e3122a31b061b1",
+ "main_message": "Merge pull request #405 from mhvnsnt/feature/gapfill-s14slice303-20261108",
+ "main_commit_date": "2026-11-09T06:03:02Z",
+ "change": "none",
+ "bake_renders": {
+  "dorowani": 27,
+  "gabu": 31
+ },
+ "bake_note": "Dorowani renders 27/27 sheet frames, Gabu renders 31/31 (28 sheet frames + 3 side previews) \u2014 unchanged, both complete since 2026-10-27 (checkpoint mtime unchanged)",
+ "blender_running": false,
+ "workers_in_scope": 0,
+ "lane_log_mtime": "2026-11-06 13:10 UTC",
+ "coordinator_checkpoint_mtime": "2026-10-26 08:37 UTC",
+ "v2_verification_checkpoint_mtime": "2026-10-27 06:19 UTC",
+ "local_new_files_since_0106": 0,
+ "sheets_rigged_pngs_total": 127,
+ "sprites_bake_pngs": 534,
+ "v2_proof_files": 67,
+ "sheets_v2_files_each": 28,
+ "open_prs": "not re-checked this run; main head identical to 01:06 run, no new sprite-art PR activity in lane log",
+ "action": "stayed silent per lane stay-silent rule; no message sent to Sprite Art lane"
+}
