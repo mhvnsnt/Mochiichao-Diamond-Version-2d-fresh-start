@@ -1,0 +1,112 @@
+{
+ "main_sha": "0c6a36d24548c36608d88c5082fb8b468871d401",
+ "tree_entries": 26548,
+ "sprites_on_main": 177,
+ "open_prs": [
+  {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "mergeable_state": null,
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "updated_at": "2026-10-30T01:29:03Z"
+  },
+  {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "mergeable_state": null,
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "updated_at": "2026-10-30T00:57:59Z"
+  },
+  {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "mergeable_state": null,
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "updated_at": "2026-10-30T00:57:49Z"
+  },
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "mergeable_state": null,
+   "head": "research/real-anime-movement-2026-10-29",
+   "updated_at": "2026-10-30T02:48:18Z"
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "mergeable_state": null,
+   "head": "feat/m1-dojo1-playthrough",
+   "updated_at": "2026-10-29T22:48:22Z"
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "mergeable_state": null,
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "updated_at": "2026-10-29T20:25:28Z"
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "mergeable_state": null,
+   "head": "grok/show-pipeline-2026-10-29",
+   "updated_at": "2026-10-29T21:15:32Z"
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "mergeable_state": null,
+   "head": "feat/m1-playable-start",
+   "updated_at": "2026-10-29T19:41:05Z"
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "mergeable_state": null,
+   "head": "feature/ci-budgets-raised-20261029",
+   "updated_at": "2026-10-29T19:30:45Z"
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "mergeable_state": null,
+   "head": "docs/progression-plan-20261029",
+   "updated_at": "2026-10-29T19:58:23Z"
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "mergeable_state": null,
+   "head": "feature/board-note-owner-decisions-20261029",
+   "updated_at": "2026-10-29T22:30:41Z"
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "mergeable_state": null,
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "updated_at": "2026-10-29T18:33:43Z"
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "mergeable_state": null,
+   "head": "grok/universe-convergence-2026-10-29",
+   "updated_at": "2026-10-29T19:27:06Z"
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "mergeable_state": null,
+   "head": "grok/foundry-accel-colab-20261029",
+   "updated_at": "2026-10-29T16:21:44Z"
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "mergeable_state": null,
+   "head": "grok/foundry-accel-2026-10-29",
+   "updated_at": "2026-10-29T19:51:06Z"
+  }
+ ]
+}

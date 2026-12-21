@@ -1,0 +1,16 @@
+batch2858 RUN run0305 worker runlog — 2026-12-05 03:35 CST
+Verdict: LANDED (local staging only)
+Land file: ~/workspace/mochiichao-work/western-heart-anims/BATCH-2858-RUN-LAND-SUMMARY.md — 8305 B, 85 lines, md5 573fb1b4f90c3047e440940a3fa95bd2
+Gate: PASS — hidden probe 66 B md5 4e99226d3a0c20407b8d357e3c6d2ee1 rc=0/0; lane probe 62 B md5 82e5f4947fc4c1bda37ddd9f0e1cee79 rc=0/0; bulk 5500 B md5 4d7369bf5176fd1ae39bb78d2f56c7e7 rc=0
+Duplicate guard: BATCH-2858* absent at open and re-check (ls rc=2)
+GitHub: github_api.py me -> login mhvnsnt (firsthand)
+Upstream: own script fetch_upstream_2858_run0305_worker.py 2706 B md5 aacce9e307585f233e87feaf7632b92f rc=0; output wh_batch2858_run0305_worker_upstream.json 9200 B md5 624099ffcbf609e540dd7239aad7c87d; cmp vs parent fresh IDENTICAL; cmp vs 2857 worker IDENTICAL; changed 0/62 = 0.00%
+Repo: western-heart main 39c142e5add6e38fc4afa3833681181f5ea13155 2026-12-05T03:07:36Z; fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed 2026-12-05T02:59:21Z; open PRs 14 [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; gh-pages 404
+Previous: BATCH-2857-WALK-LAND-SUMMARY.md 8135 B 84 lines md5 9c22aa864dd2f0f5ca603255e81e243a read in full
+Manifests (read-only): wiring 158555 B 5fea771be977af36996052af5091355d; retarget 318263 B 1ed2f6bc64156d5afc676e660f85bd35; INVENTORY 64015 B a34f1491b0711723af27593d4d720659; loader 10850 B e0f9940cc2ec8c0958dcc8f4378d37a9
+Loader: own .mts 3089 B db09ea42efb646892b311e8605226c50 bun rc=0; log 3292 B c009886d3a19329254beb84a076c6e68; clips 128; pending 3; retarget pending 128/128; verification 111+10+5+2=128; human-player 88/88, human-npc 88/88; run first-resolved quat-run Sprint_Loop 0-16 both slots; strict run idx 2 + 116; jog idx 45
+Eye-check: run.png 375270 B 448f38ba530accb837cbf80d920beece PASS sprint; b5-run-0203-88-side.png 332679 B f181f997392b69949674b4c00ca00eec PASS stride; jog 375217 B 21f7f64b657adb00ff037103f3517723 PASS; 3/3 = 100.00%
+Pages: HTTP 404, 9115 B, title Site not found, md5 1eb970ce5a18bec7165f016df8238566 — playable NOT claimed
+Counts before land: lane 4336, BATCH 2743, LAND 311, recursive 5426. After (actual): lane 4338, BATCH 2744, LAND 312, recursive 5428 (extra +1 = concurrent worker-probe-run0337-b.txt 55 B, not this worker)
+Next: 2859 DANCE
+Guardrails: local staging only, no push/PR/repo writes/commits/deletions/overwrites

@@ -1,0 +1,5 @@
+run0337 2859 DANCE worker runlog 2026-12-05 03:37 CST
+gate PASS 4/4 probes + 5500 bulk; 2858 landed by parallel run0305, corroborated firsthand (upstream/loader/previews identical), not overwritten; continued to 2859
+upstream 62 entries md5 624099ff cmp IDENTICAL vs 2857 worker + parent; changed 0/62; github me mhvnsnt
+loader clips 128 pending 3 retarget pending 128 resolved 88/88 both slots; strict dance 3 (idx 28,39,126)
+eye-check 3/3 PASS firsthand (lambada + quat 3-frame + 15_04 FK stick); Pages 404 9115B; land file written; next 2860 GUARD

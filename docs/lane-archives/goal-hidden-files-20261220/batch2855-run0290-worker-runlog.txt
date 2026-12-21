@@ -1,0 +1,1 @@
+batch2855 run0290 worker runlog 2026-12-05 verdict LANDED land BATCH-2855-DANCE-LAND-SUMMARY.md upstream md5 624099ffcbf609e540dd7239aad7c87d changed 0/62 loader clips 128 pending 3 retarget pending 128 verification 111/10/5/2 slots 88/88 dance strict 3 eye 3/3 PASS pages 404 counts before 4307/2740/308/5419 after 4308/2741/309/5420 next 2856 GUARD

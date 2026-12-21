@@ -1,0 +1,15 @@
+BATCH 2847 DANCE worker run0255 run log — 2026-12-05 02:50 CST autonomous-continue
+Verdict: LANDED (local staging only)
+Land file: ~/workspace/mochiichao-work/western-heart-anims/BATCH-2847-DANCE-LAND-SUMMARY.md — 9174 B, 91 lines, md5 6fdfe842e3dd61a29f0d702967ec3c4d
+Chain: 2846 RUN -> 2847 DANCE -> next 2848 GUARD
+Duplicate guard: no BATCH-2847* existed, rc=2 PASS
+Probes: a/b/c/d each 50 B md5 69f8eeb6ec938fa068a16f92ad28c089 rc=0/0; bulk 5500 B md5 aea4136523edd9484b1cd6bf5f95a022 rc=0. No EDQUOT.
+Upstream: worker json 9200 B md5 624099ffcbf609e540dd7239aad7c87d; baseline re-verified same md5; cmp rc=0; changed 0/62 = 0 percent drift. Per-dir 5/15/2/13/16/11 = 62.
+Previous batch: BATCH-2846-RUN-LAND-SUMMARY.md 7264 B 95 lines md5 fac40b9d06d1dbdddf09016e06d01988
+Manifests read-only: wiring-manifest 158555 B 5fea771be977af36996052af5091355d; retarget-manifest 318263 B 1ed2f6bc64156d5afc676e660f85bd35; INVENTORY 64015 B a34f1491b0711723af27593d4d720659; wiring-loader 10850 B e0f9940cc2ec8c0958dcc8f4378d37a9
+Loader: clips 128; human-player 88/88 resolved, human-npc 88/88 resolved; DANCE first-resolved both slots cmu-dance-lambada / cmu_55_02_lambada_loop / 1-72 (preview 36) / verified-direct-preview / previews/b2-dance-lambada-36.png; strict dance 3 clips index 28 cmu-dance-lambada, 39 quat-dance, 126 cj-dance-15-04; pending intro null+reason, attack-kick (from 143_24) null+reason (exact string), A_TPose null+reason; retarget pending 128/128 wiring, 125/125 retarget-manifest; pending_not_wired 3. Loader log 6858 B md5 ebb47ce9c8806c5108c5dcd0b034966f, script 3204 B md5 6d6347c7f343f984f66fda2aff9d0f31, bun rc=0
+Eye-check: 3/3 PASS — b2-dance-lambada-36.png 337824 B 8605a798974b15b0f1d8233aeb517660; b3-quat-Dance_Loop.png 382405 B f1500b40824357b35d2ae56fbfc26bb8; b1073-dance-1504-12800.png 58265 B 07a02d3dcc2744c334f1f20431e937db
+Repo state: western-heart main 39c142e5add6e38fc4afa3833681181f5ea13155 2026-12-05T03:07:36Z Merge PR #1889; fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed 2026-12-05T02:59:21Z Merge PR #432; open PRs 14 [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; gh-pages API 404; Pages HTTP 404 body 9115 B title Site not found - GitHub Pages. Playable/deployable NOT claimed.
+Counts before: BATCH-*.md 2732, *-LAND-SUMMARY.md 300, total 4290. After: BATCH-*.md 2733, *-LAND-SUMMARY.md 301, total 4291 (+1 each).
+Owed: retarget 0/128 done = 0 percent, 100 percent pending; pending_not_wired 3/3 still owed; upstream drift 0/62; loader 100 percent both slots; eye-check 100 percent; Pages 0 percent deployed (404).
+Guardrails: local staging only, no push/PR/repo writes/commits/deletions/overwrites, manifests read-only, CMU/Quaternius CC0 only, no held items decided.

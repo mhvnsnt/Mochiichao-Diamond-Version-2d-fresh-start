@@ -1,0 +1,11 @@
+batch2866 run0372 worker runlog - 2026-12-05 04:10 CST autonomous-continue
+Verdict: LANDED (local staging only)
+Land file: ~/workspace/mochiichao-work/western-heart-anims/BATCH-2866-RUN-LAND-SUMMARY.md - 8132 B, 82 lines, md5 2ee765099ee1de6f3628914eb63c57b1
+Gate: FULL-OK (probes a/b/c/d rc=0, bulk 5500 B)
+GitHub: github_api.py me -> login mhvnsnt
+Upstream: own fetch rc=0, 62 entries, cmp vs parent IDENTICAL, changed 0/62 = 0.00%
+Loader (bun rc=0): clips 128, pending 3, resolved 88/88 both slots, strict run 2 (idx2 quat-run, idx116 cj-run-02-03), run family 2, missing 0/0
+Eye-check: 2/2 = 100.00% PASS
+Pages: HTTP 404, 9115 B, not claimed playable
+Counts: before 4331/2751/319/5444 -> after 4332/2752/320/5445
+Next: 2867 DANCE

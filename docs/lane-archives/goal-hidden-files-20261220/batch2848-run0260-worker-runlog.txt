@@ -1,0 +1,63 @@
+BATCH 2848 GUARD — worker run0260 run log (2026-12-05 02:55 CST autonomous-continue run)
+Session: subagent a6c1094c (depth 1/2), land worker for batch 2848 GUARD.
+All values below measured firsthand in this session; nothing adopted from summaries without re-verification.
+
+STEP 1 — Duplicate guard
+- ls BATCH-2848* in lane home ~/workspace/mochiichao-work/western-heart-anims/ : No such file or directory. PASS.
+- ls BATCH-2847* : BATCH-2847-DANCE-LAND-SUMMARY.md present.
+
+STEP 2 — Gate probes (all NEW files, create+append, rc=0/0, tails verified)
+- hidden_files/worker-probe-2848-run0260-a.txt — 50 B, md5 77879e4b344bec5aab3fc51c94521cbd
+- lane home worker-probe-2848-run0260-b.txt — 50 B, md5 77879e4b344bec5aab3fc51c94521cbd
+- /tmp/worker-probe-2848-run0260-c.txt — 50 B, md5 77879e4b344bec5aab3fc51c94521cbd
+- ~/worker-probe-2848-run0260-d.txt — 50 B, md5 77879e4b344bec5aab3fc51c94521cbd
+- hidden_files/worker-bulk-2848-run0260.txt — 5,500 B exactly, md5 aea4136523edd9484b1cd6bf5f95a022, rc=0
+- No EDQUOT. PASS.
+
+STEP 3 — Previous batch 2847 verification
+- BATCH-2847-DANCE-LAND-SUMMARY.md — 9,174 B, md5 6fdfe842e3dd61a29f0d702967ec3c4d. Matches parent-claimed size/md5. PASS.
+- 2847 next pointer: "Next in chain: 2848 GUARD". Chain 2846 RUN -> 2847 DANCE -> 2848 GUARD. Next after GUARD per settled rotation WALK/RUN/DANCE/GUARD: 2849 WALK.
+
+STEP 4 — Manifest / INVENTORY / loader (read-only, measured only)
+- wiring-manifest.json — 158,555 B, md5 5fea771be977af36996052af5091355d
+- retarget-manifest.json — 318,263 B, md5 1ed2f6bc64156d5afc676e660f85bd35
+- INVENTORY.md — 64,015 B, md5 a34f1491b0711723af27593d4d720659
+- wiring-loader.ts — 10,850 B, md5 e0f9940cc2ec8c0958dcc8f4378d37a9
+- All identical to the 2847 land file's recorded values. Unchanged.
+- Wiring manifest: 128 clips, pending_not_wired 3 (intro, attack-kick (from 143_24), A_TPose).
+- GUARD strict clips (action=="guard", 2 total): idx 21 cmu-guard-13-17 (13_17 TRIMMED guard hold, frames 3176-3296 TRIM preview 3236, preview previews/b2-guard-1317-3236.png, verified-direct-preview); idx 56 quat-guard-enter (Punch_Enter, frames 0-20, preview previews/b3-quat-Punch_Enter.png, verified-direct-preview).
+- Retarget: wiring retarget_status pending 128/128; retarget-manifest clips 125 all pending; retarget-manifest counts field files_pulled 56, clips_wired 124, verified_direct_preview 111, verified_joint_render 9, partial_direct_preview 4, family_verified 0, not_visually_verified 0, pending_actions 2, previews_rendered 200.
+
+STEP 5 — Loader check (own script, bun)
+- Wrote hidden_files/wh_batch2848_run0260_worker_loader_check.mts — 2,926 B, 42 lines, md5 e6cd47526a73af5bdd9f259b31b76442.
+- Ran with bun 1.4.4, rc=0. Log hidden_files/wh_batch2848_run0260_worker_loader_check.log — 6,373 B, 20 lines, md5 edc16dedbcc87560e40d30ebcb1006b7.
+- clips_total=128; human-player 88 actions resolved 88; human-npc 88 actions resolved 88 (88/88 both slots).
+- GUARD first-resolved both slots: cmu-guard-13-17, frames 3176-3296 TRIM (preview 3236), verified-direct-preview, preview previews/b2-guard-1317-3236.png, path staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh.
+- Pending: intro null/null + reason (len 1687); attack-kick bare null/null reason absent (exact-match), exact "attack-kick (from 143_24)" reason present (len 1227); A_TPose null/null + reason (len 143).
+
+STEP 6 — GUARD eye-check (muse.read on actual preview PNGs)
+- previews/b2-guard-1317-3236.png — 343,278 B, md5 572dbcce1e9e95ced921fd38a9800822 — grey stick figure, fists raised in front of face/chest, feet planted staggered, torso upright. PASS.
+- previews/b3-quat-Punch_Enter.png — 380,967 B, md5 6300c69db666290eca34df1d2aceaf60 — orange mannequin, fists raised at face, stepping forward. PASS.
+- Total 2/2 PASS.
+
+STEP 7 — Fresh upstream + repo state (own script + API helper + curl)
+- Wrote hidden_files/fetch_upstream_2848_run0260_worker.py — 2,690 B, 51 lines, md5 6dd396e18839c8f0de23b049e09d35f0 (dynamic_credentials surrogate, api.github.com only, redirects disabled).
+- Ran, rc=0. Output hidden_files/wh_batch2848_run0260_worker_upstream.json — 9,200 B, 385 lines, md5 624099ffcbf609e540dd7239aad7c87d.
+- cmp vs 2847 worker upstream and vs 2847 parent upstream: rc=0 both, byte-identical. 0/62 changed, 62 entries across 6 dirs (5/15/2/13/16/11).
+- western-heart main 39c142e5add6e38fc4afa3833681181f5ea13155 (2026-12-05T03:07:36Z, PR #1889 merge).
+- fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed (2026-12-05T02:59:21Z, PR #432 merge) — confirmed both by own script and by github_api.py read helper.
+- fresh-start open PRs 14: [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429] — confirmed by both routes. PR #428/#429 still pending Mars.
+- gh-pages branch: API 404. Pages curl HTTP 404, 9,115 B, "Site not found". Playable/deployable NOT claimed.
+
+STEP 8 — Counts (lane home, counted by me)
+- Before land write (after probes): BATCH-*.md 2,733; *-LAND-SUMMARY.md 301; total ls -1 4,292.
+- After counts: re-measured after land write, recorded in final report (expected +1 each).
+
+STEP 9 — Land file
+- Wrote NEW ~/workspace/mochiichao-work/western-heart-anims/BATCH-2848-GUARD-LAND-SUMMARY.md (never overwrote; verified absent first). Verified after write with wc -c / md5sum / tail — values in final report.
+
+STEP 10 — This run log
+- hidden_files/batch2848-run0260-worker-runlog.txt (this file).
+
+GUARDRAILS
+- Local staging only. NO git commits/pushes/PRs, NO deletions, NO overwrites, NO edits to manifest/INVENTORY/loader/src/assets, NO repo writes. New files only: 4 probes + 1 bulk + 1 loader-check .mts + 1 loader-check .log + 1 fetch script + 1 upstream json + 1 land summary + this run log (+ /tmp Pages curl body). Playable/deployable NOT claimed.

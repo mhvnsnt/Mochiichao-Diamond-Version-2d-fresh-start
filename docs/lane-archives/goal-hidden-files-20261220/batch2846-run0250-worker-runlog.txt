@@ -1,0 +1,4 @@
+batch2846 run0250 worker runlog 2026-12-05 02:47 CST autonomous-continue
+duplicate guard clear; gate probes 5/5 rc=0; upstream 0/62 changed cmp rc=0 md5 624099ff
+loader 128 clips, 88/88 both slots, strict run 2 (quat-run idx2, cj-run-02-03 idx116), pending 3, retarget 128 pending
+eye-check 2/2 PASS; Pages HTTP 404; verdict LANDED verification-only, next 2847 DANCE

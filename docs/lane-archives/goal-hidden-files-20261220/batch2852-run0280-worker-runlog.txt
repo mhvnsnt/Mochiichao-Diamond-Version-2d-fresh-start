@@ -1,0 +1,1 @@
+run0280 batch2852 GUARD: gate PASS 4/4+bulk 5500B, upstream 0/62 changed (identical 2851/2850), loader clips=128 actions 88/88 both slots guard first=cmu-guard-13-17 strict-guard=2 (idx21,idx56), eye-check 2/2 PASS, verdict LANDED local staging, next 2853 WALK
