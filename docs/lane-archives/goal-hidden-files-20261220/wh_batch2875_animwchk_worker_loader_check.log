@@ -1,0 +1,103 @@
+{
+  "total_clips": 128,
+  "human_player_actions": 88,
+  "human_player_resolved": 88,
+  "human_npc_actions": 88,
+  "human_npc_resolved": 88,
+  "dance_first_human_player": {
+    "id": "cmu-dance-lambada",
+    "clip_name": "cmu_55_02_lambada_loop",
+    "frames": "1-72 (preview 36)",
+    "preview": "previews/b2-dance-lambada-36.png",
+    "verification": "verified-direct-preview",
+    "path": "staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh"
+  },
+  "dance_first_human_npc": {
+    "id": "cmu-dance-lambada",
+    "clip_name": "cmu_55_02_lambada_loop",
+    "frames": "1-72 (preview 36)",
+    "preview": "previews/b2-dance-lambada-36.png",
+    "verification": "verified-direct-preview",
+    "path": "staging/tools/anim-retarget/mocap/cmu_55_02_lambada_loop.bvh"
+  },
+  "strict_dance_count": 3,
+  "strict_dance": [
+    {
+      "index": 28,
+      "id": "cmu-dance-lambada",
+      "clip_name": "cmu_55_02_lambada_loop",
+      "frames": "1-72 (preview 36)",
+      "preview": "previews/b2-dance-lambada-36.png",
+      "verification": "verified-direct-preview"
+    },
+    {
+      "index": 39,
+      "id": "quat-dance",
+      "clip_name": "Dance_Loop",
+      "frames": "0-24",
+      "preview": "previews/b3-quat-Dance_Loop.png",
+      "verification": "verified-direct-preview"
+    },
+    {
+      "index": 126,
+      "id": "cj-dance-15-04",
+      "clip_name": "15_04 dance loop (multi-activity trial, dance window)",
+      "frames": "12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)",
+      "preview": "previews/b1073-dance-1504-12800.png",
+      "verification": "verified-fk-stick-render"
+    }
+  ],
+  "family_dance_count": 3,
+  "family_dance": [
+    {
+      "index": 28,
+      "id": "cmu-dance-lambada",
+      "action": "dance",
+      "clip_name": "cmu_55_02_lambada_loop",
+      "frames": "1-72 (preview 36)",
+      "preview": "previews/b2-dance-lambada-36.png",
+      "verification": "verified-direct-preview"
+    },
+    {
+      "index": 39,
+      "id": "quat-dance",
+      "action": "dance",
+      "clip_name": "Dance_Loop",
+      "frames": "0-24",
+      "preview": "previews/b3-quat-Dance_Loop.png",
+      "verification": "verified-direct-preview"
+    },
+    {
+      "index": 126,
+      "id": "cj-dance-15-04",
+      "action": "dance",
+      "clip_name": "15_04 dance loop (multi-activity trial, dance window)",
+      "frames": "12625-13100 (source frames @120fps; 96 frames @24fps per upstream research doc; eye-check preview 12800)",
+      "preview": "previews/b1073-dance-1504-12800.png",
+      "verification": "verified-fk-stick-render"
+    }
+  ],
+  "pending_count": 3,
+  "pending": [
+    {
+      "action": "intro",
+      "reason_len": 1687,
+      "reason_head": "No intro-distinct segment found in batch 3 either. Batch 2 sampled 13_17 at frames 100/500/3236/4780 (stance/guard/punch, no entry/bow/taunt) and WH INDEX names no trim. Batch 3 checked the newly enum",
+      "pendingReason_fn": "No intro-distinct segment found in batch 3 either. Batch 2 sampled 13_17 at frames 100/500/3236/4780 (stance/guard/punch"
+    },
+    {
+      "action": "attack-kick (from 143_24)",
+      "reason_len": 1227,
+      "reason_head": "143_24 is wired as attack-knee (frame 295), not as a kick: its left-leg peak is a knee raise (foot 15.8 units, knee ~85 deg) and its right-leg event at 621 reads as a low extended leg in a leaning pos",
+      "pendingReason_fn": "143_24 is wired as attack-knee (frame 295), not as a kick: its left-leg peak is a knee raise (foot 15.8 units, knee ~85 "
+    },
+    {
+      "action": "A_TPose",
+      "reason_len": 143,
+      "reason_head": "A_TPose is a bind pose, not a clip (present in both the UAL1 glTF mirror and the UAL2 GLB). It is never wired as an action. Batch 6: unchanged.",
+      "pendingReason_fn": "A_TPose is a bind pose, not a clip (present in both the UAL1 glTF mirror and the UAL2 GLB). It is never wired as an acti"
+    }
+  ],
+  "retarget_pending": 128,
+  "retarget_total": 128
+}

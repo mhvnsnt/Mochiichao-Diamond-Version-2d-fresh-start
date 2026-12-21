@@ -1,0 +1,210 @@
+[
+ {
+  "name": "README.md",
+  "path": "docs/ui-art/menu-skins/README.md",
+  "sha": "1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13",
+  "size": 7553,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/README.md?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/README.md",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/README.md?token=BPBMSNQ4V7FPSHYNAG4365TK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/README.md?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/1b1a68130a3dbb4cb6b46fe189a87a4c50b11d13",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/README.md"
+  }
+ },
+ {
+  "name": "bag.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/bag.y2k-skins.json",
+  "sha": "11d8d424fb3d431185de00734ea6c7c86badeeb3",
+  "size": 1978,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/bag.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/bag.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/11d8d424fb3d431185de00734ea6c7c86badeeb3",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/bag.y2k-skins.json?token=BPBMSNXRSUOYSLNT5TLKSO3K4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/bag.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/11d8d424fb3d431185de00734ea6c7c86badeeb3",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/bag.y2k-skins.json"
+  }
+ },
+ {
+  "name": "battle.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/battle.y2k-skins.json",
+  "sha": "07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd",
+  "size": 2251,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/battle.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/battle.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/battle.y2k-skins.json?token=BPBMSNQDUWU24TFPEOC3Z2LK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/battle.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/07383e618f0115c0ed1a77e47b7ba7a9da6a9ffd",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/battle.y2k-skins.json"
+  }
+ },
+ {
+  "name": "dialogue.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/dialogue.y2k-skins.json",
+  "sha": "895f57463e5c3610eb8882fd74146b1a38882ea1",
+  "size": 2273,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/dialogue.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/dialogue.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/895f57463e5c3610eb8882fd74146b1a38882ea1",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/dialogue.y2k-skins.json?token=BPBMSNWS2LFHF24JBQTUIIDK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/dialogue.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/895f57463e5c3610eb8882fd74146b1a38882ea1",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/dialogue.y2k-skins.json"
+  }
+ },
+ {
+  "name": "main-menu.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/main-menu.y2k-skins.json",
+  "sha": "26a5bf32083eff5418b9f8ec104c311e9ee3050f",
+  "size": 3349,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/main-menu.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/main-menu.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/26a5bf32083eff5418b9f8ec104c311e9ee3050f",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/main-menu.y2k-skins.json?token=BPBMSNVXJUNPXEXD4HUOD5TK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/main-menu.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/26a5bf32083eff5418b9f8ec104c311e9ee3050f",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/main-menu.y2k-skins.json"
+  }
+ },
+ {
+  "name": "menu-skins.css",
+  "path": "docs/ui-art/menu-skins/menu-skins.css",
+  "sha": "5ba6b09284660b78172562f03f8f154e0a48ee1e",
+  "size": 7476,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/menu-skins.css?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/menu-skins.css",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/5ba6b09284660b78172562f03f8f154e0a48ee1e",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/menu-skins.css?token=BPBMSNXCMGAUZD2IWCGK573K4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/menu-skins.css?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/5ba6b09284660b78172562f03f8f154e0a48ee1e",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/menu-skins.css"
+  }
+ },
+ {
+  "name": "party.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/party.y2k-skins.json",
+  "sha": "4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee",
+  "size": 2390,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/party.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/party.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/party.y2k-skins.json?token=BPBMSNVTBNPINH7WTPM4XSDK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/party.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/4c1fd8b4f990f411c37623b4fdfeb5aa2a58aeee",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/party.y2k-skins.json"
+  }
+ },
+ {
+  "name": "pause.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/pause.y2k-skins.json",
+  "sha": "3264b759ddf24d839666d04d59a4d37b22208afe",
+  "size": 2025,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/pause.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/pause.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/3264b759ddf24d839666d04d59a4d37b22208afe",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/pause.y2k-skins.json?token=BPBMSNWTG5JRK2QUT4QTANTK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/pause.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/3264b759ddf24d839666d04d59a4d37b22208afe",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/pause.y2k-skins.json"
+  }
+ },
+ {
+  "name": "pc.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/pc.y2k-skins.json",
+  "sha": "5b23e35db22ddc0f04160cf3e1c5e749be0bbb29",
+  "size": 2371,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/pc.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/pc.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/5b23e35db22ddc0f04160cf3e1c5e749be0bbb29",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/pc.y2k-skins.json?token=BPBMSNW6W3UIIC57MQTNY7LK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/pc.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/5b23e35db22ddc0f04160cf3e1c5e749be0bbb29",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/pc.y2k-skins.json"
+  }
+ },
+ {
+  "name": "save-slots.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/save-slots.y2k-skins.json",
+  "sha": "ea97a916ec41989dd2bb434eccd6e8c1157d25dd",
+  "size": 2093,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/save-slots.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/save-slots.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/ea97a916ec41989dd2bb434eccd6e8c1157d25dd",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/save-slots.y2k-skins.json?token=BPBMSNQKUPP5ZZABFHI5THDK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/save-slots.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/ea97a916ec41989dd2bb434eccd6e8c1157d25dd",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/save-slots.y2k-skins.json"
+  }
+ },
+ {
+  "name": "settings.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/settings.y2k-skins.json",
+  "sha": "cdde8ff9f9f6160a0b706915046d6a1025673170",
+  "size": 2241,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/settings.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/settings.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/cdde8ff9f9f6160a0b706915046d6a1025673170",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/settings.y2k-skins.json?token=BPBMSNQHDV5EFVHUZKWG2MDK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/settings.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/cdde8ff9f9f6160a0b706915046d6a1025673170",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/settings.y2k-skins.json"
+  }
+ },
+ {
+  "name": "shop.y2k-skins.json",
+  "path": "docs/ui-art/menu-skins/shop.y2k-skins.json",
+  "sha": "036d696da4103a610a9baf57521c0cbeca9b660a",
+  "size": 1985,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/shop.y2k-skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/shop.y2k-skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/036d696da4103a610a9baf57521c0cbeca9b660a",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/shop.y2k-skins.json?token=BPBMSNWYILY7DLG5ZGZZBGLK4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/shop.y2k-skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/036d696da4103a610a9baf57521c0cbeca9b660a",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/shop.y2k-skins.json"
+  }
+ },
+ {
+  "name": "skins.json",
+  "path": "docs/ui-art/menu-skins/skins.json",
+  "sha": "78f5319ff5cbad88cab80bc666694b76d8ce9c63",
+  "size": 4595,
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/skins.json?ref=main",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/skins.json",
+  "git_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/78f5319ff5cbad88cab80bc666694b76d8ce9c63",
+  "download_url": "https://raw.githubusercontent.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/main/docs/ui-art/menu-skins/skins.json?token=BPBMSNRLVY3XETLGX5DWKQ3K4NYDDAA",
+  "type": "file",
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/docs/ui-art/menu-skins/skins.json?ref=main",
+   "git": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs/78f5319ff5cbad88cab80bc666694b76d8ce9c63",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/main/docs/ui-art/menu-skins/skins.json"
+  }
+ }
+]

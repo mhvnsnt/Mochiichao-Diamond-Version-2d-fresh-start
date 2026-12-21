@@ -1,0 +1,29 @@
+total_clips=128
+action_vocabulary_len=84
+human-player: actions=88 resolved=88/88
+human-player walk_first_resolved: id=quat-walk clip_name=Walk_Loop frames=0-32 verification=verified-direct-preview preview=previews/walk.png
+human-npc: actions=88 resolved=88/88
+human-npc walk_first_resolved: id=quat-walk clip_name=Walk_Loop frames=0-32 verification=verified-direct-preview preview=previews/walk.png
+strict_walk_count=3
+  strict index=1 id=quat-walk clip_name=Walk_Loop frames=0-32 verification=verified-direct-preview preview=previews/walk.png staged=staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf
+  strict index=114 id=cj-walk-02-01 clip_name=02_01 (cape-jones motion) frames=1-344 verification=verified-direct-preview preview=previews/b5-walk-0201-173-side.png staged=staging-cape-jones/3d-assets/animation/mocap-cmu/02_01.bvh
+  strict index=115 id=cj-walk-07-01 clip_name=07_01 (cape-jones motion) frames=1-317 verification=verified-direct-preview preview=previews/b5-walk-0701-159-side.png staged=staging-cape-jones/3d-assets/animation/mocap-cmu/07_01.bvh
+walk_family_count=7
+  family index=1 id=quat-walk action=walk clip_name=Walk_Loop frames=0-32
+  family index=37 id=quat-crouch-walk action=crouch-walk clip_name=Crouch_Fwd_Loop frames=0-48
+  family index=72 id=quat-walk-formal action=walk-formal clip_name=Walk_Formal_Loop frames=0-32
+  family index=109 id=ual2-walk-carry action=walk-carry clip_name=Walk_Carry_Loop frames=0-48
+  family index=113 id=ual2-walk-zombie action=walk-zombie clip_name=Zombie_Walk_Fwd_Loop frames=0-32
+  family index=114 id=cj-walk-02-01 action=walk clip_name=02_01 (cape-jones motion) frames=1-344
+  family index=115 id=cj-walk-07-01 action=walk clip_name=07_01 (cape-jones motion) frames=1-317
+pending_not_wired_count=3
+  pending action='intro' reason_first120='No intro-distinct segment found in batch 3 either. Batch 2 sampled 13_17 at frames 100/500/3236/4780 (stance/guard/punch'
+  pending action='attack-kick (from 143_24)' reason_first120='143_24 is wired as attack-knee (frame 295), not as a kick: its left-leg peak is a knee raise (foot 15.8 units, knee ~85 '
+  pending action='A_TPose' reason_first120='A_TPose is a bind pose, not a clip (present in both the UAL1 glTF mirror and the UAL2 GLB). It is never wired as an acti'
+retarget_pending_count=128/128
+loader_contains_verified-direct-preview=True
+loader_contains_verified-joint-render=True
+loader_contains_partial-direct-preview=True
+loader_contains_family-verified=True
+loader_contains_not-visually-verified=True
+loader_contains_verified-fk-stick-render=True
