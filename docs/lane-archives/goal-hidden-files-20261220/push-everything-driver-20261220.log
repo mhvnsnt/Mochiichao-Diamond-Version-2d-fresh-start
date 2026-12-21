@@ -1,0 +1,335 @@
+[human-characters] 600 missing, next batch 2
+rate remaining 2719 reset 1797811518
+main head 11464bdf9798546af905042de8aaccf8e59ee140
+PR #606 branch lane-archive/human-characters-20261220-02
+mergeable=True state=clean additions=2012 deletions=0 changed=300
+merged bb07f061b006ec81d5e28da1c2c8265e4de503bf
+- human-characters batch 2: 300 files, 17868168 bytes, PR #606 merged bb07f061b006, verified on main 300/300
+[human-characters] 300 missing, next batch 3
+rate remaining 1861 reset 1797811518
+main head bb07f061b006ec81d5e28da1c2c8265e4de503bf
+PR #610 branch lane-archive/human-characters-20261220-03
+mergeable=True state=clean additions=5653 deletions=0 changed=300
+merged b1c1c7a0f0d37bf213aea83b95c85242a4595d13
+- human-characters batch 3: 300 files, 33284289 bytes, PR #610 merged b1c1c7a0f0d3, verified on main 300/300
+[human-characters] 0 missing, next batch 4
+[goal-files] 33 missing, next batch 1
+rate remaining 1027 reset 1797811518
+main head b1c1c7a0f0d37bf213aea83b95c85242a4595d13
+PR #611 branch lane-archive/goal-files-20261220-01
+mergeable=True state=clean additions=6575 deletions=0 changed=33
+merged 9ba1b99135ce3ab70f2eba9797f51937943e01ec
+- goal-files batch 1: 33 files, 429640 bytes, PR #611 merged 9ba1b99135ce, verified on main 33/33
+[goal-files] 0 missing, next batch 2
+[luigi-mirror] 3 missing, next batch 1
+rate remaining 955 reset 1797811518
+main head b8b8bf72c004dea7e985ff60f87f809c175b24fd
+PR #8 branch lane-archive/luigi-mirror-20261220-01
+mergeable=True state=clean additions=76 deletions=0 changed=3
+merged 2ea019881dc2bf1a351b433c9cbd349577be6714
+- luigi-mirror batch 1: 3 files, 857720 bytes, PR #8 merged 2ea019881dc2, verified on main 3/3
+[luigi-mirror] 0 missing, next batch 2
+[home-files] 3 missing, next batch 1
+rate remaining 897 reset 1797811518
+main head 2ea019881dc2bf1a351b433c9cbd349577be6714
+PR #9 branch lane-archive/home-files-20261220-01
+mergeable=True state=clean additions=303 deletions=0 changed=3
+merged 3dc106923a21a6abb17d26f4e215acda7cea9fb0
+- home-files batch 1: 3 files, 74949 bytes, PR #9 merged 3dc106923a21, verified on main 3/3
+[home-files] 0 missing, next batch 2
+[animation-wiring] 6919 missing, next batch 1
+rate remaining 856 reset 1797811518
+main head 9ba1b99135ce3ab70f2eba9797f51937943e01ec
+PR #613 branch lane-archive/animation-wiring-20261220-01
+mergeable=True state=clean additions=37719 deletions=0 changed=1000
+merged 7b7f296f2851e64f0813f5b5eb77d62c756f7ef5
+- animation-wiring batch 1: 1000 files, 3817390 bytes, PR #613 merged 7b7f296f2851, verified on main 1000/1000
+[animation-wiring] 5919 missing, next batch 2
+rate remaining 812 reset 1797811518
+main head 7b7f296f2851e64f0813f5b5eb77d62c756f7ef5
+PR #614 branch lane-archive/animation-wiring-20261220-02
+mergeable=True state=clean additions=62126 deletions=0 changed=1000
+merged 403f0bdba75a52dad0e6add345011b51a8499965
+- animation-wiring batch 2: 1000 files, 7482829 bytes, PR #614 merged 403f0bdba75a, verified on main 1000/1000
+[animation-wiring] 4919 missing, next batch 3
+rate remaining 742 reset 1797811518
+main head 403f0bdba75a52dad0e6add345011b51a8499965
+PR #615 branch lane-archive/animation-wiring-20261220-03
+mergeable=True state=clean additions=65967 deletions=0 changed=1000
+merged 291607715861c6f379e34887f51b374b8d5e21cb
+- animation-wiring batch 3: 1000 files, 6001513 bytes, PR #615 merged 291607715861, verified on main 1000/1000
+[animation-wiring] 3919 missing, next batch 4
+rate remaining 685 reset 1797811518
+main head 291607715861c6f379e34887f51b374b8d5e21cb
+PR #616 branch lane-archive/animation-wiring-20261220-04
+mergeable=True state=clean additions=31916 deletions=0 changed=1000
+merged bafeae73bd2c250753c83a90c0ee50efc04001dd
+- animation-wiring batch 4: 1000 files, 2037360 bytes, PR #616 merged bafeae73bd2c, verified on main 1000/1000
+[animation-wiring] 2919 missing, next batch 5
+rate remaining 651 reset 1797811518
+main head bafeae73bd2c250753c83a90c0ee50efc04001dd
+PR #621 branch lane-archive/animation-wiring-20261220-05
+mergeable=True state=clean additions=13328 deletions=0 changed=739
+merged 9fc95b0a5aada9df79c11f1ee0596810f3d93c9d
+- animation-wiring batch 5: 739 files, 87516626 bytes, PR #621 merged 9fc95b0a5aad, verified on main 739/739
+[animation-wiring] 2180 missing, next batch 6
+rate remaining 4674 reset 1797815119
+main head 9fc95b0a5aada9df79c11f1ee0596810f3d93c9d
+PR #627 branch lane-archive/animation-wiring-20261220-06
+mergeable=True state=clean additions=5065 deletions=0 changed=319
+merged 26bca2e75e2f20793e1befddacf5939bab962427
+- animation-wiring batch 6: 319 files, 89929797 bytes, PR #627 merged 26bca2e75e2f, verified on main 319/319
+[animation-wiring] 1861 missing, next batch 7
+rate remaining 4199 reset 1797815119
+main head 26bca2e75e2f20793e1befddacf5939bab962427
+[human-characters] 0 missing, next batch 4
+[goal-files] 0 missing, next batch 2
+[luigi-mirror] 0 missing, next batch 2
+[home-files] 0 missing, next batch 2
+[animation-wiring] 1861 missing, next batch 7
+rate remaining 4146 reset 1797815119
+main head 26bca2e75e2f20793e1befddacf5939bab962427
+- ERROR animation-wiring batch 7: ApiError API 422: {"message":"Sorry, your request timed out.  It's likely that your input was too large to process.  Consider building the tree incrementally, or building the commits you need in a local clone of the repository and then pushing them to GitHub.","documentation_url":"https://docs.github.com/res
+ERROR, stopping driver
+[human-characters] 0 missing, next batch 4
+[goal-files] 0 missing, next batch 2
+[luigi-mirror] 0 missing, next batch 2
+[home-files] 0 missing, next batch 2
+[animation-wiring] 1861 missing, next batch 7
+rate remaining 3564 reset 1797815119
+main head 2cbe44894d101d5830fe5a75a8f39b3316c6e933
+PR #638 branch lane-archive/animation-wiring-20261220-07
+mergeable=True state=unstable additions=543 deletions=0 changed=216
+merged 9f50211044e8d361a29e13bc8fe81539923ed044
+- animation-wiring batch 7: 216 files, 59858848 bytes, PR #638 merged 9f50211044e8, verified on main 216/216
+[animation-wiring] 1645 missing, next batch 8
+rate remaining 3186 reset 1797815119
+main head 9f50211044e8d361a29e13bc8fe81539923ed044
+PR #645 branch lane-archive/animation-wiring-20261220-08
+mergeable=True state=unstable additions=5764 deletions=0 changed=309
+merged e5c0169566b809d1878a290d455d1be139aaf14d
+- animation-wiring batch 8: 309 files, 59821843 bytes, PR #645 merged e5c0169566b8, verified on main 309/309
+[animation-wiring] 1336 missing, next batch 9
+rate remaining 2703 reset 1797815119
+main head e5c0169566b809d1878a290d455d1be139aaf14d
+PR #648 branch lane-archive/animation-wiring-20261220-09
+mergeable=True state=unstable additions=71483 deletions=0 changed=24
+- ERROR animation-wiring batch 9: ApiError API 405: {"message":"Base branch was modified. Review and try the merge again.","documentation_url":"https://docs.github.com/rest/pulls/pulls#merge-a-pull-request","status":"405"}
+ERROR, stopping driver
+[human-characters] 0 missing, next batch 4
+[goal-files] 0 missing, next batch 2
+[luigi-mirror] 0 missing, next batch 2
+[home-files] 0 missing, next batch 2
+[animation-wiring] 1336 missing, next batch 9
+rate remaining 2620 reset 1797815119
+main head 6574127d634a0b7760d7baa88690301308071dea
+PR #651 branch lane-archive/animation-wiring-20261220-09-14211
+mergeable=True state=unstable additions=71483 deletions=0 changed=24
+merged 864fbcc5fd59c625dc9f7ef70bc2ee3f34d64f23
+- animation-wiring batch 9: 24 files, 59411199 bytes, PR #651 merged 864fbcc5fd59, verified on main 24/24
+[animation-wiring] 1312 missing, next batch 10
+rate remaining 2532 reset 1797815119
+main head 864fbcc5fd59c625dc9f7ef70bc2ee3f34d64f23
+PR #654 branch lane-archive/animation-wiring-20261220-10
+mergeable=True state=unstable additions=43410 deletions=0 changed=14
+merged 4622d4825dcfa4443ce25a09dcc000d8081d91fd
+- animation-wiring batch 10: 14 files, 57673751 bytes, PR #654 merged 4622d4825dcf, verified on main 14/14
+[animation-wiring] 1298 missing, next batch 11
+rate remaining 2422 reset 1797815119
+main head 4622d4825dcfa4443ce25a09dcc000d8081d91fd
+PR #656 branch lane-archive/animation-wiring-20261220-11
+mergeable=True state=unstable additions=521810 deletions=0 changed=500
+merged c28a5c42c6e590f4280d1f04bb4a3e46017d4cc4
+- animation-wiring batch 11: 500 files, 16432347 bytes, PR #656 merged c28a5c42c6e5, verified on main 500/500
+[animation-wiring] 798 missing, next batch 12
+rate remaining 2335 reset 1797815119
+main head c28a5c42c6e590f4280d1f04bb4a3e46017d4cc4
+PR #657 branch lane-archive/animation-wiring-20261220-12
+mergeable=True state=unstable additions=26385 deletions=0 changed=500
+merged 2e5f92c90bb2ef82bafc5ea5da0aa73f9025be1d
+- animation-wiring batch 12: 500 files, 1557859 bytes, PR #657 merged 2e5f92c90bb2, verified on main 500/500
+[animation-wiring] 298 missing, next batch 13
+rate remaining 2317 reset 1797815119
+main head 2e5f92c90bb2ef82bafc5ea5da0aa73f9025be1d
+PR #659 branch lane-archive/animation-wiring-20261220-13
+mergeable=True state=unstable additions=10562 deletions=0 changed=298
+merged 63866365280ff7a7b8a258bee8d56b08676e1416
+- animation-wiring batch 13: 298 files, 675787 bytes, PR #659 merged 63866365280f, verified on main 298/298
+[animation-wiring] 0 missing, next batch 14
+[goal-hidden-files] 42757 missing, next batch 1
+rate remaining 2294 reset 1797815119
+main head 63866365280ff7a7b8a258bee8d56b08676e1416
+PR #661 branch lane-archive/goal-hidden-files-20261220-01
+mergeable=True state=unstable additions=786085 deletions=0 changed=2000
+merged bc96169e8e8c2fdfdc1b09086f441ea319ea220f
+- goal-hidden-files batch 1: 2000 files, 53050908 bytes, PR #661 merged bc96169e8e8c, verified on main 2000/2000
+[goal-hidden-files] 40757 missing, next batch 2
+rate remaining 2225 reset 1797815119
+main head bc96169e8e8c2fdfdc1b09086f441ea319ea220f
+PR #664 branch lane-archive/goal-hidden-files-20261220-02
+mergeable=True state=unstable additions=267771 deletions=0 changed=2000
+merged e8d851a8010807dc91c67ddb73a382211792405d
+- goal-hidden-files batch 2: 2000 files, 18565029 bytes, PR #664 merged e8d851a80108, verified on main 2000/2000
+[goal-hidden-files] 38757 missing, next batch 3
+rate remaining 2178 reset 1797815119
+main head e8d851a8010807dc91c67ddb73a382211792405d
+PR #666 branch lane-archive/goal-hidden-files-20261220-03
+mergeable=True state=unstable additions=898219 deletions=0 changed=878
+merged a02378ce466f259d581feb8b0133d1013ae8ca1b
+- goal-hidden-files batch 3: 878 files, 59691813 bytes, PR #666 merged a02378ce466f, verified on main 878/878
+[goal-hidden-files] 37879 missing, next batch 4
+rate remaining 2080 reset 1797815119
+main head a02378ce466f259d581feb8b0133d1013ae8ca1b
+PR #667 branch lane-archive/goal-hidden-files-20261220-04
+mergeable=True state=unstable additions=937665 deletions=0 changed=572
+merged 913ea6d9f3bdd642758f0100e358e130d8b288bb
+- goal-hidden-files batch 4: 572 files, 59758411 bytes, PR #667 merged 913ea6d9f3bd, verified on main 572/572
+[goal-hidden-files] 37307 missing, next batch 5
+rate remaining 2033 reset 1797815119
+main head 913ea6d9f3bdd642758f0100e358e130d8b288bb
+PR #668 branch lane-archive/goal-hidden-files-20261220-05
+mergeable=True state=unstable additions=205183 deletions=0 changed=2000
+merged 8de3c4ddcd2620db8cedc2338a72445a00f619dd
+- goal-hidden-files batch 5: 2000 files, 11704268 bytes, PR #668 merged 8de3c4ddcd26, verified on main 2000/2000
+[goal-hidden-files] 35307 missing, next batch 6
+rate remaining 1967 reset 1797815119
+main head 8de3c4ddcd2620db8cedc2338a72445a00f619dd
+PR #669 branch lane-archive/goal-hidden-files-20261220-06
+mergeable=True state=unstable additions=138928 deletions=0 changed=2000
+merged 3237ca57add21eff4bfac06d90aa817ffe7bab7b
+- goal-hidden-files batch 6: 2000 files, 6886373 bytes, PR #669 merged 3237ca57add2, verified on main 2000/2000
+[goal-hidden-files] 33307 missing, next batch 7
+rate remaining 1945 reset 1797815119
+main head 3237ca57add21eff4bfac06d90aa817ffe7bab7b
+PR #670 branch lane-archive/goal-hidden-files-20261220-07
+mergeable=True state=unstable additions=663497 deletions=0 changed=2000
+merged 950c243865852ba3356a4ffd766f50ec4cb86624
+- goal-hidden-files batch 7: 2000 files, 49011485 bytes, PR #670 merged 950c24386585, verified on main 2000/2000
+[goal-hidden-files] 31307 missing, next batch 8
+rate remaining 1910 reset 1797815119
+main head 950c243865852ba3356a4ffd766f50ec4cb86624
+PR #671 branch lane-archive/goal-hidden-files-20261220-08
+mergeable=True state=unstable additions=523942 deletions=0 changed=2000
+merged 9345754cfbc9a03a33a647c640b3e631a4b023e8
+- goal-hidden-files batch 8: 2000 files, 32960518 bytes, PR #671 merged 9345754cfbc9, verified on main 2000/2000
+[goal-hidden-files] 29307 missing, next batch 9
+rate remaining 1882 reset 1797815119
+main head 9345754cfbc9a03a33a647c640b3e631a4b023e8
+PR #672 branch lane-archive/goal-hidden-files-20261220-09
+mergeable=True state=unstable additions=94893 deletions=0 changed=2000
+merged 3e1e8df6d78fd9a78ce524bedf84c9b07818c6d3
+- goal-hidden-files batch 9: 2000 files, 56217861 bytes, PR #672 merged 3e1e8df6d78f, verified on main 2000/2000
+[goal-hidden-files] 27307 missing, next batch 10
+rate remaining 4981 reset 1797818720
+main head 3e1e8df6d78fd9a78ce524bedf84c9b07818c6d3
+PR #673 branch lane-archive/goal-hidden-files-20261220-10
+mergeable=True state=unstable additions=84873 deletions=0 changed=2000
+merged 8ae5b55b4883ecdf50be5def1c3363af3e33a6f4
+- goal-hidden-files batch 10: 2000 files, 13017263 bytes, PR #673 merged 8ae5b55b4883, verified on main 2000/2000
+[goal-hidden-files] 25307 missing, next batch 11
+rate remaining 4954 reset 1797818720
+main head 8ae5b55b4883ecdf50be5def1c3363af3e33a6f4
+PR #674 branch lane-archive/goal-hidden-files-20261220-11
+mergeable=True state=unstable additions=770213 deletions=0 changed=697
+merged b49cd20e0dfa34e21cbf31e2e175161849705a4e
+- goal-hidden-files batch 11: 697 files, 59125342 bytes, PR #674 merged b49cd20e0dfa, verified on main 697/697
+[goal-hidden-files] 24610 missing, next batch 12
+rate remaining 4926 reset 1797818720
+main head b49cd20e0dfa34e21cbf31e2e175161849705a4e
+PR #675 branch lane-archive/goal-hidden-files-20261220-12
+mergeable=True state=unstable additions=636625 deletions=0 changed=355
+merged 92adc2a6b84a18b69c28c39a9fdeb9fadfc228d6
+- goal-hidden-files batch 12: 355 files, 59918411 bytes, PR #675 merged 92adc2a6b84a, verified on main 355/355
+[goal-hidden-files] 24255 missing, next batch 13
+rate remaining 4897 reset 1797818720
+main head 92adc2a6b84a18b69c28c39a9fdeb9fadfc228d6
+PR #676 branch lane-archive/goal-hidden-files-20261220-13
+mergeable=True state=unstable additions=122499 deletions=0 changed=2000
+merged baaa918964decee8feefd1343e2614bc6a4d78b1
+- goal-hidden-files batch 13: 2000 files, 28069468 bytes, PR #676 merged baaa918964de, verified on main 2000/2000
+[goal-hidden-files] 22255 missing, next batch 14
+rate remaining 4868 reset 1797818720
+main head baaa918964decee8feefd1343e2614bc6a4d78b1
+PR #677 branch lane-archive/goal-hidden-files-20261220-14
+mergeable=True state=unstable additions=145228 deletions=0 changed=2000
+merged 3bec149b6652c3af7e4c93bc2f4ff94123b54b1f
+- goal-hidden-files batch 14: 2000 files, 9124181 bytes, PR #677 merged 3bec149b6652, verified on main 2000/2000
+[goal-hidden-files] 20255 missing, next batch 15
+rate remaining 4845 reset 1797818720
+main head 3bec149b6652c3af7e4c93bc2f4ff94123b54b1f
+PR #678 branch lane-archive/goal-hidden-files-20261220-15
+mergeable=True state=unstable additions=80271 deletions=0 changed=962
+merged d16df866029be46e049d2a67588887279ed5d7e9
+- goal-hidden-files batch 15: 962 files, 55505739 bytes, PR #678 merged d16df866029b, verified on main 962/962
+[goal-hidden-files] 19293 missing, next batch 16
+rate remaining 4820 reset 1797818720
+main head d16df866029be46e049d2a67588887279ed5d7e9
+PR #679 branch lane-archive/goal-hidden-files-20261220-16
+mergeable=True state=unstable additions=339895 deletions=0 changed=2000
+merged c3b6dfdc3e7de347bda67af7ae85172ec18e127b
+- goal-hidden-files batch 16: 2000 files, 24781705 bytes, PR #679 merged c3b6dfdc3e7d, verified on main 2000/2000
+[goal-hidden-files] 17293 missing, next batch 17
+rate remaining 4792 reset 1797818720
+main head c3b6dfdc3e7de347bda67af7ae85172ec18e127b
+PR #680 branch lane-archive/goal-hidden-files-20261220-17
+mergeable=True state=unstable additions=223985 deletions=0 changed=2000
+merged 70eb100cce878de51459b15f343c596fd320a2b4
+- goal-hidden-files batch 17: 2000 files, 14076469 bytes, PR #680 merged 70eb100cce87, verified on main 2000/2000
+[goal-hidden-files] 15293 missing, next batch 18
+rate remaining 4770 reset 1797818720
+main head 70eb100cce878de51459b15f343c596fd320a2b4
+PR #681 branch lane-archive/goal-hidden-files-20261220-18
+mergeable=True state=unstable additions=164704 deletions=0 changed=2000
+merged bb97e32b4cfca502439c33da15f0f786de8b6270
+- goal-hidden-files batch 18: 2000 files, 16577041 bytes, PR #681 merged bb97e32b4cfc, verified on main 2000/2000
+[goal-hidden-files] 13293 missing, next batch 19
+rate remaining 4747 reset 1797818720
+main head bb97e32b4cfca502439c33da15f0f786de8b6270
+PR #682 branch lane-archive/goal-hidden-files-20261220-19
+mergeable=True state=unstable additions=59757 deletions=0 changed=2000
+merged 0def04ce53fce90e91c705f39fbbf4fd050bfddb
+- goal-hidden-files batch 19: 2000 files, 28707912 bytes, PR #682 merged 0def04ce53fc, verified on main 2000/2000
+[goal-hidden-files] 11293 missing, next batch 20
+rate remaining 4701 reset 1797818720
+main head 0def04ce53fce90e91c705f39fbbf4fd050bfddb
+PR #683 branch lane-archive/goal-hidden-files-20261220-20
+mergeable=True state=unstable additions=507707 deletions=0 changed=2000
+merged 049b1a3b35d878976f9f34a4a73f38a70a2d0397
+- goal-hidden-files batch 20: 2000 files, 13682061 bytes, PR #683 merged 049b1a3b35d8, verified on main 2000/2000
+[goal-hidden-files] 9293 missing, next batch 21
+rate remaining 4679 reset 1797818720
+main head 049b1a3b35d878976f9f34a4a73f38a70a2d0397
+PR #684 branch lane-archive/goal-hidden-files-20261220-21
+mergeable=True state=unstable additions=372859 deletions=0 changed=2000
+merged b54d1a52c2e04391228c78f2d57f472801d3bf05
+- goal-hidden-files batch 21: 2000 files, 12804435 bytes, PR #684 merged b54d1a52c2e0, verified on main 2000/2000
+[goal-hidden-files] 7293 missing, next batch 22
+rate remaining 4651 reset 1797818720
+main head b54d1a52c2e04391228c78f2d57f472801d3bf05
+PR #685 branch lane-archive/goal-hidden-files-20261220-22
+mergeable=True state=unstable additions=368213 deletions=0 changed=2000
+merged 551f0707b25d67c21c95f83dea154f6ed06b9a55
+- goal-hidden-files batch 22: 2000 files, 9236249 bytes, PR #685 merged 551f0707b25d, verified on main 2000/2000
+[goal-hidden-files] 5293 missing, next batch 23
+rate remaining 4625 reset 1797818720
+main head 551f0707b25d67c21c95f83dea154f6ed06b9a55
+PR #686 branch lane-archive/goal-hidden-files-20261220-23
+mergeable=True state=unstable additions=3566 deletions=0 changed=2000
+merged 7520852ae34ce48dc02061d48382a21dcfd1826c
+- goal-hidden-files batch 23: 2000 files, 186365 bytes, PR #686 merged 7520852ae34c, verified on main 2000/2000
+[goal-hidden-files] 3293 missing, next batch 24
+rate remaining 4603 reset 1797818720
+main head 7520852ae34ce48dc02061d48382a21dcfd1826c
+PR #687 branch lane-archive/goal-hidden-files-20261220-24
+mergeable=True state=unstable additions=3135 deletions=0 changed=2000
+merged 80bd02f0e6264c953172e540799b3a6492ee00ce
+- goal-hidden-files batch 24: 2000 files, 177518 bytes, PR #687 merged 80bd02f0e626, verified on main 2000/2000
+[goal-hidden-files] 1293 missing, next batch 25
+rate remaining 4581 reset 1797818720
+main head 80bd02f0e6264c953172e540799b3a6492ee00ce
+PR #688 branch lane-archive/goal-hidden-files-20261220-25
+mergeable=True state=unstable additions=2422 deletions=0 changed=1293
+merged 01ebcfbafdbe07e772f1474b0fff82e3d0cedf04
+- goal-hidden-files batch 25: 1293 files, 92512 bytes, PR #688 merged 01ebcfbafdbe, verified on main 1293/1293
+[goal-hidden-files] 0 missing, next batch 26
+DRIVER COMPLETE
