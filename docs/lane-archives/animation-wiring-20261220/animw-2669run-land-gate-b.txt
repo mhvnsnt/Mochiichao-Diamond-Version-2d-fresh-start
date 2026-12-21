@@ -1,0 +1,3 @@
+animw-2669run-land-gate create [2669b]
+animw-2669run-land-gate append [2669b]
+animw-2669run-land-gate end [2669b]

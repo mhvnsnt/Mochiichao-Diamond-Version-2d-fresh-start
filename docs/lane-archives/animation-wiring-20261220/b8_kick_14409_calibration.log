@@ -1,0 +1,21 @@
+frames=3383 dt=0.0083333 joints=38
+--- Left leg: top apex candidates (score, frame, ext, kneeAng, footH, reach) ---
+  frame 1960 score=2.272 ext=0.998 knee=173 footH=24.5 reach=11.5
+  frame 1691 score=2.242 ext=0.988 knee=162 footH=21.6 reach=13.8
+  frame 637 score=2.242 ext=0.985 knee=160 footH=23.6 reach=12.1
+  frame 2230 score=2.239 ext=0.986 knee=161 footH=22.7 reach=12.3
+  frame 902 score=2.232 ext=0.979 knee=157 footH=24.3 reach=11.4
+  frame 394 score=2.203 ext=0.973 knee=153 footH=20.3 reach=14.2
+  frame 2499 score=2.181 ext=0.970 knee=152 footH=18.0 reach=14.5
+  frame 1439 score=2.178 ext=0.972 knee=153 footH=16.7 reach=15.1
+  max-foot-height frames: [(1960, 24.5, 0.998), (1961, 24.5, 0.997), (1959, 24.4, 0.997), (902, 24.3, 0.979), (903, 24.3, 0.978)]
+--- Right leg: top apex candidates (score, frame, ext, kneeAng, footH, reach) ---
+  frame 0 score=2.012 ext=1.000 knee=180 footH=0.0 reach=2.0
+  frame 1441 score=1.986 ext=0.986 knee=161 footH=1.4 reach=0.4
+  frame 391 score=1.974 ext=0.980 knee=157 footH=1.4 reach=0.4
+  frame 2497 score=1.969 ext=0.978 knee=156 footH=1.4 reach=0.3
+  frame 159 score=1.958 ext=0.972 knee=153 footH=1.4 reach=0.3
+  frame 2775 score=1.950 ext=0.969 knee=151 footH=1.3 reach=0.3
+  frame 616 score=1.944 ext=0.965 knee=149 footH=1.4 reach=0.6
+  frame 1687 score=1.943 ext=0.966 knee=150 footH=1.4 reach=0.1
+  max-foot-height frames: [(2209, 1.6, 0.939), (2208, 1.6, 0.937), (2207, 1.6, 0.935), (2210, 1.6, 0.942), (2206, 1.6, 0.933)]

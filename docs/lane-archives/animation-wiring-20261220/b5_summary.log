@@ -1,0 +1,194 @@
+=== 02_01 ===
+frames=344 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.22 hand-head=-9.8 hipH=16.8 footHL=1.5 footHR=2.0
+  100-200 speed=0.19 hand-head=-9.8 hipH=17.3 footHL=1.9 footHR=2.3
+  200-300 speed=0.19 hand-head=-9.7 hipH=17.4 footHL=2.6 footHR=2.2
+  300-344 speed=0.18 hand-head=-9.6 hipH=17.7 footHL=2.0 footHR=2.8
+=== 07_01 ===
+frames=317 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.26 hand-head=-9.6 hipH=16.4 footHL=2.1 footHR=2.2
+  100-200 speed=0.21 hand-head=-9.6 hipH=16.7 footHL=2.6 footHR=2.1
+  200-300 speed=0.22 hand-head=-9.6 hipH=17.1 footHL=2.9 footHR=3.0
+  300-317 speed=0.21 hand-head=-9.6 hipH=17.3 footHL=2.6 footHR=2.6
+=== 02_03 ===
+frames=174 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.44 hand-head=-7.3 hipH=17.0 footHL=3.3 footHR=3.0
+  100-174 speed=0.42 hand-head=-7.3 hipH=17.5 footHL=3.8 footHR=3.6
+=== 140_06 ===
+frames=3563 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.06 hand-head=-10.0 hipH=16.4 footHL=0.5 footHR=0.6
+  100-200 speed=0.00 hand-head=-10.1 hipH=16.4 footHL=0.5 footHR=0.7
+  200-300 speed=0.05 hand-head=-9.6 hipH=16.2 footHL=0.6 footHR=0.8
+  300-400 speed=0.04 hand-head=-7.8 hipH=13.7 footHL=0.5 footHR=0.5
+  400-500 speed=0.02 hand-head=-8.0 hipH=13.6 footHL=0.5 footHR=0.5
+  500-600 speed=0.02 hand-head=-8.2 hipH=14.1 footHL=0.5 footHR=0.5
+  600-700 speed=0.02 hand-head=-8.8 hipH=14.2 footHL=0.4 footHR=0.5
+  700-800 speed=0.02 hand-head=-8.8 hipH=14.2 footHL=0.5 footHR=0.5
+  800-900 speed=0.02 hand-head=-8.6 hipH=14.3 footHL=0.5 footHR=0.5
+  900-1000 speed=0.04 hand-head=-8.9 hipH=14.6 footHL=0.8 footHR=0.6
+  1000-1100 speed=0.04 hand-head=-8.5 hipH=15.0 footHL=0.6 footHR=0.6
+  1100-1200 speed=0.02 hand-head=-8.7 hipH=14.9 footHL=0.6 footHR=0.5
+  1200-1300 speed=0.02 hand-head=-8.8 hipH=14.9 footHL=0.5 footHR=0.5
+  1300-1400 speed=0.02 hand-head=-8.7 hipH=14.8 footHL=0.6 footHR=0.5
+  1400-1500 speed=0.02 hand-head=-8.6 hipH=14.9 footHL=0.5 footHR=0.5
+  1500-1600 speed=0.05 hand-head=-8.8 hipH=15.2 footHL=0.8 footHR=0.5
+  1600-1700 speed=0.04 hand-head=-8.6 hipH=15.2 footHL=0.3 footHR=0.8
+  1700-1800 speed=0.03 hand-head=-8.5 hipH=14.9 footHL=0.4 footHR=0.6
+  1800-1900 speed=0.02 hand-head=-8.6 hipH=14.9 footHL=0.4 footHR=0.6
+  1900-2000 speed=0.02 hand-head=-8.6 hipH=14.9 footHL=0.4 footHR=0.6
+  2000-2100 speed=0.01 hand-head=-8.6 hipH=14.9 footHL=0.4 footHR=0.6
+  2100-2200 speed=0.02 hand-head=-8.7 hipH=14.8 footHL=0.4 footHR=0.6
+  2200-2300 speed=0.05 hand-head=-8.6 hipH=15.2 footHL=0.4 footHR=0.8
+  2300-2400 speed=0.04 hand-head=-8.6 hipH=15.0 footHL=0.5 footHR=0.5
+  2400-2500 speed=0.02 hand-head=-8.8 hipH=15.0 footHL=0.4 footHR=0.4
+  2500-2600 speed=0.02 hand-head=-8.8 hipH=14.8 footHL=0.4 footHR=0.4
+  2600-2700 speed=0.02 hand-head=-8.9 hipH=14.8 footHL=0.4 footHR=0.4
+  2700-2800 speed=0.03 hand-head=-8.8 hipH=15.1 footHL=0.4 footHR=0.6
+=== 140_07 ===
+frames=1236 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.10 hand-head=-8.1 hipH=14.7 footHL=2.0 footHR=2.0
+  100-200 speed=0.01 hand-head=-7.9 hipH=14.7 footHL=2.1 footHR=2.0
+  200-300 speed=0.02 hand-head=-8.1 hipH=14.7 footHL=2.0 footHR=2.0
+  300-400 speed=0.02 hand-head=-8.5 hipH=14.6 footHL=2.0 footHR=2.1
+  400-500 speed=0.01 hand-head=-8.7 hipH=14.6 footHL=2.1 footHR=2.0
+  500-600 speed=0.02 hand-head=-9.2 hipH=14.6 footHL=2.0 footHR=2.1
+  600-700 speed=0.02 hand-head=-8.5 hipH=14.6 footHL=2.0 footHR=2.1
+  700-800 speed=0.02 hand-head=-7.9 hipH=14.6 footHL=2.0 footHR=2.1
+  800-900 speed=0.02 hand-head=-8.0 hipH=14.6 footHL=2.0 footHR=2.1
+  900-1000 speed=0.02 hand-head=-8.2 hipH=14.6 footHL=2.1 footHR=2.1
+  1000-1100 speed=0.02 hand-head=-8.2 hipH=14.5 footHL=2.0 footHR=2.1
+  1100-1200 speed=0.02 hand-head=-8.2 hipH=14.3 footHL=2.0 footHR=2.1
+  1200-1236 speed=0.02 hand-head=-8.2 hipH=14.4 footHL=2.1 footHR=2.1
+=== 13_05 ===
+frames=4404 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.13 hand-head=-10.6 hipH=18.5 footHL=0.8 footHR=1.8
+  100-200 speed=0.08 hand-head=-9.5 hipH=18.5 footHL=1.9 footHR=0.9
+  200-300 speed=0.07 hand-head=-6.9 hipH=15.2 footHL=0.7 footHR=1.1
+  300-400 speed=0.04 hand-head=-7.3 hipH=10.2 footHL=0.8 footHR=1.7
+  400-500 speed=0.04 hand-head=-8.0 hipH=9.7 footHL=2.6 footHR=4.4
+  500-600 speed=0.04 hand-head=-4.2 hipH=9.7 footHL=4.1 footHR=4.3
+  600-700 speed=0.01 hand-head=-1.8 hipH=10.0 footHL=4.4 footHR=4.4
+  700-800 speed=0.01 hand-head=-2.1 hipH=10.1 footHL=4.3 footHR=4.4
+  800-900 speed=0.00 hand-head=-2.2 hipH=10.1 footHL=4.3 footHR=4.3
+  900-1000 speed=0.00 hand-head=-2.2 hipH=10.1 footHL=4.3 footHR=4.4
+  1000-1100 speed=0.02 hand-head=-2.8 hipH=10.0 footHL=4.3 footHR=4.4
+  1100-1200 speed=0.02 hand-head=-6.1 hipH=9.8 footHL=4.3 footHR=4.2
+  1200-1300 speed=0.05 hand-head=-7.5 hipH=10.2 footHL=1.6 footHR=1.5
+  1300-1400 speed=0.07 hand-head=-9.7 hipH=15.0 footHL=0.7 footHR=1.1
+  1400-1500 speed=0.06 hand-head=-10.3 hipH=18.6 footHL=1.3 footHR=1.1
+  1500-1600 speed=0.06 hand-head=-10.6 hipH=18.6 footHL=1.1 footHR=0.9
+  1600-1700 speed=0.07 hand-head=-10.9 hipH=18.4 footHL=1.3 footHR=1.0
+  1700-1800 speed=0.10 hand-head=-10.6 hipH=18.4 footHL=0.7 footHR=3.0
+  1800-1900 speed=0.09 hand-head=-9.3 hipH=17.7 footHL=1.0 footHR=1.2
+  1900-2000 speed=0.05 hand-head=-7.1 hipH=12.7 footHL=0.6 footHR=0.8
+  2000-2100 speed=0.05 hand-head=-9.5 hipH=9.8 footHL=0.8 footHR=1.0
+  2100-2200 speed=0.04 hand-head=-7.1 hipH=9.9 footHL=0.6 footHR=0.7
+  2200-2300 speed=0.01 hand-head=-8.0 hipH=10.2 footHL=0.6 footHR=0.7
+  2300-2400 speed=0.01 hand-head=-7.7 hipH=10.2 footHL=0.6 footHR=0.7
+  2400-2500 speed=0.01 hand-head=-7.7 hipH=10.2 footHL=0.6 footHR=0.7
+  2500-2600 speed=0.01 hand-head=-7.4 hipH=10.2 footHL=0.6 footHR=0.7
+  2600-2700 speed=0.01 hand-head=-7.4 hipH=10.2 footHL=0.6 footHR=0.7
+  2700-2800 speed=0.01 hand-head=-7.3 hipH=10.2 footHL=0.6 footHR=0.7
+=== 13_01 ===
+frames=2314 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.08 hand-head=-11.1 hipH=18.7 footHL=0.7 footHR=0.5
+  100-200 speed=0.06 hand-head=-10.8 hipH=18.6 footHL=0.6 footHR=0.9
+  200-300 speed=0.07 hand-head=-10.5 hipH=18.6 footHL=0.3 footHR=1.1
+  300-400 speed=0.05 hand-head=-9.4 hipH=18.6 footHL=0.7 footHR=0.4
+  400-500 speed=0.02 hand-head=-8.8 hipH=17.2 footHL=0.2 footHR=0.4
+  500-600 speed=0.03 hand-head=-8.4 hipH=15.9 footHL=0.7 footHR=1.0
+  600-700 speed=0.01 hand-head=-8.5 hipH=15.7 footHL=1.2 footHR=1.6
+  700-800 speed=0.00 hand-head=-8.6 hipH=15.7 footHL=1.2 footHR=1.6
+  800-900 speed=0.01 hand-head=-8.6 hipH=15.7 footHL=0.9 footHR=1.2
+  900-1000 speed=0.04 hand-head=-9.3 hipH=16.9 footHL=0.3 footHR=0.4
+  1000-1100 speed=0.04 hand-head=-10.9 hipH=18.7 footHL=0.8 footHR=0.6
+  1100-1200 speed=0.07 hand-head=-10.9 hipH=18.7 footHL=0.3 footHR=1.3
+  1200-1300 speed=0.05 hand-head=-10.9 hipH=18.8 footHL=1.0 footHR=0.4
+  1300-1400 speed=0.08 hand-head=-10.4 hipH=18.7 footHL=0.5 footHR=0.7
+  1400-1500 speed=0.04 hand-head=-8.2 hipH=18.1 footHL=0.3 footHR=0.5
+  1500-1600 speed=0.04 hand-head=-8.7 hipH=16.3 footHL=0.5 footHR=1.8
+  1600-1700 speed=0.03 hand-head=-9.6 hipH=15.7 footHL=4.0 footHR=6.2
+  1700-1800 speed=0.01 hand-head=-9.5 hipH=15.7 footHL=5.2 footHR=5.4
+  1800-1900 speed=0.01 hand-head=-9.5 hipH=15.8 footHL=5.2 footHR=5.1
+  1900-2000 speed=0.01 hand-head=-9.8 hipH=15.8 footHL=5.1 footHR=4.9
+  2000-2100 speed=0.01 hand-head=-10.1 hipH=15.8 footHL=5.0 footHR=4.8
+  2100-2200 speed=0.05 hand-head=-10.4 hipH=15.6 footHL=1.4 footHR=1.4
+  2200-2300 speed=0.05 hand-head=-10.4 hipH=17.5 footHL=0.4 footHR=0.5
+  2300-2314 speed=0.04 hand-head=-10.9 hipH=18.8 footHL=1.3 footHR=0.5
+=== 13_29 ===
+frames=4593 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.19 hand-head=-1.3 hipH=17.9 footHL=4.1 footHR=4.1
+  100-200 speed=0.21 hand-head=-5.1 hipH=18.1 footHL=4.2 footHR=4.4
+  200-300 speed=0.19 hand-head=-4.8 hipH=18.3 footHL=4.5 footHR=4.5
+  300-400 speed=0.19 hand-head=-1.7 hipH=18.1 footHL=4.6 footHR=4.5
+  400-500 speed=0.15 hand-head=-3.7 hipH=18.4 footHL=4.2 footHR=4.2
+  500-600 speed=0.09 hand-head=-3.8 hipH=18.0 footHL=3.2 footHR=3.4
+  600-700 speed=0.08 hand-head=-3.9 hipH=18.0 footHL=3.2 footHR=3.4
+  700-800 speed=0.07 hand-head=-3.4 hipH=18.1 footHL=3.4 footHR=3.3
+  800-900 speed=0.06 hand-head=-3.7 hipH=18.1 footHL=3.4 footHR=3.2
+  900-1000 speed=0.07 hand-head=-4.0 hipH=18.2 footHL=3.2 footHR=3.4
+  1000-1100 speed=0.07 hand-head=-4.3 hipH=18.0 footHL=3.2 footHR=3.5
+  1100-1200 speed=0.04 hand-head=-5.9 hipH=18.4 footHL=3.3 footHR=3.4
+  1200-1300 speed=0.04 hand-head=-3.5 hipH=18.4 footHL=3.3 footHR=3.3
+  1300-1400 speed=0.05 hand-head=-3.3 hipH=18.3 footHL=3.3 footHR=3.3
+  1400-1500 speed=0.07 hand-head=-2.8 hipH=18.3 footHL=3.3 footHR=3.3
+  1500-1600 speed=0.09 hand-head=-5.8 hipH=18.3 footHL=3.3 footHR=3.3
+  1600-1700 speed=0.07 hand-head=-3.1 hipH=18.3 footHL=3.2 footHR=3.3
+  1700-1800 speed=0.10 hand-head=-2.5 hipH=18.3 footHL=3.3 footHR=3.3
+  1800-1900 speed=0.09 hand-head=-2.2 hipH=18.3 footHL=3.3 footHR=3.3
+  1900-2000 speed=0.12 hand-head=-1.5 hipH=18.2 footHL=3.2 footHR=3.5
+  2000-2100 speed=0.10 hand-head=-1.8 hipH=17.5 footHL=3.2 footHR=3.7
+  2100-2200 speed=0.11 hand-head=-2.7 hipH=18.2 footHL=3.2 footHR=3.4
+  2200-2300 speed=0.09 hand-head=-2.3 hipH=18.0 footHL=3.3 footHR=3.3
+  2300-2400 speed=0.10 hand-head=-4.1 hipH=18.0 footHL=3.3 footHR=3.3
+  2400-2500 speed=0.12 hand-head=-3.4 hipH=18.1 footHL=3.2 footHR=3.3
+  2500-2600 speed=0.10 hand-head=-3.5 hipH=17.8 footHL=3.2 footHR=3.4
+  2600-2700 speed=0.05 hand-head=-7.8 hipH=18.3 footHL=3.2 footHR=3.3
+  2700-2800 speed=0.05 hand-head=-9.1 hipH=18.2 footHL=3.3 footHR=3.3
+=== 18_08 ===
+frames=2087 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.11 hand-head=-9.9 hipH=18.1 footHL=0.4 footHR=0.6
+  100-200 speed=0.05 hand-head=-10.3 hipH=18.1 footHL=1.0 footHR=0.5
+  200-300 speed=0.03 hand-head=-10.6 hipH=18.1 footHL=0.3 footHR=0.6
+  300-400 speed=0.02 hand-head=-10.6 hipH=18.1 footHL=0.3 footHR=0.5
+  400-500 speed=0.01 hand-head=-10.6 hipH=18.0 footHL=0.3 footHR=0.5
+  500-600 speed=0.01 hand-head=-10.6 hipH=18.0 footHL=0.3 footHR=0.5
+  600-700 speed=0.01 hand-head=-10.6 hipH=18.0 footHL=0.3 footHR=0.5
+  700-800 speed=0.02 hand-head=-10.5 hipH=18.0 footHL=0.3 footHR=0.5
+  800-900 speed=0.01 hand-head=-10.6 hipH=18.0 footHL=0.3 footHR=0.5
+  900-1000 speed=0.01 hand-head=-10.5 hipH=18.0 footHL=0.3 footHR=0.5
+  1000-1100 speed=0.03 hand-head=-10.3 hipH=18.0 footHL=0.3 footHR=0.5
+  1100-1200 speed=0.03 hand-head=-10.5 hipH=18.0 footHL=0.3 footHR=0.5
+  1200-1300 speed=0.07 hand-head=-3.4 hipH=17.9 footHL=0.3 footHR=0.5
+  1300-1400 speed=0.05 hand-head=-7.6 hipH=18.0 footHL=0.3 footHR=0.5
+  1400-1500 speed=0.04 hand-head=-8.6 hipH=18.0 footHL=0.3 footHR=0.5
+  1500-1600 speed=0.05 hand-head=-6.1 hipH=18.0 footHL=0.3 footHR=0.5
+  1600-1700 speed=0.03 hand-head=-10.3 hipH=18.0 footHL=0.3 footHR=0.5
+  1700-1800 speed=0.02 hand-head=-10.4 hipH=18.0 footHL=0.3 footHR=0.5
+  1800-1900 speed=0.02 hand-head=-10.4 hipH=18.0 footHL=0.3 footHR=0.5
+  1900-2000 speed=0.03 hand-head=-9.8 hipH=18.0 footHL=0.3 footHR=0.5
+  2000-2087 speed=0.06 hand-head=-8.1 hipH=18.0 footHL=0.3 footHR=0.5
+=== 13_09 ===
+frames=1103 dt=0.0083333 joints=38
+--- 100-frame windows: speed, hand-head, hipH, footH L/R ---
+  0-100 speed=0.06 hand-head=-8.9 hipH=18.9 footHL=0.3 footHR=1.0
+  100-200 speed=0.02 hand-head=-8.0 hipH=18.8 footHL=0.3 footHR=1.0
+  200-300 speed=0.02 hand-head=-5.5 hipH=18.8 footHL=0.3 footHR=1.1
+  300-400 speed=0.01 hand-head=-4.8 hipH=18.8 footHL=0.3 footHR=1.1
+  400-500 speed=0.01 hand-head=-7.7 hipH=18.8 footHL=0.3 footHR=1.1
+  500-600 speed=0.01 hand-head=-7.4 hipH=18.8 footHL=0.3 footHR=1.0
+  600-700 speed=0.01 hand-head=-5.8 hipH=18.8 footHL=0.3 footHR=1.1
+  700-800 speed=0.01 hand-head=-5.6 hipH=18.8 footHL=0.3 footHR=1.1
+  800-900 speed=0.01 hand-head=-3.9 hipH=18.8 footHL=0.3 footHR=1.2
+  900-1000 speed=0.02 hand-head=-3.7 hipH=18.8 footHL=0.3 footHR=1.2
+  1000-1100 speed=0.03 hand-head=-7.8 hipH=18.9 footHL=0.3 footHR=1.1
+  1100-1103 speed=0.03 hand-head=-9.6 hipH=18.9 footHL=0.3 footHR=1.1
