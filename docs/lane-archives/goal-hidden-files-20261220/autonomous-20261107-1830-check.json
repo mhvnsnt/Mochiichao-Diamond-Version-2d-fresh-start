@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-11-07T18:30:40-06:00",
+  "main_head": "8630a8e0cf6b4e454610149344f7edcaf2edd905",
+  "main_message": "Merge pull request #223 from mhvnsnt/feature/daynight-per-menu-20261103\n\nOvernight pipeline 2026-11-07T22:14Z: additive-only day/night table + test (318+/0-), b",
+  "main_date": "2026-11-07T22:18:46Z",
+  "open_prs": [
+    {
+      "number": 312,
+      "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+      "head": "orchestrator-tier2-preflight-20261105"
+    },
+    {
+      "number": 58,
+      "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+      "head": "teardown/top10-index-20261030"
+    },
+    {
+      "number": 57,
+      "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+      "head": "teardown/skyrim-place-marquee-20261030"
+    },
+    {
+      "number": 56,
+      "title": "teardown-bw2 T-B4: Habitat List derivation core",
+      "head": "teardown/bw2-habitat-20261030"
+    },
+    {
+      "number": 55,
+      "title": "teardown-fallout: companion affinity fragment (patterns only)",
+      "head": "teardown/fallout-affinity-20261030"
+    },
+    {
+      "number": 54,
+      "title": "teardown-yakuza PR-Y3: civic help effects table",
+      "head": "teardown/yakuza-help-table-20261030"
+    },
+    {
+      "number": 53,
+      "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+      "head": "teardown/persona-register-schedules-20261030"
+    },
+    {
+      "number": 52,
+      "title": "teardown-spore T1/T2: part grammar + derivation core",
+      "head": "teardown/spore-part-grammar-20261030"
+    },
+    {
+      "number": 51,
+      "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+      "head": "teardown/sow-rivalry-20261030"
+    },
+    {
+      "number": 50,
+      "title": "teardown-hgss T-H1: follower mood + findState on individual schema",
+      "head": "teardown/hgss-mood-schema-20261030"
+    },
+    {
+      "number": 49,
+      "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+      "head": "stage/battle-payoff-records-20261030"
+    },
+    {
+      "number": 48,
+      "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+      "head": "stage/world-3d-20261030"
+    },
+    {
+      "number": 47,
+      "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+      "head": "stage/traversal-build-20261030"
+    }
+  ],
+  "pages_root_http": 404,
+  "pages_index_http": 404,
+  "pages_api": "404 Not Found",
+  "gh_pages_branch": "404",
+  "disk_home": "111G/150G used, 38G free",
+  "workers_active": []
+}
