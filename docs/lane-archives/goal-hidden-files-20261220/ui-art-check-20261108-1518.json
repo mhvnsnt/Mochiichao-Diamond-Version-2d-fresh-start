@@ -1,0 +1,155 @@
+{
+  "main_head": "feddb2356f3d234dab056d887148b39bb95ea277",
+  "main_message": "Merge pull request #399 from mhvnsnt/feature/gapfill-s14slice297-20261108",
+  "main_date": "2026-11-08T20:19:07Z",
+  "recent_commits": [
+    {
+      "sha": "feddb2356f3d",
+      "date": "2026-11-08T20:19:07Z",
+      "msg": "Merge pull request #399 from mhvnsnt/feature/gapfill-s14slice297-20261108"
+    },
+    {
+      "sha": "130b0fac5503",
+      "date": "2026-11-08T20:19:00Z",
+      "msg": "gap-fill S14 slice 297: garden outing bundle + garden-residency reading"
+    },
+    {
+      "sha": "3391966d7a82",
+      "date": "2026-11-08T19:25:58Z",
+      "msg": "Merge pull request #398 from mhvnsnt/fix/retire-dead-move-data-again-20261108"
+    },
+    {
+      "sha": "997d4cb92b5b",
+      "date": "2026-11-08T19:25:54Z",
+      "msg": "Retire dead move data again (follow-through item 51): delete src/data/core/moves.json + src/data/cor"
+    },
+    {
+      "sha": "1b1af686be96",
+      "date": "2026-11-08T19:19:17Z",
+      "msg": "Merge pull request #397 from mhvnsnt/feature/gapfill-s14slice296-20261108"
+    }
+  ],
+  "open_pulls": [
+    {
+      "number": 47,
+      "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+      "created": "2026-10-30T18:25:31Z"
+    },
+    {
+      "number": 48,
+      "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+      "created": "2026-10-30T19:03:23Z"
+    },
+    {
+      "number": 49,
+      "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+      "created": "2026-10-30T19:17:26Z"
+    },
+    {
+      "number": 51,
+      "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+      "created": "2026-10-30T19:25:20Z"
+    },
+    {
+      "number": 52,
+      "title": "teardown-spore T1/T2: part grammar + derivation core",
+      "created": "2026-10-30T19:26:10Z"
+    },
+    {
+      "number": 53,
+      "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+      "created": "2026-10-30T19:27:14Z"
+    },
+    {
+      "number": 54,
+      "title": "teardown-yakuza PR-Y3: civic help effects table",
+      "created": "2026-10-30T19:27:58Z"
+    },
+    {
+      "number": 55,
+      "title": "teardown-fallout: companion affinity fragment (patterns only)",
+      "created": "2026-10-30T19:28:41Z"
+    },
+    {
+      "number": 56,
+      "title": "teardown-bw2 T-B4: Habitat List derivation core",
+      "created": "2026-10-30T19:34:41Z"
+    },
+    {
+      "number": 57,
+      "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+      "created": "2026-10-30T19:35:49Z"
+    },
+    {
+      "number": 58,
+      "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+      "created": "2026-10-30T19:36:45Z"
+    },
+    {
+      "number": 312,
+      "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+      "created": "2026-11-05T09:08:24Z"
+    }
+  ],
+  "open_pulls_count": 12,
+  "pr137": {
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-01T15:29:33Z",
+    "title": "gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle"
+  },
+  "pr151": {
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-01T22:33:11Z",
+    "title": "gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bundle"
+  },
+  "tree_count": 22244,
+  "tree_blobs": 20235,
+  "tree_truncated": false,
+  "ui_paths_count": 1131,
+  "keyfiles": {
+    "lockedV32Menu.ts": {
+      "found": true,
+      "path": "src/lib/lockedV32Menu.ts",
+      "sha": "052f18592fbd5eb026a986f29e35b558c1d876ed",
+      "size": 18575
+    },
+    "fonts.ts": {
+      "found": true,
+      "path": "src/lib/fonts.ts",
+      "sha": "1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8",
+      "size": 11414
+    },
+    "dayNight.ts": {
+      "found": true,
+      "path": "src/lib/dayNight.ts",
+      "sha": "b31b44d9c944c180f460b05f6369796b1efaf103",
+      "size": 8605
+    },
+    "dayNightMenuVariants.ts": {
+      "found": true,
+      "path": "src/lib/dayNightMenuVariants.ts",
+      "sha": "edf459e77d2b189a0bb9c7f8d70ff7d0ba5958a8",
+      "size": 7827
+    },
+    "titleScreenPresets.ts": {
+      "found": true,
+      "path": "src/lib/titleScreenPresets.ts",
+      "sha": "d1aef8299473591763f2649c8c7cb6c2c93521e4",
+      "size": 22031
+    },
+    "menuSkins.ts": {
+      "found": true,
+      "path": "src/lib/menuSkins.ts",
+      "sha": "cf1e555355668174d09b988050a05632a1c1f07e",
+      "size": 14741
+    },
+    "menuEditorExport.ts": {
+      "found": true,
+      "path": "src/lib/menuEditorExport.ts",
+      "sha": "7ef5822ac3e8122511f4533df08caede889e6b28",
+      "size": 12259
+    }
+  }
+}

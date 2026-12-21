@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-check.py", line 86, in <module>
+    main()
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-check.py", line 77, in main
+    with open(sys.argv[1]) as f:
+         ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '20261110-0358'

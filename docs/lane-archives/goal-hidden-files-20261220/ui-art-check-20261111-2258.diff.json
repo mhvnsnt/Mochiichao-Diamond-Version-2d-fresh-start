@@ -1,0 +1,20 @@
+{
+  "added_prs": [
+    {
+      "number": 409,
+      "title": "Stormtalon #021 walk-set exclusion fix: add _clean down_1 frame to src/assets co",
+      "created": "2026-11-12T04:53:44Z"
+    }
+  ],
+  "removed_prs": [],
+  "main_head_changed": false,
+  "keyfiles_changed": {},
+  "ui_paths": [
+    1131,
+    1131
+  ],
+  "tree": [
+    22258,
+    22258
+  ]
+}

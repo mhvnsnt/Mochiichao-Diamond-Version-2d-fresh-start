@@ -1,0 +1,29 @@
+{
+  "added": [
+    "docs/regions2-5-ink-dialogue-20261113.md",
+    "src/lib/inkStoryRegions25.test.ts",
+    "src/lib/wiring/dialogue/region2-story.ink",
+    "src/lib/wiring/dialogue/region2-story.json",
+    "src/lib/wiring/dialogue/region3-story.ink",
+    "src/lib/wiring/dialogue/region3-story.json",
+    "src/lib/wiring/dialogue/region4-story.ink",
+    "src/lib/wiring/dialogue/region4-story.json",
+    "src/lib/wiring/dialogue/region5-story.ink",
+    "src/lib/wiring/dialogue/region5-story.json"
+  ],
+  "removed": [],
+  "changed": [
+    "docs",
+    "src",
+    "src/lib",
+    "src/lib/inkStory.ts",
+    "src/lib/wiring",
+    "src/lib/wiring/dialogue",
+    "src/lib/wiring/dialogue/region2-dialogue.json",
+    "src/lib/wiring/dialogue/region3-dialogue.json",
+    "src/lib/wiring/dialogue/region4-dialogue.json",
+    "src/lib/wiring/dialogue/region5-dialogue.json",
+    "tests",
+    "tests/dialogue-exit-flag.test.ts"
+  ]
+}

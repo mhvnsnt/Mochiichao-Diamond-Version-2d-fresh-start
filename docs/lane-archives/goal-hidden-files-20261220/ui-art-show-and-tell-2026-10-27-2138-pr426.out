@@ -1,0 +1,61 @@
+PR426 body: Free pull-in programme (2026-10-28) — additions only, 42 files, 0 deletions.
+
+**SFX seed candidates for the #51 library** (`show/production/sfx-library/`)
+- `SEED-CATALOGUE-KENNEY.md` — 30 candidate rows in the #51 §3 record format (status CANDIDATE; per the status law they do NOT close the GATE-SHUT / GATE-CREAK GAPs — only an approved take does).
+- Kenney **RPG Audio** door/creak candidates + **Interface Sounds** UI-CARD candidates as loose OGGs, both packs staged whole under `audio/packs/`, `PACKS.md` provenance.
+- Licence: **CC0** for every file, verified at source 2026-10-28 (kenney.nl pack-page licence field, OpenGameArt license-name field, and each pack's own License.txt, staged). Pulled from Kenney's own OpenGameArt uploads because kenney.nl's signed download link 403s from this VM's tooling.
+- `SOUNDFONT.md` — FluidR3 GM bank (MIT, verified via the Debian copyright file): doc only; the 148 MB .sf2 exceeds GitHub's file limit and is staged for the TeraBox masters batch (see pull-in ledger).
+
+**Brand fonts** (`show/production/fonts/`)
+- Bungee-Regular + Fredoka variable — the show's two identity fonts; neither existed in-repo or on the VM before. **SIL OFL-1.1**, licence texts staged beside the fonts (google/fonts source).
+
+Production-log entry intentionally NOT included — the landing wave appends it in its hand-built log merge to avoid racing main's log tonight.
+FILES:
+added show/production/fonts/Bungee-Regular.ttf 0 0
+added show/production/fonts/FONTS.md 20 0
+added show/production/fonts/Fredoka[wdth,wght].ttf 0 0
+added show/production/fonts/OFL-Bungee.txt 93 0
+added show/production/fonts/OFL-Fredoka.txt 93 0
+added show/production/sfx-library/PACKS.md 28 0
+added show/production/sfx-library/SEED-CATALOGUE-KENNEY.md 83 0
+added show/production/sfx-library/SOUNDFONT.md 28 0
+added show/production/sfx-library/audio/kenney-interface-sounds/License.txt 22 0
+added show/production/sfx-library/audio/kenney-interface-sounds/click_001.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/click_002.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/click_003.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/click_004.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/click_005.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/close_001.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/close_002.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/close_003.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/close_004.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/confirmation_001.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/confirmation_002.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/confirmation_003.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/confirmation_004.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/open_001.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/open_002.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/open_003.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/open_004.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/select_001.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/select_002.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/select_003.ogg 0 0
+added show/production/sfx-library/audio/kenney-interface-sounds/select_004.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/License.txt 14 0
+added show/production/sfx-library/audio/kenney-rpg-audio/creak1.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/creak2.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/creak3.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/doorClose_1.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/doorClose_2.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/doorClose_3.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/doorClose_4.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/doorOpen_1.ogg 0 0
+added show/production/sfx-library/audio/kenney-rpg-audio/doorOpen_2.ogg 0 0
+added show/production/sfx-library/audio/packs/RPGsounds_Kenney.zip 0 0
+added show/production/sfx-library/audio/packs/kenney_interfaceSounds.zip 0 0
+PR430 body: ## Falk — form-split sheets (owner ruling, 2026-10-27)
+
+**Scope note:** PR #417 (merged) was canon-record-only. This follow-up PR's scope grows beyond that: it lands the updated canon record **plus** the step-8 manifest and the new form-split art under `docs/human-characters/`, so the three-atlas set is staged in the repo, not only in the lane workspace.
+
+### What the owner ruled
+Reviewing the completed walk sheet, the owner ruled its first figures are the **CHIBI form**, and ordered the forms s

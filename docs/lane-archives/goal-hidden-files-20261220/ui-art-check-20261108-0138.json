@@ -1,0 +1,152 @@
+{
+ "main_head": "0561df5d6f619eed2fc5613c09edb7b6337335a5",
+ "main_message": "Merge pull request #387 from mhvnsnt/feature/gapfill-s14slice287-20261107",
+ "main_date": "2026-11-08T06:27:19Z",
+ "open_pulls": [
+  [
+   47,
+   "b9073460",
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 comp"
+  ],
+  [
+   48,
+   "3ac3cf87",
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of "
+  ],
+  [
+   49,
+   "a199b1d1",
+   "records: battle-payoff lane records (audit, spec, in-game pr"
+  ],
+  [
+   50,
+   "a0dabe92",
+   "teardown-hgss T-H1: follower mood + findState on individual "
+  ],
+  [
+   51,
+   "87d79d64",
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  ],
+  [
+   52,
+   "c0e0d1a0",
+   "teardown-spore T1/T2: part grammar + derivation core"
+  ],
+  [
+   53,
+   "10802004",
+   "teardown-persona5 PR-P1+P3: register types/data + schedules "
+  ],
+  [
+   54,
+   "3353b19f",
+   "teardown-yakuza PR-Y3: civic help effects table"
+  ],
+  [
+   55,
+   "6dfecf3d",
+   "teardown-fallout: companion affinity fragment (patterns only"
+  ],
+  [
+   56,
+   "0f518cf6",
+   "teardown-bw2 T-B4: Habitat List derivation core"
+  ],
+  [
+   57,
+   "ea12ce75",
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster"
+  ],
+  [
+   58,
+   "3064b291",
+   "teardown-top10: programme ledger (10 teardown repos + wiring"
+  ],
+  [
+   312,
+   "708e1e8f",
+   "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-"
+  ]
+ ],
+ "pr137": {
+  "state": "closed",
+  "merged_at": "2026-11-01T15:29:33Z",
+  "merge_commit_sha": "4a92c74fb52c",
+  "title": "gap-fill S14 slice 41: B3 outing + journeys + unlock evaluations bundle"
+ },
+ "pr151": {
+  "state": "closed",
+  "merged_at": "2026-11-01T22:33:11Z",
+  "merge_commit_sha": "a1c87155c7a0",
+  "title": "gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bund"
+ },
+ "recent_commits": [
+  [
+   "0561df5d",
+   "2026-11-08T06:27:19Z",
+   "Merge pull request #387 from mhvnsnt/feature/gapfill-s14slice287-20261"
+  ],
+  [
+   "eadd4ef7",
+   "2026-11-08T06:27:12Z",
+   "gap-fill S14 slice 287: garden outing bundle + attraction-richness rea"
+  ],
+  [
+   "dae58dbd",
+   "2026-11-08T05:05:52Z",
+   "Merge pull request #386 from mhvnsnt/feature/gapfill-s14slice286-20261"
+  ],
+  [
+   "9ec9a84d",
+   "2026-11-08T05:05:47Z",
+   "gap-fill S14 slice 286: garden outing bundle + arrivals list reading"
+  ],
+  [
+   "b921face",
+   "2026-11-08T04:03:06Z",
+   "Merge pull request #385 from mhvnsnt/feature/gapfill-s14slice285-20261"
+  ]
+ ],
+ "tree_count": 22226,
+ "tree_blobs": 20217,
+ "tree_truncated": false,
+ "ui_paths_count": 1075,
+ "keyfiles": {
+  "lockedV32Menu.ts": {
+   "sha": "052f18592fbd5eb026a986f29e35b558c1d876ed",
+   "size": 18575,
+   "found": true
+  },
+  "fonts.ts": {
+   "sha": "1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8",
+   "size": 11414,
+   "found": true
+  },
+  "dayNight.ts": {
+   "sha": "b31b44d9c944c180f460b05f6369796b1efaf103",
+   "size": 8605,
+   "found": true
+  },
+  "dayNightMenuVariants.ts": {
+   "sha": "edf459e77d2b189a0bb9c7f8d70ff7d0ba5958a8",
+   "size": 7827,
+   "found": true
+  },
+  "titleScreenPresets.ts": {
+   "sha": "d1aef8299473591763f2649c8c7cb6c2c93521e4",
+   "size": 22031,
+   "found": true
+  },
+  "menuSkins.ts": {
+   "sha": "cf1e555355668174d09b988050a05632a1c1f07e",
+   "size": 14741,
+   "found": true
+  },
+  "menuEditorExport.ts": {
+   "sha": "7ef5822ac3e8122511f4533df08caede889e6b28",
+   "size": 12259,
+   "found": true
+  }
+ }
+}

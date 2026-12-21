@@ -1,0 +1,117 @@
+{
+ "targets": {
+  "feat/m1-playable-start": {
+   "target": "feat/m1-playable-start",
+   "base_head_before": "bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840",
+   "port_branch": "feature/sprite-train16-port-m1-playable-start-20261031",
+   "uploads_ok": 24,
+   "uploads_fail": [],
+   "verify_bad": [],
+   "pr": {
+    "number": 171,
+    "url": "https://github.com/mhvnsnt/Mochiichao-Crystal-Version-2d/pull/171"
+   },
+   "gate": {
+    "mergeable": true,
+    "mergeable_state": "clean"
+   },
+   "pr_head_sha": "92aa7236c631156fc2944f7e3940cdb2030d5e07",
+   "checks": {
+    "check_runs_error": {
+     "status": 403,
+     "data": {
+      "error": "{\"message\":\"Resource not accessible by personal access token\",\"documentation_url\":\"https://docs.github.com/rest/checks/runs#list-check-runs-for-a-git-reference\",\"status\":\"403\"}"
+     }
+    },
+    "combined_status": {
+     "state": "pending",
+     "statuses": []
+    }
+   },
+   "merged": null
+  },
+  "feat/m1-dojo1-playthrough": {
+   "target": "feat/m1-dojo1-playthrough",
+   "base_head_before": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+   "port_branch": "feature/sprite-train16-port-m1-dojo1-playthrough-20261031",
+   "uploads_ok": 24,
+   "uploads_fail": [],
+   "verify_bad": [],
+   "pr": {
+    "number": 172,
+    "url": "https://github.com/mhvnsnt/Mochiichao-Crystal-Version-2d/pull/172"
+   },
+   "gate": {
+    "mergeable": true,
+    "mergeable_state": "clean"
+   },
+   "pr_head_sha": "5c5c51bf91d89822d4d8dc403f466e30c9a5318b",
+   "checks": {
+    "check_runs_error": {
+     "status": 403,
+     "data": {
+      "error": "{\"message\":\"Resource not accessible by personal access token\",\"documentation_url\":\"https://docs.github.com/rest/checks/runs#list-check-runs-for-a-git-reference\",\"status\":\"403\"}"
+     }
+    },
+    "combined_status": {
+     "state": "pending",
+     "statuses": []
+    }
+   },
+   "merged": null
+  },
+  "feat/m1-cover": {
+   "target": "feat/m1-cover",
+   "base_head_before": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+   "port_branch": "feature/sprite-train16-port-m1-cover-20261031",
+   "uploads_ok": 24,
+   "uploads_fail": [],
+   "verify_bad": [],
+   "pr": {
+    "number": 173,
+    "url": "https://github.com/mhvnsnt/Mochiichao-Crystal-Version-2d/pull/173"
+   },
+   "gate": {
+    "mergeable": true,
+    "mergeable_state": "clean"
+   },
+   "pr_head_sha": "0cfcd4376e14b5c134541e1cb10f52d7cbd0236f",
+   "checks": {
+    "check_runs_error": {
+     "status": 403,
+     "data": {
+      "error": "{\"message\":\"Resource not accessible by personal access token\",\"documentation_url\":\"https://docs.github.com/rest/checks/runs#list-check-runs-for-a-git-reference\",\"status\":\"403\"}"
+     }
+    },
+    "combined_status": {
+     "state": "pending",
+     "statuses": []
+    }
+   },
+   "merged": null
+  }
+ },
+ "fresh_main_head": "03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9",
+ "pixisheet": {
+  "crystal-main": {
+   "sha": "bfd5fa3c79bcfc3f8295f128828857fccafd1616",
+   "size": 5412
+  },
+  "fresh-main": {
+   "sha": "bfd5fa3c79bcfc3f8295f128828857fccafd1616",
+   "size": 5412
+  },
+  "feat/m1-playable-start": {
+   "sha": "bc3aee9077c3c3005816db819924689efd677d59",
+   "size": 3815
+  },
+  "feat/m1-dojo1-playthrough": {
+   "sha": "bc3aee9077c3c3005816db819924689efd677d59",
+   "size": 3815
+  },
+  "feat/m1-cover": {
+   "sha": "bc3aee9077c3c3005816db819924689efd677d59",
+   "size": 3815
+  }
+ }
+}

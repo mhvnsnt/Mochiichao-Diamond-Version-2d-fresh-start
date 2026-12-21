@@ -1,0 +1,52 @@
+{
+  "main_sha": "9d97e90949c6fe49ffa09e1d58f1147c7fac8399",
+  "main_short": "9d97e909",
+  "main_date": "2026-11-22T15:53:40Z",
+  "main_message": "Merge pull request #430 from mhvnsnt/handoff-20261122\n\nHANDOFF.md: repo pickup doc (owner order 2026-11-22)",
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312,
+    428,
+    429
+  ],
+  "pr_408": {
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "3396beeb3aa1aa8c03592683b2aee2916bc37c05",
+    "merged_at": "2026-11-13T02:03:14Z",
+    "title": "Reaperdile #006 walk-set exclusion fix: add 2 _clean up frames to src/assets copy"
+  },
+  "pr_409": {
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "de6184a7b316a5ba1582ddd82a64b4e5909a4d0f",
+    "merged_at": "2026-11-13T02:03:35Z",
+    "title": "Stormtalon #021 walk-set exclusion fix: add _clean down_1 frame to src/assets copy"
+  },
+  "bake_png": 534,
+  "bake_json": 375,
+  "rigged_png": 206,
+  "sprite_art_webp": 250,
+  "v2_proof_files": 67,
+  "renders_v2_dorowani": 22,
+  "sheets_rigged_renders_dorowani": 27,
+  "renders_v2_gabu": 22,
+  "sheets_rigged_renders_gabu": 31,
+  "files_modified_since_1946_sprite_art": [],
+  "files_modified_since_1946_sprites_bake": [],
+  "mtime_sprite-art-lane-log.md": "2026-11-17 22:48:45.417668296 +0000 453054",
+  "mtime_CHECKPOINT-V2-VERIFICATION.md": "2026-10-27 06:19:11.273113743 +0000 12879",
+  "mtime_CHECKPOINT-COORDINATOR.md": "2026-10-26 08:37:30.047778693 +0000 82262",
+  "quota_probe": "FULL-OK",
+  "tmp_files": 7
+}
