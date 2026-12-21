@@ -1,0 +1,3 @@
+sprite-art probe 1836a create
+append ok
+append-test-1846

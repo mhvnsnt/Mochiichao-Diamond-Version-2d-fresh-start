@@ -1,0 +1,2 @@
+[1536a] sprite-art check 2026-11-17 15:36 CST
+[1536d-append] re-probe

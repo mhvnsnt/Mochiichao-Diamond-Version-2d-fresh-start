@@ -1,0 +1,2 @@
+run1435w 2026-12-05 14:35 CST batch3012 main=4d43886e (PR#432) pages=404(curl) openPRs=14 (#428,#429,#312,#58-#51,#49,#48,#47) workers=none browser-probe=STARTED task10df5d72
+browser-probe=COMPLETED pages=404 confirmed site-not-found; status sent main+human lane

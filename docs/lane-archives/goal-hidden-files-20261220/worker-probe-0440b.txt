@@ -1,0 +1,2 @@
+probe 0440b hidden_files FULL-OK test line 1
+probe 0440b line 2 append

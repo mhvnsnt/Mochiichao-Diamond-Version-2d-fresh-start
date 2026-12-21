@@ -1,0 +1,2 @@
+showtell probe 0006b
+append b

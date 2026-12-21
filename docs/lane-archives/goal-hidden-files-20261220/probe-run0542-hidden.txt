@@ -1,0 +1,2 @@
+gate probe run0542 hidden_files create
+gate probe run0542 append

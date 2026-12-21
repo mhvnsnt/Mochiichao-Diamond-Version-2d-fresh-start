@@ -1,0 +1,2 @@
+sprite-art probe 0906a line1
+sprite-art probe 0906a line2 append

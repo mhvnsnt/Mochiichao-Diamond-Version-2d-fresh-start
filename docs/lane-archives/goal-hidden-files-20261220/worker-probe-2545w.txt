@@ -1,0 +1,2 @@
+[2545w-hf] probe 2545w hf create
+[2545w-hf] probe 2545w hf append

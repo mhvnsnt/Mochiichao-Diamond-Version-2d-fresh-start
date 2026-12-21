@@ -1,0 +1,2 @@
+sprite-art probe 0516a create
+append ok

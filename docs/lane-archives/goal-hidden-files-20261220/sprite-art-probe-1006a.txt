@@ -1,0 +1,2 @@
+sprite-art-1006a gate create
+sprite-art-1006a gate append

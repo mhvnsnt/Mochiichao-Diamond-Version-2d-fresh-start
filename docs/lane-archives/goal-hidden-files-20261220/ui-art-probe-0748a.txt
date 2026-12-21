@@ -1,0 +1,5 @@
+probe-0748a
+probe-0748a2
+probe-0748a3
+probe-0748a4
+[0748 run-log staged /tmp/ui-art-show-and-tell-2026-11-18-0748.md + /tmp/ui-art-check-20261118-0748.json — re-land to hidden_files after event-23 clearance]

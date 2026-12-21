@@ -1,0 +1,2 @@
+ui-art probe 0528b 2026-12-05
+append 0528b ok

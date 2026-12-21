@@ -1,0 +1,2 @@
+[SHOWTELL PROBE sa1506a] create line 1 — lane-home create OK
+[SHOWTELL PROBE sa1506a] append line 2 — lane-home append OK

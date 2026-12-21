@@ -1,0 +1,2 @@
+ui-art probe 0428a 2026-11-22 04:28 CST boot check
+append 0428a ok

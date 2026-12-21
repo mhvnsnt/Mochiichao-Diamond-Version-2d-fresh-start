@@ -1,0 +1,3 @@
+ui-art probe 0158a [0158] home hidden_files write OK
+ui-art probe 0158a boot59
+ui-art probe 0158a append ok

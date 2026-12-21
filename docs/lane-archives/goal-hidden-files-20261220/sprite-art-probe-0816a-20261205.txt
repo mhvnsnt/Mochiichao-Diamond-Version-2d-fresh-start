@@ -1,0 +1,2 @@
+sprite-art probe 0816a hidden_files create 2026-12-05 08:16 CST
+sprite-art probe 0816a hidden_files append ok

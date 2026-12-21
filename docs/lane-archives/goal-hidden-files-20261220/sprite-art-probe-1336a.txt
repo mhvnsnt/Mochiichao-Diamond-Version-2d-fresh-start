@@ -1,0 +1,2 @@
+[SHOW-AND-TELL PROBE sa1336a] create line 1 — lane-home create OK
+[SHOW-AND-TELL PROBE sa1336a] append line 2 — lane-home append OK

@@ -1,0 +1,2 @@
+worker-probe-2480a batch 2480 IDLE re-run home write probe create 2026-11-19 ~06:40 CST
+worker-probe-2480a append line 2 — home create+append OK after collapse event 34 clearance (reboot #30)

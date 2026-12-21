@@ -1,0 +1,2 @@
+[3579b] re-probe 2026-11-20 11:52 UTC hidden_files
+[3579b] append check

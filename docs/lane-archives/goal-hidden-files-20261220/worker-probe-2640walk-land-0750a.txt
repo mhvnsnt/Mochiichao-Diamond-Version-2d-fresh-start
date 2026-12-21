@@ -1,0 +1,3 @@
+animw-2640walk-land-0750a gate probe create
+animw-2640walk-land-0750a gate probe append
+animw-2640walk-land-0750a end probe append

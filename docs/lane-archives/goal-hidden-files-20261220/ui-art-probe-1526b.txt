@@ -1,0 +1,2 @@
+probe 1526b create+append test
+probe 1526b append ok

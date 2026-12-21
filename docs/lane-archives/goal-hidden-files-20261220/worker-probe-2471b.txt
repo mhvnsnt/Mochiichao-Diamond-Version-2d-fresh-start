@@ -1,0 +1,2 @@
+probe 2471b 2026-11-17 07:56 CST FULL-OK test
+probe 2471b append 07:56 CST
