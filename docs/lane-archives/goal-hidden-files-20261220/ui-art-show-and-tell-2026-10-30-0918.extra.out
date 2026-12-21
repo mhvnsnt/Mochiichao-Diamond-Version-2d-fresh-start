@@ -1,0 +1,7 @@
+PR 37 Register cast-gaps build-out (PR #35) as CURRENT cast artifacts closed True 2026-10-30T14:11:57Z 163 1 4
+ FILES ['show/production/PRODUCTION-LOG-2026-10-27.md', 'show/production/animation-method/METHOD-REGISTRY.md', 'show/production/rigs/README.md', 'show/production/tooling/TOOLING-INDEX.md']
+PR 38 Wire the Harmony + settei addendum CURRENT — registries + production log (BlairWitch v0.4.0) open False None 172 2 5
+ FILES ['show/production/PRODUCTION-LOG-2026-10-27.md', 'show/production/animation-method/METHOD-REGISTRY.md', 'show/production/rigs/HARMONY-AND-SETTEI-ADDENDUM-2026-10-30.md', 'show/production/rigs/README.md', 'show/production/tooling/TOOLING-INDEX.md']
+OLD_OPEN ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
+NEW_OPEN ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '38']
+NEW_OPEN_DETAIL 38 {'number': 38, 'title': 'Wire the Harmony + settei addendum CURRENT — registries + production log (BlairWitch v0.4.0)', 'head': '4e99fe53', 'mergeable': True, 'mergeable_state': 'clean', 'additions': 172, 'deletions': 2, 'changed_files': 5, 'created_at': '2026-10-30T14:11:20Z', 'updated_at': '2026-10-30T14:14:00Z', 'state': 'open'}

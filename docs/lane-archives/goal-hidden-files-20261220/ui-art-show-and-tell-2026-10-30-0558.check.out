@@ -1,0 +1,29 @@
+  12 e60576ff True clean M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)
+  11 65ea12fa True clean docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao
+  10 d5d7bf9c True clean Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)
+  9 879462a7 True clean Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay
+  8 ff3ae1d3 True clean docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)
+  7 80b1bb95 True unstable CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)
+  6 842b5f67 False dirty M1: playable start (Mochiichao)
+  5 e60ca4a8 True clean docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29)
+  4 5b62a464 True clean docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan
+  3 1a9dd507 False dirty fix(world): cache static tile+label layer — kills the 300ms flicker rebuild
+  2 ffbf78bf True clean fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)
+  1 4120551a True clean fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+OPEN_COUNT 12
+MERGED_PR 134 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 135 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 136 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 137 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 138 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 139 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 140 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 141 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 142 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+done
+MAIN_COMMITS [('f6c121f5', 'Train PR 12 — Item-meaning addendum (S-IM1; hunks ported onto composed hosts, DRAFT owner slots as flagged)', '2026-10-30T09:55:22Z'), ('e38fc00e', 'Train PR 12 — Item-meaning addendum (S-IM1; hunks ported onto composed hosts, DRAFT owner slots as flagged)', '2026-10-30T09:55:17Z'), ('a6bac718', 'Train PR 11 — Ranger-defense', '2026-10-30T09:54:53Z'), ('94b603f8', 'Train PR 11 — Ranger-defense', '2026-10-30T09:54:48Z'), ('46c72cf8', 'Train PR 10 — Creature mode (PMD)', '2026-10-30T09:54:31Z'), ('be1fa5bc', 'Train PR 10 — Creature mode (PMD)', '2026-10-30T09:54:26Z'), ('68b6fd19', 'Train PR 9 — Gen-style switcher (profiles registry + settings)', '2026-10-30T09:54:10Z'), ('9196c9a1', 'Train PR 9 — Gen-style switcher (profiles registry + settings)', '2026-10-30T09:54:05Z'), ('f5a87f41', 'Train PR 8 — Cheats (registry, presentation, expansion) + gameStore composed state', '2026-10-30T09:53:48Z'), ('afabbef6', 'Train PR 8 — Cheats (registry, presentation, expansion) + gameStore composed state', '2026-10-30T09:53:42Z')]
+CLOSED_RECENT [(17, 'train: stub-kill foundation (honor, living world, drops, encounters, field techniques, greetings, sh', None), (26, 'Train PR 12 — Item-meaning addendum (S-IM1; hunks ported onto composed hosts, DRAFT owner slots as f', '2026-10-30T09:55:22Z'), (25, 'Train PR 11 — Ranger-defense', '2026-10-30T09:54:53Z'), (24, 'Train PR 10 — Creature mode (PMD)', '2026-10-30T09:54:31Z'), (23, 'Train PR 9 — Gen-style switcher (profiles registry + settings)', '2026-10-30T09:54:10Z'), (22, 'Train PR 8 — Cheats (registry, presentation, expansion) + gameStore composed state', '2026-10-30T09:53:48Z'), (21, 'Train PR 7 — Sound stack', '2026-10-30T09:53:01Z'), (20, 'Train PR 6 — Battle payoff + WorldEngine/BattleView hosts (composed state)', '2026-10-30T09:51:47Z'), (19, 'Train PR 5 — Battle maps', '2026-10-30T09:51:26Z'), (18, 'Train PR 4 — World presentation: BW2 Phase A + env master (PR4 reconciliation applied)', '2026-10-30T09:50:43Z'), (16, 'Train PR 3 — Back-sprites + the gate (back-choice correction state)', '2026-10-30T09:49:52Z'), (15, 'Train PR 2 — Move train (registry, bridge, full pool, resolver)', '2026-10-30T09:49:15Z'), (14, 'Train PR 1B — Stub-kill base systems (honor, living world, encounters, field techniques, drops, gree', '2026-10-30T09:48:28Z'), (13, 'Train PR 1 — Docs: bible, soul, plans, laws, canon records', '2026-10-30T09:47:07Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11164 3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1 fonts.ts
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f yellow-intro-structure-mochiichao-translation.md

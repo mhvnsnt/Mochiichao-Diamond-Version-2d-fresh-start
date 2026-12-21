@@ -1,0 +1,28 @@
+  58 3064b291 True unstable teardown-top10: programme ledger (10 teardown repos + wiring index)
+  57 ea12ce75 True unstable teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+  56 0f518cf6 True unstable teardown-bw2 T-B4: Habitat List derivation core
+  55 6dfecf3d True unstable teardown-fallout: companion affinity fragment (patterns only)
+  54 3353b19f True unstable teardown-yakuza PR-Y3: civic help effects table
+  53 10802004 True unstable teardown-persona5 PR-P1+P3: register types/data + schedules schema
+  52 c0e0d1a0 True unstable teardown-spore T1/T2: part grammar + derivation core
+  51 87d79d64 True unstable teardown-shadow-of-war N1/N2: rivalry module + trait schema
+  50 a0dabe92 True unstable teardown-hgss T-H1: follower mood + findState on individual schema
+  49 a199b1d1 True unstable records: battle-payoff lane records (audit, spec, in-game proof)
+  48 3ac3cf87 False dirty stage: 3D world full-tree snapshot — composition order 2 of 2
+  47 b9073460 False dirty stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+OPEN_COUNT 12
+MERGED_PR 134 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 135 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 136 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 137 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 138 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 139 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 140 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 141 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 142 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+done
+MAIN_COMMITS [('0779c343', 'Merge pull request #97 from mhvnsnt/feature/gapfill-s14slice1-20261031', '2026-10-31T19:09:06Z'), ('181959c0', 'Gap-fill S14 slice 1: habitat solver base (DQB2 W2) (src/lib/garden-habitats.test.ts)', '2026-10-31T19:09:02Z'), ('5ceaff9f', 'Gap-fill S14 slice 1: habitat solver base (DQB2 W2) (src/lib/garden-habitats.ts)', '2026-10-31T19:08:59Z'), ('c5dcf7ff', 'Merge pull request #96 from mhvnsnt/feature/gapfill-s13slice5-20261031', '2026-10-31T18:36:58Z'), ('e6209781', 'Gap-fill S13 slice 5: battle-pressure writer (src/lib/pressureEvents.test.ts)', '2026-10-31T18:36:54Z'), ('8d8f4cab', 'Gap-fill S13 slice 5: battle-pressure writer (src/lib/battlePressureTally.ts)', '2026-10-31T18:36:52Z'), ('efa20fb8', 'Gap-fill S13 slice 5: battle-pressure writer (src/store/gameStore.ts)', '2026-10-31T18:36:50Z'), ('03f8e1d2', 'Merge pull request #95 from mhvnsnt/feature/gapfill-s13slice4-20261031', '2026-10-31T18:08:49Z'), ('2d93eaed', 'Gap-fill S13 slice 4: roll-site adoption (src/lib/battlePressureTally.ts)', '2026-10-31T18:08:45Z'), ('85bb6629', 'Gap-fill S13 slice 4: roll-site adoption (src/lib/battlePressure.test.ts)', '2026-10-31T18:08:43Z')]
+CLOSED_RECENT [(97, 'Gap-fill S14 slice 1: habitat solver base (DQB2 W2)', '2026-10-31T19:09:06Z'), (96, 'Gap-fill S13 slice 5: battle-pressure writer', '2026-10-31T18:36:59Z'), (95, 'Gap-fill S13 slice 4: roll-site adoption of the S13 transforms', '2026-10-31T18:08:50Z'), (94, 'Gap-fill S13 slice 3: battle-pressure tally', '2026-10-31T17:35:14Z'), (93, 'Gap-fill S13 slice 2: battle-pressure transform', '2026-10-31T17:02:44Z'), (92, 'Gap-fill S13 slice 1: season overlay transform', '2026-10-31T16:29:48Z'), (91, 'Gap-fill S12 slice 8: calendar host publish call', '2026-10-31T15:57:44Z'), (90, 'Gap-fill S12 slice 7: calendar host context producer', '2026-10-31T15:31:01Z'), (89, 'Gap-fill S12 slice 6: pause-menu announcement upcoming reader', '2026-10-31T15:03:45Z'), (88, 'Gap-fill S12 slice 5: pause-menu announcement history reader', '2026-10-31T14:31:39Z'), (87, 'Gap-fill S12 slice 4: pause-menu announcement reader', '2026-10-31T14:02:24Z'), (86, 'Gap-fill S12 slice 3: calendar schedule publisher', '2026-10-31T13:28:02Z'), (85, 'Gap-fill S12 slice 2: announcement store section', '2026-10-31T12:56:43Z'), (84, 'Gap-fill S12 slice 1: weekly calendar + announcement library', '2026-10-31T12:28:20Z'), (83, 'Gap-fill S11 slice 5: Dex area pages (habitat Landing 8)', '2026-10-31T12:02:32Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11414 1bbe6c9236f9976c8dc83a14b9ca387c52b6d8a8 fonts.ts

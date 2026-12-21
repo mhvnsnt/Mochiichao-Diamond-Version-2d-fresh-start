@@ -1,0 +1,192 @@
+{
+ "open_details": {
+  "130": {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "a8665286",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 883,
+   "deletions": 0,
+   "changed_files": 8,
+   "created_at": "2026-10-29T21:15:14Z",
+   "updated_at": "2026-10-29T21:16:05Z",
+   "state": "open"
+  },
+  "129": {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "652408e1",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 819,
+   "deletions": 248,
+   "changed_files": 19,
+   "created_at": "2026-10-29T20:56:05Z",
+   "updated_at": "2026-10-29T22:48:22Z",
+   "state": "open"
+  },
+  "128": {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "4843e559",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 127,
+   "deletions": 0,
+   "changed_files": 3,
+   "created_at": "2026-10-29T20:24:53Z",
+   "updated_at": "2026-10-29T20:25:28Z",
+   "state": "open"
+  },
+  "127": {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "b4eb9d3f",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 248,
+   "deletions": 0,
+   "changed_files": 13,
+   "created_at": "2026-10-29T20:03:27Z",
+   "updated_at": "2026-10-29T21:15:32Z",
+   "state": "open"
+  },
+  "126": {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "bd0fdc8a",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 221,
+   "deletions": 7,
+   "changed_files": 13,
+   "created_at": "2026-10-29T19:41:05Z",
+   "updated_at": "2026-10-29T19:41:05Z",
+   "state": "open"
+  },
+  "125": {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "b07454f6",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 714,
+   "deletions": 1,
+   "changed_files": 14,
+   "created_at": "2026-10-29T19:30:45Z",
+   "updated_at": "2026-10-29T19:30:45Z",
+   "state": "open"
+  },
+  "124": {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "4adac978",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 75,
+   "deletions": 0,
+   "changed_files": 1,
+   "created_at": "2026-10-29T18:48:32Z",
+   "updated_at": "2026-10-29T19:58:23Z",
+   "state": "open"
+  },
+  "123": {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "d83623c8",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 1,
+   "deletions": 0,
+   "changed_files": 1,
+   "created_at": "2026-10-29T18:33:38Z",
+   "updated_at": "2026-10-29T22:30:41Z",
+   "state": "open"
+  },
+  "122": {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "c6e74a65",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 3,
+   "deletions": 2,
+   "changed_files": 2,
+   "created_at": "2026-10-29T18:07:26Z",
+   "updated_at": "2026-10-29T18:33:43Z",
+   "state": "open"
+  },
+  "121": {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "a3df5d9e",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 707,
+   "deletions": 4,
+   "changed_files": 4,
+   "created_at": "2026-10-29T17:43:50Z",
+   "updated_at": "2026-10-29T19:27:06Z",
+   "state": "open"
+  },
+  "108": {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "1ea822c8",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 281,
+   "deletions": 0,
+   "changed_files": 1,
+   "created_at": "2026-10-29T16:21:44Z",
+   "updated_at": "2026-10-29T16:21:44Z",
+   "state": "open"
+  },
+  "102": {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "2db7153c",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 205,
+   "deletions": 0,
+   "changed_files": 3,
+   "created_at": "2026-10-29T15:57:28Z",
+   "updated_at": "2026-10-29T19:51:06Z",
+   "state": "open"
+  }
+ },
+ "merged_prs": {
+  "133": {
+   "title": "Fix 1: battle command box stays on screen at phone size",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "c257c1c6",
+   "files": [
+    "src/world/WorldEngine.tsx"
+   ]
+  },
+  "132": {
+   "title": "Multiplier record fix: RIFE defaults fp16/no-ensemble + runner_defaults measured statuses (post-PR #131)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "bff7ee12",
+   "files": [
+    "show/production/agent-commons/CLAIMS.md",
+    "show/production/tooling/avatar-stack/freedom/rife_workflow.json",
+    "show/production/tooling/avatar-stack/parity/runner_defaults.json"
+   ]
+  },
+  "131": {
+   "title": "Horsepower \u00a76: measure-kernel numbers landed (49f/37f timeouts, 25f measured, RIFE never ran)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "166315ef",
+   "files": [
+    "show/production/agent-commons/CLAIMS.md",
+    "show/production/tooling/avatar-stack/parity/HORSEPOWER-REPORT.md"
+   ]
+  }
+ }
+}

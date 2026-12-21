@@ -1,0 +1,299 @@
+{
+ "open_details": {
+  "143": {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "4e158eee",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 11,
+   "deletions": 1,
+   "changed_files": 1,
+   "created_at": "2026-10-30T01:29:03Z",
+   "updated_at": "2026-10-30T01:29:03Z",
+   "state": "open"
+  },
+  "141": {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "883772e4",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 71,
+   "deletions": 2,
+   "changed_files": 1,
+   "created_at": "2026-10-30T00:57:59Z",
+   "updated_at": "2026-10-30T00:57:59Z",
+   "state": "open"
+  },
+  "140": {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "42c4e242",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 65,
+   "deletions": 33,
+   "changed_files": 1,
+   "created_at": "2026-10-30T00:57:49Z",
+   "updated_at": "2026-10-30T00:57:49Z",
+   "state": "open"
+  },
+  "130": {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "a8665286",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 883,
+   "deletions": 0,
+   "changed_files": 8,
+   "created_at": "2026-10-29T21:15:14Z",
+   "updated_at": "2026-10-29T21:16:05Z",
+   "state": "open"
+  },
+  "129": {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "652408e1",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 819,
+   "deletions": 248,
+   "changed_files": 19,
+   "created_at": "2026-10-29T20:56:05Z",
+   "updated_at": "2026-10-29T22:48:22Z",
+   "state": "open"
+  },
+  "128": {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "4843e559",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 127,
+   "deletions": 0,
+   "changed_files": 3,
+   "created_at": "2026-10-29T20:24:53Z",
+   "updated_at": "2026-10-29T20:25:28Z",
+   "state": "open"
+  },
+  "127": {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "b4eb9d3f",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 248,
+   "deletions": 0,
+   "changed_files": 13,
+   "created_at": "2026-10-29T20:03:27Z",
+   "updated_at": "2026-10-29T21:15:32Z",
+   "state": "open"
+  },
+  "126": {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "bd0fdc8a",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 221,
+   "deletions": 7,
+   "changed_files": 13,
+   "created_at": "2026-10-29T19:41:05Z",
+   "updated_at": "2026-10-29T19:41:05Z",
+   "state": "open"
+  },
+  "125": {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "b07454f6",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 714,
+   "deletions": 1,
+   "changed_files": 14,
+   "created_at": "2026-10-29T19:30:45Z",
+   "updated_at": "2026-10-29T19:30:45Z",
+   "state": "open"
+  },
+  "124": {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "4adac978",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 75,
+   "deletions": 0,
+   "changed_files": 1,
+   "created_at": "2026-10-29T18:48:32Z",
+   "updated_at": "2026-10-29T19:58:23Z",
+   "state": "open"
+  },
+  "123": {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "d83623c8",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 1,
+   "deletions": 0,
+   "changed_files": 1,
+   "created_at": "2026-10-29T18:33:38Z",
+   "updated_at": "2026-10-29T22:30:41Z",
+   "state": "open"
+  },
+  "122": {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "c6e74a65",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "additions": 3,
+   "deletions": 2,
+   "changed_files": 2,
+   "created_at": "2026-10-29T18:07:26Z",
+   "updated_at": "2026-10-29T18:33:43Z",
+   "state": "open"
+  },
+  "121": {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "a3df5d9e",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 707,
+   "deletions": 4,
+   "changed_files": 4,
+   "created_at": "2026-10-29T17:43:50Z",
+   "updated_at": "2026-10-29T19:27:06Z",
+   "state": "open"
+  },
+  "108": {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "1ea822c8",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 281,
+   "deletions": 0,
+   "changed_files": 1,
+   "created_at": "2026-10-29T16:21:44Z",
+   "updated_at": "2026-10-29T16:21:44Z",
+   "state": "open"
+  },
+  "102": {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "2db7153c",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 205,
+   "deletions": 0,
+   "changed_files": 3,
+   "created_at": "2026-10-29T15:57:28Z",
+   "updated_at": "2026-10-29T19:51:06Z",
+   "state": "open"
+  }
+ },
+ "merged_prs": {
+  "134": {
+   "title": "Fix 2: in-battle BAG and PARTY submenus with working BACK (no turn consumed)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "513de1b3",
+   "files": [
+    "src/world/WorldEngine.tsx"
+   ]
+  },
+  "135": {
+   "title": "Fix 3: wire the confirmed boy atlas (player_boy was a silhouette); land the full variant set",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "dcd9b522",
+   "files": [
+    "src/assets/human-characters/in-game-sheets/player-boy-atlas-v2-tablet-walk-2026-10-29.png",
+    "src/assets/human-characters/in-game-sheets/player-boy-atlas-v3-2026-10-29.png",
+    "src/assets/human-characters/in-game-sheets/player-boy-atlas-v4-fullbody-standing-2026-10-29.png",
+    "src/assets/human-characters/in-game-sheets/player-boy-atlas-v4-halfbody-standing-2026-10-29.png",
+    "src/assets/human-characters/in-game-sheets/player-boy-atlas-v5-2026-10-29.png",
+    "src/lib/humanSheets.ts"
+   ]
+  },
+  "136": {
+   "title": "Fix 4: wire the dead half of the Binary Dojo front door (15,8)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "76442675",
+   "files": [
+    "src/world/FullWorldMaps.ts"
+   ]
+  },
+  "137": {
+   "title": "Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "d0243b2c",
+   "files": [
+    "src/world/FullWorldMaps.ts"
+   ]
+  },
+  "138": {
+   "title": "Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "7bd39fcc",
+   "files": [
+    "src/world/FullWorldMaps.ts",
+    "src/world/WorldEngine.tsx"
+   ]
+  },
+  "139": {
+   "title": "Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "3e359bf3",
+   "files": [
+    "src/App.tsx",
+    "src/components/game/GameShell.tsx"
+   ]
+  },
+  "140": {
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "state": "open",
+   "merged": false,
+   "merge_commit_sha": "ef1d3194",
+   "files": [
+    "src/components/game/PixiWorldCanvas.tsx"
+   ]
+  },
+  "141": {
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "state": "open",
+   "merged": false,
+   "merge_commit_sha": "e5a675db",
+   "files": [
+    "src/components/game/pixiSheet.ts"
+   ]
+  },
+  "142": {
+   "title": "Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "f72b9b3e",
+   "files": [
+    "src/world/FullWorldMaps.ts"
+   ]
+  },
+  "151": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  }
+ }
+}

@@ -1,0 +1,31 @@
+PR #64:
+   show/bible/LIGHTING-SYSTEM.md +40/-0
+   show/production/COLORWAY-LIBRARY.md +369/-0
+   show/production/JOJO-CUT-GRAMMAR.md +491/-0
+   show/production/POSING-SYSTEM.md +27/-0
+   show/production/colorway-library.json +1/-0
+PR #65:
+   show/production/tooling/TOOLING-INDEX.md +6/-0
+   show/production/tooling/TOOLS-MANIFEST.md +11/-0
+   show/production/tooling/lighting-cluster/CLUSTER-MAP.md +52/-0
+   show/production/tooling/lighting-cluster/GAFFER-TEARDOWN.md +40/-0
+   show/production/tooling/lighting-cluster/MATERIALX-TEARDOWN.md +51/-0
+   show/production/tooling/lighting-cluster/OMNIVERSE-TEARDOWN.md +75/-0
+   show/production/tooling/lighting-cluster/OPENCOLORIO-TEARDOWN.md +62/-0
+   show/production/tooling/lighting-cluster/OPENUSD-TEARDOWN.md +65/-0
+   show/production/tooling/lighting-cluster/README.md +24/-0
+   show/production/tooling/lighting-cluster/RTX-TECHNIQUES-NOTE.md +98/-0
+   show/production/tooling/lighting-cluster/TEST-RECORD.md +140/-0
+   show/production/tooling/lighting-cluster/materialx/check_lustre.py +83/-0
+   show/production/tooling/lighting-cluster/materialx/lustre_sheen.mtlx +86/-0
+   show/production/tooling/lighting-cluster/ocio/README.md +34/-0
+   show/production/tooling/lighting-cluster/ocio/check_config.py +101/-0
+   show/production/tooling/lighting-cluster/ocio/config.ocio +136/-0
+   show/production/tooling/lighting-cluster/usd/gate_keys.usda +188/-0
+   show/production/tooling/lighting-cluster/usd/gate_keys_overrides.usda +17/-0
+   show/production/tooling/lighting-cluster/usd/validate_gate_keys.py +148/-0
+PR #66:
+   docs/MOCHII-MOVEMENT-SYSTEM.md +267/-0
+   docs/MOVEMENT-TEARDOWN.md +258/-0
+   src/data/core/movement.json +108/-0
+   src/data/core/schemas/movement-system.schema.json +460/-0

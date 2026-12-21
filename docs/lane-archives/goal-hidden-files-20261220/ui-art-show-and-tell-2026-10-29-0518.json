@@ -1,0 +1,170 @@
+{
+ "open_details": {
+  "101": {
+   "number": 101,
+   "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+   "head": "8915d89e",
+   "mergeable": true,
+   "mergeable_state": "clean",
+   "additions": 11307,
+   "deletions": 0,
+   "changed_files": 43,
+   "created_at": "2026-10-29T05:05:57Z",
+   "updated_at": "2026-10-29T05:05:57Z",
+   "state": "open"
+  },
+  "100": {
+   "number": 100,
+   "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+   "head": "ba0e84e8",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 33,
+   "deletions": 0,
+   "changed_files": 21,
+   "created_at": "2026-10-29T04:13:09Z",
+   "updated_at": "2026-10-29T04:13:09Z",
+   "state": "open"
+  },
+  "99": {
+   "number": 99,
+   "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+   "head": "220850ee",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 4591272,
+   "deletions": 0,
+   "changed_files": 23287,
+   "created_at": "2026-10-29T03:50:07Z",
+   "updated_at": "2026-10-29T03:50:07Z",
+   "state": "open"
+  },
+  "12": {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "b8794163",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 55,
+   "deletions": 3,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:55Z",
+   "updated_at": "2026-10-28T16:02:55Z",
+   "state": "open"
+  },
+  "11": {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "6e365451",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 36,
+   "deletions": 4,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:52Z",
+   "updated_at": "2026-10-28T16:02:52Z",
+   "state": "open"
+  },
+  "10": {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "40122af0",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "additions": 25,
+   "deletions": 1,
+   "changed_files": 2,
+   "created_at": "2026-10-28T16:02:50Z",
+   "updated_at": "2026-10-28T16:02:50Z",
+   "state": "open"
+  }
+ },
+ "merged_prs": {
+  "94": {
+   "title": "Disk-guard \u2014 countermeasure for the Errno 122 disk-quota failure (preflight gate, verify-then-evict, classed reaper)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "3bad734d",
+   "files": [
+    "show/production/PRODUCTION-LOG-2026-10-27.md",
+    "show/production/WORKING-RULES.md",
+    "show/production/tooling/disk-guard/README.md",
+    "show/production/tooling/disk-guard/WORKING-RULES-ADDITION.md",
+    "show/production/tooling/disk-guard/disk_guard.py",
+    "show/production/tooling/disk-guard/tests/test_disk_guard.py"
+   ]
+  },
+  "96": {
+   "title": "Goddgachuu (400): types Mythic + Neon + rarest wiring (sealed habitat, no spawn row)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "97441605",
+   "files": [
+    "show/production/agent-commons/CLAIMS.md",
+    "show/production/species-data-system/DESIGN-BRIEF-goddgachuu.md",
+    "show/production/species-data-system/README.md",
+    "show/production/species-data-system/RESEARCH-NOTE-goddgachuu-rarity.md",
+    "show/production/world-systems/sealing-records.json",
+    "src/data/core/species.json"
+   ]
+  },
+  "97": {
+   "title": "Wielder parity round 2 (rebased onto current main \u2014 Grok seats preserved)",
+   "state": "closed",
+   "merged": true,
+   "merge_commit_sha": "6aa6c604",
+   "files": [
+    "show/production/wielder/PARITY-MATRIX-2.md",
+    "show/production/wielder/PROVENANCE.md",
+    "show/production/wielder/chat_app.py",
+    "show/production/wielder/parity-round-2/browser-seat-proof.md",
+    "show/production/wielder/parity-round-2/interface-audit.md",
+    "show/production/wielder/parity-round-2/interface-smoke.md",
+    "show/production/wielder/parity-round-2/langfuse-server-report.md",
+    "show/production/wielder/parity-round-2/ollama-runtime-recipe.md",
+    "show/production/wielder/parity-round-2/ollama-seat-proof.md",
+    "show/production/wielder/parity-round-2/provenance-browser.md",
+    "show/production/wielder/parity-round-2/provenance-gaps.md",
+    "show/production/wielder/parity-round-2/provenance-ide.md",
+    "show/production/wielder/parity-round-2/seat-shortlist.md",
+    "show/production/wielder/parity-round-2/sweep-oss.md",
+    "show/production/wielder/parity-round-2/sweep-proprietary.md",
+    "show/production/wielder/parity-round-2/telemetry-live-proof.md",
+    "show/production/wielder/wielder/brain.py",
+    "show/production/wielder/wielder/browser_seat.py",
+    "show/production/wielder/wielder/chat.py",
+    "show/production/wielder/wielder/cli.py",
+    "show/production/wielder/wielder/code_search.py",
+    "show/production/wielder/wielder/dashboard.py",
+    "show/production/wielder/wielder/desktop.py",
+    "show/production/wielder/wielder/doors.py",
+    "show/production/wielder/wielder/edit_txn.py",
+    "show/production/wielder/wielder/seatpool.py",
+    "show/production/wielder/wielder/skill_import.py",
+    "show/production/wielder/wielder/skills.json",
+    "show/production/wielder/wielder/telemetry.py",
+    "show/production/wielder/wielder/tests/test_brain_seat.py",
+    "show/production/wielder/wielder/tests/test_browser_seat.py",
+    "show/production/wielder/wielder/tests/test_code_search.py",
+    "show/production/wielder/wielder/tests/test_compaction_hydration.py",
+    "show/production/wielder/wielder/tests/test_desktop_anchor.py",
+    "show/production/wielder/wielder/tests/test_edit_txn.py",
+    "show/production/wielder/wielder/tests/test_interface_upgrades.py",
+    "show/production/wielder/wielder/tests/test_seat_integration.py",
+    "show/production/wielder/wielder/tests/test_seatpool.py",
+    "show/production/wielder/wielder/tests/test_skill_import.py",
+    "show/production/wielder/wielder/tests/test_telemetry_export.py",
+    "show/production/wielder/wielder/tools.py"
+   ]
+  },
+  "98": {
+   "title": "Restore FREE-STACK-PRODUCTION-NOTES.md (wiped on main) + Avanna authorisation + Rhubarb gap note",
+   "state": "closed",
+   "merged": false,
+   "merge_commit_sha": "9977bc0f",
+   "files": [
+    "docs/FREE-STACK-PRODUCTION-NOTES.md"
+   ]
+  }
+ }
+}

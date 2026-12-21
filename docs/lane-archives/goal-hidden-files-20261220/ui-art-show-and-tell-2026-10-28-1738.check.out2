@@ -1,0 +1,33 @@
+  82 8a334bac True unstable Mobile deployment stack: Termux/adb/APK routes, delegate verdicts, signed phone-seat shell APK
+  80 41ef1d3e True unstable Agents wave: MCP wired first-class (owned protocol core + Wielder server) + ecosystem teardowns
+  79 6a132a77 True unstable Games Wave: id/Valve/Epic/Sega-Capcom/Riot-Blizzard teardowns + native sim-core, content-pack, replay, fighting systems
+  78 ae694d44 True unstable Fuel stack: make our own fuel — map, distillation kit, speculative configs, RAG layer, router spec, BitNet evaluated
+  69 0cb03192 True unstable Fabless Stack — ten-link industry chain map, teardowns, wired configs, smoke record
+  66 d0cc4f3d True unstable Movement system: followers, visible encounters, battle motion (HGSS-first)
+  65 a7cd0679 True unstable Lighting cluster: NVIDIA-adjacent production software (Omniverse + OpenUSD/MaterialX/OCIO) pulled in and wired
+  64 61166d5e True unstable JoJo extension: cut grammar + colorway library (v2 — full palette shifts, owner ruling 2026-10-28)
+  63 7e17a544 True unstable Show dialect use: Syndicate register over the show's presentation furniture (spec + fragment)
+  62 832bef89 True unstable Persona UI dialect: Syndicate register package (teardown, spec, fragment) + landing verification
+  60 9a38a027 None unknown Grok-at-home: owned open-weights seat — serving, training, phone PWA, free-test, Wielder seat
+  52 36e7166c None unknown Grok kit: xAI teardown, capability map, and the xai-grok brain seat wired into Wielder
+  44 27e9e3d6 None unknown Wielder gates: claim proof gate, instruction checker, circle detector, durable journal, repo index (+13 attack tests)
+  38 dd718b0b True unstable Horsepower programme: locked-run kernel v3 + turbo channel fix + preflight channel contract
+  19 37cf99e5 True unstable Docs: AGENTS.md DISC-TO-REPO wording follows repo swap (canonical repo now private standalone)
+  12 b8794163 True unstable Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting 
+  11 6e365451 True unstable Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+  10 40122af0 True unstable Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+  9 ef3e2799 None unknown ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built
+  8 62ba425e None unknown Canon sweep #2 (show): EP02 tablet + sweep record
+  7 7c5566da None unknown show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+  6 8c89efcd False dirty Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — M
+  5 d334b644 False dirty Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders f
+  4 0b3916ef True unstable [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+  3 aa6812a1 None unknown CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+  2 069c23cd True unstable Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+  1 fe884233 True unstable [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)
+OPEN_COUNT 27
+MERGED_PR 86 Data core tidy: species count 49 -> 50 + README coverage to current truth True ['show/production/agent-commons/CLAIMS.md', 'src/data/core/README.md', 'src/data/core/species.json']
+MERGED_PR 87 Goddgachuu design brief: storm-god dragon (concept 1 + pass-2 CURRENT) True ['show/production/agent-commons/CLAIMS.md', 'show/production/agent-commons/TAG-TEAM.md', 'show/production/species-data-system/DESIGN-BRIEF-goddgachuu.md', 'show/production/species-data-system/README.md']
+MERGED_PR 88 Board: close Goddgachuu design-brief claim (PR #87) True ['show/production/agent-commons/CLAIMS.md']
+GH_PAGES_INDEX_JS ['assets/index-hSqu3Sll.js']
+done

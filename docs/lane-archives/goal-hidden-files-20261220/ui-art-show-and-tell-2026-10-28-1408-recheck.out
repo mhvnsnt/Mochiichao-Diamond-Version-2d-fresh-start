@@ -1,0 +1,5 @@
+main head: 95faccf25238ca4bd492f1b5ca1ed1e01534d3c0 2026-10-28T19:09:13Z | Docs: Black 2 migration gap — menu/wallpaper specs, start-screens plan, filled decisions, decision visuals (12 files, ad
+PR #14: state=closed merged=True merged_at=2026-10-28T19:08:46Z merge_commit=d88d13f4 title=Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line)
+PR #20: state=closed merged=True merged_at=2026-10-28T19:08:54Z merge_commit=4f34bd49 title=Disc-to-repo batch 1: icons (megalochrome, shellguard) + megalochrome ripple VFX
+PR #13: state=closed merged=True merged_at=2026-10-28T19:08:33Z merge_commit=ad8eebdd title=Lint fix: binary-woods placeName apostrophe in places.ts (1 line)
+open count now: 16 numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19, 38, 44, 52]
