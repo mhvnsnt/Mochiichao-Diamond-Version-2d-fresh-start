@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/sprite-art-check-20261107-1516.py", line 47, in <module>
+    "open_prs": sorted(p["number"] for p in prs),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/sprite-art-check-20261107-1516.py", line 47, in <genexpr>
+    "open_prs": sorted(p["number"] for p in prs),
+                       ~^^^^^^^^^^
+TypeError: string indices must be integers, not 'str'

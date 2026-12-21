@@ -1,0 +1,73 @@
+{
+ "run": "2026-11-05 02:56 CST",
+ "previous_main": "52e62d0c89ff118e178a980e4b030a877804009a",
+ "main": "942f849b58178447c96770aff70c1840479cb9c9",
+ "main_message": "Merge pull request #310 from mhvnsnt/feature/gapfill-s14slice213-20261105",
+ "main_advanced": true,
+ "merges_since_watermark": [
+  {
+   "pr": 309,
+   "merge_sha": "1f471ea64e01",
+   "merged_at": "2026-11-05T07:58:36Z",
+   "title": "gap-fill S14 slice 212: garden outing bundle + garden-form reading",
+   "files": [
+    "src/lib/s14slice212.ts",
+    "src/lib/s14slice212.test.ts"
+   ],
+   "additions": 9535,
+   "deletions": 0
+  },
+  {
+   "pr": 310,
+   "merge_sha": "942f849b5817",
+   "merged_at": "2026-11-05T08:30:24Z",
+   "title": "gap-fill S14 slice 213: garden outing bundle + ring-capture-chance reading",
+   "files": [
+    "src/lib/s14slice213.ts",
+    "src/lib/s14slice213.test.ts"
+   ],
+   "additions": 9571,
+   "deletions": 0
+  }
+ ],
+ "merges_touch_sprite_art": false,
+ "open_pr_count": 13,
+ "open_pr_set": [
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  223
+ ],
+ "bake_counts": {
+  "sheets_rigged_renders_dorowani": 27,
+  "sheets_rigged_renders_gabu": 31,
+  "v2_proof_files": 67,
+  "bake_png_recursive": 534
+ },
+ "lane_sources": {
+  "lane_log": "2026-10-27 14:19, unchanged",
+  "v2_verification": "2026-10-27 06:19, unchanged",
+  "coordinator": "2026-10-26 08:37, unchanged"
+ },
+ "new_files_since_0136_watermark": 0,
+ "active_workers": 0,
+ "blender_running": false,
+ "decision": "No Sprite Art lane progress since 01:56 watermark and no lane message warranted. Lane sources, bake counts (27/31/67/534), open PR set [47-58,223] unchanged; 0 new files in sprite-art/sprites-bake. Main advanced 52e62d0c -> 942f849b via PR #309 (merge 1f471ea64e01, 01:58 CST) + #310 (merge 942f849b5817, 02:30 CST), both gap-fill S14 code slices (src/lib only, 0 sprite-art files). Correction found, not a landing: reaperdile walk-manifest fix is already on main (fixed blob 1c9bd197, 11/11 files), closing the stale Oct-26 owed item; no continuation spawned.",
+ "reaperdile_fix": {
+  "status": "CLOSED \u2014 already on main (stale owed item, not a new landing)",
+  "evidence": "sprite-art/walk-frames/reaperdile/ on main (942f849b): 11 files incl. reaperdile.walk.json blob 1c9bd197 (exact fixed blob from d3fca7bcd0); references _clean, no _clean_clean; up_0_clean + up_1_clean PNGs present; walk-frames dirs on main 51",
+  "landed_via": "history rebuild commit 856a9fb4 (cleaned tree, Oct 29/30), not a PR in this window",
+  "coordinator_checkpoint_stale": "CHECKPOINT-COORDINATOR.md still lists reaperdile as EXCLUDED/OWED from PR #91/#94 (2026-10-26); that is now outdated"
+ },
+ "continuation_spawned": false,
+ "continuation_reason": "Candidate owed item (reaperdile _clean_clean fix) verified already on main, so no continuation needed; remaining owed items are decision-gated (Phase A gate definition) or long-window verification (title spot check), per prior runs' standing call"
+}

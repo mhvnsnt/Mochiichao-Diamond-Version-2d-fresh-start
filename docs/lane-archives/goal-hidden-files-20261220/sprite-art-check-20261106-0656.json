@@ -1,0 +1,29 @@
+{
+ "checked_at": "2026-11-06T06:56:32-06:00",
+ "main_head": "fe0384f4",
+ "main_head_msg": "Merge pull request #361 from mhvnsnt/feature/gapfill-s14slice263-20261106",
+ "main_changed_since_last_run": false,
+ "open_prs_count": 16,
+ "pr362": {
+  "number": 362,
+  "title": "Sprite Art: Dorowani #147 + Gabu #148 Blender bake v2 sheets",
+  "state": "open",
+  "merged_at": null,
+  "mergeable": true,
+  "mergeable_state": "clean",
+  "updated_at": "2026-11-06T12:32:28Z",
+  "note": "Opened by prior run's continuation (agent b8ec6a46, completed ~06:46 CST, gate green, not merged). No change since 06:46 check."
+ },
+ "bake_renders": {
+  "dorowani": "27/27",
+  "gabu": "31/31"
+ },
+ "blender_running": false,
+ "active_workers": [],
+ "new_files_since_last_run": [],
+ "lane_log_mtime": "2026-10-27 14:19:56 UTC",
+ "coordinator_checkpoint_mtime": "2026-10-26 08:37:30 UTC",
+ "v2_verification_checkpoint_mtime": "2026-10-27 06:19:11 UTC",
+ "new_since_last_run": false,
+ "next_owed": "Merge PR #362 (gate green, mergeable clean). 1st consecutive run with no progress on it since it opened; per body rule, continuation spawns only after 2+ consecutive runs with no worker and no progress \u2014 do NOT spawn yet; re-check next run."
+}

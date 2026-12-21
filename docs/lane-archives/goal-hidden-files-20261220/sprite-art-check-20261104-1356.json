@@ -1,0 +1,127 @@
+{
+ "main": "bbc34d5616cdb67d84c4b257c5e36c684b9a0fac",
+ "main_commit_date": "2026-11-04T19:35:01Z",
+ "repo_private": false,
+ "repo_fork": false,
+ "recent_commits": [
+  [
+   "bbc34d5616cdb67d84c4b257c5e36c684b9a0fac",
+   "2026-11-04T19:35:01Z",
+   "Merge pull request #284 from mhvnsnt/feature/gapfill-s14slice187-20261104"
+  ],
+  [
+   "feb25141c24c08a15f59fd5ca94f9ed308e6a40c",
+   "2026-11-04T19:34:55Z",
+   "gap-fill S14 slice 187: garden outing bundle + movements for creature"
+  ],
+  [
+   "8bf9cfc99f7328963e72c609b2d0e97afd687e79",
+   "2026-11-04T19:02:23Z",
+   "Merge pull request #283 from mhvnsnt/feature/gapfill-s14slice186-20261104"
+  ],
+  [
+   "48f1bf49a49d698ea53189a97d28b37670dcadbc",
+   "2026-11-04T19:02:15Z",
+   "gap-fill S14 slice 186: garden outing bundle + observations for creature"
+  ],
+  [
+   "bff309c67760b39eef168862f3a5b6b1dd06b729",
+   "2026-11-04T18:33:23Z",
+   "Merge pull request #282 from mhvnsnt/feature/gapfill-s14slice185-20261104"
+  ]
+ ],
+ "open_prs": [
+  [
+   223,
+   "Day/night per-menu variant table (additive only, no wiring, locked default exempt)",
+   "bc6a5fb3e8e57b9e7293745869f1fbb2238391cd"
+  ],
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "3064b29176bebb0a612312b986125bceee0c38e3"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core",
+   "0f518cf6584fa68b162f841b405bfb12726ad44f"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)",
+   "6dfecf3d12e6242a20e1e0405858132934662315"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table",
+   "3353b19fdb597a057de73e981bbf6fe1f592d67a"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "108020040340828d21ed2db9e88764c968df14c2"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core",
+   "c0e0d1a07e9d77e3d513e36f2d926a98047f5792"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "87d79d643353cbe58f5958cddf9ceb130b4907ab"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema",
+   "a0dabe929f60b5d6877fe172eefb46344a4639b2"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "a199b1d1bd21a93e7bd6b8894fab8287222db241"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "b9073460b65e126251069cf345acea037ad9fecc"
+  ]
+ ],
+ "closed_recent": [
+  [
+   284,
+   "2026-11-04T19:35:02Z",
+   "gap-fill S14 slice 187: garden outing bundle + movements for creature"
+  ],
+  [
+   283,
+   "2026-11-04T19:02:24Z",
+   "gap-fill S14 slice 186: garden outing bundle + observations for creature"
+  ],
+  [
+   282,
+   "2026-11-04T18:33:24Z",
+   "gap-fill S14 slice 185: garden outing bundle + all residents"
+  ],
+  [
+   281,
+   "2026-11-04T18:06:50Z",
+   "gap-fill S14 slice 184: garden outing bundle + home of"
+  ],
+  [
+   280,
+   "2026-11-04T17:30:33Z",
+   "gap-fill S14 slice 183: garden outing bundle + residents in habitat"
+  ]
+ ]
+}

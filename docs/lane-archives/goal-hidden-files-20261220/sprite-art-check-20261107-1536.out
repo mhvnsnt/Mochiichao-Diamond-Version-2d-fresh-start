@@ -1,0 +1,48 @@
+{
+  "run": "2026-11-07 15:36 CST",
+  "main_head": "426294ac1084c15ea4f59093632f231d4e9b066d",
+  "main_head_short": "426294ac1084",
+  "main_last_commit": "Merge pull request #381 from mhvnsnt/feature/gapfill-s14slice281-20261107",
+  "main_last_commit_date": "2026-11-07T21:31:52Z",
+  "recent_commits": [
+    "426294ac1084 Merge pull request #381 from mhvnsnt/feature/gapfill-s14slice281-20261107",
+    "d0428755aa2b gap-fill S14 slice 281: garden outing bundle + residents-in-zone reading",
+    "01d83fa80f8c Merge pull request #380 from mhvnsnt/feature/gapfill-s14slice280-20261107",
+    "4c981027ab84 gap-fill S14 slice 280: garden outing bundle + arrival-for-creature reading",
+    "2b35d1748afa Merge pull request #379 from mhvnsnt/feature/gapfill-s14slice279-20261107"
+  ],
+  "open_prs_count": 15,
+  "open_prs": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    223,
+    312,
+    363
+  ],
+  "bake_counts": {
+    "v2_proof_files": 67,
+    "renders_v2_dorowani": 22,
+    "renders_v2_gabu": 22,
+    "sheets_v2_dorowani": 28,
+    "sheets_v2_gabu": 28,
+    "sheets_rigged_dorowani_renders": 27,
+    "sheets_rigged_gabu_renders": 31,
+    "sprites_bake_pngs": 534
+  },
+  "checkpoint_mtimes": {
+    "sprite-art-lane-log.md": "2026-11-06 13:10:00.832055624 +0000",
+    "CHECKPOINT-COORDINATOR.md": "2026-10-26 08:37:30.047778693 +0000",
+    "CHECKPOINT-V2-VERIFICATION.md": "2026-10-27 06:19:11.273113743 +0000"
+  },
+  "new_files_since_1526": []
+}

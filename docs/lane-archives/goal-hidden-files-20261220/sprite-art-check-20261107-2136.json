@@ -1,0 +1,22 @@
+{
+ "run": "2026-11-07 21:36 CST",
+ "previous_main_head": "b93c101d26a6a230cc2bab89de47a85d3ac4b33b",
+ "main_head": "415d15a5e6c2eaa8a8b81c210418cc0ee78e5f02",
+ "changed": false,
+ "merged_since_last_run": ["#384 Garden gap-fill S14 slice 284"],
+ "merged_sprite_art_files": 0,
+ "compare_total_commits": 2,
+ "compare_files": ["src/lib/s14slice284.ts", "src/lib/s14slice284.test.ts"],
+ "open_prs": 13,
+ "open_pr_list": [47,48,49,50,51,52,53,54,55,56,57,58,312],
+ "new_files_since_watermark": 0,
+ "sprites_bake_pngs": 534,
+ "v2_proof": 67,
+ "sheets_v2_dorowani": 28,
+ "sheets_v2_gabu": 28,
+ "sheets_rigged_dorowani": 27,
+ "sheets_rigged_gabu": 31,
+ "blender_running": false,
+ "sprite_art_workers_active": false,
+ "note": "Main advanced b93c101d -> 415d15a5 via PR #384 (Garden gap-fill S14 slice 284, 2 commits, 2 files: src/lib/s14slice284.ts + test); zero Sprite Art files. Open PRs 13, same set, none Sprite Art. Lane sources unchanged; 0 new files in sprite-art/ or sprites-bake/ since 2026-11-07 20:16 watermark. Bake counts unchanged. No Blender running, no active Sprite Art worker, no continuation spawned - owed items remain Mars-decision-gated under show-first. No lane message sent."
+}

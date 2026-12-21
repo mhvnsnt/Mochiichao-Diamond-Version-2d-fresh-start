@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/sprite-art-check-20261107-1606.py", line 47, in <module>
+    "recent_commits": [c["sha"][:12] + " " + c["commit"]["message"].splitlines()[0][:100] for c in recent],
+                       ~^^^^^^^
+TypeError: string indices must be integers, not 'str'

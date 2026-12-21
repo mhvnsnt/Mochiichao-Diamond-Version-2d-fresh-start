@@ -1,0 +1,21 @@
+MAIN: 803cb12b3fc12aad8b62b1ce1a6aaa9c41303081 Merge pull request #324 from mhvnsnt/feature/gapfill-s14slice226-20261105
+
+gap-fill S14 slice 226: garden outing bundle + bio fill for species
+REPO private: False fork: False default: main has_pages: False
+PAGES: {'error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+OPEN PRs: 14
+  312 Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05) | mergeable_state: None | head: 708e1e8f | base: main
+  223 Day/night per-menu variant table (additive only, no wiring, locked default exempt) | mergeable_state: None | head: bc6a5fb3 | base: main
+  58 teardown-top10: programme ledger (10 teardown repos + wiring index) | mergeable_state: None | head: 3064b291 | base: main
+  57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves | mergeable_state: None | head: ea12ce75 | base: main
+  56 teardown-bw2 T-B4: Habitat List derivation core | mergeable_state: None | head: 0f518cf6 | base: main
+  55 teardown-fallout: companion affinity fragment (patterns only) | mergeable_state: None | head: 6dfecf3d | base: main
+  54 teardown-yakuza PR-Y3: civic help effects table | mergeable_state: None | head: 3353b19f | base: main
+  53 teardown-persona5 PR-P1+P3: register types/data + schedules schema | mergeable_state: None | head: 10802004 | base: main
+  52 teardown-spore T1/T2: part grammar + derivation core | mergeable_state: None | head: c0e0d1a0 | base: main
+  51 teardown-shadow-of-war N1/N2: rivalry module + trait schema | mergeable_state: None | head: 87d79d64 | base: main
+  50 teardown-hgss T-H1: follower mood + findState on individual schema | mergeable_state: None | head: a0dabe92 | base: main
+  49 records: battle-payoff lane records (audit, spec, in-game proof) | mergeable_state: None | head: a199b1d1 | base: main
+  48 stage: 3D world full-tree snapshot — composition order 2 of 2 | mergeable_state: None | head: 3ac3cf87 | base: main
+  47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 | mergeable_state: None | head: b9073460 | base: main
+written check json
