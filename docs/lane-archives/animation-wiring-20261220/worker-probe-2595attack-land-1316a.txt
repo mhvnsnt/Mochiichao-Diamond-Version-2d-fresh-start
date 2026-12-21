@@ -1,0 +1,3 @@
+[WORKER PROBE animw-2595attack-land-1316a] lane-home create OK
+[WORKER PROBE animw-2595attack-land-1316a] append line 2 — lane-home append OK
+[WORKER PROBE animw-2595attack-land-1316a] end-of-run append — land written, btime re-check follows

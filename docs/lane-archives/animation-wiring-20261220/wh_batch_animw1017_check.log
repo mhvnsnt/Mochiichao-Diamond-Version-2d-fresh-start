@@ -1,0 +1,57 @@
+mhvnsnt/western-heart/anims/show/cape-jones: 13 entries
+mhvnsnt/western-heart/assets/free-pull-1/cmu-mocap/fighting: 16 entries
+mhvnsnt/western-heart/game/assets/anim/oss/community: 11 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-cmu: 15 entries
+mhvnsnt/cape-jones/3d-assets/animation/mocap-sit: 2 entries
+mhvnsnt/AshLane-prototype/public/motion/ual: 5 entries
+saved: /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batchanimw1017_land_fresh_upstream.json
+ALL 6 DIRS IDENTICAL vs animw2257
+ERRORS: none
+HEAD: {
+  "head_sha": "7e86d9a68d2276e92e913f44751c9e798619c0b8",
+  "head_message": "Merge pull request #1878 from mhvnsnt/feat/t7-chain-arm-breaker-20261204\n\nPantera King T7 chain throws (Arm Breaker chain). Deletion check done by Muse 2026-12-05: 53 files, ZERO files removed \u2014 the 12 deleted lines are inside this PR's own regenerated data/code files (graph.reactions.json, pairs.json, pantera.json, fighter.js, t7-throw-clips.js). All 15 checks green, mergeable clean.",
+  "head_date": "2026-12-05T15:49:43Z",
+  "open_prs": [
+    182,
+    377,
+    706,
+    713,
+    714,
+    826,
+    875,
+    908,
+    970,
+    1057,
+    1072,
+    1073,
+    1090,
+    1525,
+    1526,
+    1527,
+    1569,
+    1600,
+    1678,
+    1696,
+    1701,
+    1702,
+    1714,
+    1762,
+    1796,
+    1797,
+    1798,
+    1817,
+    1818,
+    1820,
+    1835,
+    1837,
+    1851,
+    1861,
+    1881,
+    1885,
+    1886,
+    1887,
+    1888
+  ],
+  "open_pr_count": 39
+}
+saved: /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/wh_batchanimw1017_head_prs.json

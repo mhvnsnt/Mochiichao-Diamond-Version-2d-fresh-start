@@ -1,0 +1,3 @@
+[WORKER PROBE animw-2596dance-1317a] create line 1 — lane-home create OK
+[WORKER PROBE animw-2596dance-1317a] append line 2 — lane-home append OK
+[WORKER PROBE animw-2596dance-1317a] end-of-run append — check-only written, btime re-check follows

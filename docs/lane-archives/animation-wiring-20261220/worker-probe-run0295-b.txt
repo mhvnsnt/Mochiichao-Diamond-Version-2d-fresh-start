@@ -1,0 +1,2 @@
+worker-probe-run0295-b create 2026-12-05 03:25 CST batch2856 GUARD
+worker-probe-run0295-b append line2
