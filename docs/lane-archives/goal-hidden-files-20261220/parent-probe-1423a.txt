@@ -1,0 +1,2 @@
+[1423a] parent probe create 14:23 CST event-36 clearance check
+[1423a] append line 1

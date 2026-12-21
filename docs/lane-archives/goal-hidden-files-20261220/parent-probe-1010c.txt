@@ -1,0 +1,2 @@
+parent probe 1010c create ~10:11 CST — event-13 clearance re-check
+parent probe 1010c append ~10:11 CST — tail-verify line

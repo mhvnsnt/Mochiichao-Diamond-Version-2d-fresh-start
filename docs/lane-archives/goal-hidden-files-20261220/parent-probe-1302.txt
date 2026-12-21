@@ -1,0 +1,3 @@
+parent bulk probe quota check 2026-11-14 00:39 CST
+100 MiB dd + fsync: 0.72 s, 145 MB/s — PASS; bulk window open right after attempt 21 failed
+Small writes: probes 1295-1301 all full-OK; 1294 stands as a flap

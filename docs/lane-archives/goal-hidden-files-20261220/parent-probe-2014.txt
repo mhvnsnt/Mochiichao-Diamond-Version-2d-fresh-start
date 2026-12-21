@@ -1,0 +1,2 @@
+[PARENT PROBE 2014] 0230 CST clearance holding check
+append verify 0230

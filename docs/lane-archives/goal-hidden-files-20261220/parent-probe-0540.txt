@@ -1,0 +1,1 @@
+[PARENT PROBE 0540] 0540 CST clearance-confirm check after 05:35 worker reboot claim

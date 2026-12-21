@@ -1,0 +1,2 @@
+gate probe 2026-11-20 ~19:45 CST parent 1945c hidden_files create
+gate probe 2026-11-20 ~19:45 CST parent 1945c hidden_files append

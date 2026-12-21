@@ -1,0 +1,2 @@
+[1214a] hidden_files gate probe 2
+[1214a] append hidden_files

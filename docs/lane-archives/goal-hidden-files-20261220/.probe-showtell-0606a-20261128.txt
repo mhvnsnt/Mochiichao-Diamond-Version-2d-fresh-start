@@ -1,0 +1,2 @@
+showtell 0606a probe line1
+showtell 0606a probe line2

@@ -1,0 +1,2 @@
+[PROBE 0900a] 0900 CST post-clearance HOLDING check home-root
+[PROBE 0900a] append ok

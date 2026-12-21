@@ -1,0 +1,2 @@
+parent probe quota check 2026-11-14 00:27 CST
+100 MiB dd + fsync: 1.32 s, 79.7 MB/s — PASS (slower than 0.82 s probes, but completed); bulk window open right after attempt 15 failed

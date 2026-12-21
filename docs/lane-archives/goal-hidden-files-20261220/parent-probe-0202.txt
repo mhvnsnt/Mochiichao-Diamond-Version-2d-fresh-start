@@ -1,0 +1,1 @@
+[PARENT PROBE 0202] 0202 CST clearance-hold check after 02:00 status

@@ -1,0 +1,2 @@
+parent probe 0600a create
+append line

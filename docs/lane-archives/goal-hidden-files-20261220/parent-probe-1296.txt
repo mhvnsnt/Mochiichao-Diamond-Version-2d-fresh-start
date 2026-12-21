@@ -1,0 +1,3 @@
+parent bulk probe quota check 2026-11-14 00:32 CST
+100 MiB dd + fsync: 0.53 s, 199 MB/s — PASS, fastest yet; bulk window open right after attempt 17 failed
+NOTE: small writes flapping (parent small-writes probe 1294 failed ~00:29; 1296 passed ~00:31; MEMORY append failed EDQUOT ~00:31:20, retried OK)

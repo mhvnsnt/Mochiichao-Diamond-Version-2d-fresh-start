@@ -1,0 +1,2 @@
+[PARENT PROBE 0642a] 0642 CST clearance-hold check
+[PARENT PROBE 0642a append] 0642 CST

@@ -1,0 +1,768 @@
+[PARENT PROBE 0051] 0051 CST clearance-holding check
+[2712] append 2026-11-18 ~00:52 CST
+[MARKER 2712] 2026-11-18 ~00:52 CST: parent-probe-1825.txt was REPLACED at 00:52:03 (new inode, Birth 06:52:03 UTC) by the parallel-parent 0051 probe script - prior content LOST (was 31,572 B, tail ended [2711] ~00:31). NOT a quota event: home writes work, uptime 42 min, no reboot. Substance survives in HF/run-log-20261117-2664-clearance-parent.md + goal entries + daily log + MEMORY.md. Probe scripts must APPEND to this file, never replace it.
+[0055] 2026-11-18 ~00:55 CST post-reboot-15 gate probe (boot 06:54:59 UTC)
+[PARENT PROBE 0100] 0100 CST post-reboot-#15 check
+[2713] append 2026-11-18 ~01:01 CST
+[0101] append 2026-11-18 ~01:01 CST
+[PARENT PROBE 0105] 0105 CST reboot-#15-holding check
+[2714] append 2026-11-18 ~01:06 CST
+[0106] 2026-11-18 01:06 CST gate probe OK
+[PARENT PROBE 0113] 0113 CST reboot-#15-holding check
+[2715] append 2026-11-18 ~01:14 CST
+[2716] append 2026-11-18 ~01:21 CST
+[PARENT PROBE 0120] 0120 CST reboot-#15-holding check
+[2717] append 2026-11-18 ~01:27 CST
+[PARENT PROBE 0126] 0126 CST reboot-#15-holding check
+[2718] append 2026-11-18 ~01:28 CST
+[PARENT PROBE 0132] 0132 CST reboot-#15-holding + wrong-repo-correction check
+[2719] append 2026-11-18 ~01:33 CST
+[2720] append 2026-11-18 ~01:36 CST
+[PARENT PROBE 0134] 0134 CST reboot-#15-holding check
+[2721] append 2026-11-18 ~01:38 CST
+[PARENT PROBE 0137] 0137 CST reboot-#15-holding check
+[PARENT PROBE 0149] 0149 CST reboot-#15-holding check
+[2722] append 2026-11-18 ~01:50 CST
+[2723] append 2026-11-18 ~01:53 CST
+[PARENT PROBE 0152] 0152 CST reboot-#15-holding check
+[2724] append 2026-11-18 ~02:03 CST
+[PARENT PROBE 0202] 0202 CST reboot-#15-holding check
+[PARENT PROBE 0206] 0206 CST reboot-#15-holding check
+[2725] append 2026-11-18 ~02:07 CST
+[2726] append 2026-11-18 ~02:14 CST
+[PARENT PROBE 0213] 0213 CST post-reboot-#16 check
+[2727] append 2026-11-18 ~02:18 CST
+[PARENT PROBE 0217] 0217 CST reboot-#16-holding check
+[PARENT PROBE 0229] 0229 CST reboot-#16-holding check
+[2728] append 2026-11-18 ~02:30 CST
+[2729] append 2026-11-18 ~02:35 CST
+[PARENT PROBE 0234] 0234 CST reboot-#16-holding check
+[2730] append 2026-11-18 ~02:36 CST
+[PARENT PROBE 0255] 0255 CST event-22 ongoing check
+[PARENT PROBE 0256] 0256 CST event-22 SPLIT retest
+[PARENT PROBE 0257] 0257 CST event-22 narrowing check
+[2737] append 2026-11-18 ~02:57 CST
+[2761] append 2026-11-18 ~04:16 CST
+[2762] append 2026-11-18 ~04:17 CST
+[PARENT PROBE 0416] 0416 CST event-22 clearance gate check
+[PARENT PROBE 0417] 0417 CST event-22 clearance gate check 2
+[PARENT PROBE 0418] 0418 CST post-clearance holding check
+[2763] append 2026-11-18 ~04:20 CST
+[2764] append 2026-11-18 ~04:21 CST
+[2765] append 2026-11-18 ~04:22 CST
+[2766] append 2026-11-18 ~04:23 CST
+[PARENT PROBE 0422] 0422 CST post-clearance holding check
+[2767] append 2026-11-18 ~04:24 CST
+[2768] append 2026-11-18 ~04:27 CST
+[2769] append 2026-11-18 ~04:28 CST
+[PARENT PROBE 0427] 0427 CST post-clearance holding check
+[2770] append 2026-11-18 ~04:33 CST
+[PARENT PROBE 0432] 0432 CST post-clearance holding check
+[2771] append 2026-11-18 ~04:34 CST
+[2772] append 2026-11-18 ~04:39 CST
+[2773] append 2026-11-18 ~04:42 CST
+[2774] append 2026-11-18 ~04:43 CST
+[PARENT PROBE 0442] 0442 CST post-clearance holding check
+[2775] append 2026-11-18 ~04:47 CST
+[2776] append 2026-11-18 ~04:48 CST
+[PARENT PROBE 0447] 0447 CST post-clearance holding check
+[PARENT PROBE 0628] 0628 CST event-23 ongoing-confirm check
+[PARENT PROBE 0829] 0829 CST event-23 ongoing-confirm check
+[0826c sprite-art append test 08:26 CST]
+[PARENT PROBE 0830] 0830 CST event-23 CLEARANCE-CONFIRM check
+[PARENT PROBE 0836] 0836 CST post-clearance HOLDING check
+[0836c sprite-art append test 08:36 CST]
+[PARENT PROBE 0840] 0840 CST post-clearance HOLDING check
+[2841] append 2026-11-18 ~08:43 CST event-23 clearance-gate check
+[2842] append 2026-11-18 ~08:44 CST event-23 clearance-gate check 2nd pair
+[2843] append 2026-11-18 ~08:48 CST clearance-holding check
+[0846c sprite-art append test 08:46 CST]
+[PARENT PROBE 0848] 0848 CST post-clearance HOLDING check
+[2844] append 2026-11-18 ~08:51 CST clearance-holding check
+[PARENT PROBE 0851] 0851 CST post-clearance HOLDING check
+[2845] append 2026-11-18 ~08:58 CST clearance-holding check
+[PARENT PROBE 0857] 0857 CST post-clearance HOLDING check
+[PARENT PROBE 0900] 0900 CST post-clearance HOLDING check
+[2846] append 2026-11-18 ~09:02 CST clearance-holding check
+[PARENT PROBE 0904] 0904 CST post-clearance HOLDING check
+[2847] append 2026-11-18 ~09:08 CST clearance-holding check
+[PARENT PROBE 0907] 0907 CST post-clearance HOLDING check
+[PARENT PROBE 0910] 2026-11-18T15:12:10Z append
+[2848] append 2026-11-18 ~09:14 CST clearance-holding check
+[PARENT PROBE 0913] 0913 CST post-clearance HOLDING check
+[2849] append 2026-11-18 ~09:18 CST clearance-holding check
+[2870] append 2026-11-18 ~10:30 CST event-24 block persistence check
+[1026c sprite-art append test 10:30 CST post-reboot20]
+[2871] append 2026-11-18 ~10:31 CST event-24 clearance gate second pair
+[1026c sprite-art append test 10:26 CST]
+[2872] append 2026-11-18 ~10:33 CST event-24 clearance holding check
+[PARENT PROBE 1032] 1032 CST event-24 clearance check 1825
+[PARENT PROBE 1033] 1033 CST event-24 clearance gate 2nd 1825
+[2873] append 2026-11-18 ~10:35 CST event-24 clearance holding check
+[PARENT PROBE 1035] 1035 CST event-24 clearance holding 1825
+[1036c sprite-art append test 10:26 CST]
+[2874] append 2026-11-18 ~10:38 CST event-24 clearance holding check
+[PARENT PROBE 1038] 1038 CST event-24 clearance holding 1825
+[2875] append 2026-11-18 ~10:40 CST event-24 clearance holding check
+[2876] append 2026-11-18 ~10:42 CST event-24 clearance holding check
+[PARENT PROBE 1041] 1041 CST event-24 clearance holding 1825
+[2877] append 2026-11-18 ~10:43 CST event-24 clearance holding check
+[2878] append 2026-11-18 ~10:44 CST event-24 clearance holding check
+[2879] append 2026-11-18 ~10:45 CST event-24 clearance holding check
+[PARENT PROBE 1044] 1044 CST event-24 clearance holding 1825
+[2880] append 2026-11-18 ~10:48 CST event-24 clearance holding check
+[1046c sprite-art append test 10:36 CST]
+[PARENT PROBE 1047] 1047 CST event-24 clearance holding 1825
+[2881] append 2026-11-18 ~10:49 CST event-24 clearance holding check
+[2882] append 2026-11-18 ~10:52 CST event-24 clearance holding check
+[PARENT PROBE 1052] 1052 CST event-24 clearance holding 1825
+[2883] append 2026-11-18 ~10:54 CST event-24 clearance holding check
+[1056c sprite-art append test 10:56 CST]
+[2884] append 2026-11-18 ~11:00 CST event-24 clearance holding check
+[2885] append 2026-11-18 ~11:00 CST event-24 clearance holding re-check after 2884 split
+[1116c sprite-art append test 11:16 CST]
+[1146c sprite-art append test 11:46 CST]
+[2903] append 2026-11-18 ~11:49 CST event-25 collapse persistence check
+[2904] append 2026-11-18 ~11:49 CST event-25 narrowing confirmation
+[1146c sprite-art append test 11:46 CST]
+[2905] append 2026-11-18 ~11:52 CST event-25 narrowing holding check
+[2923] append 2026-11-18 ~12:34 CST event-25 clearance gate check
+[2924] append 2026-11-18 ~12:34 CST event-25 clearance gate check
+[2925] append 2026-11-18 ~12:36 CST event-25 clearance holding check
+[PARENT PROBE 1227] parent probe quota check 1227
+[PARENT PROBE 1228] parent probe quota check 1228
+[2926] append 2026-11-18 ~12:38 CST event-25 clearance holding check
+[1236c sprite-art append test 12:36 CST]
+[2927] append 2026-11-18 ~12:39 CST event-25 clearance holding check
+[PARENT PROBE 1240] parent probe quota check 1240
+[PARENT PROBE 1243] parent probe quota check 1243
+[2928] append 2026-11-18 ~12:48 CST event-25 clearance holding check
+[PARENT PROBE 1249] parent probe quota check 1249
+[2929] append 2026-11-18 ~12:52 CST event-25 clearance holding check
+[2930] append 2026-11-18 ~12:56 CST event-25 clearance holding check
+[PARENT PROBE 1256] parent probe quota check 1256
+sprite-art show-and-tell probe 1419c append existing parent-probe-1825 2026-11-18 14:19 CST
+[PARENT PROBE 1430] parent probe quota check 1430
+[PARENT PROBE 1431] parent probe quota check 1431
+[2951] append 2026-11-18 ~14:33 CST event-26 block persistence check
+[2952] append 2026-11-18 ~14:33 CST event-26 clearance gate pair 2
+[PARENT PROBE 1432] parent probe quota check 1432
+[PARENT PROBE 1435] parent probe quota check 1435
+[2953] append 2026-11-18 ~14:37 CST post-clearance holding check
+[PARENT PROBE 1440] parent probe quota check 1440
+[2954] append 2026-11-18 ~14:40 CST post-clearance holding check
+[2955] append 2026-11-18 ~14:41 CST post-clearance holding check
+[2956] append 2026-11-18 ~14:42 CST post-clearance holding check
+[PARENT PROBE 1445] parent probe quota check 1445
+[2957] append 2026-11-18 ~14:43 CST post-clearance holding check
+[PARENT PROBE 1450] parent probe quota check 1450
+[2958] append 2026-11-18 ~14:45 CST post-clearance holding check
+[2959] append 2026-11-18 ~14:48 CST post-clearance holding check
+[PARENT PROBE 1455] parent probe quota check 1455
+[2960] append 2026-11-18 ~14:50 CST post-clearance holding check
+[PARENT PROBE 1500] parent probe quota check 1500
+[2961] append 2026-11-18 ~14:51 CST post-clearance holding check
+[2962] append 2026-11-18 ~14:53 CST post-clearance holding check
+[PARENT PROBE 1505] parent probe quota check 1505
+[2963] append 2026-11-18 ~14:54 CST post-clearance holding check
+[2964] append 2026-11-18 ~14:55 CST narrowing confirmation
+[1626e sprite-art append test 16:31 CST]
+[2991] append 2026-11-18 ~16:36 CST event-27 clearance gate pair 1
+[2992] append 2026-11-18 ~16:36 CST event-27 clearance gate pair 2
+[PARENT PROBE 1635] parent probe quota check 1635
+[1636] append 2026-11-18 ~16:37 CST 1635-run post-event27 gate
+[1636c sprite-art append test 12:36 CST]
+[PARENT PROBE 1640] parent probe quota check 1640
+[2993] append 2026-11-18 ~16:39 CST event-27 clearance holding check
+[2994] append 2026-11-18 ~16:40 CST event-27 clearance holding check
+[2995] append 2026-11-18 ~16:41 CST event-27 clearance holding check
+[PARENT PROBE 1645] parent probe quota check 1645
+[PARENT PROBE 1650] parent probe quota check 1650
+[2996] append 2026-11-18 ~16:43 CST event-27 clearance holding check
+[2997] append 2026-11-18 ~16:45 CST event-27 clearance holding check
+[2998] append 2026-11-18 ~16:48 CST event-27 clearance holding check
+[1646c sprite-art append test 12:46 CST]
+[PARENT PROBE 1655] parent probe quota check 1655
+[2999] append 2026-11-18 ~16:55 CST event-27 clearance holding check
+[1656c sprite-art append test 16:56 CST]
+[3000] append 2026-11-18 ~17:04 CST event-27 clearance holding check
+[PARENT PROBE 1660] parent probe quota check 1660
+[3001] append 2026-11-18 ~17:05 CST event-27 clearance holding check
+[3002] append 2026-11-18 ~17:06 CST event-27 clearance holding check
+[3003] append 2026-11-18 ~17:07 CST event-27 clearance holding check
+[3004] append 2026-11-18 ~17:07 CST event-27 clearance narrowing? confirmation after 3003 SPLIT
+[1726d 23:27:55]
+[1726c sprite-art append test 16:56 CST]
+[1826c sprite-art append test 18:26 CST]
+[3025] append 2026-11-18 ~18:35 CST event-28 clearance gate
+[3026] append 2026-11-18 ~18:35 CST event-28 clearance gate
+[PARENT PROBE 1755] parent probe quota check 1755
+[PARENT PROBE 1756] parent probe quota check 1756
+[3027] append 2026-11-18 ~18:39 CST event-28 clearance holding check
+[1838c sprite-art append test 18:26 CST]
+[1838c-note] the [1838c] line above was written ~18:38 CST; its "18:26 CST" label is stale (sed carryover from the 1826 script), not a re-date.
+[3028] append 2026-11-18 ~18:41 CST event-28 clearance holding check
+[3029] append 2026-11-18 ~18:43 CST event-28 clearance holding check
+[PARENT PROBE 1760] parent probe quota check 1760
+[PARENT PROBE 1765] parent probe quota check 1765
+[PARENT PROBE 1770] parent probe quota check 1770
+[PARENT PROBE 1775] parent probe quota check 1775
+sprite-art probe 1906b append 2026-11-18 19:06 CST
+[3030] append 2026-11-18 ~19:11 CST event-28 clearance holding check
+[PARENT PROBE 1780] parent probe quota check 1780
+[3031] append 2026-11-18 ~19:16 CST event-28 clearance holding check
+[PARENT PROBE 1785] parent probe quota check 1785
+[3032] append 2026-11-18 ~19:20 CST event-28 clearance holding check
+[3033] append 2026-11-18 ~19:26 CST event-28 clearance holding check
+[PARENT PROBE 1790] parent probe quota check 1790
+[3034] append 2026-11-18 ~19:28 CST event-28 clearance holding check
+[3035] append 2026-11-18 ~19:30 CST event-28 clearance holding check
+[PARENT PROBE 1795] parent probe quota check 1795
+[3036] append 2026-11-18 ~19:33 CST event-28 clearance holding check
+[PARENT PROBE 1800] parent probe quota check 1800
+[3037] append 2026-11-18 ~19:41 CST event-28 clearance holding check
+[3038] append 2026-11-18 ~19:43 CST event-28 clearance holding check
+[3039] append 2026-11-18 ~19:48 CST event-29 gate probe 2440a FULL-FAIL test
+[PARENT PROBE 1830] parent probe quota check 1830
+[PARENT PROBE 1835] parent probe quota check 1835
+[2016c sprite-art append test 20:16 CST]
+[PARENT PROBE 1840] parent probe quota check 1840
+[PARENT PROBE 1845] parent probe quota check 1845
+[3043] append 2026-11-18 ~20:30 CST event-29 block persistence check
+[3044] append 2026-11-18 ~20:31 CST clearance gate pair 2
+[PARENT PROBE 1850] parent probe quota check 1850
+[3045] append 2026-11-18 ~20:38 CST clearance holding check
+[3053] append 2026-11-18 ~20:56 CST event-30 block persistence check
+[2226c sprite-art append test 22:26 CST]
+[PARENT PROBE 1915] parent probe quota check 1915
+[3065] append 2026-11-18 ~22:33 CST event-30 block persistence check
+[PARENT PROBE 1920] parent probe quota check 1920
+[3066] append 2026-11-18 ~22:34 CST event-30 clearance gate pair 2
+[2236c sprite-art append test 22:36 CST]
+[3067] append 2026-11-18 ~22:40 CST event-30 clearance holding check
+[PARENT PROBE 1925] parent probe quota check 1925
+[PARENT PROBE 1930] parent probe quota check 1930
+[3069] append 2026-11-18 ~22:47 CST event-31 persistence check
+[3102] append 2026-11-19 ~00:31 CST event-31 persistence check
+[3103] append 2026-11-19 ~00:32 CST clearance-gate pair 2
+[PARENT PROBE 2085] parent probe quota check 2085
+[PARENT PROBE 2090] parent probe quota check 2090
+[PARENT PROBE 2095] parent probe quota check 2095
+[0026c sprite-art append test 22:36 CST]
+[3104] append 2026-11-19 ~00:35 CST clearance-holding check
+[PARENT PROBE 2100] parent probe quota check 2100
+[PARENT PROBE 2105] parent probe quota check 2105
+[PARENT PROBE 2110] parent probe quota check 2110
+[3105] append 2026-11-19 ~00:40 CST clearance-holding check
+[3106] append 2026-11-19 ~00:41 CST clearance-holding check
+[3107] append 2026-11-19 ~00:42 CST clearance-holding check
+[0036c sprite-art append test 00:40 CST]
+[3108] append 2026-11-19 ~00:44 CST clearance-holding check
+[PARENT PROBE 2115] parent probe quota check 2115
+[3109] append 2026-11-19 ~00:45 CST clearance-holding check
+[3110] append 2026-11-19 ~00:46 CST clearance-holding check
+[PARENT PROBE 2120] parent probe quota check 2120
+[PARENT PROBE 2125] parent probe quota check 2125
+[0046c sprite-art append test 00:46 CST]
+[3111] append 2026-11-19 ~00:48 CST clearance-holding check
+[PARENT PROBE 2130] parent probe quota check 2130
+[3112] append 2026-11-19 ~00:49 CST clearance-holding check
+[PARENT PROBE 2135] parent probe quota check 2135
+[PARENT PROBE 2140] parent probe quota check 2140
+[3113] append 2026-11-19 ~00:52 CST clearance-holding check
+[PARENT PROBE 2145] parent probe quota check 2145
+[PARENT PROBE 2150] parent probe quota check 2150
+[3114] append 2026-11-19 ~00:54 CST clearance-holding check
+[3115] append 2026-11-19 ~00:56 CST clearance-holding check
+[PARENT PROBE 2155] parent probe quota check 2155
+[0056c sprite-art append test 00:56 CST]
+[3116] append 2026-11-19 ~00:57 CST clearance-holding check
+[PARENT PROBE 2160] parent probe quota check 2160
+[3117] append 2026-11-19 ~01:02 CST clearance-holding check
+[PARENT PROBE 2165] parent probe quota check 2165
+[PARENT PROBE 2170] parent probe quota check 2170
+[PARENT PROBE 2175] parent probe quota check 2175
+[3118] append 2026-11-19 ~01:05 CST clearance-holding check
+[3119] append 2026-11-19 ~01:09 CST clearance-holding check
+[PARENT PROBE 2180] parent probe quota check 2180
+[PARENT PROBE 2185] parent probe quota check 2185
+[3120] append 2026-11-19 ~01:10 CST clearance-holding check
+[0110b] 2026-11-19 01:10 CST autonomous-continue gate probe
+[3121] append 2026-11-19 ~01:12 CST clearance-holding check
+[PARENT PROBE 2190] parent probe quota check 2190
+[PARENT PROBE 2195] parent probe quota check 2195
+[PARENT PROBE 2200] parent probe quota check 2200
+[3122] append 2026-11-19 ~01:15 CST clearance-holding check
+[0116c sprite-art append test 01:16 CST]
+[PARENT PROBE 2205] parent probe quota check 2205
+[3123] append 2026-11-19 ~01:18 CST clearance-holding check
+[PARENT PROBE 2210] parent probe quota check 2210
+[3124] append 2026-11-19 ~01:20 CST clearance-holding check
+[3123] 2026-11-19 01:20 CST autonomous-continue probe 3123 FULL-OK (this run)
+[PARENT PROBE 2215] parent probe quota check 2215
+[3125] append 2026-11-19 ~01:22 CST clearance-holding check
+[PARENT PROBE 2220] parent probe quota check 2220
+[PARENT PROBE 2225] parent probe quota check 2225
+[3126] append 2026-11-19 ~01:25 CST clearance-holding check
+[3127] append 2026-11-19 ~02:33 CST post-reboot-28 clearance check
+[0233c sprite-art append test 02:33 CST]
+[3148] append 2026-11-19 ~02:34 CST block-holding check
+[3149] append 2026-11-19 ~02:35 CST clearance gate check
+[PARENT PROBE 2285] parent probe quota check 2285
+[PARENT PROBE 2290] parent probe quota check 2290
+[0236c sprite-art append test 02:36 CST]
+[3150] append 2026-11-19 ~02:42 CST clearance-holding check
+[3151] append 2026-11-19 ~02:44 CST clearance-holding check
+[3152] append 2026-11-19 ~02:46 CST clearance-holding check
+[3153] append 2026-11-19 ~02:47 CST clearance-holding check
+[0246c sprite-art append test 02:46 CST]
+[3154] append 2026-11-19 ~02:48 CST clearance-holding check
+[3155] append 2026-11-19 ~02:49 CST clearance-holding check
+[3156] append 2026-11-19 ~02:50 CST clearance-holding check
+[3158] append 2026-11-19 ~02:56 CST block-persistence check
+[3157-append-test] 08:57:11
+[0256c sprite-art append test 02:56 CST]
+[0256f sprite-art append test 02:57 CST]
+[3162] append test 04:31 CST
+[3161] append 2026-11-19 ~04:31 CST parent probe check
+[3163] append 2026-11-19 ~04:32 CST parent probe check pair 2
+[2305b] parent clearance probe 04:33 CST post-reboot29
+[2306b] parent clearance re-probe 04:34 CST post-reboot29
+[0436c sprite-art append test 04:36 CST]
+[0446c sprite-art append test 04:46 CST]
+[3227] 2026-11-19 ~06:31 CST parent probe
+[3228] 2026-11-19 ~06:32 CST parent probe
+[3229] 2026-11-19 ~06:34 CST parent probe
+[3230] 2026-11-19 ~06:36 CST parent probe
+[0636c sprite-art append test 06:36 CST]
+[2308b] probe 2308b 1825 append test 06:37 CST reboot-30-check
+[2309b] probe 2309b 1825 append test 06:38 CST reboot-30-check second-pair
+[3231] 2026-11-19 ~06:38 CST parent probe
+[3232] 2026-11-19 ~06:41 CST parent probe
+[3233] 2026-11-19 ~06:43 CST parent probe
+[0700b] ui-art re-probe
+[3291] 2026-11-19 ~10:48 CST parent probe
+[3303] 2026-11-19 ~12:05 CST parent probe
+[3304] 2026-11-19 ~12:05 CST parent probe
+[2311b] parent-probe 2026-11-19 12:05 CST reboot-31 gate
+[2312b] parent-probe 2026-11-19 12:06 CST reboot-31 gate pair 2
+[3305] 2026-11-19 ~12:10 CST parent probe
+[3306] 2026-11-19 ~12:12 CST parent probe
+[2313b] parent-probe 2026-11-19 12:13 CST clearance-hold check
+[3307] 2026-11-19 ~12:16 CST parent probe
+[3308] 2026-11-19 ~12:18 CST parent probe
+[2314b] parent-probe 2026-11-19 12:19 CST clearance-hold check
+[1216c sprite-art append test 06:36 CST]
+[3309] 2026-11-19 ~12:20 CST parent probe
+[3310] 2026-11-19 ~12:21 CST parent probe
+[2315b] parent-probe 2026-11-19 12:23 CST clearance-hold check
+[3311] 2026-11-19 ~12:24 CST parent probe
+[3312] 2026-11-19 ~12:28 CST parent probe
+[1226c] append 12:26 CST
+[2316b] parent-probe 2026-11-19 12:28 CST clearance-hold check
+[3313] 2026-11-19 ~12:32 CST parent probe
+[3314] 2026-11-19 ~12:34 CST parent probe
+[2317b] parent-probe 2026-11-19 12:34 CST clearance-hold check
+[3315] 2026-11-19 ~12:37 CST parent probe
+[2318b] parent-probe 2026-11-19 12:37 CST clearance-hold check
+[3316] 2026-11-19 ~12:39 CST parent probe
+[3317] 2026-11-19 ~12:42 CST parent probe
+[2319b] parent-probe 2026-11-19 12:42 CST clearance-hold check
+[3318] 2026-11-19 ~12:44 CST parent probe
+[3319] 2026-11-19 ~12:47 CST parent probe
+[2320b] parent-probe 2026-11-19 12:46 CST clearance-hold check
+[3320] 2026-11-19 ~12:48 CST parent probe
+[2321b] parent-probe 2026-11-19 12:50 CST clearance-hold check
+[3321] 2026-11-19 ~12:51 CST parent probe
+[3322] 2026-11-19 ~12:54 CST parent probe
+[2322b] parent-probe 2026-11-19 12:53 CST clearance-hold check
+[3323] 2026-11-19 ~12:55 CST parent probe
+[2323b] parent-probe 2026-11-19 13:02 CST clearance-hold check
+[3324] 2026-11-19 ~13:02 CST parent probe
+[3325] 2026-11-19 ~13:05 CST parent probe
+[2324b] parent-probe 2026-11-19 13:06 CST clearance-hold check
+[3326] 2026-11-19 ~13:06 CST parent probe
+[3327] 2026-11-19 ~13:07 CST parent probe
+[3328] 2026-11-19 ~13:08 CST parent probe
+[3329] 2026-11-19 ~13:10 CST parent probe
+[2325b] parent-probe 2026-11-19 13:10 CST clearance-hold check
+[3330] 2026-11-19 ~13:11 CST parent probe
+[3331] 2026-11-19 ~13:15 CST parent probe
+[2326b] parent-probe 2026-11-19 13:17 CST clearance-hold check
+[3332] 2026-11-19 ~13:17 CST parent probe
+[3333] 2026-11-19 ~13:20 CST parent probe
+[3334] 2026-11-19 ~13:23 CST parent probe
+[2327b] parent-probe 2026-11-19 13:23 CST clearance-hold check
+[3335] 2026-11-19 ~13:24 CST parent probe
+[2337b] parent-probe 2026-11-19 14:13 CST POST-REBOOT-32 CLEARANCE CHECK
+[2338b] parent-probe 2026-11-19 14:13 CST POST-REBOOT-32 CLEARANCE CONFIRM
+[2339b] parent-probe 2026-11-19 14:21 CST CLEARANCE HOLDS CHECK
+[3349] 2026-11-19 ~14:23 CST parent probe post-reboot32
+[3350] 2026-11-19 ~14:24 CST parent probe post-reboot32 gate pair 2
+[2340b] parent-probe 2026-11-19 14:28 CST CLEARANCE HOLDS CHECK
+[1426c sprite-art append test 14:26 CST]
+[3351] 2026-11-19 ~14:30 CST parent probe clearance-holds
+[3352] 2026-11-19 ~14:33 CST parent probe clearance-holds
+[3353] 2026-11-19 ~14:35 CST parent probe clearance-holds
+[3354] 2026-11-19 ~14:36 CST parent probe clearance-holds
+[2341b] parent-probe 2026-11-19 14:35 CST CLEARANCE HOLDS CHECK
+[3355] 2026-11-19 ~14:37 CST parent probe clearance-holds
+[1436c sprite-art append test 14:36 CST]
+[3356] 2026-11-19 ~14:38 CST parent probe clearance-holds
+[3357] 2026-11-19 ~14:39 CST parent probe clearance-holds
+[3358] 2026-11-19 ~14:41 CST parent probe clearance-holds
+[2342b] parent-probe 2026-11-19 14:41 CST CLEARANCE HOLDS CHECK
+[3359] 2026-11-19 ~14:43 CST parent probe clearance-holds
+[1456c sprite-art append test 14:56 CST]
+[2357b] parent-probe 2026-11-19 16:00 CST EVENT-37 STILL ACTIVE CHECK
+[2358b] parent-probe 2026-11-19 16:00 CST CLEARANCE GATE SECOND PAIR
+[3376] 2026-11-19 ~16:01 CST parent probe event38
+[3377] 2026-11-19 ~16:02 CST parent probe event38 clearance gate
+[3378] 2026-11-19 ~16:08 CST parent probe clearance hold
+[3379] 2026-11-19 ~16:09 CST parent probe clearance hold
+[1606c sprite-art append test 16:06 CST]
+[3380] 2026-11-19 ~16:10 CST parent probe clearance hold
+[2359b] parent-probe 2026-11-19 16:09 CST CLEARANCE HOLDS CHECK
+[3381] 2026-11-19 ~16:16 CST parent probe clearance hold
+[2360b] parent-probe 2026-11-19 16:16 CST CLEARANCE HOLDS CHECK
+[2361b] parent-probe 2026-11-19 16:25 CST CLEARANCE HOLDS CHECK
+[3382] 2026-11-19 ~16:26 CST parent probe clearance hold
+[2362b] parent-probe 2026-11-19 16:31 CST CLEARANCE HOLDS CHECK
+[3383] 2026-11-19 ~16:32 CST parent probe clearance hold
+[2363b] parent-probe 2026-11-19 16:41 CST CLEARANCE HOLDS CHECK
+[3384] 2026-11-19 ~16:42 CST parent probe clearance hold
+[3385] 2026-11-19 ~16:45 CST parent probe clearance hold
+[3386] 2026-11-19 ~16:47 CST parent probe clearance hold
+[2364b] parent-probe 2026-11-19 16:46 CST CLEARANCE HOLDS CHECK
+[2365b] parent-probe 2026-11-19 16:50 CST CLEARANCE HOLDS CHECK
+[3387] 2026-11-19 ~16:51 CST parent probe clearance hold
+[3388] 2026-11-19 ~16:53 CST parent probe clearance hold
+[2366b] parent-probe 2026-11-19 16:54 CST CLEARANCE HOLDS CHECK
+[3389] 2026-11-19 ~16:55 CST parent probe clearance hold
+[3390] 2026-11-19 ~16:58 CST parent probe clearance hold
+[3412] 2026-11-19 ~18:09 CST parent probe event 39 clearance gate
+[3413] 2026-11-19 ~18:10 CST parent probe event 39 clearance gate
+[2370a parent probe 18:10 CST]
+[2371a parent probe 18:10 CST]
+[3414] 2026-11-19 ~18:11 CST parent probe clearance holding
+[3415] 2026-11-19 ~18:13 CST parent probe clearance holding
+[2372a parent probe 18:14 CST]
+[3416] 2026-11-19 ~18:20 CST parent probe clearance holding
+[2373a parent probe 18:20 CST]
+[3417] 2026-11-19 ~18:24 CST parent probe clearance holding
+[2374a parent probe 18:25 CST]
+[3418] 2026-11-19 ~18:32 CST parent probe clearance holding
+[3419] 2026-11-19 ~18:38 CST parent probe clearance holding
+[2375a parent probe 18:38 CST]
+[2376a parent probe 18:47 CST]
+[3439] 2026-11-19 ~20:04 CST parent probe event 40 holding
+[2379a] clearance probe after reboot #35
+[3440] 2026-11-19 ~20:05 CST parent probe event 40 clearance gate
+[2380a] clearance probe second pair after reboot #35
+[3441] 2026-11-19 ~20:07 CST parent probe clearance holding
+[3442] 2026-11-19 ~20:10 CST parent probe clearance holding
+[2006c sprite-art append test 20:06 CST]
+[3443] 2026-11-19 ~20:13 CST parent probe clearance holding
+[3444] 2026-11-19 ~20:15 CST parent probe clearance holding
+[3445] 2026-11-19 ~20:17 CST parent probe clearance holding
+[3446] 2026-11-19 ~20:18 CST parent probe re-probe after 3445 SPLIT
+[3477] 2026-11-19 ~22:09 CST parent probe event 41 clearance check
+[2384] parent probe 2384a/b FULL-OK ~22:07 CST (clearance check, reboot #36)
+[3478] 2026-11-19 ~22:10 CST parent probe event 41 clearance gate second pair
+[3479] 2026-11-19 ~22:15 CST parent probe clearance holds after event 41
+[3480] 2026-11-19 ~22:19 CST parent probe clearance holds after event 41
+[3481] 2026-11-19 ~22:21 CST parent probe clearance holds after event 41
+[3482] 2026-11-19 ~22:28 CST parent probe clearance holds after event 41
+[2389] clearance re-probe 2026-11-20 00:16 CST FULL-OK
+probe-3517 1825-append 2026-11-20 06:17 UTC
+probe-3518 1825-append 2026-11-20 06:17 UTC
+probe-3519 1825-append 2026-11-20 06:20 UTC
+probe-3520 1825-append 2026-11-20 06:24 UTC
+probe-3540 1825-append 2026-11-20 07:48 UTC
+probe-3541 1825-append 2026-11-20 07:49 UTC
+probe-3560 1825-append 2026-11-20 08:56 UTC
+probe-3576 1825-append 2026-11-20 09:50 UTC
+probe-3577 1825-append 2026-11-20 09:50 UTC
+probe-3578 1825-append 2026-11-20 09:52 UTC
+probe-0546
+[3578] parent-probe-1825 append 2026-11-20 11:50 UTC
+[3579] parent-probe-1825 re-probe append 2026-11-20 11:52 UTC
+probe 3615 append 2026-11-20T11:50Z event45-clearance-check
+probe 3616 append 2026-11-20T12:01Z event45-clearance-check
+probe 3617 append 2026-11-20T12:10Z event45-clearance-holding
+probe-3637 append
+probe-3638 append
+probe-3639 append
+probe-3666 append
+probe-3667 append
+probe-3668 append
+probe-3669 append
+probe-2530a append
+probe-3670 append
+probe-3671 append
+probe-3672 append
+probe-3673 append
+probe-2531a append
+probe-2531c append
+[2532a] gate probe 2026-11-20 ~11:52 CST
+[2532c] gate probe 2026-11-20 ~11:53 CST
+[3821b] gate probe 2026-11-20 ~16:12 CST
+[3838b] gate probe 2026-11-20 ~17:52 CST
+[3839b] gate probe 2026-11-20 ~17:53 CST
+[3840b] gate probe 2026-11-20 ~17:56 CST
+[3841b] gate probe 2026-11-20 ~18:01 CST
+[3866b] gate probe 2026-11-20 ~19:48 CST
+[3867b] gate probe 2026-11-20 ~19:49 CST
+[3868b] gate probe 2026-11-20 ~19:51 CST
+[3901b] gate probe 2026-11-20 ~21:47 CST
+[3902b] gate probe 2026-11-20 ~21:47 CST
+[3903b] gate probe 2026-11-20 ~21:50 CST
+[3904b] gate probe 2026-11-20 ~21:53 CST
+[3905b] gate probe 2026-11-20 ~21:58 CST
+[3906b] gate probe 2026-11-20 ~21:59 CST
+[3907b] gate probe 2026-11-20 ~22:03 CST
+[3908b] gate probe 2026-11-20 ~22:05 CST
+[3909b] gate probe 2026-11-20 ~22:10 CST
+[3910b] gate probe 2026-11-20 ~22:14 CST
+[3911b] gate probe 2026-11-20 ~22:19 CST
+[3941b] gate probe 2026-11-20 ~23:49 CST
+[3942b] gate probe 2026-11-20 ~23:49 CST
+[3943b] gate probe 2026-11-20 ~23:54 CST
+[3944b] gate probe 2026-11-20 ~23:58 CST
+[3945b] gate probe 2026-11-20 ~23:59 CST
+[3946b] gate probe 2026-11-21 ~00:03 CST
+[3947b] gate probe 2026-11-21 ~00:04 CST
+[3948b] gate probe 2026-11-21 ~00:08 CST
+[3949b] gate probe 2026-11-21 ~00:09 CST
+[3950b] gate probe 2026-11-21 ~00:11 CST
+[3951b] gate probe 2026-11-21 ~00:14 CST
+[3952b] gate probe 2026-11-21 ~00:19 CST
+[3953b] gate probe 2026-11-21 ~00:22 CST
+[3954b] gate probe 2026-11-21 ~00:28 CST
+[4044b] gate probe 2026-11-21 ~05:11 CST reboot#50
+[4045b] gate probe 2026-11-21 ~05:11 CST reboot#50
+[4046b] gate probe 2026-11-21 ~05:13 CST reboot#50
+[4047b] gate probe 2026-11-21 ~05:15 CST reboot#50
+[4048b] gate probe 2026-11-21 ~05:17 CST reboot#50
+[4049b] gate probe 2026-11-21 ~05:18 CST reboot#50
+[4050b] gate probe 2026-11-21 ~05:20 CST reboot#50
+[4051b] gate probe 2026-11-21 ~05:22 CST reboot#50
+[4052b] gate probe 2026-11-21 ~05:24 CST reboot#50
+[4053b] gate probe 2026-11-21 ~05:27 CST reboot#50
+[4054b] gate probe 2026-11-21 ~05:30 CST reboot#50
+[4055b] gate probe 2026-11-21 ~05:31 CST reboot#50
+[4056b] gate probe 2026-11-21 ~05:33 CST reboot#50
+[4057b] gate probe 2026-11-21 ~05:33 CST reboot#50
+[4058b] gate probe 2026-11-21 ~05:36 CST reboot#50
+[4059b] gate probe 2026-11-21 ~05:38 CST reboot#50
+[4060b] gate probe 2026-11-21 ~05:41 CST reboot#50
+[4061b] gate probe 2026-11-21 ~05:43 CST reboot#50
+[4062b] gate probe 2026-11-21 ~05:46 CST reboot#50
+[PROBE 3978c] 0950 UTC boot #89 home writes 1825 append
+parent-probe-20261124-4906a FULL-OK test
+parent-probe-20261124-4908a FULL-OK test
+parent-probe-20261124-4910a FULL-OK test
+parent-probe-20261124-4912a FULL-OK test
+parent-probe-20261124-4914a FULL-OK test
+parent-probe-20261124-4916a FULL-OK test
+parent-probe-20261124-4918a FULL-OK test
+parent-probe-20261124-4920a FULL-OK test
+parent-probe-20261124-4922a FULL-OK test
+parent-probe-20261124-4924a FULL-OK test
+parent-probe-20261124-4926a FULL-OK test
+parent-probe-20261124-4928a FULL-OK test
+parent-probe-20261124-4930a FULL-OK test
+parent-probe-20261124-4932a FULL-OK test
+parent-probe-20261124-4934a FULL-OK test
+parent-probe-20261124-4936a FULL-OK test
+parent-probe-20261124-4938a FULL-OK test
+parent-probe-20261124-4940a FULL-OK test
+parent-probe-20261124-4942a FULL-OK test
+parent-probe-20261124-4944a FULL-OK test
+parent-probe-20261124-4946a FULL-OK test
+parent-probe-20261124-4948a FULL-OK test
+parent-probe-20261124-4950a FULL-OK test
+parent-probe-20261124-4952a FULL-OK test
+parent-probe-20261124-4954a FULL-OK test
+parent-probe-20261124-4956a FULL-OK test
+parent-probe-20261124-4958a FULL-OK test
+parent-probe-20261124-4960a FULL-OK test
+parent-probe-20261124-4962a FULL-OK test
+parent-probe-20261124-4964a FULL-OK test
+parent-probe-20261124-4966a FULL-OK test
+parent-probe-20261124-4968a FULL-OK test
+parent-probe-20261124-4970a FULL-OK test
+parent-probe-20261124-4972a FULL-OK test
+parent-probe-20261124-4974a FULL-OK test
+parent-probe-20261124-4976a FULL-OK test
+parent-probe-20261124-4978a FULL-OK test
+parent-probe-20261124-4980a FULL-OK test
+parent-probe-20261124-4982a FULL-OK test
+parent-probe-20261124-4984a FULL-OK test
+parent-probe-20261124-4986a FULL-OK test
+parent-probe-20261124-4988a FULL-OK test
+parent-probe-20261124-4990a FULL-OK test
+parent-probe-20261124-4992a FULL-OK test
+parent-probe-20261124-4994a FULL-OK test
+parent-probe-20261124-4996a FULL-OK test
+parent-probe-20261124-4998a FULL-OK test
+parent-probe-20261124-5000a FULL-OK test
+parent-probe-20261124-5002a FULL-OK test
+parent-probe-20261124-5004a FULL-OK test
+parent-probe-20261124-5006a FULL-OK test
+parent-probe-20261124-5008a FULL-OK test
+parent-probe-20261124-5010a FULL-OK test
+parent-probe-20261124-5012a FULL-OK test
+parent-probe-20261124-5014a FULL-OK test
+parent-probe-20261124-5016a FULL-OK test
+parent-probe-20261124-5018a FULL-OK test
+parent-probe-20261124-5020a FULL-OK test
+parent-probe-20261124-5022a FULL-OK test
+parent-probe-20261124-5024a FULL-OK test
+parent-probe-20261124-5026a FULL-OK test
+parent-probe-20261124-5028a FULL-OK test
+parent-probe-20261124-5030a FULL-OK test
+parent-probe-20261124-5032a FULL-OK test
+parent-probe-20261124-5034a FULL-OK test
+parent-probe-20261124-5036a FULL-OK test
+parent-probe-20261124-5038a FULL-OK test
+parent-probe-20261124-5040a FULL-OK test
+parent-probe-20261124-5042a FULL-OK test
+parent-probe-20261124-5044a FULL-OK test
+parent-probe-20261124-5046a FULL-OK test
+parent-probe-20261124-5048a FULL-OK test
+parent-probe-20261124-5050a FULL-OK test
+parent-probe-20261124-5052a FULL-OK test
+parent-probe-20261124-5054a FULL-OK test
+parent-probe-20261124-5056a FULL-OK test
+parent-probe-20261124-5058a FULL-OK test
+parent-probe-20261124-5060a FULL-OK test
+parent-probe-20261124-5062a FULL-OK test
+parent-probe-20261124-5064a FULL-OK test
+parent-probe-20261124-5066a FULL-OK test
+parent-probe-20261124-5068a FULL-OK test
+parent-probe-20261124-5070a FULL-OK test
+parent-probe-20261124-5072a FULL-OK test
+parent-probe-20261124-5074a FULL-OK test
+parent-probe-20261124-5076a FULL-OK test
+parent-probe-20261124-5078a FULL-OK test
+parent-probe-20261124-5080a FULL-OK test
+parent-probe-20261124-5082a FULL-OK test
+parent-probe-20261124-5084a FULL-OK test
+parent-probe-20261124-5086a FULL-OK test
+parent-probe-20261124-5088a FULL-OK test
+parent-probe-20261124-5090a FULL-OK test
+parent-probe-20261124-5092a FULL-OK test
+parent-probe-20261124-5094a FULL-OK test
+parent-probe-20261124-5096a FULL-OK test
+parent-probe-20261124-5098a FULL-OK test
+parent-probe-20261124-5100a FULL-OK test
+parent-probe-20261124-5102a FULL-OK test
+parent-probe-20261124-5104a FULL-OK test
+parent-probe-20261124-5106a FULL-OK test
+parent-probe-20261124-5108a FULL-OK test
+parent-probe-20261124-5110a FULL-OK test
+parent-probe-20261124-5112a FULL-OK test
+parent-probe-20261124-5114a FULL-OK test
+parent-probe-20261124-5116a FULL-OK test
+parent-probe-20261124-5118a FULL-OK test
+parent-probe-20261124-5120a FULL-OK test
+parent-probe-20261124-5122a FULL-OK test
+parent-probe-20261124-5124a FULL-OK test
+parent-probe-20261124-5126a FULL-OK test
+parent-probe-20261124-5128a FULL-OK test
+parent-probe-20261124-5130a FULL-OK test
+parent-probe-20261124-5132a FULL-OK test
+parent-probe-20261124-5134a FULL-OK test
+parent-probe-20261124-5136a FULL-OK test
+parent-probe-20261124-5138a FULL-OK test
+parent-probe-20261124-5140a FULL-OK test
+parent-probe-20261124-5142a FULL-OK test
+parent-probe-20261124-5144a FULL-OK test
+parent-probe-20261124-5146a FULL-OK test
+parent-probe-20261124-5148a FULL-OK test
+parent-probe-20261124-5150a FULL-OK test
+parent-probe-20261124-5152a FULL-OK test
+parent-probe-20261124-5154a FULL-OK test
+parent-probe-20261124-5156a FULL-OK test
+parent-probe-20261124-5158a FULL-OK test
+parent-probe-20261124-5160a FULL-OK test
+parent-probe-20261124-5162a FULL-OK test
+parent-probe-20261124-5164a FULL-OK test
+parent-probe-20261124-5166a FULL-OK test
+parent-probe-20261124-5168a FULL-OK test
+parent-probe-20261124-5170a FULL-OK test
+parent-probe-20261124-5172a FULL-OK test
+parent-probe-20261124-5174a FULL-OK test
+parent-probe-20261124-5176a FULL-OK test
+parent-probe-20261124-5178a FULL-OK test
+parent-probe-20261124-5180a FULL-OK test
+parent-probe-20261124-5182a FULL-OK test
+parent-probe-20261124-5184a FULL-OK test
+parent-probe-20261124-5186a FULL-OK test
+parent-probe-20261124-5188a FULL-OK test
+parent-probe-20261124-5190a FULL-OK test
+parent-probe-20261124-5192a FULL-OK test
+parent-probe-20261124-5194a FULL-OK test
+parent-probe-20261124-5196a FULL-OK test
+parent-probe-20261124-5198a FULL-OK test
+parent-probe-20261124-5220a FULL-OK test
+parent-probe-20261124-5222a FULL-OK test
+parent-probe-20261124-5224a FULL-OK test
+parent-probe-20261124-5226a FULL-OK test
+parent-probe-20261124-5242a FULL-OK test
+parent-probe-20261124-5244a FULL-OK test
+parent-probe-20261124-5246a FULL-OK test
+parent-probe-20261124-5248a FULL-OK test
+parent-probe-20261124-5250a FULL-OK test
+parent-probe-20261124-5252a FULL-OK test
+parent-probe-20261124-5258a FULL-OK test
+parent-probe-20261124-5260a FULL-OK test
+parent-probe-20261124-5262a FULL-OK test
+parent-probe-20261124-5264a FULL-OK test
+parent-probe-20261124-5266a FULL-OK test
+parent-probe-20261124-5268a FULL-OK test
+parent-probe-20261124-5270a FULL-OK test
+parent-probe-20261124-5272a FULL-OK test
+parent-probe-20261124-5274a FULL-OK test
+parent-probe-20261124-5306a FULL-OK test
+parent-probe-20261124-5308a FULL-OK test
+parent-probe-20261124-5310a FULL-OK test
+parent-probe-20261124-5312a FULL-OK test
+parent-probe-20261124-5314a FULL-OK test
+parent-probe-20261124-5316a FULL-OK test
+parent-probe-20261124-5318a FULL-OK test
+parent-probe-20261124-5340a FULL-OK test
+parent-probe-20261124-5342a FULL-OK test
+parent-probe-20261124-5344a FULL-OK test
+parent-probe-20261124-5346a FULL-OK test
+parent-probe-20261124-5348a FULL-OK test
+parent-probe-20261124-5364a FULL-OK test
+parent-probe-20261124-5372a FULL-OK test
+parent-probe-20261124-5404a FULL-OK test
+parent-probe-20261124-5406a FULL-OK test
+parent-probe-20261124-5408a FULL-OK test
+parent-probe-20261124-5412a FULL-OK test
+parent-probe-20261124-5414a FULL-OK test
+parent-probe-20261124-5416a FULL-OK test
+parent-probe-20261124-5418a FULL-OK test
+parent-probe-20261124-5420a FULL-OK test
+parent-probe-20261124-5422a FULL-OK test
+parent-probe-20261124-5424a FULL-OK test
+parent-probe-20261124-5426a FULL-OK test
+parent-probe-20261124-5428a FULL-OK test
+parent-probe-20261124-5430a FULL-OK test
+parent-probe-20261124-5432a FULL-OK test
+parent-probe-20261124-5434a FULL-OK test
+parent-probe-20261124-5436a FULL-OK test
+parent-probe-20261124-5438a FULL-OK test
+parent-probe-20261124-5440a FULL-OK test
+parent-probe-20261124-5442a FULL-OK test
+parent-probe-20261124-5464a FULL-OK test
+parent-probe-20261124-5484a FULL-OK test
+parent-probe-20261124-5546a FULL-OK test
+parent-probe-20261124-5548a FULL-OK test
+parent-probe-20261124-5550a FULL-OK test
+parent-probe-20261124-5552a FULL-OK test
+parent-probe-20261124-5594a FULL-OK test
+parent-probe-20261124-5596a FULL-OK test
