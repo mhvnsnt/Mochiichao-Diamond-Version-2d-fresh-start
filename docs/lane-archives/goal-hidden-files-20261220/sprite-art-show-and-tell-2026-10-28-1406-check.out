@@ -1,0 +1,55 @@
+MAIN: fe8b8f841972865a0f701202f1983104c223dcbb agent-commons: close the pull-in claim row (done, PR #49) (#50) 2026-10-28T19:06:10Z
+COMPARE: 8 commits, 28 files
+PATHS: ['AGENTS.md', 'show/bible/LIGHTING-SYSTEM.md', 'show/episodes/EP01/timing/EP01-ED-PRODUCTION-PATH.md', 'show/production/CANON-CRAFT-SWEEP-2026-10-28.md', 'show/production/FIRST-START.md', 'show/production/FLOW-COMPOSITE-PIPELINE.md', 'show/production/UNIFIED-PIPELINE.md', 'show/production/agent-commons/CLAIMS.md', 'show/production/agent-commons/HANDOFFS.md', 'show/production/agent-commons/README.md', 'show/production/agent-commons/SOURCE-SYSTEM.md', 'show/production/agent-commons/TAG-TEAM.md', 'show/production/agent-commons/handoffs/DORO_TO_CREW_2026-10-28.md', 'show/production/animation-method/METHOD-REGISTRY.md', 'show/production/battle/307-SPECTACLE-DOCTRINE.md', 'show/production/battle/ACTION-SEQUENCE-GRAMMAR.md', 'show/production/wielder/PROVENANCE.md', 'show/production/wielder/README.md', 'show/production/wielder/WIRING.md', 'show/production/wielder/wielder/cli.py', 'show/production/wielder/wielder/evidence.py', 'show/production/wielder/wielder/graph.py', 'show/production/wielder/wielder/hooks.json', 'show/production/wielder/wielder/instruction.py', 'show/production/wielder/wielder/report.py', 'show/production/wielder/wielder/tests/test_instruction_checker.py', 'show/production/wielder/wielder/tests/test_parity_additions.py', 'show/production/wielder/wielder/tests/test_proof_gate.py']
+ COMMIT: 8cbf58c0e0de Action-sequence grammar: wire the battle library into one episode build path 2026-10-28T18:58:56Z
+ COMMIT: b4ba19b3d946 EP01 ED production path + assembly spec (gap 13 gate artefact) 2026-10-28T18:59:31Z
+ COMMIT: e6e62d997b39 Lighting completion (§11) + pipeline gate wiring + canon-systems registry entry 2026-10-28T19:00:04Z
+ COMMIT: c92586e5e01a Canon & craft sweep report + written-vs-wired coverage table (532 docs) 2026-10-28T19:01:32Z
+ COMMIT: 2072ce6fb593 Wielder expansion 1/5: proof gate — a verifier pass without attached evidence is a FAIL (#47) 2026-10-28T19:01:35Z
+ COMMIT: e7aeb8abc723 Wielder expansion 2/5: instruction checker — scope drift blocks landing (#48) 2026-10-28T19:04:36Z
+ COMMIT: d6ea796f0b03 Agent Commons: the owner's fleet coordination system, in-repo (board + tag-team + handoffs) (#49) 2026-10-28T19:05:11Z
+ COMMIT: fe8b8f841972 agent-commons: close the pull-in claim row (done, PR #49) (#50) 2026-10-28T19:06:10Z
+OPEN_PRS: 21
+ PR: 51 Wielder expansion 3/5: durable jobs — checkpoint + step-journal resume, no step repeated or lost 2026-10-28T19:07:54Z
+ PR: 44 Wielder gates: claim proof gate, instruction checker, circle detector, durable journal, repo index (+13 attack tests) 2026-10-28T18:59:31Z
+ PR: 38 Horsepower programme: locked-run kernel v3 + turbo channel fix + preflight channel contract 2026-10-28T18:21:33Z
+ PR: 22 Docs: Black 2 migration gap — menu/wallpaper specs, start-screens plan, filled decisions, decision visuals (12 files, additions only) 2026-10-28T16:42:08Z
+ PR: 21 World Builder docs migration (13 docs, additions only) 2026-10-28T16:40:25Z
+ PR: 20 Disc-to-repo batch 1: icons (megalochrome, shellguard) + megalochrome ripple VFX 2026-10-28T16:40:13Z
+ PR: 19 Docs: AGENTS.md DISC-TO-REPO wording follows repo swap (canonical repo now private standalone) 2026-10-28T16:39:20Z
+ PR: 14 Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line) 2026-10-28T16:02:59Z
+ PR: 13 Lint fix: binary-woods placeName apostrophe in places.ts (1 line) 2026-10-28T16:02:57Z
+ PR: 12 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong) 2026-10-28T16:02:55Z
+ PR: 11 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2) 2026-10-28T16:02:52Z
+ PR: 10 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456) 2026-10-28T16:02:50Z
+ PR: 9 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built 2026-10-28T16:02:48Z
+ PR: 8 Canon sweep #2 (show): EP02 tablet + sweep record 2026-10-28T16:02:46Z
+ PR: 7 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive) 2026-10-28T16:02:44Z
+ PR: 6 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first) 2026-10-28T16:02:42Z
+ PR: 5 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first) 2026-10-28T16:02:40Z
+ PR: 4 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27 2026-10-28T16:02:37Z
+ PR: 3 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons 2026-10-28T16:02:35Z
+ PR: 2 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT 2026-10-28T16:02:33Z
+ PR: 1 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift) 2026-10-28T16:02:30Z
+CLOSED: [{"number": 50, "title": "Agent Commons: close the pull-in claim row (done, PR #49)", "merged_at": "2026-10-28T19:06:10Z"}, {"number": 49, "title": "Agent Commons: the owner's fleet coordination system, in-repo (board + tag-team + handoffs)", "merged_at": "2026-10-28T19:05:12Z"}, {"number": 48, "title": "Wielder expansion 2/5: instruction checker \u2014 scope drift blocks landing", "merged_at": "2026-10-28T19:04:36Z"}, {"number": 47, "title": "Wielder expansion 1/5: proof gate \u2014 a verifier pass without attached evidence is a FAIL", "merged_at": "2026-10-28T19:01:35Z"}, {"number": 46, "title": "Canon & craft sweep report + written-vs-wired coverage table (532 docs)", "merged_at": "2026-10-28T19:01:32Z"}, {"number": 45, "title": "Lighting completion (\u00a711) + pipeline gate wiring + canon-systems registry entry", "merged_at": "2026-10-28T19:00:05Z"}, {"number": 43, "title": "EP01 ED production path + assembly spec (gap 13 gate artefact)", "merged_at": "2026-10-28T18:59:32Z"}, {"number": 42, "title": "Action-sequence grammar: wire the battle library into one episode build path", "merged_at": "2026-10-28T18:58:56Z"}, {"number": 41, "title": "EP01 Flow production: V3-001 + V3-002 segment 1 (Gate dawn PASS, Pond beat PASS w/ plate note)", "merged_at": "2026-10-28T18:53:58Z"}, {"number": 40, "title": "Wielder parity follow-up: context compaction (context.py) + parity matrix extension (Cursor, Devin, Codex, Temporal, Manus)", "merged_at": "2026-10-28T18:51:19Z"}]
+ DETAIL: 51 created 2026-10-28T19:07:54Z mergeable True mstate clean merged False head 15e5c1a1a87fd8eb81495d721a2542f78ebb6f0e files 7 add 363 del 14
+ DETAIL: 44 created 2026-10-28T18:59:31Z mergeable True mstate unstable merged False head 27e9e3d6372c745106bae830a67c5cfaa8c6f440 files 20 add 372 del 0
+ DETAIL: 38 created 2026-10-28T18:21:33Z mergeable None mstate unknown merged False head dd718b0b43722bf1021e6bf755dceb244c71b2c6 files 4 add 612 del 176
+ DETAIL: 22 created 2026-10-28T16:42:08Z mergeable None mstate unknown merged False head 12373f01eb5234587cf4839b6c0e1929af331e74 files 12 add 992 del 0
+ DETAIL: 21 created 2026-10-28T16:40:25Z mergeable None mstate unknown merged False head bcbbdd9cbf05e4f0268a5755886cb33528310040 files 13 add 5692 del 0
+ DETAIL: 20 created 2026-10-28T16:40:13Z mergeable True mstate unstable merged False head 3ec4629dfd126ecf00b99abd85c7667cee8d5c7c files 21 add 64 del 0
+ DETAIL: 19 created 2026-10-28T16:39:20Z mergeable True mstate unstable merged False head 37cf99e5c53e4abba7441122009d1825cf6a8911 files 1 add 1 del 1
+ DETAIL: 14 created 2026-10-28T16:02:59Z mergeable True mstate unstable merged False head f9c93f620ea744a5079a773a44422f6acf461dcb files 1 add 1 del 1
+ DETAIL: 13 created 2026-10-28T16:02:57Z mergeable True mstate unstable merged False head 5b39946838e889c44a29e6f39a1917a1fd6d56be files 1 add 1 del 1
+ DETAIL: 12 created 2026-10-28T16:02:55Z mergeable True mstate unstable merged False head b879416383ffb8c41a6a445b9ec140696609ad7f files 2 add 55 del 3
+ DETAIL: 11 created 2026-10-28T16:02:52Z mergeable True mstate unstable merged False head 6e365451a8553bb6105009565011bf0f60dabb5e files 2 add 36 del 4
+ DETAIL: 10 created 2026-10-28T16:02:50Z mergeable True mstate unstable merged False head 40122af0f7676e83d4a5ad789578cdb7e4fc4170 files 2 add 25 del 1
+ DETAIL: 9 created 2026-10-28T16:02:48Z mergeable None mstate unknown merged False head ef3e2799c4801b8abb492dcda3b38d24b561f919 files 4 add 124 del 3
+ DETAIL: 8 created 2026-10-28T16:02:46Z mergeable None mstate unknown merged False head 62ba425ef3bcb1d69b134e718b4cea17ab4859e6 files 6 add 18 del 7
+ DETAIL: 7 created 2026-10-28T16:02:44Z mergeable None mstate unknown merged False head 7c5566dad4b9c19d8cb964c2cf1e240a1d9d627f files 3 add 225 del 0
+ DETAIL: 6 created 2026-10-28T16:02:42Z mergeable True mstate unstable merged False head 8c89efcdabec8ed97d10d986444cd95c2fc15812 files 9 add 1317 del 92
+ DETAIL: 5 created 2026-10-28T16:02:40Z mergeable None mstate unknown merged False head d334b6448622bfd1ca27295dea8d5c1bdada46cc files 8 add 268 del 33
+ DETAIL: 4 created 2026-10-28T16:02:37Z mergeable True mstate unstable merged False head 0b3916efcc2d24b059d36e26947794ee4c09b45f files 2 add 727 del 0
+ DETAIL: 3 created 2026-10-28T16:02:35Z mergeable None mstate unknown merged False head aa6812a1ced9f8ef13f656de8a46973bbc784311 files 14 add 676 del 2
+ DETAIL: 2 created 2026-10-28T16:02:33Z mergeable True mstate unstable merged False head 069c23cddaa0edff4f63bc001573409fdbf7b46e files 1 add 2 del 2
+ DETAIL: 1 created 2026-10-28T16:02:30Z mergeable True mstate unstable merged False head fe884233e9f42e2b9d5022fb0aad5e0408e94115 files 0 add 0 del 0

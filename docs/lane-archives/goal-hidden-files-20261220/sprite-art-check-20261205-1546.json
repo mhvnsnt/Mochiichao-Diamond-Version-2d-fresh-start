@@ -1,0 +1,131 @@
+{
+ "api_id": 197314870,
+ "api_login": "mhvnsnt",
+ "bake": {
+  "dorowani": {
+   "files": 63,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 68,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 44,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 56,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "bake_changed": false,
+ "bake_note": "File totals differ from prev by subdir count only (prev counted subdirs as files: dorowani 63f+1d=64, gabu 68f+1d=69, renders_v2 44f+2d=46, sheets_v2 56f+2d=58). Renders/PNGs identical: 27/31/44/54/66. Recount incl root: dorowani 65 entries/2 dirs, gabu 70/2, renders_v2 47/3, sheets_v2 59/3.",
+ "bake_previous": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "blender_pgrep_rc": 1,
+ "blender_running": false,
+ "btime": 1796500526,
+ "btime_previous": 1796500526,
+ "coord": {
+  "md5": "205caa19de044c23ab7f5f1226c387d2",
+  "mtime": 1793003850.0477786,
+  "size": 82262
+ },
+ "cutoff_epoch": 1796506653.5947351,
+ "files_unchanged": true,
+ "lane_log": {
+  "md5": "ad779cf0f044fbe81141650a61f680a9",
+  "mtime": 1794955725.4176683,
+  "size": 453054
+ },
+ "last_run_local": "2026-12-05 15:36:32 CST",
+ "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_changed": false,
+ "main_commit_date": "2026-12-05T02:59:21Z",
+ "main_commit_message": "Merge pull request #432 from mhvnsnt/docs/workshop-studio-system\n\nDocs: workshop/studio system (7 docs)",
+ "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "material_sprite_art_change": false,
+ "memory": {
+  "md5": "6b3810e1b81bec85f7ddad5b87c23f4e",
+  "mtime": 1795315821.8907619,
+  "size": 1952228
+ },
+ "new_sprite_files_list": [],
+ "new_sprite_files_since_last": 0,
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "open_prs_changed": false,
+ "open_prs_count": 14,
+ "open_prs_previous": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "other_lane_landings_since_last_run": [
+  "BATCH-3023-DANCE-LAND-SUMMARY.md (western-heart-anims, interim 2026-12-05 21:37 UTC)",
+  "BATCH-3024-GUARD-LAND-SUMMARY.md (western-heart-anims, interim 2026-12-05 21:42 UTC)"
+ ],
+ "pages_http": 404,
+ "run_local": "2026-12-05 15:46:32 CST",
+ "v2verif": {
+  "md5": "420767fb8e0ee0ce84b6955276463ab0",
+  "mtime": 1793081951.2731137,
+  "size": 12879
+ },
+ "vm_reboot_since_last_run": false,
+ "write_probes": {
+  "1546a": "60 B md5 b37b24e6 create+append rc=0 tail verified",
+  "1546b": "60 B md5 ba3b907d create+append rc=0 tail verified",
+  "bulk": "6000 B md5 99cfd092 rc=0"
+ }
+}

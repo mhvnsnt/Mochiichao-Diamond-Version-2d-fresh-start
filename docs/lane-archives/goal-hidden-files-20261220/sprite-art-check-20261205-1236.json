@@ -1,0 +1,197 @@
+{
+ "api_id": 197314870,
+ "api_login": "mhvnsnt",
+ "api_note": "Fresh reads via custom.github-api add_surrogate_to_request route (same as helper github_api.py read).",
+ "bake": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "bake_changed": false,
+ "bake_previous": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "batch_2986_landed": true,
+ "batch_2987_landed": true,
+ "batch_2988_landed": true,
+ "batch_2989_landed": false,
+ "blender_running": false,
+ "btime": 1796494084,
+ "btime_previous": 1796494084,
+ "coord": {
+  "md5": "205caa19de044c23ab7f5f1226c387d2",
+  "mtime": 1793003850.0477786,
+  "size": 82262
+ },
+ "cutoff_epoch": 1796495372.1748776,
+ "cutoff_utc": "2026-12-05 18:29:32 UTC",
+ "files_unchanged": true,
+ "lane_log": {
+  "md5": "ad779cf0f044fbe81141650a61f680a9",
+  "mtime": 1794955725.4176683,
+  "size": 453054
+ },
+ "last_run_local": "2026-12-05 12:26:32 CST",
+ "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_changed": false,
+ "main_commit_date": "2026-12-05T02:59:21Z",
+ "main_commit_message": "Merge pull request #432 from mhvnsnt/docs/workshop-studio-system\n\nDocs: workshop/studio system (7 docs)",
+ "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "material_sprite_art_change": false,
+ "memory": {
+  "md5": "6b3810e1b81bec85f7ddad5b87c23f4e",
+  "mtime": 1795315821.8907619,
+  "size": 1952228
+ },
+ "new_sprite_files_list": [],
+ "new_sprite_files_since_last_run": 0,
+ "next_other_lane_owed": "2989 WALK",
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "open_prs_changed": false,
+ "open_prs_count": 14,
+ "open_prs_previous": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "other_lane_298x_landings": [
+  "BATCH-2980-GUARD-LAND-SUMMARY.md (13446 B, md5 cacf48a674f9fef57eea61d301c0eb3c, mtime 2026-12-05 17:53:34 UTC)",
+  "BATCH-2981-WALK-LAND-SUMMARY.md (14793 B, md5 5d1809f8c760d66e00355db1db66546f, mtime 2026-12-05 18:00:01 UTC)",
+  "BATCH-2982-RUN-LAND-SUMMARY.md (13653 B, md5 b004480405eb70973395d4b6f051e41e, mtime 2026-12-05 18:03:10 UTC)",
+  "BATCH-2983-DANCE-LAND-SUMMARY.md (13395 B, md5 fb235bf0c85d07cb3fd20a311d38a369, mtime 2026-12-05 18:10:05 UTC)",
+  "BATCH-2984-GUARD-LAND-SUMMARY.md (14698 B, md5 8e38f4fb948bd99a5270be50ce79858c, mtime 2026-12-05 18:13:12 UTC)",
+  "BATCH-2985-WALK-LAND-SUMMARY.md (14575 B, md5 f9001e8d7170be1c0fdc06ef8e088da5, mtime 2026-12-05 18:17:54 UTC)",
+  "BATCH-2986-RUN-LAND-SUMMARY.md (13437 B, md5 58383cdb0bfa747e15e1785d17fc8508, mtime 2026-12-05 18:23:39 UTC)",
+  "BATCH-2987-DANCE-LAND-SUMMARY.md (13048 B, md5 270fdd563ce4ecc359a84bcdfe28acaa, mtime 2026-12-05 18:28:37 UTC)",
+  "BATCH-2988-GUARD-LAND-SUMMARY.md (13191 B, md5 9b17be2dbcf23428bd6518c48b7b54d9, mtime 2026-12-05 18:34:23 UTC)"
+ ],
+ "other_lane_landings_since_last_run": [
+  "BATCH-2988-GUARD-LAND-SUMMARY.md (13191 B, md5 9b17be2dbcf23428bd6518c48b7b54d9, mtime 2026-12-05 18:34:23 UTC)"
+ ],
+ "pages_http": 404,
+ "pr_merged_since_last_run": null,
+ "recent_merged_prs": [
+  {
+   "merged_at": "2026-12-05T02:59:21Z",
+   "number": 432,
+   "title": "Docs: workshop/studio system (7 docs)"
+  },
+  {
+   "merged_at": "2026-11-27T16:07:00Z",
+   "number": 431,
+   "title": "Add PULL-IN-FIRST LAW to agent docs (owner order, Nov 27 2026)"
+  },
+  {
+   "merged_at": "2026-11-22T15:53:41Z",
+   "number": 430,
+   "title": "HANDOFF.md: repo pickup doc (owner order 2026-11-22)"
+  },
+  {
+   "merged_at": "2026-11-13T16:43:40Z",
+   "number": 427,
+   "title": "Wire Mythar R5-047 \u2014 Regions 3-5 NPC wiring (true final)"
+  },
+  {
+   "merged_at": "2026-11-13T15:34:32Z",
+   "number": 426,
+   "title": "Regions tests in CI + Plateau attendant name case"
+  },
+  {
+   "merged_at": "2026-11-13T14:33:34Z",
+   "number": 425,
+   "title": "Story-flag engine for WorldEngine exits (Regions 3-5 inter-region gates)"
+  },
+  {
+   "merged_at": "2026-11-13T13:00:39Z",
+   "number": 424,
+   "title": "Regions 3-5 maps: Region 3 + 4 + 5 skeletons (126 maps, 112 dialogue keys)"
+  },
+  {
+   "merged_at": "2026-11-13T11:52:38Z",
+   "number": 423,
+   "title": "Regions 2-5 maps: Region 2 skeleton (43 maps, 38/38 dialogue keys)"
+  },
+  {
+   "merged_at": "2026-11-13T10:19:35Z",
+   "number": 422,
+   "title": "trainer teams wiring audit: re-mark 5 stale-NEW rows KEEP + lock (R1-005/006/010/011/037)"
+  },
+  {
+   "merged_at": "2026-11-13T10:03:48Z",
+   "number": 421,
+   "title": "regions 2-5 ink dialogue: compiled stories + adapter + tests"
+  }
+ ],
+ "run_local": "2026-12-05 12:36:32 CST",
+ "v2verif": {
+  "md5": "420767fb8e0ee0ce84b6955276463ab0",
+  "mtime": 1793081951.2731137,
+  "size": 12879
+ },
+ "vm_reboot_since_last_run": false,
+ "workers_active_direct": 0,
+ "workers_note": "subagent.list direct active [] at check; no sprite-art worker running; no duplicate spawned",
+ "write_probes": "FULL-OK: sprite-art-probe-1236a-20261205.txt (hidden_files) 56 B md5 e3709a00fadcd69c8fd2d3b3bd8e69d8, ~/sprite-art-probe-1236b-20261205.txt 56 B md5 76ca2dec3fa2fdd35051d4171fe6834b, bulk sprite-art-bulk-1236-20261205.txt 5493 B md5 7fa97530cafe2619b63feb24ee56149e; creates+appends rc=0, tails verified"
+}

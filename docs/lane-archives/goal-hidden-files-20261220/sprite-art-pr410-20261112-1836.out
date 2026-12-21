@@ -1,0 +1,39 @@
+{
+  "status": 200,
+  "number": 410,
+  "title": "CI: give budgets job 4 GB Node heap (tsc OOM, PRs #407-409)",
+  "state": "open",
+  "merged": false,
+  "mergeable": true,
+  "mergeable_state": "unstable",
+  "head": "7175b086acaa1306f4180aff156b2498dd312641",
+  "base": "main",
+  "branch": "feature/ci-budgets-heap-20261112",
+  "created_at": "2026-11-13T00:36:10Z",
+  "updated_at": "2026-11-13T00:36:10Z",
+  "user": "mhvnsnt",
+  "additions": 6,
+  "deletions": 0,
+  "changed_files": 1,
+  "body": "CI fix: the `budgets` check fails on every current PR at the Typecheck step, not on code.\n\nRoot cause (verified from the Actions job logs this run):\n- PR #407 (job 130397113393), #408 (job 130970003012), #409 (job 130981511115) all die in `npx tsc --noEmit` with `FATAL ERROR: JavaScript heap out of memory`, exit code 134, 0 `error TS` lines.\n- The repo tsconfig includes `src` + `tests` + `tools` with `resolveJsonModule`, so tsc exceeds Node's default ~2 GB heap on the runner.\n\nFix: job-level `NODE_OPTIONS: --max-old-space-size=4096` in `.github/workflows/ci-budgets.yml` (1 file, 0 deletions). This PR's own CI run is the self-test \u2014 it runs the fixed workflow.\n\nFollow-up after merge: PRs #407/#408/#409 need a merge-main to pick up the fixed workflow (pull_request workflows run from the PR m",
+  "files": [
+    {
+      "f": ".github/workflows/ci-budgets.yml",
+      "status": "modified",
+      "add": 6,
+      "del": 0
+    }
+  ],
+  "runs": [
+    {
+      "name": "budgets",
+      "conclusion": "failure",
+      "status": "completed"
+    },
+    {
+      "name": "guard",
+      "conclusion": "success",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell — 2026-10-27 23:16 CDT run: NOTHING NEW FOR THE SPRITE ART LANE
+
+- Live main head moved since 23:06: ceea7b35 → e3c6aae7 ("List 33 systems (317–326): masks & standouts — landed + wired (#459)", 2026-10-28T04:15:43Z).
+- Window compare ceea7b35..e3c6aae7 = 8 commits, 129 files, 0 sprite-art/ or sprites-bake/ paths (all show/production/ + show/research/ + shared/ + src/data/core/docs/ + src/data/core/schemas/). No merge-prefixed commits in the compare; #459 is the squash head named in the main message.
+- Open PRs 16 → 16, composition changed but not for this lane: PR #455 (List 30 systems) is no longer open and new PR #456 opened ("ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built"), show lane, not sprite art. All 12 tracked sprite-art PRs still open, same set as 23:06: 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186. No sprite-art PR merged or newly opened in this window.
+- Lane files unchanged: 0 files newer than 23:06 in sprite-art/ or sprites-bake/ (find -newermt). Lane log mtime still 2026-10-27 09:19; CHECKPOINT-V2-VERIFICATION still 2026-10-27 01:19; CHECKPOINT-COORDINATOR still 2026-10-26 03:37. Bake counts unchanged (rigged v2-proof 67 files; sheets-rigged renders dorowani 27, gabu 31 — the 37/38 top-level ls counts include the renders/ subdir plus manifest/label files, not new renders).
+- No Blender process running, no subagents running.
+- No continuation spawned: same standing position as 23:06 — Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent, re-spawning would repeat a proven failure, not a stall a new worker can fix); the other owed items (B2/B3 batch confirmations, 17-row template pick, WHIRLPOOL supplement) are Mars-decision-gated, not worker-spawnable.
+- Stayed silent for this lane this run: literally nothing new for the sprite art lane.

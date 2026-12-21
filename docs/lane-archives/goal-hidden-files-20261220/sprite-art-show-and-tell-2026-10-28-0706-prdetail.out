@@ -1,0 +1,13 @@
+PR 479: THE BAR: timing standard, Industry Method v1.1, timing checker | merged_at=2026-10-28T11:58:29Z merge_commit=378588e0f16f9fe8c448ff97c9dabce8266dde70 files=5 +1441/-8
+    modified show/production/PRODUCTION-LOG-2026-10-27.md
+    modified show/production/animation-method/METHOD-REGISTRY.md
+    added show/production/animation-method/TIMING-STANDARD.md
+    added show/production/tooling/proof-gate/timing-profile-runs.json
+    added show/production/tooling/proof-gate/verify_proof.py
+PR 480: Land THE NEW DEAL standing law (ORCHESTRATOR + production log) | merged_at=2026-10-28T12:01:04Z merge_commit=fb4152f0c76e7c08287551ab9c273bbfe44d0adf files=2 +46/-0
+    modified show/production/PRODUCTION-LOG-2026-10-27.md
+    modified show/production/pipeline/ORCHESTRATOR.md
+PR 481: Voice-weights TeraBox staging: dated completion correction | merged_at=2026-10-28T12:06:02Z merge_commit=e7c326956e961e45718c9c10b661248beeb70c64 files=3 +24/-0
+    modified show/production/PRODUCTION-LOG-2026-10-27.md
+    modified show/production/tooling/STAGING-MANIFEST.md
+    modified show/production/tooling/WIRE-STATUS.md

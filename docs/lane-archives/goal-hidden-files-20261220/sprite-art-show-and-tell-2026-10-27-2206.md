@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell — 2026-10-27 22:06 CDT run: NOTHING NEW FOR THE SPRITE ART LANE
+
+- Live main head moved since 21:56: e49f6b05 → 6c85f86f ("Merge pull request #440 from mhvnsnt/feature/list18-systems-1", 2026-10-28T03:04:39Z).
+- Window compare e49f6b05..6c85f86f = 6 commits, 70 files, 0 sprite-art/ or sprites-bake/ paths. Files: show/production List 17/18 system teardowns + staging/index docs, show/shared parts catalog + clip-index, public/assets/show-bundles Wispkin Dark Wave #389 fixed bundle, src/data/core docs/schemas. Merges in window: PR #439 (List 17 systems-1), PR #438 (Wispkin #389 framing fix, hand-built — the show-bundle PR opened in the prior window, now merged), PR #440 (List 18 systems-1) — all outside the sprite-art lane.
+- Open PRs 16 → 15: only change is PR #438 merged out. All 12 tracked sprite-art PRs still open: 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186. No sprite-art PR merged or newly opened in this window.
+- Lane files unchanged: 0 files newer than 21:56 in sprite-art/ or sprites-bake/ (find -newermt). Lane log mtime still 2026-10-27 09:19; CHECKPOINT-V2-VERIFICATION still 2026-10-27 01:19; CHECKPOINT-COORDINATOR still 2026-10-26 03:37. Bake counts unchanged (rigged v2-proof still 67 files; sheets-rigged strips still 7 Dorowani + 7 Gabu = 14).
+- No Blender process running, no subagents running.
+- No continuation spawned: same standing position as 21:56 — Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent, re-spawning would repeat a proven failure, not a 2-run stall it can fix); the other owed items (B2/B3 batch confirmations, 17-row template pick, WHIRLPOOL supplement) are Mars-decision-gated, not worker-spawnable.
+- Stayed silent for this lane this run: literally nothing new for the sprite art lane.

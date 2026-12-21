@@ -1,0 +1,35 @@
+{
+  "action": "stayed silent in lane; PR #412 merged (battle-math test file, 0 sprite files) — non-sprite, no sprite-lane change; recorded here so next run treats the merge as known",
+  "active_workers": "none (subagent.list active empty; no sprite-lane worker running; no duplicate spawned)",
+  "blender_running": false,
+  "changed_vs_2216": "repo-only: PR #412 merged 22:21:33 CST (merge SHA 22220b7d), main cdce0625 -> 22220b7d, open PRs 13 -> 12; no sprite-lane change",
+  "check_time_cst": "2026-11-12 22:26",
+  "checkpoints_unchanged": true,
+  "files_modified_since_2216": 0,
+  "lane_log_last_entry": "2026-11-11 ~22:52 CST (Stormtalon PR #409)",
+  "lane_log_mtime_utc": "2026-11-13 02:41:18",
+  "local_counts": {
+    "dorowani_renders": 27,
+    "gabu_renders": 31,
+    "rigged_png_total": 206,
+    "sprite_art_webp": 250,
+    "sprites_bake_png": 534
+  },
+  "main_date": "2026-11-13T04:21:32Z",
+  "main_msg": "Battle-math: live wild-encounter damage tests (v5.2 acceptance 3-6)",
+  "main_sha": "22220b7d7b184e8216331f5c1cb5c2f99d1f3c0e",
+  "main_status": 200,
+  "open_pr_count": 12,
+  "open_prs": [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312],
+  "pr412": {
+    "branch": "feature/battle-math-pwr-fix-20261112",
+    "files": ["src/lib/worldBattleCore.test.ts"],
+    "merge_commit_sha": "22220b7d7b184e8216331f5c1cb5c2f99d1f3c0e",
+    "merged": true,
+    "merged_at": "2026-11-13T04:21:33Z",
+    "note": "battle-math step (c) test file only; 0 sprite-art files",
+    "state": "closed"
+  },
+  "prs_status": 200,
+  "spawn_rule": "no owed sprite item newly stalled this run; owed items remain blocked on Mars decisions (Phase A gate definition, Wispkin V1 restore) or owned elsewhere (reaperdile _clean_clean fix); prior runs also stayed silent without spawning"
+}

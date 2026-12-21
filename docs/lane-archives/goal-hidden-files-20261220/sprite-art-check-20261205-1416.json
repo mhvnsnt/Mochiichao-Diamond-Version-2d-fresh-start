@@ -1,0 +1,134 @@
+{
+ "run_local": "2026-12-05 14:16:32 CST",
+ "last_run_local": "2026-12-05 14:06:32 CST",
+ "api_login": "mhvnsnt",
+ "api_id": 197314870,
+ "api_note": "Fresh reads via custom.github-api add_surrogate_to_request route.",
+ "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_changed": false,
+ "main_commit_date": "2026-12-05T02:59:21Z",
+ "main_commit_message": "Merge pull request #432 from mhvnsnt/docs/workshop-studio-system\n\nDocs: workshop/studio system (7 docs)",
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "open_prs_count": 14,
+ "open_prs_previous": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "recent_merged_prs": [
+  {
+   "number": 432,
+   "merged_at": "2026-12-05T02:59:21Z",
+   "title": "Docs: workshop/studio system (7 docs)"
+  }
+ ],
+ "pages_http": 404,
+ "btime": 1796500526,
+ "btime_previous": 1796500526,
+ "blender_running": false,
+ "blender_pgrep_rc": 1,
+ "cutoff_epoch": 1796501275.1976428,
+ "cutoff_utc": "2026-12-05 20:07:55 UTC",
+ "bake": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "bake_previous": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "probes": {
+  "a": "sprite-art-probe-1416a-20261205.txt 53 B md5 86d22356",
+  "b": "sprite-art-probe-1416b-20261205.txt 53 B md5 a84045c1",
+  "bulk": "sprite-art-bulk-1416-20261205.txt 6000 B md5 99cfd092"
+ },
+ "workers_active": [],
+ "material_sprite_art_change": false,
+ "bake_changed": false,
+ "lane_log": {
+  "size": 453054,
+  "md5": "ad779cf0f044fbe81141650a61f680a9",
+  "mtime": 1794955725.4176683
+ },
+ "coord": {
+  "size": 82262,
+  "md5": "205caa19de044c23ab7f5f1226c387d2",
+  "mtime": 1793003850.0477786
+ },
+ "v2verif": {
+  "size": 12879,
+  "md5": "420767fb8e0ee0ce84b6955276463ab0",
+  "mtime": 1793081951.2731137
+ },
+ "memory": {
+  "size": 1952228,
+  "md5": "6b3810e1b81bec85f7ddad5b87c23f4e",
+  "mtime": 1795315821.8907619
+ },
+ "files_unchanged": true,
+ "new_sprite_files_since_cutoff": 0,
+ "new_sprite_files_list": []
+}

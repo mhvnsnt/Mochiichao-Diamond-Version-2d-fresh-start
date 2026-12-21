@@ -1,0 +1,32 @@
+{
+ "main_sha": "6c85f86f1caef58d0fc5d10d29d7473c377618c5",
+ "main_msg": "Merge pull request #440 from mhvnsnt/feature/list18-systems-1",
+ "main_date": "2026-10-28T03:04:39Z",
+ "compare_base": "e49f6b05676677860cf4a00b253f2503ac022947",
+ "compare_head": "6c85f86f1caef58d0fc5d10d29d7473c377618c5",
+ "compare_commits": 6,
+ "compare_files": 70,
+ "merges": [
+  "876881a3 Merge pull request #439 from mhvnsnt/feature/list17-systems-1",
+  "9f29a621 Merge PR #438: Wispkin #389 framing fix (hand-built)",
+  "6c85f86f Merge pull request #440 from mhvnsnt/feature/list18-systems-1"
+ ],
+ "open_prs": 15,
+ "open_prs_tracked_still_open": [
+  337,
+  336,
+  335,
+  328,
+  327,
+  326,
+  323,
+  322,
+  296,
+  282,
+  256,
+  186
+ ],
+ "new_lane_files": 0,
+ "new_pr_438_merged_outside_lane": true,
+ "note": "Main moved on show/production + show-bundles + src/data/core only; compare e49f6b05..6c85f86f = 6 commits, 70 files, 0 sprite-art/ or sprites-bake/ paths. Open PRs 16->15 via PR #438 merged (Wispkin show-bundle, outside lane). All 12 tracked sprite-art PRs still open. Lane files and bake counts unchanged since 21:56 (0 files newer than 21:56; v2-proof still 67; strips still 7+7=14). No Blender, no subagents. No continuation spawned (hand-fix launcher dead, parent-gated; other owed items Mars-decision-gated)."
+}

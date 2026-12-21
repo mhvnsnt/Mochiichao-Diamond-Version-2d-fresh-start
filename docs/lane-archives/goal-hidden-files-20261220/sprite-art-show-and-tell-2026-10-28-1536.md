@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-28 15:36 CDT run: NO SPRITE-LANE CHANGE (silent)
+
+- Live main head CHANGED since the 15:26 run, but NOT by sprite-lane work: 918b95fd28bc0f9696c2cab9b4cdc1c498f4be55 -> cb32b0d9aba1e6663e1edd309f2a9e6cea912168 ("Merge PR #67: re-land Grok kit (supersedes #52)"), verified via GitHub API branches/main. Compare: 2 commits, 8 files, all under show/production/wielder/ (PROVENANCE.md, grok/CAPABILITY-MAP.md, grok/PROFILE.md, grok/TEARDOWN.md, wielder/brain.py, wielder/constitution.py, wielder/tests/test_xai_client.py, wielder/xai_client.py). Zero sprite-art paths.
+- Open PRs: 22 (unchanged count, same list as 15:26); no new open PR, no sprite PR merged. PR #4 "[UNGATED — DO NOT MERGE YET]" sprite docs still open, unchanged. Most recent sprite-relevant state unchanged; PR #67 is now the most recent merged PR overall, but it is a show/Wielder lane merge, not sprite lane.
+- Local lane files unchanged: lane log mtime 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; find for files modified since 15:26 in sprite-art/ and sprites-bake/ = 0 files.
+- Bake/render counts unchanged: sheets-rigged Dorowani renders 27/27, Gabu 31/31; rigged/v2-proof 67 files; sprites-bake total 10,561 files.
+- No Blender/bake process running (pgrep -x blender exit 1); no direct subagents active or recent.
+- No continuation spawned: owed items (Wispkin V1-as-main restore, Phase A gate definition) remain Mars-decision-gated — spawning a continuation would presume a decision Mars has not made, so the 2+ run idle-spawn rule does not trigger here. PR #20 disc cleanup remains eligible but is a separate step, not done by this run (bytes cleaned: 0).
+- Per the lane's stay-silent-if-nothing-changed rule, no message to the Sprite Art lane chat this run: the only main-head change is non-sprite-lane work.
+- Sources: GitHub API check saved as sprite-art-show-and-tell-2026-10-28-1536-check.out in hidden_files; local mtime/find/render-count/process checks this run.

@@ -1,0 +1,181 @@
+{
+ "api_id": 197314870,
+ "api_login": "mhvnsnt",
+ "api_note": "Fresh reads via custom.github-api add_surrogate_to_request route.",
+ "bake": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "bake_changed": false,
+ "bake_previous": {
+  "dorowani": {
+   "files": 64,
+   "renders": 27
+  },
+  "gabu": {
+   "files": 69,
+   "renders": 31
+  },
+  "renders_v2": {
+   "files": 46,
+   "pngs": 44
+  },
+  "sheets_v2": {
+   "files": 58,
+   "pngs": 54
+  },
+  "v2_proof": {
+   "files": 67,
+   "pngs": 66
+  }
+ },
+ "blender_pgrep_rc": 1,
+ "blender_running": false,
+ "btime": 1796500526,
+ "btime_previous": 1796500526,
+ "coord": {
+  "md5": "205caa19de044c23ab7f5f1226c387d2",
+  "mtime": 1793003850.0477786,
+  "size": 82262
+ },
+ "cutoff_epoch": 1796504842.4577117,
+ "cutoff_utc": "2026-12-05 21:07:22 UTC",
+ "files_unchanged": true,
+ "lane_log": {
+  "md5": "ad779cf0f044fbe81141650a61f680a9",
+  "mtime": 1794955725.4176683,
+  "size": 453054
+ },
+ "last_run_local": "2026-12-05 15:06:32 CST",
+ "main": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "main_changed": false,
+ "main_commit_date": "2026-12-05T02:59:21Z",
+ "main_commit_message": "Merge pull request #432 from mhvnsnt/docs/workshop-studio-system\n\nDocs: workshop/studio system (7 docs)",
+ "main_previous": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+ "material_sprite_art_change": false,
+ "memory": {
+  "md5": "6b3810e1b81bec85f7ddad5b87c23f4e",
+  "mtime": 1795315821.8907619,
+  "size": 1952228
+ },
+ "new_sprite_files_list": [],
+ "new_sprite_files_since_last": 0,
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "open_prs_changed": false,
+ "open_prs_count": 14,
+ "open_prs_previous": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312,
+  428,
+  429
+ ],
+ "other_lane_landings_since_last_run": [
+  "BATCH-3017-WALK-LAND-SUMMARY.md (16457 B, md5 1929f2b0761b28f63052e407c733e140, mtime 2026-12-05 21:09:27 UTC)",
+  "BATCH-3018-RUN-LAND-SUMMARY.md (14770 B, md5 690b62fe6c3a5c59477a835f6b78c387, mtime 2026-12-05 21:14:49 UTC)",
+  "BATCH-ANIMW-0039-WALK-SUMMARY.md (10144 B, md5 ce6a7bedb13c49eb13dbbc420f20d77e, mtime 2026-12-05 21:10:11 UTC)"
+ ],
+ "pages_http": 404,
+ "pr_merged_since_last_run": null,
+ "recent_merged_prs": [
+  {
+   "merged_at": "2026-12-05T02:59:21Z",
+   "number": 432,
+   "title": "Docs: workshop/studio system (7 docs)"
+  },
+  {
+   "merged_at": "2026-11-27T16:07:00Z",
+   "number": 431,
+   "title": "Add PULL-IN-FIRST LAW to agent docs (owner order, Nov 27 2026)"
+  },
+  {
+   "merged_at": "2026-11-22T15:53:41Z",
+   "number": 430,
+   "title": "HANDOFF.md: repo pickup doc (owner order 2026-11-22)"
+  },
+  {
+   "merged_at": "2026-11-13T16:43:40Z",
+   "number": 427,
+   "title": "Wire Mythar R5-047 \u2014 Regions 3-5 NPC wiring (true final)"
+  },
+  {
+   "merged_at": "2026-11-13T15:34:32Z",
+   "number": 426,
+   "title": "Regions tests in CI + Plateau attendant name case"
+  },
+  {
+   "merged_at": "2026-11-13T14:33:34Z",
+   "number": 425,
+   "title": "Story-flag engine for WorldEngine exits (Regions 3-5 inter-region gates)"
+  },
+  {
+   "merged_at": "2026-11-13T13:00:39Z",
+   "number": 424,
+   "title": "Regions 3-5 maps: Region 3 + 4 + 5 skeletons (126 maps, 112 dialogue keys)"
+  },
+  {
+   "merged_at": "2026-11-13T11:52:38Z",
+   "number": 423,
+   "title": "Regions 2-5 maps: Region 2 skeleton (43 maps, 38/38 dialogue keys)"
+  },
+  {
+   "merged_at": "2026-11-13T10:19:35Z",
+   "number": 422,
+   "title": "trainer teams wiring audit: re-mark 5 stale-NEW rows KEEP + lock (R1-005/006/010/011/037)"
+  },
+  {
+   "merged_at": "2026-11-13T10:03:48Z",
+   "number": 421,
+   "title": "regions 2-5 ink dialogue: compiled stories + adapter + tests"
+  }
+ ],
+ "run_local": "2026-12-05 15:16:32 CST",
+ "v2verif": {
+  "md5": "420767fb8e0ee0ce84b6955276463ab0",
+  "mtime": 1793081951.2731137,
+  "size": 12879
+ },
+ "vm_reboot_since_last_run": false
+}

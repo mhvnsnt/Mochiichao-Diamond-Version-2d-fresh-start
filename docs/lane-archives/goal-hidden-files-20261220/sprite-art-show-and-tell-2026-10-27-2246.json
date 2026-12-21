@@ -1,0 +1,107 @@
+{
+ "main_sha": "1fb03994007ba560f9e3b354394a7cd89f9bbb7f",
+ "main_msg": "Merge pull request #450 from mhvnsnt/feature/list26-systems-1",
+ "main_date": "2026-10-28T03:40:04Z",
+ "compare_files": [
+  "show/production/247-BASE-COMPLETENESS-AUDIT.md",
+  "show/production/PRODUCTION-LOG-2026-10-27.md",
+  "show/production/audit-fragment.json",
+  "show/production/battle/248-BATTLE-DAMAGE-FORMULA.md",
+  "show/production/battle/250-STAT-STAGES-ACCURACY.md",
+  "show/production/battle/251-PRIORITY-TURN-ORDER.md",
+  "show/production/battle/252-WEATHER-BATTLE-EFFECTS.md",
+  "show/production/battle/254-ESCAPE-FLEEING.md",
+  "show/production/battle/BATTLE-FIELD.md",
+  "show/production/battle/BATTLE-UI-FLOW.md",
+  "show/production/battle/STAGING-list26-2026-10-27.md",
+  "show/production/battle/damage-fragment.json",
+  "show/production/battle/stages-fragment.json",
+  "show/production/battle/weather-effects-fragment.json",
+  "show/production/list26-systems-INDEX.md",
+  "show/production/list3-systems/249-TYPE-EFFECTIVENESS-CHART.md",
+  "show/production/list3-systems/253-PRIZE-MONEY-REWARDS.md",
+  "show/production/list3-systems/ECONOMY.md",
+  "show/production/list3-systems/TYPE-SYSTEM.md",
+  "show/production/list3-systems/type-chart-fragment.json",
+  "show/production/world-systems/112-ENCOUNTER-MODIFIERS.md",
+  "show/production/world-systems/132-CARE-CENTRES.md",
+  "show/production/world-systems/255-ENCOUNTER-RATE-PACING.md",
+  "show/production/world-systems/256-CENTRE-SERVICES-FLOW.md",
+  "show/production/world-systems/SPAWN-TABLES.md",
+  "show/production/world-systems/encounter-modifier-fragment.json",
+  "show/production/world-systems/encounter-rate-fragment.json",
+  "show/shared/parts-catalog.json",
+  "src/data/core/schemas/spawn-table.schema.json",
+  "src/data/core/schemas/trainers.schema.json"
+ ],
+ "compare_commits": 2,
+ "merges": [
+  "1fb03994 Merge pull request #450 from mhvnsnt/feature/list26-systems-1"
+ ],
+ "open_prs": [
+  [
+   451,
+   "EP01 v3 \u2014 FINISHED MASTER delivery (docs + manifests; master via TeraBox manifest)"
+  ],
+  [
+   407,
+   "Canon sweep #2 (show): EP02 tablet + sweep record"
+  ],
+  [
+   406,
+   "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  ],
+  [
+   372,
+   "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  ],
+  [
+   337,
+   "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  ],
+  [
+   336,
+   "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)"
+  ],
+  [
+   335,
+   "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  ],
+  [
+   328,
+   "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row"
+  ],
+  [
+   327,
+   "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  ],
+  [
+   326,
+   "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  ],
+  [
+   323,
+   "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  ],
+  [
+   322,
+   "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)"
+  ],
+  [
+   296,
+   "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  ],
+  [
+   282,
+   "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  ],
+  [
+   256,
+   "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  ],
+  [
+   186,
+   "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  ]
+ ]
+}

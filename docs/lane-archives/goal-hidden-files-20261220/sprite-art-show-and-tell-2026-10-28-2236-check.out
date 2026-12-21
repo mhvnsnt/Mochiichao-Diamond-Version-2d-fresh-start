@@ -1,0 +1,8 @@
+MAIN: 93114e0dd7729c7032dc0992b44cad6866d6d745 Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references 2026-10-29T03:35:37Z
+VERIFIED 22:36 CDT:
+MAIN: 93114e0dd7729c7032dc0992b44cad6866d6d745 root commit, 0 parents, tree 2 entries (docs/ only), 0 sprite files, +302/-0 docs/FREE-STACK-PRODUCTION-NOTES.md
+OLD MAIN b803f13d: reachable (200), tree 26203 entries, 233 src/assets/sprites-2d/
+COMPARE b803...93114: 404 No common ancestor
+OPEN PRS: 3 (#10,#11,#12) vs 28 at 22:26; PR #4 closed unmerged 2026-10-29T03:36:25Z with mass closure; PR #98 closed unmerged same second
+BRANCHES: 601 total; feature/sprite-art-2d-batch-2 3064a1c3cc6b survives
+LOCAL: 0 new files under sprite-art/ or sprites-bake/ since 22:26; counts 10561/67/136/22+22/27+31 unchanged; no blender; no subagents

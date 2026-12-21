@@ -1,0 +1,93 @@
+{
+  "bake_counts": {
+    "rigged_pngs": 206,
+    "sprite_art_webp": 250,
+    "sprites_bake_pngs": 534
+  },
+  "blender_ps": "no blender (pgrep -x blender empty)",
+  "ckpt_coord_mtime": "2026-10-26 08:37:30",
+  "ckpt_v2_mtime": "2026-10-27 06:19:11",
+  "lane_log_mtime": "2026-11-12 04:54:48",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_full_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle ",
+  "main_sha": "cce252c",
+  "main_status": 200,
+  "memory_mtime": "2026-11-09 03:56:11",
+  "modified_since_2246": [
+    "/home/hatch/workspace/mochiichao-work/sprite-art/stormtalon-src-fix-20261111/VERIFICATION-20261111.md",
+    "/home/hatch/workspace/mochiichao-work/sprite-art/stormtalon-src-fix-20261111/push_stormtalon_fix_pr.py",
+    "/home/hatch/workspace/mochiichao-work/sprite-art/stormtalon-src-fix-20261111/stormtalon_walk_down_1_clean-8x-view-20261111.png",
+    "/home/hatch/workspace/mochiichao-work/sprite-art/stormtalon-src-fix-20261111/stormtalon_walk_down_1_clean.png"
+  ],
+  "modified_since_2246_count": 4,
+  "newest_mtime_sprite_art_or_bake": "2026-11-12",
+  "open_pr_count": 15,
+  "open_pr_heads": {
+    "312": "708e1e8",
+    "407": "eea2b5a",
+    "408": "cc6a395",
+    "409": "89fe948",
+    "47": "b907346",
+    "48": "3ac3cf8",
+    "49": "a199b1d",
+    "51": "87d79d6",
+    "52": "c0e0d1a",
+    "53": "1080200",
+    "54": "3353b19",
+    "55": "6dfecf3",
+    "56": "0f518cf",
+    "57": "ea12ce7",
+    "58": "3064b29"
+  },
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312,
+    407,
+    408,
+    409
+  ],
+  "pr407": {
+    "head": "eea2b5a",
+    "mergeable_state": "unstable",
+    "state": "open"
+  },
+  "pr408": {
+    "files": 2,
+    "head": "cc6a395",
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open"
+  },
+  "pr409": {
+    "files": 1,
+    "head": "89fe948",
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open"
+  },
+  "renders_sheets_rigged": {
+    "dorowani": 27,
+    "gabu": 31
+  },
+  "reported_to_lane": false,
+  "run": "2026-11-11 22:56 CST",
+  "sheets_v2": {
+    "dorowani": 28,
+    "gabu": 28
+  },
+  "since_note": "since window 22:46 CST (=2026-11-12 04:46 UTC); PR #409 opened 22:52 and reported to lane 22:55, before this run",
+  "subagents_active": [],
+  "v2_proof_files": 67,
+  "verdict": "NOTHING NEW to report since 22:46 run beyond PR #409, which was already reported to the lane at 22:55. Main head unchanged cce252c (PR #406 merge 2026-11-09); open PRs 15 (was 14) \u2014 only change is PR #409 (head 89fe948, still open, not merged, mergeable True/unstable, 1 file added), already delivered to the lane at 22:55 (submission eb31398e) so NOT re-sent. PR #408 still open head cc6a395, not merged; PR #407 still open head eea2b5a unstable. Bake counts unchanged (dorowani 27, gabu 31, v2-proof 67, rigged PNGs 206, webp 250, sprites-bake PNGs 534, sheets-v2 28/28). Only files modified since 22:46 are the 4 Stormtalon staging files (incl. the 8x preview view, a derived view of the already-reported PNG, not new art). No blender running; no active subagents (Stormtalon worker c6b7b924 completed). Per standing rule, stayed silent in the lane."
+}

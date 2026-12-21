@@ -1,0 +1,21 @@
+{
+  "run": "sprite-art show-and-tell",
+  "time_cst": "2026-11-16 21:36",
+  "main_head": "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+  "main_head_desc": "Merge pull request #427 (Regions 3-5 NPC wiring, 2026-11-13)",
+  "main_changed": false,
+  "open_prs": 12,
+  "open_pr_numbers": [312, 58, 57, 56, 55, 54, 53, 52, 51, 49, 48, 47],
+  "prs_408_409": "closed/merged 2026-11-13 (already reported 2026-11-12, not new)",
+  "counts": {"webp": 250, "bake_png": 534, "rigged_png": 206, "v2_proof_files": 67, "sheets_rigged_dorowani": 27, "sheets_rigged_gabu": 31},
+  "counts_changed": false,
+  "files_modified_since_2130": 0,
+  "workers_running": "none (no active subagents, no Blender; PID 51616 transient, gone on re-check)",
+  "quota_probe": "sprite-art-probe-2136a.txt FULL-OK (create + append), clearance ~21:29-21:30 still holding at 21:36",
+  "tmp_files": 815,
+  "tmp_wipe": "none (count stays 28)",
+  "pages": "404 (per earlier browser checks today; not re-checked this run)",
+  "verdict": "NOTHING NEW - silent per standing rule",
+  "continuation_spawned": false,
+  "continuation_note": "Attempt-33 dispatch is the parallel parents' per standing record; no duplicate spawn."
+}

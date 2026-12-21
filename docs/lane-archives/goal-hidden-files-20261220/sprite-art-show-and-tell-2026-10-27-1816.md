@@ -1,0 +1,22 @@
+# Sprite Art show-and-tell run — 2026-10-27 ~18:16 CDT (scheduled 18:16 CDT)
+Previous watermark: sprite-art-show-and-tell-2026-10-27-1809.md (main a92496eb, PR #363 merged).
+
+## VERDICT — NOTHING NEW FOR THE SPRITE ART LANE
+- Live main head via GitHub API (this run): 36a6f8b860e0e1b0a5250600d29ddd5f3ec1f8ca — "Merge pull request #361 from mhvnsnt/feature/episode-build-1", merged 2026-10-27T23:17:21Z. Main HAS moved since 18:09, but through show/production-only merges (see below), with zero sprite-art-lane files.
+- Merges since 18:09, all show/production only, verified via PR files API:
+  - PR #365 MERGED (2 files, +78/-1, merge dc819239): show/production/PRODUCTION-LOG-2026-10-27.md + show/production/tooling/avatar-stack/backends.json. BiRefNet measurement.
+  - PR #366 MERGED (5 files, +22,963/-0, merge 8480590c): show/production/PRODUCTION-LOG-2026-10-27.md + show/production/moves-registry/ (INDEX.md, ANIMATION-SOURCE-CATALOGUE.md, RENAME-WORKSHEET-BATCH-1.md, machine-registry.json). Machine-set import programme phase 1.
+  - PR #361 MERGED (3 files, +664/-0, merge 36a6f8b8 = current main head): show/production/PRODUCTION-LOG-2026-10-27.md + show/production/tooling/build-manifest/ (episode_build.py, EP01-SCENE-01-mini-episode.json).
+  - None of the three touches sprite-art/, sprites-bake/, src/assets/sprites-2d/, or sprite-art/animation/ — so none is sprite-art lane news, same classification as the #358/#359/#360 show/production burst at 18:01.
+- New open PR #364 (open, not merged): "Rename GameData island move vocabulary to Mochiichao names" (4 files, +233/-68) — show/production/GAMEDATA-ISLAND-RENAME.md, show/production/PRODUCTION-LOG-2026-10-27.md, src/world/FullWorldMaps.ts, src/world/GameData.ts. Not a sprite-art lane PR. Open count stays 14 (was 14 at 18:09; +364 opened, -361 merged; verified list: 364, 362, 337, 336, 335, 328, 327, 326, 323, 322, 296, 282, 256, 186).
+- Western Heart batch 192 (~/workspace/mochiichao-work/western-heart-anims/BATCH-192-SUMMARY.md, 18:10 CDT): local check only, no new clip family, fresh upstream record byte-identical to batches 100–191 (md5 e4c617b85b3c49731e4c2d4104be02ca). Not sprite-art lane news; no pull, push, or staging.
+- Sprite-art lane state UNCHANGED: 0 files newer than 18:09 CDT in sprite-art/ or sprites-bake/ (find -newermt 2026-10-27 18:09 returned nothing). Bake counts unchanged: sprites-bake/sheets-rigged/dorowani/renders/ 27, sprites-bake/sheets-rigged/gabu/renders/ 31, rigged/v2-proof/ 67, gabu-handfix-20261027/renders-fixed/ 25. Lane files unchanged: sprite-art-lane-log.md 09:19 CDT, rigged/CHECKPOINT-V2-VERIFICATION.md 01:19 CDT, sprite-art/CHECKPOINT-COORDINATOR.md 2026-10-26.
+- No Blender process running; no direct subagents running (subagent.list empty).
+
+## HAND-FIX CONTINUATION — still no spawn, same reason as 14:26–18:09
+- No worker and no progress for an 18th consecutive show-and-tell run, so the 2+-run threshold is still met, but spawning is still withheld: the only launcher tried since the stall (egl-real) is proven to abort on this EEVEE_NEXT script, so a generic continuation would repeat a known-dead launch. The gating step remains with the parent — restore system libEGL via apt or pick another renderer path — before any resume. Next step remains one conditioned continuation (no egl-real relaunch; prove a working render path on a scratch test first; then single skip-if-on-disk resume of f15/f22 only; local staging first, PR-only via Contents API, never from the dirty work clone, 0 deletions, main never force-pushed; if no path proves, log the blocker and stop, no loop).
+
+## FOR THE MAIN AGENT — NOTHING NEW TO DELIVER FOR THIS LANE this run
+- Do NOT re-report PR #363 as new (it was the 18:01 run's delivery). Do NOT report #361/#365/#366 as sprite-art lane news — they are show/production-only merges, tracked by autonomous-continue, with zero lane files. Do NOT report WH batch 192 as new art (re-verification only, identical upstream record). Stay silent for this lane this run per the body's "stay silent ONLY if literally nothing changed" rule — for the Sprite Art lane, literally nothing changed since 18:09.
+- Still owed, not new: hand-fix 2 frames (EGL blocker); B2/B3 confirmations + template pick + WHIRLPOOL call staged for Mars; #296 ungated; #186 held; Pages rebuild + playtest after the #330/#333/#334/#338/#339 merges (plus the show-lane burst, still not live).
+- Check script + JSON: /tmp/sprite-check-1816.py and sprite-art-show-and-tell-2026-10-27-1816.json in this hidden_files dir.

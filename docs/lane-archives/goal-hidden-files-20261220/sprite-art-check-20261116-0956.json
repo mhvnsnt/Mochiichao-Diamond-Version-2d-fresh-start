@@ -1,0 +1,12 @@
+{
+  "home": "OK",
+  "/tmp": "OK",
+  "main_err": "Expecting value: line 1 column 1 (char 0)",
+  "prs_err": "Expecting value: line 1 column 1 (char 0)",
+  "bake_pngs": 534,
+  "dorowani_renders": 27,
+  "gabu_renders": 31,
+  "files_modified_since_0946": [],
+  "blender_running": false,
+  "disk": "/dev/mapper/rv  150G  112G   37G  76% /home/hatch"
+}

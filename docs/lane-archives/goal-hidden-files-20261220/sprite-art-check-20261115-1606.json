@@ -1,0 +1,72 @@
+{
+  "run": "2026-11-15 16:06 CST",
+  "main_head": "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+  "main_message": "Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113",
+  "main_date": "2026-11-13T16:43:40Z",
+  "recent_commits": [
+    {
+      "sha": "76adf22da68c",
+      "date": "2026-11-13T16:43:40Z",
+      "msg": "Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113"
+    },
+    {
+      "sha": "8d827ceb4196",
+      "date": "2026-11-13T16:36:35Z",
+      "msg": "Checkpoint: R5-047 Mythar wired, 77/136"
+    },
+    {
+      "sha": "8431c6fd4691",
+      "date": "2026-11-13T16:36:03Z",
+      "msg": "Audit: Mythar R5-047 wired (77/136, parity 124/130)"
+    },
+    {
+      "sha": "d7021b6bec2b",
+      "date": "2026-11-13T16:35:38Z",
+      "msg": "gen.py: wire Mythar R5-047 (battle_npc empty-name fix, counts 76->77/129->130)"
+    },
+    {
+      "sha": "5954497faae8",
+      "date": "2026-11-13T16:34:22Z",
+      "msg": "Parity lock: 124 of 130 map battles wired (+Grand Champion Mythar)"
+    }
+  ],
+  "open_pulls": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312
+  ],
+  "open_pulls_count": 12,
+  "tree_count": 22307,
+  "tree_truncated": false,
+  "sprite_paths_count": 13665,
+  "sprite_paths_count_cs": 13661,
+  "sprite_paths_filter": "case-insensitive 'sprite' substring over full recursive tree",
+  "api_sync_33_lock": false,
+  "local": {
+    "webp": 250,
+    "bake_png": 534,
+    "rigged_png": 206,
+    "v2_proof": 67,
+    "sheets_v2_dorowani": 28,
+    "sheets_v2_gabu": 28,
+    "renders_v2_dorowani": 22,
+    "renders_v2_gabu": 22,
+    "dorowani_renders": 27,
+    "gabu_renders": 31
+  },
+  "files_modified_since_1556": [],
+  "lane_log_mtime": "2026-11-13 07:11:16.602447926 +0000",
+  "ckpt_v2_mtime": "2026-10-27 06:19:11.273113743 +0000",
+  "ckpt_coord_mtime": "2026-10-26 08:37:30.047778693 +0000",
+  "blender_running": true,
+  "disk": "/dev/mapper/rv  150G  112G   37G  76% /home/hatch"
+}

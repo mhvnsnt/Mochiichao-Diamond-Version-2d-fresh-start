@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-28 16:06 CDT run: NO SPRITE-LANE CHANGE (silent)
+
+- Live main head MOVED since the 15:56 run, but NOT by sprite work: b60027873d35ed4b037cefa3a0eac7d81eafbbc5 -> 674254dacb93057a521f37c3c4237387ed51a9a4 (PR #70 merged 2026-10-28T21:05:15Z, "Editor interaction ruling filed", and PR #71 merged 2026-10-28T21:07:20Z, "Record owner approval for EP01 V3-002 segment 1"), verified via GitHub API branches/main. Compare b6002787...main: 2 commits, 4 files, ALL non-sprite — docs/menu-editability-parity-audit-20261028.md, show/episodes/EP01/animatic/EP01-FLOW-PRODUCTION-LOG.md, show/production/agent-commons/CLAIMS.md, show/production/agent-commons/TAG-TEAM.md — 0 sprite paths, 0 sprite-art/ or src/assets/sprites paths.
+- Open PRs: 23 (unchanged from 15:56). No new PR, no sprite PR merged. PR #4 "[UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier" still open, unchanged.
+- Local lane files unchanged: lane log mtime 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; find for files modified since 15:56 in sprite-art/ and sprites-bake/ = 0 files.
+- Bake/render counts unchanged: sprites-bake total 10,561 files, rigged/v2-proof 67 files.
+- No Blender/bake process running (pgrep -x blender exit 1); no direct subagents active or recent.
+- No continuation spawned: owed items (Wispkin V1-as-main restore, Phase A gate definition) remain Mars-decision-gated, so the 2+ run idle-spawn rule does not trigger. PR #20 disc cleanup remains eligible but is a separate step, not done by this run (bytes cleaned: 0).
+- Per the lane's stay-silent-if-nothing-changed rule, no message to the Sprite Art lane chat this run.
+- Sources: GitHub API check saved as sprite-art-show-and-tell-2026-10-28-1606-check.out in hidden_files; local mtime/find/render-count/process checks this run. Run also appended to ~/memory/2026-10-28.md. No goal timeline entry added (no meaningful new result).

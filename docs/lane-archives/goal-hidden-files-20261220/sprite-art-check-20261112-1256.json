@@ -1,0 +1,115 @@
+{
+  "run": "2026-11-12 12:56 CST",
+  "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle ",
+  "open_pr_count": 15,
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312,
+    407,
+    408,
+    409
+  ],
+  "open_pr_heads": {
+    "409": "89fe948",
+    "408": "cc6a395",
+    "407": "eea2b5a",
+    "312": "708e1e8",
+    "58": "3064b29",
+    "57": "ea12ce7",
+    "56": "0f518cf",
+    "55": "6dfecf3",
+    "54": "3353b19",
+    "53": "1080200",
+    "52": "c0e0d1a",
+    "51": "87d79d6",
+    "49": "a199b1d",
+    "48": "3ac3cf8",
+    "47": "b907346"
+  },
+  "pr407": {
+    "head": "eea2b5a",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pr408": {
+    "head": "cc6a395",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pr409": {
+    "head": "89fe948",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "merged": false,
+    "state": "open",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pages_http": "404 9115",
+  "pages_md5": "1eb970ce5a18bec7165f016df8238566",
+  "netlify_http": "503",
+  "netlify_request_id": "01M78HY99VK2HR403V933V09JZ",
+  "local_counts": {
+    "dorowani_renders": 27,
+    "gabu_renders": 31,
+    "rigged_png": 206,
+    "sprite_art_webp": 250,
+    "sprites_bake_png": 534,
+    "v2_proof": 67
+  },
+  "files_modified_since_0846": 0,
+  "blender_running": false,
+  "workers_running": 0,
+  "diff_vs_1246": {},
+  "verdict": "nothing changed vs 12:46 baseline; stayed silent per rule"
+}

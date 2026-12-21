@@ -1,0 +1,23 @@
+main_status: 200
+main_sha: a64d05c16180d6a5b40118e6b8f25100779d4eab
+main_date: 2026-11-13T05:13:13Z
+main_msg: tiled maps (d): sector0 regen + return-exit check + town enforcement + validate:maps CI (#413)
+
+* tiled maps (d): src/lib/wiring/maps/sector0.json
+
+* tiled maps
+prs_status: 200
+open_pr_count: 13
+open_pr: 47 b907346 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+open_pr: 48 3ac3cf8 stage: 3D world full-tree snapshot — composition order 2 of 2
+open_pr: 49 a199b1d records: battle-payoff lane records (audit, spec, in-game proof)
+open_pr: 51 87d79d6 teardown-shadow-of-war N1/N2: rivalry module + trait schema
+open_pr: 52 c0e0d1a teardown-spore T1/T2: part grammar + derivation core
+open_pr: 53 1080200 teardown-persona5 PR-P1+P3: register types/data + schedules schema
+open_pr: 54 3353b19 teardown-yakuza PR-Y3: civic help effects table
+open_pr: 55 6dfecf3 teardown-fallout: companion affinity fragment (patterns only)
+open_pr: 56 0f518cf teardown-bw2 T-B4: Habitat List derivation core
+open_pr: 57 ea12ce7 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+open_pr: 58 3064b29 teardown-top10: programme ledger (10 teardown repos + wiring index)
+open_pr: 312 708e1e8 Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)
+open_pr: 414 0eca353 ink dialogue (e): exit/flag validator CLI + CI gate + tests

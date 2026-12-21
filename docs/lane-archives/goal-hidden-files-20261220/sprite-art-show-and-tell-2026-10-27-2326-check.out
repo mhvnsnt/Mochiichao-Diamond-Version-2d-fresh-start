@@ -1,0 +1,24 @@
+MAIN: 9815fd2c1de0a1538efc3bc35282528dc9d9109b List 34: gap-filling pull-in systems (327-336) + wiring (#461) 2026-10-28T04:27:07Z
+COMPARE: 4 commits, 45 files
+ COMMIT: d6e067c9 Repair: restore List 30's #296 proposals paragraph in #82, lost in the List 33 landing
+ COMMIT: 98534997 Repair: restore List 30's #296 paragraph in #82 (lost in PR #459) (#460)
+ COMMIT: 7a2b5cb2 List 34 teardowns (327-336): pull-in register, Rancher arrival, care-branch evolution, skills by use, Persona bonds + yearless calendar, working properties, companion judgement, home camp, tournament form, mod-community standard + wiring (fragment at mod-audit-fragment.json — audit-fragment.json is List 26's #247 fragment, untouched)
+ COMMIT: 9815fd2c List 34: gap-filling pull-in systems (327-336) + wiring (#461)
+PATHS: ["show/production/327-PULL-IN-REGISTER.md", "show/production/336-MOD-COMMUNITY-STANDARD.md", "show/production/82-SHOW-ARC-PLANNING.md", "show/production/PRODUCTION-LOG-2026-10-27.md", "show/production/battle/177-EXPERIENCE-GAIN.md", "show/production/list34-systems-INDEX.md", "show/production/list4-systems/GARDEN-RAISING-SYSTEM.md", "show/production/mod-audit-fragment.json", "show/production/register-fragment.json", "show/production/species-data-system/206-FOSSIL-REVIVAL-SERVICE.md", "show/production/species-data/80-INDIVIDUAL-VARIATION.md", "show/production/world-systems/105-FESTIVAL-CALENDAR.md", "show/production/world-systems/151-TOURNAMENT-SYSTEM.md", "show/production/world-systems/160-FIELD-PARTNER-AI.md", "show/production/world-systems/198-REGIONAL-DEX.md", "show/production/world-systems/199-EVOLUTION-METHODS.md", "show/production/world-systems/224-INWORLD-NEWSPAPER-CHRONICLE.md", "show/production/world-systems/246-NIGHT-SKY.md", "show/production/world-systems/328-RANCHER-ARRIVAL.md", "show/production/world-systems/329-CARE-BRANCH-EVOLUTION.md", "show/production/world-systems/331-PERSONA-BONDS-CALENDAR.md", "show/production/world-systems/332-WORKING-PROPERTIES.md", "show/production/world-systems/333-COMPANION-JUDGEMENT.md", "show/production/world-systems/334-HOME-CAMP.md", "show/production/world-systems/335-TOURNAMENT-FORM.md", "show/production/world-systems/93-NPC-SCHEDULES.md", "show/production/world-systems/EVOLUTION-DATA-MODEL.md", "show/production/world-systems/GARDEN-CARE-LOOP.md", "show/production/world-systems/STAGING-list34-2026-10-27.md", "show/production/world-systems/arrival-fragment.json", "show/production/world-systems/bond-calendar-fragment.json", "show/production/world-systems/camp-fragment.json", "show/production/world-systems/care-branch-fragment.json", "show/production/world-systems/judgement-fragment.json", "show/production/world-systems/property-fragment.json", "show/production/world-systems/tournament-form-fragment.json", "show/shared/parts-catalog.json", "src/data/core/docs/103-ITEM-CRAFTING.md", "src/data/core/docs/106-MOCHI-STORAGE.md", "src/data/core/docs/150-RANGER-FIELD-KIT.md", "src/data/core/docs/238-RANGER-LICENCE-CARD.md", "src/data/core/docs/267-RELEASED-RETURN.md", "src/data/core/docs/303-OWNED-PLACES.md", "src/data/core/docs/330-SKILLS-BY-USE.md", "src/data/core/docs/proficiency-fragment.json"]
+OPEN_PRS: 16
+ PR: 456 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built
+ PR: 407 Canon sweep #2 (show): EP02 tablet + sweep record
+ PR: 406 Canon sweep #2 (game): world-sense "Mainframe" cluster
+ PR: 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+ PR: 337 Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES
+ PR: 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first)
+ PR: 335 MENU LIVE WIRING: catalogue 45/45 -> views actually read it
+ PR: 328 Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row
+ PR: 327 Human: Mysterious Figure scene slot (slot only, no scene placed)
+ PR: 326 Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)
+ PR: 323 Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)
+ PR: 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first)
+ PR: 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+ PR: 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+ PR: 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+ PR: 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)

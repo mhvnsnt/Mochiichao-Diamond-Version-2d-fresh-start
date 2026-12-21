@@ -1,0 +1,67 @@
+{
+  "run": "2026-11-11 18:06 CST",
+  "main_status": 200,
+  "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle + job-labour-status reading",
+  "open_prs": [
+    {
+      "number": 407,
+      "head": "eea2b5a"
+    },
+    {
+      "number": 312,
+      "head": "708e1e8"
+    },
+    {
+      "number": 58,
+      "head": "3064b29"
+    },
+    {
+      "number": 57,
+      "head": "ea12ce7"
+    },
+    {
+      "number": 56,
+      "head": "0f518cf"
+    },
+    {
+      "number": 55,
+      "head": "6dfecf3"
+    },
+    {
+      "number": 54,
+      "head": "3353b19"
+    },
+    {
+      "number": 53,
+      "head": "1080200"
+    },
+    {
+      "number": 52,
+      "head": "c0e0d1a"
+    },
+    {
+      "number": 51,
+      "head": "87d79d6"
+    },
+    {
+      "number": 49,
+      "head": "a199b1d"
+    },
+    {
+      "number": 48,
+      "head": "3ac3cf8"
+    },
+    {
+      "number": 47,
+      "head": "b907346"
+    }
+  ],
+  "open_pr_count": 13,
+  "pr407": {
+    "state": "open",
+    "head": "eea2b5a",
+    "mergeable_state": "unstable"
+  }
+}

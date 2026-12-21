@@ -1,0 +1,30 @@
+{
+  "login": "mhvnsnt",
+  "main_sha": "4d43886e6b0122c8160409a41c6a2b096ec63fed",
+  "main_date": "2026-12-05T02:59:21Z",
+  "main_message": "Merge pull request #432 from mhvnsnt/docs/workshop-studio-system\n\nDocs: workshop/studio system (7 docs)",
+  "open_pr_numbers": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312,
+    428,
+    429
+  ],
+  "open_pr_count": 14,
+  "pages_error": 404,
+  "rc": [
+    0,
+    0,
+    1
+  ],
+  "note": "Fresh firsthand API reads this run (me + commits/main + pulls + pages) via custom.github-api helper read."
+}

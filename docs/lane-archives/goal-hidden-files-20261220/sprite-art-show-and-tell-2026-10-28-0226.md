@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell — 2026-10-28 02:26 CDT run: NOTHING NEW FOR THE SPRITE ART LANE
+
+- Live main head UNCHANGED since 02:16 run: f695d9e42fb22f65c26144df26a30e636322fe06 ("Merge PR #474 — animation audit addendum (defects 6-11) + first-time-right principle", 2026-10-28T07:02:13Z). Compare f695d9e4...main: 0 commits, 0 files.
+- Open-PR count unchanged at 19; no sprite-art PR merged or newly opened; #296 sprite-lane disc-to-repo audit still open/ungated, unchanged (2 files +727/-0, mergeable True, still DO NOT MERGE per its ungated status). Latest closed PRs (#474, #472, #473) all predate this window and are not sprite-art lane items.
+- Lane files unchanged: 0 files newer than 02:16 in sprite-art/ or sprites-bake/. Lane log mtime still 2026-10-27 09:19; CHECKPOINT-V2-VERIFICATION still 2026-10-27 01:19; CHECKPOINT-COORDINATOR still 2026-10-26 03:37. Bake counts therefore unchanged: v2-proof 67 files and sheets-rigged total 136 files re-verified exactly; renders-v2 dirs counted 22/22 by a different path method than the prior run's 27/31 render figures, but with 0 files changed since 02:16 there is no count change under either method.
+- No Blender/bake/render process running (pgrep matched none), no subagents running.
+- No continuation spawned: same standing position as 23:26–02:16 — Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent, re-spawning would repeat a proven failure); the other owed items (B2/B3 batch confirmations, 17-row template pick, WHIRLPOOL supplement) are Mars-decision-gated, not worker-spawnable. Withheld again with this reason recorded, not silently dropped.
+- Stayed silent for this lane this run: literally nothing changed for the sprite art lane since 02:16.
+- Sources: API check output in sprite-art-show-and-tell-2026-10-28-0226-check.out (main, compare, open PRs, closed PRs, per-PR details).

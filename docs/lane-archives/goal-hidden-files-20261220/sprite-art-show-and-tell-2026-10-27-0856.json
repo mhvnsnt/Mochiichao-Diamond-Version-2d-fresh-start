@@ -1,0 +1,223 @@
+{
+ "main_sha": "ae1d97e33eb2020e0e490d744f2572e6ed75ae64",
+ "main_commit_date": "2026-10-27T14:15:13Z",
+ "recent_commits": [
+  {
+   "sha": "ae1d97e33eb2020e0e490d744f2572e6ed75ae64",
+   "msg": "Merge pull request #291 from mhvnsnt/feature/phase1-ship-dorowani-sheets-sweep-20261027",
+   "date": "2026-10-27T14:15:13Z"
+  },
+  {
+   "sha": "b761a6ae0041aac1559d518f78f2f8360cff950a",
+   "msg": "Sound Creator + Music Creator in Settings (#293)",
+   "date": "2026-10-27T14:14:33Z"
+  },
+  {
+   "sha": "131b289be18b33dc5a134d51413d10ffea692e32",
+   "msg": "Docs: Garden pull-in manifest v7",
+   "date": "2026-10-27T14:09:22Z"
+  },
+  {
+   "sha": "fe6f503420db53bc06834b511c80e4b34f355067",
+   "msg": "Docs: Garden pull-in manifest v7 (newest, supersedes v1-v6)",
+   "date": "2026-10-27T14:05:31Z"
+  },
+  {
+   "sha": "1572b969189b854c64e4dfed5c46a29203df5194",
+   "msg": "Merge pull request #288 from mhvnsnt/feature/human432-wiring-20261027",
+   "date": "2026-10-27T14:00:56Z"
+  },
+  {
+   "sha": "75edb4ccf5c09b1a99afed52f4d3f269ee427ef4",
+   "msg": "Phase 1 ship: update sprite-art/game-ready/strikechamp_unsuited_full/strikechamp_unsuited_full.manifest.locked.json",
+   "date": "2026-10-27T13:52:32Z"
+  },
+  {
+   "sha": "66fd153b1a3fc98d35eb59917fc5a68df151022d",
+   "msg": "Phase 1 ship: update sprite-art/animation/hurt/dorowani/dorowani.hurt.json",
+   "date": "2026-10-27T13:52:26Z"
+  },
+  {
+   "sha": "e87d15e86bf3eebf60a22f980e4d383993889747",
+   "msg": "Phase 1 ship: sprite-art/animation/expanded-scope/articulation-vfx-origin-fix-20261026/opponent/AIM-MANIFEST-20261027.json",
+   "date": "2026-10-27T13:52:14Z"
+  },
+  {
+   "sha": "83404f0aaed6382ca1c72bb74ff4caeba6a18d1e",
+   "msg": "Phase 1 ship: sprite-art/animation/expanded-scope/articulation-vfx-origin-fix-20261026/opponent/SWEEP-NARRATIVE-20261027.md",
+   "date": "2026-10-27T13:49:26Z"
+  },
+  {
+   "sha": "2ae9494813f451bf8c0f3220604117384585b37d",
+   "msg": "Phase 1 ship: sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/gabu/gabu_walk_side_strip_2d-use-these-new-edit.png",
+   "date": "2026-10-27T13:49:23Z"
+  },
+  {
+   "sha": "54dd2b6f88008dbaf4b432795955f7caffb2027e",
+   "msg": "Phase 1 ship: sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/gabu/gabu_walk_side_03_2d-use-these-new-edit.png",
+   "date": "2026-10-27T13:49:19Z"
+  },
+  {
+   "sha": "96eadb1898d36d2d76b73fc30662cf264ae19085",
+   "msg": "Phase 1 ship: sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/gabu/gabu_walk_side_02_2d-use-these-new-edit.png",
+   "date": "2026-10-27T13:49:16Z"
+  }
+ ],
+ "open_prs": [
+  {
+   "number": 290,
+   "title": "UI Art: Day/Night Activation overlay spec + wiring plan (Mars verdict 2026-10-27, docs only)",
+   "merged_at": null
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "merged_at": null
+  },
+  {
+   "number": 261,
+   "title": "UI Art: cloud exact-target + emblem slow speed + field + logo hearts",
+   "merged_at": null
+  },
+  {
+   "number": 260,
+   "title": "UI Art: Menu Editor \u2014 edit everything from inside the game (live preview, templates, pause + Mochioteka)",
+   "merged_at": null
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "merged_at": null
+  },
+  {
+   "number": 249,
+   "title": "Phase 4: every other system + workspace mods (additions only, not merged)",
+   "merged_at": null
+  },
+  {
+   "number": 233,
+   "title": "Cloud shape fix: calibrated frame lands original puffy cloud on locked box (transform only)",
+   "merged_at": null
+  },
+  {
+   "number": 215,
+   "title": "Section O: logo orbit fix + side stars + stale comment (new dated logo asset, old asset untouched)",
+   "merged_at": null
+  },
+  {
+   "number": 214,
+   "title": "Formula symbols v2 + logo emblems (Mars: stop cheating, follow the formula)",
+   "merged_at": null
+  },
+  {
+   "number": 212,
+   "title": "UI Art: day/night menu variants wiring (stacks on #153, DO NOT merge to main)",
+   "merged_at": null
+  },
+  {
+   "number": 206,
+   "title": "UI Art: panel text exact \u2014 left margins, measured sizes, derived spacing",
+   "merged_at": null
+  },
+  {
+   "number": 199,
+   "title": "UI Art: title-screen presets selectable \u2014 wiring only, stacks on #157",
+   "merged_at": null
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "merged_at": null
+  },
+  {
+   "number": 167,
+   "title": "UI Art: Persona-mode dialogue presentation, Tier 1 only (presentation only, opt-in)",
+   "merged_at": null
+  },
+  {
+   "number": 157,
+   "title": "UI Art: interchangeable title-screen preset assembly (definitions only, 10 presets)",
+   "merged_at": null
+  },
+  {
+   "number": 155,
+   "title": "Creator Phase 2: video export + open-source asset wiring for intro/start creators",
+   "merged_at": null
+  },
+  {
+   "number": 154,
+   "title": "docs: UI lane research finish \u2014 Yellow intro + Diamond title logic + color lab studies",
+   "merged_at": null
+  },
+  {
+   "number": 153,
+   "title": "UI Art: day/night menu spec + variants sketch (spec only, not wired)",
+   "merged_at": null
+  },
+  {
+   "number": 98,
+   "title": "Data-driven JSON core: species/moves/learnsets/evolutions/trainers/encounters + schemas (additions only)",
+   "merged_at": null
+  },
+  {
+   "number": 96,
+   "title": "Add music system + 35-45-track soundtrack plan (plan section 5)",
+   "merged_at": null
+  },
+  {
+   "number": 92,
+   "title": "Pull-everything-then-swap rule (Mars standing rule, 2026-10-25)",
+   "merged_at": null
+  }
+ ],
+ "pr282": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "6345002cd29801ec11af1ba1badbfb6724fba71d",
+  "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+  "additions": 494,
+  "deletions": 1,
+  "changed_files": 11
+ },
+ "pr288": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:00:58Z",
+  "merge_sha": "1572b969189b854c64e4dfed5c46a29203df5194",
+  "title": "Human 432 wiring: wire remaining 16 characters (128 steps) into humanSheets.ts",
+  "additions": 133,
+  "deletions": 3,
+  "changed_files": 1
+ },
+ "pr290": {
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "merge_sha": "04633d7256337ab3de62b6101d4147689db45dd7",
+  "title": "UI Art: Day/Night Activation overlay spec + wiring plan (Mars verdict 2026-10-27, docs only)",
+  "additions": 845,
+  "deletions": 0,
+  "changed_files": 2
+ },
+ "pr291": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:15:14Z",
+  "merge_sha": "ae1d97e33eb2020e0e490d744f2572e6ed75ae64",
+  "title": "Phase 1 ship: Dorowani hurtfix + 2D cleaned sheets + sweep docs (confirmed only, 0 deletions)",
+  "additions": 8177,
+  "deletions": 3,
+  "changed_files": 91
+ },
+ "pr292": {
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-27T14:09:23Z",
+  "merge_sha": "131b289be18b33dc5a134d51413d10ffea692e32",
+  "title": "Docs: Garden pull-in manifest v7",
+  "additions": 622,
+  "deletions": 0,
+  "changed_files": 1
+ }
+}

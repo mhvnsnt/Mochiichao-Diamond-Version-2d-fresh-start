@@ -1,0 +1,32 @@
+{
+ "main_sha": "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+ "main_short": "76adf22d",
+ "main_date": "2026-11-13T16:43:40Z",
+ "main_message": "Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113\n\nWire Mythar R5-047 \u2014 Regions 3-5 NPC wiring",
+ "open_prs": [
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  312
+ ],
+ "pages_api": 404,
+ "gh_pages_branch": 404,
+ "pages_live_curl": "404 9115 / md5 1eb970ce5a18bec7165f016df8238566",
+ "bake_pngs": 534,
+ "sheets_rigged_pngs": 127,
+ "dorowani_files": 27,
+ "gabu_files": 31,
+ "dorowani_manifest_frames": 27,
+ "gabu_manifest_frames": 28,
+ "files_modified_since_1526": [],
+ "files_modified_since_1156": [],
+ "disk": "/dev/mapper/rv  150G  112G   37G  76% /home/hatch"
+}

@@ -1,0 +1,13 @@
+# Sprite Art show-and-tell — 2026-10-28 16:46 CDT run: NEW MERGE (PR #77, show/production docs — no new sprite art)
+
+- Live main head MOVED since the 16:36 run: 08b3b9415db15b46392a3e39acf6873d4a9734b5 -> bfd91cc2754ce3dae68c40ca9029964996395f4c, verified via GitHub API branches/main. Compare from prior head: 3 commits, 28 files (PR #77 only).
+- REPORTABLE — PR #77 MERGED 2026-10-28T21:44:08Z: "Documentation landing package — working rules, research, movement specs/gates, timing rules, pipeline seats + registry application + VACE template fix", merge commit bfd91cc2754ce3dae68c40ca9029964996395f4c, 28 files, +3,430/-1, branch feature/docs-landing-package-1.
+  - All 28 files under show/production/: working rules, animation-method registry + timing_rules.json, movement GATES.md + motion_gates.py, movement specs (md+json) for dorowani, kittember, mochii, sproutle, wispkin, pipeline seats (blocking, episode board, kage layers), research reports (likeness, movement-identity, pokemon-tv-spec), production log, VACE template json fix.
+  - Classification: show/production documentation + movement specs, NOT sprite-art game art. 0 sprite image files, 0 files under src/assets/sprites-2d/ or sprite-art game paths, so NO new art image to attach for this batch.
+  - LANE-ADJACENT NOTE (flag, not acted on): movement specs landed for 5 sprite-lane creatures (Dorowani, Kittember, Mochii, Sproutle, Wispkin) — specs/docs only; they do not change any locked sprite, sheet, bake, or rig, and do not close any owed sprite item.
+- Open PRs: 23 (was 23 at 16:36; #77 left the open list and no new open PR appeared). PR #4 "[UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier" still open, unchanged.
+- Local lane files unchanged: lane log mtime 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; find for files modified since 16:36 in sprite-art/ and sprites-bake/ = 0 files.
+- Bake/render counts unchanged: sprites-bake total 10,561 files, rigged/v2-proof 67 files, sheets-rigged dorowani 27 / gabu 31 (matching the 2026-10-27 verified counts).
+- No Blender/bake process running (pgrep -x blender exit 1); no direct subagents active or recent.
+- No continuation spawned: owed items (Wispkin V1-as-main restore, Phase A gate definition, Gabu 148->150 relabel) remain Mars-decision-gated or are a future relabel pass, so the 2+ run idle-spawn rule does not trigger. Bytes cleaned: 0.
+- Sources: GitHub API checks saved as sprite-art-show-and-tell-2026-10-28-1646-check.out and -1646-pr77.out in hidden_files; local mtime/find/render-count/process checks this run. Run also appended to ~/memory/2026-10-28.md. Goal timeline entry added for the PR #77 merge.

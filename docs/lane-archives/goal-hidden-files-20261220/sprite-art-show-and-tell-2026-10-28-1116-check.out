@@ -1,0 +1,33 @@
+MAIN: 28a425fc6e26018f35d0374afe4d9c48b4008c91 Merge PR #16: remove WRONG VERSION Dorowani files 2026-10-28T16:06:17Z
+COMPARE: 0 commits, 0 files
+PATHS: []
+OPEN_PRS: 14
+ PR: 14 Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line) 2026-10-28T16:02:59Z
+ PR: 13 Lint fix: binary-woods placeName apostrophe in places.ts (1 line) 2026-10-28T16:02:57Z
+ PR: 12 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong) 2026-10-28T16:02:55Z
+ PR: 11 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2) 2026-10-28T16:02:52Z
+ PR: 10 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456) 2026-10-28T16:02:50Z
+ PR: 9 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built 2026-10-28T16:02:48Z
+ PR: 8 Canon sweep #2 (show): EP02 tablet + sweep record 2026-10-28T16:02:46Z
+ PR: 7 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive) 2026-10-28T16:02:44Z
+ PR: 6 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first) 2026-10-28T16:02:42Z
+ PR: 5 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first) 2026-10-28T16:02:40Z
+ PR: 4 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27 2026-10-28T16:02:37Z
+ PR: 3 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons 2026-10-28T16:02:35Z
+ PR: 2 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT 2026-10-28T16:02:33Z
+ PR: 1 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift) 2026-10-28T16:02:30Z
+CLOSED: [{"number": 16, "title": "Remove WRONG VERSION Dorowani files (owner's order)", "merged_at": "2026-10-28T16:06:17Z"}, {"number": 15, "title": "4090 production pack + LoRA fix package", "merged_at": "2026-10-28T16:04:49Z"}]
+ DETAIL: 14 created 2026-10-28T16:02:59Z mergeable True files 1 add 1 del 1
+ DETAIL: 13 created 2026-10-28T16:02:57Z mergeable True files 1 add 1 del 1
+ DETAIL: 12 created 2026-10-28T16:02:55Z mergeable True files 2 add 55 del 3
+ DETAIL: 11 created 2026-10-28T16:02:52Z mergeable True files 2 add 36 del 4
+ DETAIL: 10 created 2026-10-28T16:02:50Z mergeable True files 2 add 25 del 1
+ DETAIL: 9 created 2026-10-28T16:02:48Z mergeable False files 4 add 124 del 3
+ DETAIL: 8 created 2026-10-28T16:02:46Z mergeable False files 6 add 18 del 7
+ DETAIL: 7 created 2026-10-28T16:02:44Z mergeable False files 3 add 225 del 0
+ DETAIL: 6 created 2026-10-28T16:02:42Z mergeable True files 9 add 1317 del 92
+ DETAIL: 5 created 2026-10-28T16:02:40Z mergeable False files 8 add 268 del 33
+ DETAIL: 4 created 2026-10-28T16:02:37Z mergeable True files 2 add 727 del 0
+ DETAIL: 3 created 2026-10-28T16:02:35Z mergeable False files 14 add 676 del 2
+ DETAIL: 2 created 2026-10-28T16:02:33Z mergeable True files 1 add 2 del 2
+ DETAIL: 1 created 2026-10-28T16:02:30Z mergeable True files 0 add 0 del 0

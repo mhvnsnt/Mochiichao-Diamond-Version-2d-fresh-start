@@ -1,0 +1,30 @@
+MAIN: 2a377f23946981cff419a4856b20cf176dca342b Merge PR #484: avatar-stack corrective pass 2026-10-28T13:02:50Z
+COMPARE: 3 commits, 14 files
+PATHS: ['show/production/tooling/avatar-stack/freedom/PULL-IN-STATUS.md', 'show/production/tooling/avatar-stack/parity/CORRECTIVE-RUN-2026-10-28.md', 'show/production/tooling/avatar-stack/parity/PARITY-REPORT.md', 'show/production/tooling/avatar-stack/parity/frame1_gate.py', 'show/production/tooling/avatar-stack/parity/locked-run-kernel-metadata.json', 'show/production/tooling/avatar-stack/parity/locked_run_kernel.py', 'show/production/tooling/avatar-stack/parity/preflight.py', 'show/production/tooling/avatar-stack/parity/test_preflight.py', 'show/production/tooling/avatar-stack/test-scene/HARVEST-STATUS.md', 'show/production/tooling/avatar-stack/test-scene/TEST-REPORT.md', 'show/production/tooling/avatar-stack/test-scene/dorowani_seg1_frame1_gate.json', 'show/production/tooling/avatar-stack/test-scene/scene-measurements.json', 'show/production/tooling/avatar-stack/test-scene/scene-track-measurements.json', 'show/production/tooling/avatar-stack/test-scene/wispkin_seg1_frame1_gate.json']
+OPEN_PRS: 12
+ PR: 468 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)
+ PR: 465 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ PR: 464 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+ PR: 456 ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built
+ PR: 407 Canon sweep #2 (show): EP02 tablet + sweep record
+ PR: 372 show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+ PR: 336 Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal — Mars judges screenshots first)
+ PR: 322 Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges renders first)
+ PR: 296 [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+ PR: 282 CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+ PR: 256 Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+ PR: 186 [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)
+COMMITS: [{"sha": "2a377f23", "date": "2026-10-28T13:02:50Z", "msg": "Merge PR #484: avatar-stack corrective pass"}, {"sha": "b030657b", "date": "2026-10-28T13:02:16Z", "msg": "Avatar-stack corrective pass: harvest + locked-run records under the new gates"}, {"sha": "2b2012e4", "date": "2026-10-28T12:56:33Z", "msg": "Merge pull request #485 from mhvnsnt/feature/likeness-gate-correction-1"}, {"sha": "cb4c1623", "date": "2026-10-28T12:55:58Z", "msg": "Likeness gate: Gap 15 activated in the record + verify_proof.py --likeness wired"}, {"sha": "1caf5163", "date": "2026-10-28T12:52:16Z", "msg": "Avatar-stack corrective pass: failure log + pre-flight abort gate + frame-1 gate (owner corrective-autonomy law, 2026-10"}]
+CLOSED: [{"number": 484, "title": "Avatar-stack corrective pass: failure log, pre-flight abort gate, frame-1 gate, locked-run + harvest records", "merged_at": "2026-10-28T13:02:51Z"}, {"number": 485, "title": "Likeness gate correction: Gap 15 evidence + verify_proof.py --likeness (Method v1.2 gate addition)", "merged_at": "2026-10-28T12:56:33Z"}, {"number": 483, "title": "Rangers term amendment: close the open term (Law 8 + arena spec \u00a79)", "merged_at": "2026-10-28T12:26:51Z"}, {"number": 482, "title": "Above the floor: ED beat map, gag chart set, checker conformance, method v1.2", "merged_at": "2026-10-28T12:23:04Z"}, {"number": 481, "title": "Voice-weights TeraBox staging: dated completion correction", "merged_at": "2026-10-28T12:06:02Z"}, {"number": 480, "title": "Land THE NEW DEAL standing law (ORCHESTRATOR + production log)", "merged_at": "2026-10-28T12:01:04Z"}, {"number": 479, "title": "THE BAR: timing standard, Industry Method v1.1, timing checker", "merged_at": "2026-10-28T11:58:29Z"}, {"number": 478, "title": "Animation method: owner-memory note appended to YYH ending study", "merged_at": "2026-10-28T11:43:10Z"}, {"number": 477, "title": "Animation method: registry, diagnosis log, YYH ending study, gaps 12\u201321", "merged_at": "2026-10-28T11:40:48Z"}, {"number": 476, "title": "Avatar-stack parity round: lock/Turbo/Qwen wiring, character LoRAs, helper wiring, parity report", "merged_at": "2026-10-28T11:31:40Z"}]
+ DETAIL: 468 created 2026-10-28T05:31:15Z mergeable True files 2 add 55 del 3
+ DETAIL: 465 created 2026-10-28T05:05:03Z mergeable True files 2 add 36 del 4
+ DETAIL: 464 created 2026-10-28T04:48:48Z mergeable True files 2 add 25 del 1
+ DETAIL: 456 created 2026-10-28T04:08:17Z mergeable None files 4 add 124 del 3
+ DETAIL: 407 created 2026-10-28T01:43:53Z mergeable None files 6 add 18 del 7
+ DETAIL: 372 created 2026-10-28T00:32:14Z mergeable None files 3 add 225 del 0
+ DETAIL: 336 created 2026-10-27T18:17:13Z mergeable True files 9 add 1317 del 92
+ DETAIL: 322 created 2026-10-27T17:22:54Z mergeable None files 8 add 268 del 33
+ DETAIL: 296 created 2026-10-27T14:52:52Z mergeable True files 2 add 727 del 0
+ DETAIL: 282 created 2026-10-27T11:27:52Z mergeable None files 14 add 676 del 2
+ DETAIL: 256 created 2026-10-27T03:12:38Z mergeable True files 1 add 2 del 2
+ DETAIL: 186 created 2026-10-26T19:12:39Z mergeable True files 0 add 0 del 0

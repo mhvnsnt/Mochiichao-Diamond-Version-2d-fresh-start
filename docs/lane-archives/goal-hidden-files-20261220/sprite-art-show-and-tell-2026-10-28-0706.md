@@ -1,0 +1,16 @@
+# Sprite Art show-and-tell — 2026-10-28 07:06 CDT run: NEW MAIN MERGES, NO NEW LANE ART
+
+- Live main head CHANGED since 06:56 run: was 8b6301f8ebf1b227d20c32be611bf46f8844980d (PR #478), now e7c326956e961e45718c9c10b661248beeb70c64 ("Merge pull request #481 from mhvnsnt/feature/terabox-voiceweights-correction-1", merged 2026-10-28T12:06:01Z = 07:06 CDT).
+- Compare 8b6301f8...e7c32695: 6 commits, 8 files, all under show/production/ — no sprite-art lane paths.
+- PR #479 MERGED 2026-10-28T11:58:29Z (06:58 CDT): "THE BAR: timing standard, Industry Method v1.1, timing checker" — 5 files, +1441/-8: TIMING-STANDARD.md added, proof-gate timing-profile-runs.json + verify_proof.py added, METHOD-REGISTRY.md + PRODUCTION-LOG-2026-10-27.md modified.
+- PR #480 MERGED 2026-10-28T12:01:04Z (07:01 CDT): "Land THE NEW DEAL standing law (ORCHESTRATOR + production log)" — 2 files, +46/-0: ORCHESTRATOR.md + PRODUCTION-LOG-2026-10-27.md modified.
+- PR #481 MERGED 2026-10-28T12:06:02Z (07:06 CDT): "Voice-weights TeraBox staging: dated completion correction" — 3 files, +24/-0: PRODUCTION-LOG-2026-10-27.md, STAGING-MANIFEST.md, WIRE-STATUS.md modified (listing-level 38/38 dated completion correction).
+- None of the three is a sprite-art lane PR: no new sprite sheets, no bake renders, no proof image, no lane batch closed. Lane relevance is adjacent only (animation-method / production-law docs and a proof-gate checker script, no art file for Mars to judge).
+- No new open PRs: still 12 open (468, 465, 464, 456, 407, 372, 336, 322, 296, 282, 256, 186), latest created 2026-10-28T05:31:15Z (PR #468), before this window.
+- Lane files unchanged: lane log mtime 2026-10-27 09:19, CHECKPOINT-COORDINATOR 2026-10-26 03:37, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19; find -newermt 2026-10-28 06:56 under sprite-art/ and sprites-bake/ returned empty.
+- Bake/render counts unchanged from 06:56: sprites-bake recursive *.png/*.gif = 550 files; sprite-art recursive *.png/*.gif = 27,686 files (same totals; method-scoped figures recorded for transparency, no count change established in this window).
+- No Blender process running (the one pgrep -f match was the checking shell's own command line, not a bake).
+- No subagents running (direct active [], recent []).
+- No continuation spawned: owed items unchanged since 06:56 — Gabu hand-fix continuation still withheld (egl-real launcher proven to abort on the EEVEE_NEXT script; gating step stays with the parent, re-spawning would repeat a proven failure); B2/B3 batch confirmations, the 17-row template pick, and the WHIRLPOOL supplement are Mars-decision-gated, not worker-spawnable. PRs #479/#480/#481 do not resolve any of them. Withheld again with this reason recorded, not silently dropped.
+- Result intent for resolution: this is NOT a silent run — main moved with three adjacent show/production merges — but it is NOT a new sprite-art lane delivery (no sheet, render, or proof file to show). No tracking entry created: no lane completion or lane progress to record.
+- Sources: GitHub API branch main + compare + pulls + per-PR files (check script, output, and PR detail saved as sprite-art-show-and-tell-2026-10-28-0706-check.py/.out/.err and -prdetail.out/.err in hidden_files), local mtime/find/render-count checks this run.

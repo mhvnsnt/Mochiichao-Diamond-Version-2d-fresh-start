@@ -1,0 +1,15 @@
+# Sprite Art show-and-tell — 2026-10-28 17:26 CDT run: NO new Sprite Art lane progress
+
+- Live main head CHANGED since the 17:16 run, but NOT a Sprite Art lane landing: ff87de0a04c26e9dab0f13cfcac62c71a6d04c65 -> 318f5a5b9af52b36fd48726f10bbb02b19d4e578, via 3 merges in the window, 12 files total, 0 files under src/assets/sprites-2d/, sprite-art/, or sprites-bake/:
+  - PR #83 merged 2026-10-28T22:22:02Z, merge commit 52ce8bb0ccc72fe1126d05a818022b228e47d418, 6 files ("Dreamina Water Orb clip staged as Water Orb animation #2 + grading correction of record") — show/assets/animations/dorowani-water-orb/dorowani-water-orb-animation-2.mp4 + show/production/ + show/shared/clip-index.json. Show-animation lane, not a game sprite sheet; no sprite-lane art to attach.
+  - PR #84 merged 2026-10-28T22:24:11Z, merge commit f44b6d5e8aeac36bb1d29448b2b57cefcb1d4317, 4 files ("Goddgachuu (400) core record — owner canon: mystical, type Mythic owner-given") — species.json / learnsets.json / validate_data_core.py + show/production/agent-commons/CLAIMS.md, no image file. Already noted by the 17:21 autonomous check; species count 49 -> 50, Dorowani 147 + Gabu 150 unchanged.
+  - PR #85 merged 2026-10-28T22:26:32Z, merge commit 318f5a5b9af52b36fd48726f10bbb02b19d4e578 (new main head), 4 files ("Key image: Dorowani with the Manual at the Gate (EP01 V3-005) — owner-graded PASS, 80% likeness") — show/episodes/EP01/animatic/EP01-V3-005-dorowani-manual-keyimage-v1.png + RECORD.md + README + CLAIMS.md. Show/animatic lane, not a game sprite sheet; not reported as a sprite-lane landing and no sprite sheet attached.
+  - Note: 6 + 4 + 4 = 14 PR-file entries, 12 unique paths in the compare (CLAIMS.md appears in all three PRs).
+- Open PRs: 27, unchanged from the 17:16 run. No NEW open PR this window.
+- PR #4 "[UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier" still open, unchanged.
+- Local lane files unchanged: lane log mtime 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; find for files modified since 17:16 in sprite-art/ and sprites-bake/ = 0 files.
+- Bake/render counts unchanged: sprites-bake total 10,561 files, rigged/v2-proof 67 files, sheets-rigged dorowani 27 / gabu 31 (matching the 2026-10-27 verified counts).
+- No Blender/bake process running (pgrep -x blender exit 1, plus ps check); no direct subagents active or recent.
+- No continuation spawned: owed items (Wispkin V1-as-main restore, Phase A gate definition, Gabu 148->150 relabel) remain Mars-decision-gated or are a future relabel pass, so the 2+ run idle-spawn rule does not trigger. Bytes cleaned: 0.
+- No goal timeline entry: this run produced no Sprite Art lane result (no sprite merge, no sprite art, no batch close, no blocker, no decision staged).
+- Sources: GitHub API checks saved as sprite-art-show-and-tell-2026-10-28-1726-check.out in hidden_files; local mtime/find/render-count/process checks this run. Run also appended to ~/memory/2026-10-28.md.

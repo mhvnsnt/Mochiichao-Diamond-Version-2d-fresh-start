@@ -1,0 +1,33 @@
+# Sprite Art show-and-tell run — 2026-10-27 ~09:23 CDT (scheduled 08:56 CDT)
+Previous watermark: sprite-art-show-and-tell-2026-10-27-0826.md (main 60b5e62d475664d3cca8edc43b44641e742ae574, PR #285/#286/#287/#289 merged, PR #288 open).
+
+## NEW since the 08:26 run — main head moved, PR #288 + #292 + #291 MERGED, PR #290 OPENED
+- Live main verified via GitHub API (check script sprite-art-show-and-tell-2026-10-27-0856-check.py, JSON saved alongside this file). Final main re-verified after the #291 merge landed mid-run.
+- New main head: ae1d97e33eb2020e0e490d744f2572e6ed75ae64, 2026-10-27T14:15:13Z (09:15 CDT).
+- PR #288 MERGED (was OPEN at 08:26): https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/288 — "Human 432 wiring: wire remaining 16 characters (128 steps) into humanSheets.ts", 1 file, +133 / −3, merge SHA 1572b969189b854c64e4dfed5c46a29203df5194, merged 14:00:58Z. Human-lane wiring follow-up to #286 is now ON main.
+- PR #292 MERGED: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/292 — "Docs: Garden pull-in manifest v7", 1 file, +622 / −0, merge SHA 131b289be18b33dc5a134d51413d10ffea692e32, merged 14:09:23Z. Garden lane docs, not sprite art. Its two commits on main (fe6f5034 "newest, supersedes v1-v6" and 131b289b) are both associated with PR #292 per the commits/pulls API.
+- PR #291 MERGED — SPRITE ART, direct lane result: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/291 — "Phase 1 ship: Dorowani hurtfix + 2D cleaned sheets + sweep docs (confirmed only, 0 deletions)", 91 files, +8,177 / −3 per API (title says 0 deletions; the 3 deletions are the 2 modified files: sprite-art/animation/hurt/dorowani/dorowani.hurt.json 1/1 and sprite-art/game-ready/strikechamp_unsuited_full/strikechamp_unsuited_full.manifest.locked.json 2/2), merge SHA ae1d97e33eb2020e0e490d744f2572e6ed75ae64, merged 14:15:14Z. Branch feature/phase1-ship-dorowani-sheets-sweep-20261027, base was #288's merge. Contents verified via PR files API (91 files, page 1): Dorowani hurtfix use-these-new-edit set (A/B/C/D clean frames + GIFs + MANIFEST + README + BUILD script + hurt-use-these-new-edit PNG), articulation-vfx-origin-fix opponent AIM manifest + sweep narrative, sprites-bake/sheets-2d-20261027-0731-use-these-new-edit (cleaning counts/reports/scripts, Dorowani + Gabu 2D cleaned sheets, walk/attack/hit/idle/ready strips + manifests). NOTE: #291 was still OPEN in this run's first API read and merged during the run (09:15 CDT) — the open-list snapshot and the later merged verification are both recorded; the merged state is the final one.
+- PR #290 OPENED (not merged): https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/290 — "UI Art: Day/Night Activation overlay spec + wiring plan (Mars verdict 2026-10-27, docs only)", 2 files, +845 / −0, head e606336942e245cf5b41c4e406a4858a27af6db7. UI Art docs only, do NOT present as shipped.
+- Open PR count: 21 (unchanged net: #288 merged out, #290 opened in; #291/#292 opened and merged within the interval, so they never net into the open count).
+- Still open, unchanged: #282 (CI + test budgets).
+- Merged ≠ live until Pages rebuild + playtest — do NOT claim playable from any of these alone.
+
+## UNCHANGED since the 08:26 run — Gabu hand fix, bake counts, lane checkpoints
+- Lane log/checkpoints unchanged: sprite-art-lane-log.md mtime 2026-10-27 01:49 CDT, CHECKPOINT-V2-VERIFICATION.md 01:19 CDT, CHECKPOINT-COORDINATOR.md 2026-10-26 03:37 CDT.
+- Bake render counts unchanged: sheets-rigged/dorowani/renders/ 27 files, sheets-rigged/gabu/renders/ 31 files, rigged/v2-proof/ 67 files.
+- Gabu hand fix: NO progress this run. gabu-handfix-20261027/ unchanged since 08:17 CDT (bake_run.log ends glTF import finished 13:14:49Z, no renders since), renders-fixed/ still EMPTY, no Blender process running, no new GLB, diff file unchanged (gabu-v2-fixed-pass1-handfix.diff.npz, 08:06 CDT). Hand-moving GIF re-send still owed.
+- Disk pressure EASING, not cleared: df /home/hatch went 58 MB free (08:26 run) → 743 MB → 1.7 GB → 2.8 GB free / 98% used at final check this run. Fluctuating as other workers run; do NOT treat as a durable cleanup.
+- No direct subagent children of this worker (subagent.list: active [], recent []).
+
+## Spawn decision — NONE this run
+- No worker spawned. The Gabu hand-fix item progressed in the 08:26 run (attempt-2 verify pass + diff + re-bake started), so this is only the FIRST consecutive no-progress run for it — the body's "no worker + no progress for 2+ consecutive runs" condition is NOT met. Disk is also still 98% used. A Blender/GLB spawn now would risk repeating the held failure; the next run re-evaluates (if still no worker + no progress, the 2-run condition will then be met).
+- No PR opened, merged, or published by THIS run for the Sprite Art lane.
+
+## FOR THE MAIN AGENT
+- Reportable to the Sprite Art lane chat this run, one message per result batch, with files attached/shown (not just described):
+  1. PR #288 MERGED (Human 432 wiring, 1 file, +133/−3, merge SHA 1572b969189b854c64e4dfed5c46a29203df5194) + PR #292 MERGED (Garden manifest v7 docs, 1 file, +622/−0, merge SHA 131b289be18b33dc5a134d51413d10ffea692e32) + PR #291 MERGED (Sprite Art Phase 1 ship: Dorowani hurtfix + Dorowani/Gabu 2D cleaned sheets + sweep docs, 91 files, +8,177/−3, merge SHA ae1d97e33eb2020e0e490d744f2572e6ed75ae64) — new main head ae1d97e33eb2020e0e490d744f2572e6ed75ae64. For #291, show the hurtfix GIFs / cleaned strips from the PR file list (e.g. sprite-art/animation/expanded-scope/dorowani-hurtfix-use-these-new-edit-20261027-0729-CDT/*-use-these-new-edit-20261027.gif and sprites-bake/sheets-2d-20261027-0731-use-these-new-edit/dorowani/*_strip_2d-use-these-new-edit.png). Merged ≠ live until Pages rebuild + playtest.
+  2. PR #290 OPENED, not merged — UI Art Day/Night overlay spec/plan docs only, 2 files, +845/−0. Do NOT present as shipped.
+  3. Gabu hand fix: still UNCHANGED since 08:26 — no fixed GLB, 0 re-baked frames, renders-fixed/ empty, log frozen 08:17 CDT. Disk easing (2.8 GB free, 98% used) but not cleared; re-dispatch still held pending a second no-progress run + stable disk. Hand-moving GIF re-send still owed.
+- Do NOT re-report PR #286, #287, or #289 as new — watermark is this file.
+- Still owed, not new: #282 open; #290 open; pass1-vs-2c re-bake decision; back view absent; Dorowani hurt FIXED-variant packaging + player 30° ship (workers elsewhere); Gabu hand/finger fix application + bake + hand-moving GIF re-send (held as above).
+- Not proven by this run: build + deploy + live playtest for PR #288, #291, or #292 — do not claim playable from any of them alone.
