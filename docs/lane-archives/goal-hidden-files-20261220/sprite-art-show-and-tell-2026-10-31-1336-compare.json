@@ -1,0 +1,137 @@
+{
+ "commit": {
+  "sha": "c5dcf7ff86d04832340f779f650f5552cfaf966c",
+  "node_id": "C_kwDOVciJfNoAKGM1ZGNmN2ZmODZkMDQ4MzIzNDBmNzc5ZjY1MGY1NTUyY2ZhZjk2NmM",
+  "commit": {
+   "author": {
+    "name": "mhvnsnt",
+    "email": "fmmg.mars@gmail.com",
+    "date": "2026-10-31T18:36:58Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-10-31T18:36:58Z"
+   },
+   "message": "Merge pull request #96 from mhvnsnt/feature/gapfill-s13slice5-20261031\n\nGap-fill S13 slice 5: battle-pressure writer",
+   "tree": {
+    "sha": "6bb97fbb97f32cf390880429a41fde8eabf8c39c",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/6bb97fbb97f32cf390880429a41fde8eabf8c39c"
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/c5dcf7ff86d04832340f779f650f5552cfaf966c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq5jVKCRC1aQ7uu5UhlAAALnYQAGU7+pfbDI0K7t9wULmrH/oX\ndaci3SSrFYgaXK/v0Ods0ryy6KCgfhmX5xA3hHCvFF1Eq0EAoeymQ9N/vrmT7oQg\nYejB6ZIUaMmPtkZIgN8YtvNiWSu1WOnaNbCbJoU1HN+PM07njZsy4CPFKfb4OjUZ\n2/3JUQPOWXyDsUeFRSIDBH3ljYEX+afxuiR2vJVMQKNhSDqFjbpJU5PNAED9lNbC\nPaGtgWBpFDOkZ7DrxRbbrTT5/9kFKOrdB1P/RZIeGMW0D+/S9InaT9XT3IbejszU\nKq9iFlAxuwQHpwHWl9F0eW331SSaQegLe8TPpUV5fv79KpDPaJftZ54d0MAYAatJ\n+S4PQQVi2BR4d+r2/4IqO+hADP5jkSHcHoVP/cgqGicDlpJAihppELTCTXcAzNt8\nhah7vZ5xta0fB63p589TAl3nMUJ4WjVfXMY7LCj7V0cwEO3yvlesEBJuwz+tkgHl\nVxWyUqXk+El356rnjkipV+r+znqgqiq/USsEkSHTcN0hWX4wwRFlKFO83FTWbmbS\n/bJT3yJgprOksSar3iIDKCXBYXzAsYMeGxuIDt5aJO9sNz1SB29jivOuldMcquqz\nEAclPU2ZvQVXu6v7Pl1MgK0A02yT1kkWMaig2j+hRenXmEFqZsR0v/jDpJN2cb2M\nBWs+kcSrOMnrovS9tMeE\n=aJBJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6bb97fbb97f32cf390880429a41fde8eabf8c39c\nparent 03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9\nparent e6209781b112d961ac093094d08e388511129cc2\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793471818 -0500\ncommitter GitHub <noreply@github.com> 1793471818 -0500\n\nMerge pull request #96 from mhvnsnt/feature/gapfill-s13slice5-20261031\n\nGap-fill S13 slice 5: battle-pressure writer",
+    "verified_at": "2026-10-31T18:36:59Z"
+   }
+  },
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/c5dcf7ff86d04832340f779f650f5552cfaf966c",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/c5dcf7ff86d04832340f779f650f5552cfaf966c",
+  "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/c5dcf7ff86d04832340f779f650f5552cfaf966c/comments",
+  "author": {
+   "login": "mhvnsnt",
+   "id": 197314870,
+   "node_id": "U_kgDOC8LJNg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mhvnsnt",
+   "html_url": "https://github.com/mhvnsnt",
+   "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+   "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+   "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+   "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+   "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9",
+    "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9"
+   },
+   {
+    "sha": "e6209781b112d961ac093094d08e388511129cc2",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/e6209781b112d961ac093094d08e388511129cc2",
+    "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/e6209781b112d961ac093094d08e388511129cc2"
+   }
+  ],
+  "stats": {
+   "total": 237,
+   "additions": 227,
+   "deletions": 10
+  },
+  "files": [
+   {
+    "sha": "8539db8b06583138be491b9a35b85794a560177f",
+    "filename": "src/lib/battlePressureTally.ts",
+    "status": "modified",
+    "additions": 49,
+    "deletions": 10,
+    "changes": 59,
+    "blob_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/c5dcf7ff86d04832340f779f650f5552cfaf966c/src%2Flib%2FbattlePressureTally.ts",
+    "raw_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/raw/c5dcf7ff86d04832340f779f650f5552cfaf966c/src%2Flib%2FbattlePressureTally.ts",
+    "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/src%2Flib%2FbattlePressureTally.ts?ref=c5dcf7ff86d04832340f779f650f5552cfaf966c",
+    "patch": "@@ -54,6 +54,18 @@\n // window, or decay rate for\n // any area or species; NO swarm/positive overlay; NO level-band\n // change (tally touches pressure levels only, never slot levels).\n+// S13 slice 5 (2026-10-31) gives the tally its stored facts: the\n+// game store gains pressureEvents + appendPressureEvent (validated\n+// by assertValidPressureEvent above, so a stored fact is always\n+// tallyable) + a battlePressures reader, and this module gains\n+// the one-call host composition pressuresFromPressureEvents.\n+// Deliberately STILL NOT here: NO battle-end call site in\n+// WorldEngine (nothing appends yet \u2014 the call site is a later\n+// slice, which must also settle which battles count: wild only\n+// vs all battles fought in the area); NO authored bands, window,\n+// or decay rate for any area or species; NO WorldEngine roll\n+// call-site change (the engine still calls the unoverlaid roll);\n+// NO swarm/positive overlay; NO depths-table change.\n \n import type { BattlePressure } from \"./battlePressure\";\n \n@@ -85,6 +97,26 @@ export interface PressureBand {\n   level: number;\n }\n \n+/**\n+ * Validate one pressure event the way the tally does: non-empty\n+ * area and species ids and an integer dayIndex >= 0. The store's\n+ * writer (gap-fill S13 slice 5) calls this so a stored fact is\n+ * always tallyable; the tally itself calls it too, so there is\n+ * one rule, not two. Throws loudly naming the offending field.\n+ */\n+export function assertValidPressureEvent(event: PressureEvent): void {\n+  if (!event.areaId || !event.speciesId) {\n+    throw new Error(\n+      `pressureTally: event for area \"${event.areaId}\" species \"${event.speciesId}\" has an empty id \u2014 refusing to tally`,\n+    );\n+  }\n+  if (!isIntegerAtLeastZero(event.dayIndex)) {\n+    throw new Error(\n+      `pressureTally: event for species \"${event.speciesId}\" has dayIndex ${String(event.dayIndex)}, which must be an integer >= 0`,\n+    );\n+  }\n+}\n+\n function isIntegerAtLeastZero(value: number): boolean {\n   return Number.isInteger(value) && value >= 0;\n }\n@@ -114,16 +146,7 @@ export function tallyPressureEvents(\n   }\n   const counts = new Map<string, PressureCount>();\n   for (const event of events) {\n-    if (!event.areaId || !event.speciesId) {\n-      throw new Error(\n-        `pressureTally: event for area \"${event.areaId}\" species \"${event.speciesId}\" has an empty id \u2014 refusing to tally`,\n-      );\n-    }\n-    if (!isIntegerAtLeastZero(event.dayIndex)) {\n-      throw new Error(\n-        `pressureTally: event for species \"${event.speciesId}\" has dayIndex ${String(event.dayIndex)}, which must be an integer >= 0`,\n-      );\n-    }\n+    assertValidPressureEvent(event);\n     if (event.dayIndex < window.startDay || event.dayIndex > window.endDay) {\n       continue;\n     }\n@@ -208,6 +231,22 @@ export function pressureLevelsFromCounts(\n     .map(([areaId, pressures]) => ({ areaId, pressures }));\n }\n \n+/**\n+ * Host one-call shape (gap-fill S13 slice 5): stored facts ->\n+ * counts in the window -> levels through the caller's bands.\n+ * Pure composition over the two functions above, no new rule,\n+ * so a host never composes tally-then-bands itself and cannot\n+ * drift into its own order. The store's battlePressures reader\n+ * is exactly this call over its stored facts.\n+ */\n+export function pressuresFromPressureEvents(\n+  events: readonly PressureEvent[],\n+  window: PressureWindow,\n+  bands: readonly PressureBand[],\n+): BattlePressure[] {\n+  return pressureLevelsFromCounts(tallyPressureEvents(events, window), bands);\n+}\n+\n /**\n  * Decay one area's pressure levels linearly over ticks:\n  * level' = max(0, level - ticks * perTick). Species decayed to"
+   },
+   {
+    "sha": "ef9917d2d55eefbaa54d9182497739ac39d22055",
+    "filename": "src/lib/pressureEvents.test.ts",
+    "status": "added",
+    "additions": 146,
+    "deletions": 0,
+    "changes": 146,
+    "blob_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/c5dcf7ff86d04832340f779f650f5552cfaf966c/src%2Flib%2FpressureEvents.test.ts",
+    "raw_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/raw/c5dcf7ff86d04832340f779f650f5552cfaf966c/src%2Flib%2FpressureEvents.test.ts",
+    "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/src%2Flib%2FpressureEvents.test.ts?ref=c5dcf7ff86d04832340f779f650f5552cfaf966c",
+    "patch": "@@ -0,0 +1,146 @@\n+// Tests for gap-fill S13 slice 5: the battle-pressure writer \u2014\n+// stored battle facts (gameStore) + the host read over them.\n+import { readFileSync } from \"node:fs\";\n+import { describe, expect, it } from \"vitest\";\n+import { useGameStore } from \"../store/gameStore\";\n+import {\n+  pressuresFromPressureEvents,\n+  type PressureBand,\n+  type PressureEvent,\n+} from \"./battlePressureTally\";\n+\n+const BANDS: PressureBand[] = [\n+  { minEvents: 1, level: 1 },\n+  { minEvents: 3, level: 2 },\n+];\n+\n+function events(): PressureEvent[] {\n+  return [\n+    { areaId: \"route_1\", speciesId: \"038\", dayIndex: 1 },\n+    { areaId: \"route_1\", speciesId: \"038\", dayIndex: 2 },\n+    { areaId: \"route_1\", speciesId: \"038\", dayIndex: 3 },\n+    { areaId: \"route_1\", speciesId: \"004\", dayIndex: 2 },\n+    { areaId: \"route_2\", speciesId: \"038\", dayIndex: 2 },\n+  ];\n+}\n+\n+function reset(): void {\n+  useGameStore.setState({ pressureEvents: [] });\n+}\n+\n+describe(\"appendPressureEvent (store writer)\", () => {\n+  it(\"starts empty and grows in append order\", () => {\n+    reset();\n+    expect(useGameStore.getState().pressureEvents).toEqual([]);\n+    for (const ev of events()) {\n+      useGameStore.getState().appendPressureEvent(ev);\n+    }\n+    expect(useGameStore.getState().pressureEvents).toEqual(events());\n+  });\n+\n+  it(\"stores a copy: later mutation of the caller's object cannot corrupt the ledger\", () => {\n+    reset();\n+    const ev: PressureEvent = { areaId: \"route_1\", speciesId: \"038\", dayIndex: 4 };\n+    useGameStore.getState().appendPressureEvent(ev);\n+    ev.dayIndex = 99;\n+    expect(useGameStore.getState().pressureEvents).toEqual([\n+      { areaId: \"route_1\", speciesId: \"038\", dayIndex: 4 },\n+    ]);\n+  });\n+\n+  it(\"refuses invalid facts loudly and leaves the ledger unchanged\", () => {\n+    reset();\n+    useGameStore.getState().appendPressureEvent({\n+      areaId: \"route_1\",\n+      speciesId: \"038\",\n+      dayIndex: 1,\n+    });\n+    const before = useGameStore.getState().pressureEvents;\n+    expect(() =>\n+      useGameStore.getState().appendPressureEvent({\n+        areaId: \"\",\n+        speciesId: \"038\",\n+        dayIndex: 1,\n+      }),\n+    ).toThrowError(/empty id/);\n+    expect(() =>\n+      useGameStore.getState().appendPressureEvent({\n+        areaId: \"route_1\",\n+        speciesId: \"038\",\n+        dayIndex: -1,\n+      }),\n+    ).toThrowError(/dayIndex/);\n+    expect(useGameStore.getState().pressureEvents).toBe(before);\n+    expect(useGameStore.getState().pressureEvents).toHaveLength(1);\n+  });\n+\n+  it(\"identical facts count twice: the ledger records facts, it does not dedupe them\", () => {\n+    reset();\n+    const ev: PressureEvent = { areaId: \"route_1\", speciesId: \"038\", dayIndex: 5 };\n+    useGameStore.getState().appendPressureEvent(ev);\n+    useGameStore.getState().appendPressureEvent({ ...ev });\n+    expect(\n+      useGameStore.getState().battlePressures({ startDay: 0, endDay: 10 }, [\n+        { minEvents: 2, level: 3 },\n+      ]),\n+    ).toEqual([{ areaId: \"route_1\", pressures: { \"038\": 3 } }]);\n+  });\n+});\n+\n+describe(\"battlePressures (store host read)\", () => {\n+  it(\"is the tally through the caller's bands, hand-computed\", () => {\n+    reset();\n+    useGameStore.setState({ pressureEvents: events() });\n+    expect(\n+      useGameStore.getState().battlePressures({ startDay: 0, endDay: 10 }, BANDS),\n+    ).toEqual([\n+      { areaId: \"route_1\", pressures: { \"004\": 1, \"038\": 2 } },\n+      { areaId: \"route_2\", pressures: { \"038\": 1 } },\n+    ]);\n+  });\n+\n+  it(\"respects the window: out-of-window facts produce no record\", () => {\n+    reset();\n+    useGameStore.setState({ pressureEvents: events() });\n+    expect(\n+      useGameStore.getState().battlePressures({ startDay: 0, endDay: 1 }, BANDS),\n+    ).toEqual([{ areaId: \"route_1\", pressures: { \"038\": 1 } }]);\n+  });\n+\n+  it(\"agrees exactly with the pure host composition over the same facts\", () => {\n+    reset();\n+    useGameStore.setState({ pressureEvents: events() });\n+    const window = { startDay: 0, endDay: 10 };\n+    expect(useGameStore.getState().battlePressures(window, BANDS)).toEqual(\n+      pressuresFromPressureEvents(events(), window, BANDS),\n+    );\n+  });\n+\n+  it(\"stores nothing and publishes nothing: the read is a derivation\", () => {\n+    reset();\n+    useGameStore.setState({ pressureEvents: events() });\n+    const before = useGameStore.getState().pressureEvents;\n+    useGameStore.getState().battlePressures({ startDay: 0, endDay: 10 }, BANDS);\n+    expect(useGameStore.getState().pressureEvents).toBe(before);\n+  });\n+});\n+\n+describe(\"S13 slice-5 staging locks\", () => {\n+  it(\"the store carries the writer\", () => {\n+    const src = readFileSync(new URL(\"../store/gameStore.ts\", import.meta.url), \"utf8\");\n+    expect(src).toContain(\"pressureEvents\");\n+    expect(src).toContain(\"appendPressureEvent\");\n+    expect(src).toContain(\"battlePressures\");\n+  });\n+\n+  it(\"the tally carries the one-call host composition\", () => {\n+    const src = readFileSync(new URL(\"./battlePressureTally.ts\", import.meta.url), \"utf8\");\n+    expect(src).toContain(\"pressuresFromPressureEvents\");\n+    expect(src).toContain(\"assertValidPressureEvent\");\n+  });\n+\n+  it(\"no battle-end caller exists yet: WorldEngine does not append pressure events\", () => {\n+    const src = readFileSync(new URL(\"../world/WorldEngine.tsx\", import.meta.url), \"utf8\");\n+    expect(src).not.toContain(\"appendPressureEvent\");\n+  });\n+});"
+   },
+   {
+    "sha": "3bdbac954824208482a6a6a82524112cae2497a6",
+    "filename": "src/store/gameStore.ts",
+    "status": "modified",
+    "additions": 32,
+    "deletions": 0,
+    "changes": 32,
+    "blob_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/blob/c5dcf7ff86d04832340f779f650f5552cfaf966c/src%2Fstore%2FgameStore.ts",
+    "raw_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/raw/c5dcf7ff86d04832340f779f650f5552cfaf966c/src%2Fstore%2FgameStore.ts",
+    "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/src%2Fstore%2FgameStore.ts?ref=c5dcf7ff86d04832340f779f650f5552cfaf966c",
+    "patch": "@@ -20,6 +20,8 @@ import { backfillIndividuals, driftLeadMood, followerLeadId, resetLeadMoodOnChan\n import { withPendingHandover, type PendingFindHandover } from '../lib/followerFind';\n import { withResearchTally, type ResearchTallies } from '../lib/research';\n import { calendarContextFromWorldState, publishAnnouncement as publishAnnouncementList, publishScheduleAnnouncements as publishScheduleAnnouncementsList, publishSchedulesForWorldState as publishSchedulesForWorldStateList, type Announcement, type CalendarContext, type CalendarHostOptions, type ScheduleEntry } from '../lib/calendar';\n+import type { BattlePressure } from '../lib/battlePressure';\n+import { assertValidPressureEvent, pressuresFromPressureEvents, type PressureBand, type PressureEvent, type PressureWindow } from '../lib/battlePressureTally';\n \n interface GameState {\n   playerName: string;\n@@ -92,6 +94,30 @@ interface GameState {\n   // host calls this yet \u2014 the WorldEngine tick hook is a later\n   // slice \u2014 and no schedule rows or text live here.\n   publishSchedulesForCurrentDay: (entries: readonly ScheduleEntry[], textFor: (entry: ScheduleEntry) => string | null | undefined, opts?: CalendarHostOptions) => void;\n+  // Battle pressure (gap-fill S13 slice 5, G-4 B2 writer): the ONLY\n+  // stored pressure state \u2014 the battle facts themselves, in the\n+  // order they were recorded. Levels, bands, windows and decay\n+  // are DERIVED at read time by slice 3's tally and are never\n+  // stored here (the same law as the deed ledger and research\n+  // tallies: facts stored, derivations computed). The append is\n+  // validated by the tally's own rule, so a stored fact is\n+  // always tallyable, and it stores a copy, so later mutation\n+  // of the caller's object cannot corrupt the ledger. SaveMenu\n+  // serializes the whole store, so the facts persist with saves\n+  // like dex; old saves carry no field and load with the empty\n+  // default through loadState's spread. No writer calls this yet\n+  // \u2014 the battle-end call site is a later slice, which must also\n+  // settle which battles count (wild only vs all battles fought\n+  // in the area) \u2014 and no bands, window, or decay rate live here.\n+  pressureEvents: PressureEvent[];\n+  appendPressureEvent: (event: PressureEvent) => void;\n+  // Battle pressure (gap-fill S13 slice 5, G-4 B2 host read): the\n+  // one call the roll host will make \u2014 the stored facts through\n+  // slice 3's tally and the caller's bands, in one call, so no\n+  // host composes tally-then-bands itself. Window and bands stay\n+  // caller-supplied; this method stores nothing and publishes\n+  // nothing, and a host that passes no bands gets no records.\n+  battlePressures: (window: PressureWindow, bands: readonly PressureBand[]) => BattlePressure[];\n   completedEvents: string[];\n   defeatedTrainers: string[];\n   \n@@ -352,6 +378,12 @@ export const useGameStore = create<GameState>((set, get) => ({\n     const next = publishSchedulesForWorldStateList(current, entries, deriveWorldState(anchor, Date.now()), textFor, opts);\n     if (next !== current) set({ announcements: next });\n   },\n+  pressureEvents: [],\n+  appendPressureEvent: (event) => {\n+    assertValidPressureEvent(event);\n+    set(s => ({ pressureEvents: [...s.pressureEvents, { ...event }] }));\n+  },\n+  battlePressures: (window, bands) => pressuresFromPressureEvents(get().pressureEvents, window, bands),\n   completedEvents: [],\n   defeatedTrainers: [],\n   gardenRecords: {},"
+   }
+  ]
+ },
+ "compare_files": [
+  "src/lib/battlePressureTally.ts",
+  "src/lib/pressureEvents.test.ts",
+  "src/store/gameStore.ts"
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "e3fd10159988c02ff296e859266f54addb73b303",
+  "commit_date": "2026-10-29T16:05:30Z"
+ },
+ "open_prs": [
+  {
+   "number": 117,
+   "title": "Land: Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "land/ed-gag-v4-1-20261029",
+   "head_sha": "4ba4f543f8b128f6432064c9f5db8377059c0954",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 116,
+   "title": "Land: Persona UI dialect: Syndicate register package (teardown, spec, fragment) + landing verification",
+   "head": "land/persona-dialect-1-20261029",
+   "head_sha": "7eeb05869da1c46c16711448c3d1a5e622dbe9d6",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 115,
+   "title": "Land: Show dialect use: Syndicate register over the show's presentation furniture (spec + fragment)",
+   "head": "land/show-dialect-1-20261029",
+   "head_sha": "5a86de41be24d855407e2d1565b49d46656f054f",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 114,
+   "title": "Land: Lighting cluster: NVIDIA-adjacent production software (Omniverse + OpenUSD/MaterialX/OCIO) pulled in and wired",
+   "head": "land/lighting-cluster-1-20261029",
+   "head_sha": "4b6f4bd0d057315059d211efb084bc21b10a829c",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 113,
+   "title": "Land: Movement system: followers, visible encounters, battle motion (HGSS-first)",
+   "head": "land/movement-system-1-20261029",
+   "head_sha": "d2bb497fd33eafcc46a186e29660c849a7c62b05",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 112,
+   "title": "Land: JoJo extension: cut grammar + colorway library (v2 \u2014 full palette shifts, owner ruling 2026-10-28)",
+   "head": "land/jojo-cuts-colorways-1-20261029",
+   "head_sha": "484cf6abce2bbe3137a03daffe047b0a366c645d",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 111,
+   "title": "Land: Fabless Stack \u2014 ten-link industry chain map, teardowns, wired configs, smoke record",
+   "head": "land/fabless-stack-1-20261029",
+   "head_sha": "523d1cebca4b7236018e5bef0ef07237ecde2310",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 110,
+   "title": "Land: Fuel stack: make our own fuel \u2014 map, distillation kit, speculative configs, RAG layer, router spec, BitNet evaluated",
+   "head": "land/fuel-stack-1-20261029",
+   "head_sha": "1164e4216dff2d0e5bc2dd1d023db06e461c42e6",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 109,
+   "title": "Land: Games Wave: id/Valve/Epic/Sega-Capcom/Riot-Blizzard teardowns + native sim-core, content-pack, replay, fighting systems",
+   "head": "land/games-wave-1-20261029",
+   "head_sha": "325137751012ef5d24c9e8ff7d6518ed21c4e892",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029",
+   "head_sha": "1ea822c887fd66d88d4504cf68d766a45ebaee30",
+   "base": "grok/foundry-accel-2026-10-29",
+   "mergeable_state": null
+  },
+  {
+   "number": 107,
+   "title": "Land: Agents wave: MCP wired first-class (owned protocol core + Wielder server) + ecosystem teardowns",
+   "head": "land/agents-wave-1-20261029",
+   "head_sha": "681645451fa9e00c79fbf0809ea1868d00668daf",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 106,
+   "title": "Land: Mobile deployment stack: Termux/adb/APK routes, delegate verdicts, signed phone-seat shell APK",
+   "head": "land/mobile-stack-1-20261029",
+   "head_sha": "323b56652b4c54f758e93523bdee2197b3fbda76",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 105,
+   "title": "Land: Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+   "head": "land/menu-stack-followup-20261027-20261029",
+   "head_sha": "ba33a7110dd45f7b303859c492a6ba75ecacb0cf",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 104,
+   "title": "Land: Shows wave: VMAF gate wired + measured, Blender Studio organisation, studio teardowns, OBS profile",
+   "head": "land/shows-wave-1-20261029",
+   "head_sha": "b24bd2131f52a662c0c79726763b3593ae7a38d1",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29",
+   "head_sha": "2db7153cf1fe2b6b65a447a845e10575964d6079",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  },
+  {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "feature/ed-gag-v4-1",
+   "head_sha": "b879416383ffb8c41a6a445b9ec140696609ad7f",
+   "base": "feature/ed-gag-v3-1",
+   "mergeable_state": null
+  },
+  {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "feature/ed-gag-v3-1",
+   "head_sha": "6e365451a8553bb6105009565011bf0f60dabb5e",
+   "base": "feature/ed-gag-v2-1",
+   "mergeable_state": null
+  },
+  {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "feature/ed-gag-v2-1",
+   "head_sha": "40122af0f7676e83d4a5ad789578cdb7e4fc4170",
+   "base": "feature/ed-gag-format-1",
+   "mergeable_state": null
+  }
+ ],
+ "open_pr_count": 18,
+ "pr_99": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "8995aac379cb4c219d2ecda90bc3fe865677f11b",
+  "mergeable_state": "unstable",
+  "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+  "head_sha": "220850ee589fd8dee5f787369d477e735157d953"
+ },
+ "pr_100": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf",
+  "mergeable_state": "unstable",
+  "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+  "head_sha": "ba0e84e851dd191252026a0b2def98a7c42050ee"
+ },
+ "pr_101": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "merge_commit_sha": "be26987ff635f743be07700a2380bed8089cec4b",
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d"
+ },
+ "pr_4": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "merge_commit_sha": "752d8d6488b196b8f653daa8bc5e23496cdaa30f",
+  "mergeable_state": "unstable",
+  "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+  "head_sha": "0b3916efcc2d24b059d36e26947794ee4c09b45f"
+ },
+ "main_tree": {
+  "total_entries": 26274,
+  "truncated": false,
+  "sprite_files": 233
+ },
+ "dorowani_on_main": [
+  "src/assets/sprites-2d/dorowani",
+  "src/assets/sprites-2d/dorowani/angles-lighting.webp",
+  "src/assets/sprites-2d/dorowani/angles-top-diagonal.webp",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_64.png",
+  "src/assets/sprites-2d/dorowani/main.webp"
+ ],
+ "dorowani_count": 11,
+ "sprites2d_contents": {
+  "status": 200,
+  "type": "list",
+  "count": 53
+ }
+}

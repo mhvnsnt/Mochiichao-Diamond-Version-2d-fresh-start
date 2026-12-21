@@ -1,0 +1,30 @@
+MAIN: fb0fa6adc44c99278079851742f0a016970ccdbf Merge pull request #81 from mhvnsnt/feature/gapfill-s11slice3-20261031 2026-10-31T11:00:42Z
+COMPARE: 0 commits, 0 files
+PATHS: []
+OPEN_PRS: 12
+ PR: 58 teardown-top10: programme ledger (10 teardown repos + wiring index)
+ PR: 57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+ PR: 56 teardown-bw2 T-B4: Habitat List derivation core
+ PR: 55 teardown-fallout: companion affinity fragment (patterns only)
+ PR: 54 teardown-yakuza PR-Y3: civic help effects table
+ PR: 53 teardown-persona5 PR-P1+P3: register types/data + schedules schema
+ PR: 52 teardown-spore T1/T2: part grammar + derivation core
+ PR: 51 teardown-shadow-of-war N1/N2: rivalry module + trait schema
+ PR: 50 teardown-hgss T-H1: follower mood + findState on individual schema
+ PR: 49 records: battle-payoff lane records (audit, spec, in-game proof)
+ PR: 48 stage: 3D world full-tree snapshot — composition order 2 of 2
+ PR: 47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+COMMITS: [{"sha": "fb0fa6ad", "date": "2026-10-31T11:00:42Z", "msg": "Merge pull request #81 from mhvnsnt/feature/gapfill-s11slice3-20261031"}, {"sha": "d8272867", "date": "2026-10-31T11:00:38Z", "msg": "Gap-fill S11 slice 3: feed tally writer + W2 writer contract (src/components/views/GardenView.tsx)"}, {"sha": "53271c4e", "date": "2026-10-31T11:00:36Z", "msg": "Gap-fill S11 slice 3: feed tally writer + W2 writer contract (src/lib/research.test.ts)"}, {"sha": "32136d8b", "date": "2026-10-31T11:00:33Z", "msg": "Gap-fill S11 slice 3: feed tally writer + W2 writer contract (src/lib/research.ts)"}, {"sha": "02ff7c19", "date": "2026-10-31T10:26:21Z", "msg": "Merge pull request #80 from mhvnsnt/feature/gapfill-s11slice2-20261031"}]
+CLOSED: [{"number": 81, "title": "Gap-fill S11 slice 3: feed tally writer + W2 writer contract", "merged_at": "2026-10-31T11:00:42Z"}, {"number": 80, "title": "Gap-fill S11 slice 2: research store section", "merged_at": "2026-10-31T10:26:22Z"}, {"number": 79, "title": "Gap-fill S11 slice 1: research derivation library", "merged_at": "2026-10-31T10:01:02Z"}, {"number": 78, "title": "Gap-fill S10 slice 2: scorer-driven roamer step engine", "merged_at": "2026-10-31T09:32:30Z"}, {"number": 77, "title": "Gap-fill S10 slice 1: behaviour scorer library", "merged_at": "2026-10-31T09:11:06Z"}, {"number": 76, "title": "Gap-fill S8 slice 7: follower find handover at the talk site", "merged_at": "2026-10-31T06:33:25Z"}, {"number": 75, "title": "Gap-fill S8 slice 6: follower find engine + findState seat (no tables, no host)", "merged_at": "2026-10-31T06:03:42Z"}, {"number": 74, "title": "Gap-fill S8 slice 5: battle-item + poison-recovery mood events at their real hosts", "merged_at": "2026-10-31T05:32:13Z"}, {"number": 73, "title": "Gap-fill S8 slice 4: talk-to-follower host for the reaction selector", "merged_at": "2026-10-31T05:00:46Z"}, {"number": 72, "title": "Gap-fill S8 slice 3: follower mood event economy + reaction selector", "merged_at": "2026-10-31T04:41:00Z"}]
+ DETAIL: 58 created 2026-10-30T19:36:45Z mergeable True files 1 add 55 del 0
+ DETAIL: 57 created 2026-10-30T19:35:49Z mergeable True files 3 add 3 del 0
+ DETAIL: 56 created 2026-10-30T19:34:41Z mergeable True files 2 add 129 del 0
+ DETAIL: 55 created 2026-10-30T19:28:41Z mergeable True files 1 add 1 del 0
+ DETAIL: 54 created 2026-10-30T19:27:58Z mergeable True files 1 add 1 del 0
+ DETAIL: 53 created 2026-10-30T19:27:14Z mergeable True files 4 add 90 del 0
+ DETAIL: 52 created 2026-10-30T19:26:10Z mergeable True files 5 add 225 del 0
+ DETAIL: 51 created 2026-10-30T19:25:20Z mergeable True files 3 add 172 del 0
+ DETAIL: 50 created 2026-10-30T19:22:13Z mergeable True files 1 add 14 del 1
+ DETAIL: 49 created 2026-10-30T19:17:26Z mergeable True files 74 add 1117 del 0
+ DETAIL: 48 created 2026-10-30T19:03:23Z mergeable False files 17040 add 9954 del 1671400
+ DETAIL: 47 created 2026-10-30T18:25:31Z mergeable False files 17040 add 13836 del 1671430

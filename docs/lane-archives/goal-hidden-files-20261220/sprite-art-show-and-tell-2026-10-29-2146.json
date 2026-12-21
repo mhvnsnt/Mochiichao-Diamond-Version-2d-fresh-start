@@ -1,0 +1,190 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "0c6a36d24548c36608d88c5082fb8b468871d401",
+  "commit_date": "2026-10-30T01:52:16Z"
+ },
+ "open_prs": [
+  {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "head_sha": "4e158eee68495a3e5538e7a67d3d046a82fc8a3a",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "head_sha": "883772e472bad3883578b7e761d7e82cc46492af",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "head_sha": "42c4e24291ba2e9f29645b87669b9727074d67c8",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29",
+   "head_sha": "bc0de16ad337c08966c8e34d40d95bb1b7c5cc5e",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "head_sha": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+   "base": "feat/m1-playable-start",
+   "mergeable_state": null
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "head_sha": "4843e559535265b46931f6ecb88d477ffca87358",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "grok/show-pipeline-2026-10-29",
+   "head_sha": "b4eb9d3fc833c653662f5d92946cb7b01c6d29ef",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "head_sha": "bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "head_sha": "b07454f6ec436032635f95ae77958fed7fa0935d",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "head_sha": "4adac9788dfcbe65223fe40146621957b931ee5c",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "head_sha": "d83623c8faa0e43710db7818aaa95e79f6bd88e9",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "head_sha": "c6e74a65fe993fc6f15a1406ffab37c306250366",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "head_sha": "a3df5d9ea7637eff3fce74e2627eef6c95d695b5",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029",
+   "head_sha": "1ea822c887fd66d88d4504cf68d766a45ebaee30",
+   "base": "grok/foundry-accel-2026-10-29",
+   "mergeable_state": null
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29",
+   "head_sha": "2db7153cf1fe2b6b65a447a845e10575964d6079",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  }
+ ],
+ "open_pr_count": 15,
+ "pr_99": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "8995aac379cb4c219d2ecda90bc3fe865677f11b",
+  "mergeable_state": "unstable",
+  "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+  "head_sha": "220850ee589fd8dee5f787369d477e735157d953"
+ },
+ "pr_100": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf",
+  "mergeable_state": "unstable",
+  "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+  "head_sha": "ba0e84e851dd191252026a0b2def98a7c42050ee"
+ },
+ "pr_101": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "merge_commit_sha": "be26987ff635f743be07700a2380bed8089cec4b",
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d"
+ },
+ "pr_4": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "merge_commit_sha": "752d8d6488b196b8f653daa8bc5e23496cdaa30f",
+  "mergeable_state": "unstable",
+  "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+  "head_sha": "0b3916efcc2d24b059d36e26947794ee4c09b45f"
+ },
+ "main_tree": {
+  "total_entries": 26548,
+  "truncated": false,
+  "sprite_files": 233
+ },
+ "dorowani_on_main": [
+  "src/assets/sprites-2d/dorowani",
+  "src/assets/sprites-2d/dorowani/angles-lighting.webp",
+  "src/assets/sprites-2d/dorowani/angles-top-diagonal.webp",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_64.png",
+  "src/assets/sprites-2d/dorowani/main.webp"
+ ],
+ "dorowani_count": 11,
+ "sprites2d_contents": {
+  "status": 200,
+  "type": "list",
+  "count": 53
+ }
+}

@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-11-06 03:16 CST run
+
+- Live main head ADVANCED since 02:06 watermark: 526983053a46f6c2406a3ecb570234e7ef8c8f90 (PR #355) -> 0df573a2e82fe30ce64a9d4abf85cdae6f559361 (PR #357 merge, 2026-11-06T09:11:53Z). Two merges landed: PR #356 (merge 14f3df7a1bd21db7e434adf6bb4d11827ba62c49, 2 files) and PR #357 (merge 0df573a2e82fe30ce64a9d4abf85cdae6f559361, 2 files). Both are gap-fill S14 slices (src/lib/s14slice258.ts + test, src/lib/s14slice259.ts + test — garden outing bundle + observed-kinds reading). NO sprite art, bake, atlas, or rig files in either. Not Sprite Art lane progress; no lane message for these.
+- Open PRs: 14, unchanged set (47-58, 223, 312), same heads. No open sprite/bake/atlas/rig PRs.
+- Lane sources unchanged (lane log 2026-10-27 14:19 UTC; coordinator 2026-10-26 08:37 UTC; V2 verification 2026-10-27 06:19 UTC); 0 new files in sprite-art/ or sprites-bake/ since 02:06 (find -newermt empty). MEMORY.md unchanged since 2026-11-02.
+- Bake counts unchanged: sprites-bake PNGs 534; sheets-rigged renders Dorowani 27/27, Gabu 31/31; v2-proof 67 files.
+- No Blender process running (pgrep clean). No active Sprite Art worker (subagent.list active: []).
+- No continuation spawned: owed items remain decision-gated / environment-blocked with no new unblocker (Phase A PR batch gated on Mars gate-definition decision; EEVEE textured proof 0/2, needs GPU/Xvfb-stable runner; reaperdile _clean_clean fix flagged in progress elsewhere, do not duplicate; speckle-cause closeout gated on EEVEE closeup; idle-fix GLB re-export owed only if a downstream lane asks). Lane owed list not at 100%, so no next-plan draft.
+- Lane message: NONE — nothing new for the Sprite Art lane since the last run, so per the standing rule this run stays silent in the lane. Main-head advance recorded here for the next run's diff.
+- Check script + output: ~/workspace/goals/mochiichao-fresh-start-repo/hidden_files/sprite-art-check-20261106-0316.check.py/.check.out/.check.err. Disk 39G free / 75% used.

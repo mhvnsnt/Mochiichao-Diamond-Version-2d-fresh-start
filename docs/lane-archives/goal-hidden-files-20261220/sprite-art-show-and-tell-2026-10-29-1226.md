@@ -1,0 +1,11 @@
+# Sprite Art show-and-tell — 2026-10-29 12:26 CDT run: NO NEW SPRITE-ART PROGRESS
+
+- Live main MOVED since the 12:16 run watermark, on an other-lane merge only: d7d1ccef25f6e9b1eef51f5716457537820fcaae → da313e3ca1af0d063c691bd1904c46366477655f, verified via GitHub API this run. Commit da313e3c is "Four-lane GPU states wired into the lane queue (2026-10-29 verified) (#120)", parent d7d1ccef, commit date 2026-10-29T17:23:40Z (12:23 CDT).
+- That merge touched 5 files, 0 sprite-art files: show/production/agent-commons/CLAIMS.md, show/production/tooling/avatar-stack/parity/HORSEPOWER-REPORT.md, show/production/tooling/avatar-stack/parity/lane_queue.py, show/production/tooling/avatar-stack/parity/lanes.json, show/production/tooling/avatar-stack/parity/test_lane_queue.py. No src/assets/sprites-2d/ file added, modified, or removed.
+- Main tree: unchanged 26,543 entries, truncated=false, sprites-2d files unchanged 233/233 = 100%, sprites-2d contents 53 entries, Dorowani 11 paths — all unchanged from 12:16.
+- Open PRs UNCHANGED: 5 — #108, #102, #12, #11, #10, same head SHAs as 12:16. #99/#100 still merged, #101/#4 still closed unmerged. No sprite-art PR opened, merged, or touched. #120 was merged between the 12:16 and 12:26 checks; it is not a sprite-art PR by its file list.
+- Local lane UNCHANGED: lane log 2026-10-27 09:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 03:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 01:19 CDT; no sprite-art/sprites-bake file modified since 12:16 (find-newer check empty).
+- Bake/render counts unchanged: rigged v2-proof 67 files; sprite-art webp 250; sheets-rigged 136 files; sheets-rigged renders dorowani 27, gabu 31 per prior manifests (no new render files). No new sprite art image produced this interval, so no art to attach.
+- No worker running (subagent.list direct: active none, recent none); no Blender/bake process running. No continuation spawned: the remaining sprite-lane step (Gabu #150 relabel 10-file PR) is authorization-gated, not an autonomous spawn.
+- Still owed / not decided: relabel 10-file PR (ready, pending authorization); Dorowani walk/hurt version call for #100; #99 Vocaloid/music-wave stack audit. Playable NOT claimed.
+- Sources: GitHub API check-only, no writes. Check JSON + scripts: sprite-art-show-and-tell-2026-10-29-1226.json / -1226-check.py in this directory.

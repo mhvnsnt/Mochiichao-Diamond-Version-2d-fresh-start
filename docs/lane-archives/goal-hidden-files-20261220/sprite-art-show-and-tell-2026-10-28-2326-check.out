@@ -1,0 +1,15 @@
+MAIN: 93114e0dd7729c7032dc0992b44cad6866d6d745 Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references 2026-10-29T03:35:37Z
+MAIN_TREE: False 2 entries
+MAIN_SPRITES: 0
+OLD_HEAD_REACHABLE: b803f13db828 Restore full notes and append OpenToonz Rhubarb lip-sync + Blender Grease Pencil Onion Skin exact controls
+OPEN_PRS: 5
+ PR: 100 Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line
+ PR: 99 Restore full repo tree on top of current main + staged Vocaloid / music-wave stack
+ PR: 12 Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)
+ PR: 11 Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ PR: 10 Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+PR99: 99 Restore full repo tree on top of current main + staged Vocaloid / music-wave stack state= open merged= False mergeable= True mergeable_state= unstable head= 220850ee589fd8dee5f787369d477e735157d953 additions= 4591272 deletions= 0 changed_files= 23287 created= 2026-10-29T03:50:07Z
+PR99_BODY_HEAD: Owner: get all still-owed items done 100%. This PR restores the full repo tree that was lost when main was force-pushed to orphan 93114e0d (single notes file only). Parent is current main, tree is the full pre-orphan tree plus staged files. No force-push, no direct main push, PR only. Merge is an owner decision. Live Vocaloid session, exact V5 effect names, and user's FL version remain owed (named in staging manifest, not claimed).
+PR99_FILES_PAGE1: 100 ['.env.example', '.github/workflows/no-deletion-guard.yml', '.github/workflows/voice-render-mochiichao.yml', '.gitignore', '.gitmodules', 'AGENTS.md', 'README.md', 'WORKING-METHOD.md', 'WORKLOG.md', 'app/applet/parseJSX.cjs']
+PR99_FILES_PAGE1_SPRITES: 0 []
+PR100: 100 Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line state= open merged= False mergeable= True mergeable_state= unstable head= ba0e84e851dd191252026a0b2def98a7c42050ee base= feature/restore-full-tree-from-orphan-20261028 additions= 33 deletions= 0 changed_files= 21 created= 2026-10-29T04:13:09Z

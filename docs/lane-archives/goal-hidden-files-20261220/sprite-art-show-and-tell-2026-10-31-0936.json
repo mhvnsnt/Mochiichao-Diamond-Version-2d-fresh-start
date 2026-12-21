@@ -1,0 +1,150 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "945387da3f666b408a57b614834cb9cce2bcf2e4",
+  "commit_date": "2026-10-31T14:31:39Z"
+ },
+ "open_prs": [
+  {
+   "number": 58,
+   "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "head": "teardown/top10-index-20261030",
+   "head_sha": "3064b29176bebb0a612312b986125bceee0c38e3",
+   "base": "main"
+  },
+  {
+   "number": 57,
+   "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "head": "teardown/skyrim-place-marquee-20261030",
+   "head_sha": "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb",
+   "base": "main"
+  },
+  {
+   "number": 56,
+   "title": "teardown-bw2 T-B4: Habitat List derivation core",
+   "head": "teardown/bw2-habitat-20261030",
+   "head_sha": "0f518cf6584fa68b162f841b405bfb12726ad44f",
+   "base": "main"
+  },
+  {
+   "number": 55,
+   "title": "teardown-fallout: companion affinity fragment (patterns only)",
+   "head": "teardown/fallout-affinity-20261030",
+   "head_sha": "6dfecf3d12e6242a20e1e0405858132934662315",
+   "base": "main"
+  },
+  {
+   "number": 54,
+   "title": "teardown-yakuza PR-Y3: civic help effects table",
+   "head": "teardown/yakuza-help-table-20261030",
+   "head_sha": "3353b19fdb597a057de73e981bbf6fe1f592d67a",
+   "base": "main"
+  },
+  {
+   "number": 53,
+   "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "head": "teardown/persona-register-schedules-20261030",
+   "head_sha": "108020040340828d21ed2db9e88764c968df14c2",
+   "base": "main"
+  },
+  {
+   "number": 52,
+   "title": "teardown-spore T1/T2: part grammar + derivation core",
+   "head": "teardown/spore-part-grammar-20261030",
+   "head_sha": "c0e0d1a07e9d77e3d513e36f2d926a98047f5792",
+   "base": "main"
+  },
+  {
+   "number": 51,
+   "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "head": "teardown/sow-rivalry-20261030",
+   "head_sha": "87d79d643353cbe58f5958cddf9ceb130b4907ab",
+   "base": "main"
+  },
+  {
+   "number": 50,
+   "title": "teardown-hgss T-H1: follower mood + findState on individual schema",
+   "head": "teardown/hgss-mood-schema-20261030",
+   "head_sha": "a0dabe929f60b5d6877fe172eefb46344a4639b2",
+   "base": "main"
+  },
+  {
+   "number": 49,
+   "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "head": "stage/battle-payoff-records-20261030",
+   "head_sha": "a199b1d1bd21a93e7bd6b8894fab8287222db241",
+   "base": "main"
+  },
+  {
+   "number": 48,
+   "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "head": "stage/world-3d-20261030",
+   "head_sha": "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe",
+   "base": "main"
+  },
+  {
+   "number": 47,
+   "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "head": "stage/traversal-build-20261030",
+   "head_sha": "b9073460b65e126251069cf345acea037ad9fecc",
+   "base": "main"
+  }
+ ],
+ "open_pr_count": 12,
+ "pr_99": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "merge_commit_sha": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_100": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "merge_commit_sha": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_101": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "merge_commit_sha": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_4": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "a6b79abf7f5c4dab2a15d2dcc89362e8e079c5ba",
+  "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+  "head_sha": "6abb163117068ae83b40aa461a19292c3f7b15fc"
+ },
+ "main_tree": {
+  "total_entries": 21586,
+  "truncated": false,
+  "sprite_files": 233
+ },
+ "dorowani_on_main": [
+  "src/assets/sprites-2d/dorowani",
+  "src/assets/sprites-2d/dorowani/angles-lighting.webp",
+  "src/assets/sprites-2d/dorowani/angles-top-diagonal.webp",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/front_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_left_64.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_256.png",
+  "src/assets/sprites-2d/dorowani/kaggle-corrected/side_right_64.png",
+  "src/assets/sprites-2d/dorowani/main.webp"
+ ],
+ "dorowani_count": 11,
+ "sprites2d_contents": {
+  "status": 200,
+  "type": "list",
+  "count": 53
+ }
+}

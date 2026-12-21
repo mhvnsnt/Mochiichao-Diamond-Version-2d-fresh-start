@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-29 18:06 CDT run: no new sprite-art progress (silent per lane rule)
+
+- Live main moved since 17:56 watermark, but NOT by sprite-art work: da313e3ca1af0d063c691bd1904c46366477655f → bff7ee12eaa159d2c0fac076151232063e728001 (commit 2026-10-29T23:02:50Z = 18:02 CDT). Compare da313…bff7 returns exactly 2 commits, 4 files, 0 sprite files: PR #131 "Horsepower §6: measure-kernel numbers landed" (166315ef, already reported by the 17:58 UI-art run) and PR #132 "Multiplier record fix: RIFE defaults fp16/no-ensemble + runner_defaults measured statuses" (bff7ee12, files show/production/agent-commons/CLAIMS.md, show/production/tooling/avatar-stack/freedom/rife_workflow.json, show/production/tooling/avatar-stack/parity/HORSEPOWER-REPORT.md, show/production/tooling/avatar-stack/parity/runner_defaults.json). Both show/production tooling, not sprite-art.
+- Main tree unchanged in sprite terms: 26,543 entries, sprites-2d 233/233 = 100%, sprites-2d contents 53 — identical to the 17:56 watermark.
+- Open PRs still 12 (#102, #108, #121–#130), byte-identical heads to 17:56; no sprite-art PR opened, merged, or updated. PR #99/#100 still merged, #101/#4 still closed unmerged.
+- Local lane unchanged: renders-v2 44 (dorowani 22, gabu 22), sheets-v2 56, sheets-rigged 136, sprite-art webp 250, Gabu #150 relabel staging 60 files recursively. Zero sprite-art/sprites-bake files modified since 17:56.
+- Lane logs/checkpoints unchanged: sprite-art-lane-log.md (2026-10-27), CHECKPOINT-COORDINATOR.md (2026-10-26), CHECKPOINT-V2-VERIFICATION.md (2026-10-27).
+- No worker running (subagent list empty, no Blender/bake process); no continuation spawned — Gabu #150 relabel 10-file PR remains authorization-gated (hard gate from the 2026-10-29 01:16 staging run), so the 2+-run spawn rule does not override it.
+- Still owed: relabel PR pending authorization; Dorowani walk/hurt version call for #100; #99 Vocaloid/music-wave stack audit. Playable NOT claimed.
+- Check files: sprite-art-show-and-tell-2026-10-29-1806-check.py / .json / .check.out (this directory).

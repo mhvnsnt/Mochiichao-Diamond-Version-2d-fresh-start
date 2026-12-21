@@ -1,0 +1,6 @@
+MAIN_COMMITS [('9e24232f', 'Merge pull request #335 from mhvnsnt/feature/gapfill-s14slice237-20261105\n\ngap-f', '2026-11-05T20:45:33Z'), ('f74a8e3e', 'gap-fill S14 slice 237: garden outing bundle + garden-snapshot reading', '2026-11-05T20:45:26Z'), ('7ce84f5d', 'Merge pull request #334 from mhvnsnt/feature/gapfill-s14slice236-20261105\n\ngap-f', '2026-11-05T20:10:42Z'), ('08173f86', 'gap-fill S14 slice 236: garden outing bundle + journey-inbound reading', '2026-11-05T20:10:33Z'), ('5526dd31', 'Merge pull request #333 from mhvnsnt/feature/gapfill-s14slice235-20261105\n\ngap-f', '2026-11-05T19:43:26Z')]
+CLOSED_RECENT [(335, 'gap-fill S14 slice 237: garden outing bundle + garden-snapshot reading', '2026-11-05T20:45:34Z'), (334, 'gap-fill S14 slice 236: garden outing bundle + journey-inbound reading', '2026-11-05T20:10:42Z'), (333, 'gap-fill S14 slice 235: garden outing bundle + resident-arc reading', '2026-11-05T19:43:27Z'), (332, 'gap-fill S14 slice 234: garden outing bundle + habitat-composition reading', '2026-11-05T19:17:19Z'), (331, 'gap-fill S14 slice 233: garden outing bundle + migration-composition reading', '2026-11-05T18:47:09Z')]
+OPEN_COUNT 14
+OPEN_NUMS [47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 223, 312]
+TREE total 22066 truncated: False sprites-2d: 233
+done

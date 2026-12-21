@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell — 2026-10-29 13:06 CDT run: NO NEW SPRITE-ART PROGRESS
+
+- Live main UNCHANGED since the 12:56 run watermark: da313e3ca1af0d063c691bd1904c46366477655f, verified via GitHub API this run (commit date 2026-10-29T17:23:40Z). No merge since 12:56.
+- Main tree unchanged: 26,543 entries, truncated=false, sprites-2d files unchanged 233/233 = 100%, sprites-2d contents 53 entries, Dorowani 11 paths — all unchanged from 12:56.
+- Repo-level change, NOT sprite-art: open PRs 3 → 4. New PR #122 "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)", head c6e74a65, branch feature/iwao-earth-chrome-ruling-20261029, 2 files (+3/−2): show/production/agent-commons/CLAIMS.md + src/lib/humanSystemBatch2.ts — 0 sprite-art files. PR #121 (docs/canon UNIVERSE-CONVERGENCE) head updated d2f7eabde → 2e2d4d39, 2 files (+158/−1): docs/canon/UNIVERSE-CONVERGENCE.md + show/production/transplant-roster/TRANSPLANT-ROSTER.md — 0 sprite-art files. #108/#102 unchanged. #99/#100 still merged, #101/#4 still closed unmerged.
+- Local lane UNCHANGED: lane log 2026-10-27 14:19 CDT, CHECKPOINT-COORDINATOR 2026-10-26 08:37 CDT, CHECKPOINT-V2-VERIFICATION 2026-10-27 06:19 CDT; no sprite-art/sprites-bake file modified since 12:56 (find-newer check empty, including the Gabu #150 relabel staging dir).
+- Bake/render counts unchanged: rigged v2-proof 67 files; sprite-art webp 250; sheets-rigged 136 files total. No new sprite art image produced this interval, so no art to attach.
+- No worker running (subagent.list direct: active none, recent none); no Blender/bake process running. No continuation spawned: the remaining sprite-lane step (Gabu #150 relabel 10-file PR) is authorization-gated, not an autonomous spawn, and the 2+ run rule does not override that gate.
+- Still owed / not decided: relabel 10-file PR (ready, pending authorization); Dorowani walk/hurt version call for #100; #99 Vocaloid/music-wave stack audit. Playable NOT claimed.
+- Sources: GitHub API check-only, no writes. Check JSON + scripts: sprite-art-show-and-tell-2026-10-29-1306.json / -1306-check.py in this directory.

@@ -1,0 +1,8 @@
+# Sprite Art show-and-tell check — 2026-11-08 14:26 CST (main moved, no sprite-art progress)
+
+- Main head CHANGED since 14:16: 3391966d7a8220c3f5258156f4bf3533ce30f3fa (PR #398) -> feddb2356f3d234dab056d887148b39bb95ea277 (PR #399 merge, "gap-fill S14 slice 297: garden outing bundle + garden-residency reading", 2026-11-08T20:19:07Z). PR #399: 2 files, +12,326/−0, src/lib/s14slice297.ts + src/lib/s14slice297.test.ts — garden code only, no sprite-art files, no bake, no proof. Details: sprite-art-check-20261108-1426-pr399.json. Open PRs still 12, same set (#47-#49, #51-#58, #312) with identical heads (verified by JSON diff of 1406 vs 1426 raw). No Sprite Art PR among them. Live check: sprite-art-check-20261108-1426.py / -raw.json.
+- Lane sources unchanged; 0 new files in sprite-art/ or sprites-bake/ since 14:06 CST. Bake counts re-verified, all identical to 14:06: sprites-bake PNGs 534, v2-proof 67, sheets-rigged renders Dorowani 27 / Gabu 31, sheets-v2 files 56, sprite-art webp 250. Lane log + checkpoints unmodified (lane log last touched 2026-11-06).
+- Wispkin on main still v2-only; V1-as-main restore still owed, still decision-gated under show-first rule — no continuation spawned, same as 14:06/14:16 runs.
+- No Blender running (pgrep hit was only this run's own shell command line), no active Sprite Art worker (subagent list: no active agents; recent entries are done liveness checks from other schedules).
+- Lane message SENT (submission 6af95d15-3b53-4458-927f-20740d3088c3) to Sprite Art lane chat e982873e: main moved via PR #399 (garden code, no art), counts unchanged, nothing needed from Mars.
+- Disk 38G free (75% used), unchanged. No push, no work-clone changes, no src/assets/ changes.

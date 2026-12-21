@@ -1,0 +1,68 @@
+{
+ "ahead_by": 12,
+ "commits": [
+  [
+   "f110fd0",
+   "gap-fill S14 slice 239: garden outing bundle + bridge-record reading"
+  ],
+  [
+   "70013a6",
+   "Merge pull request #337 from mhvnsnt/feature/gapfill-s14slice239-20261105"
+  ],
+  [
+   "47bb59a",
+   "gap-fill S14 slice 240: garden outing bundle + race-score reading"
+  ],
+  [
+   "aefb15d",
+   "Merge pull request #338 from mhvnsnt/feature/gapfill-s14slice240-20261105"
+  ],
+  [
+   "7dd1989",
+   "gap-fill S14 slice 241: garden outing bundle + attraction-by-zone reading"
+  ],
+  [
+   "9b1cb68",
+   "Merge pull request #339 from mhvnsnt/feature/gapfill-s14slice241-20261105"
+  ],
+  [
+   "0cf6a3d",
+   "gap-fill S14 slice 242: garden outing bundle + arrival-for-creature reading"
+  ],
+  [
+   "5e78ad5",
+   "Merge pull request #340 from mhvnsnt/feature/gapfill-s14slice242-20261105"
+  ],
+  [
+   "849b2b1",
+   "gap-fill S14 slice 243: garden outing bundle + unassigned-residents reading"
+  ],
+  [
+   "2fb8cb0",
+   "Merge pull request #341 from mhvnsnt/feature/gapfill-s14slice243-20261105"
+  ],
+  [
+   "4d6ae90",
+   "gap-fill S14 slice 244: garden outing bundle + register-summary reading"
+  ],
+  [
+   "679c374",
+   "Merge pull request #342 from mhvnsnt/feature/gapfill-s14slice244-20261105"
+  ]
+ ],
+ "files": [
+  "src/lib/s14slice239.test.ts",
+  "src/lib/s14slice239.ts",
+  "src/lib/s14slice240.test.ts",
+  "src/lib/s14slice240.ts",
+  "src/lib/s14slice241.test.ts",
+  "src/lib/s14slice241.ts",
+  "src/lib/s14slice242.test.ts",
+  "src/lib/s14slice242.ts",
+  "src/lib/s14slice243.test.ts",
+  "src/lib/s14slice243.ts",
+  "src/lib/s14slice244.test.ts",
+  "src/lib/s14slice244.ts"
+ ],
+ "total_files": 12
+}

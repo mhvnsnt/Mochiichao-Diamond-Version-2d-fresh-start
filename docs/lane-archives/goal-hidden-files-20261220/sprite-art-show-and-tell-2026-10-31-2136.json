@@ -1,0 +1,87 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "0cd925facaa790bf8ee685d84afe086f7bb7c30b",
+  "date": "2026-11-01T02:35:33Z"
+ },
+ "open_count": 12,
+ "open": [
+  {
+   "number": 58,
+   "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+  },
+  {
+   "number": 57,
+   "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+  },
+  {
+   "number": 56,
+   "title": "teardown-bw2 T-B4: Habitat List derivation core"
+  },
+  {
+   "number": 55,
+   "title": "teardown-fallout: companion affinity fragment (patterns only)"
+  },
+  {
+   "number": 54,
+   "title": "teardown-yakuza PR-Y3: civic help effects table"
+  },
+  {
+   "number": 53,
+   "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+  },
+  {
+   "number": 52,
+   "title": "teardown-spore T1/T2: part grammar + derivation core"
+  },
+  {
+   "number": 51,
+   "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  },
+  {
+   "number": 50,
+   "title": "teardown-hgss T-H1: follower mood + findState on individual schema"
+  },
+  {
+   "number": 49,
+   "title": "records: battle-payoff lane records (audit, spec, in-game proof)"
+  },
+  {
+   "number": 48,
+   "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+  },
+  {
+   "number": 47,
+   "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  }
+ ],
+ "tree_entries": 21624,
+ "sprites_2d_blobs": 177,
+ "recent_closed": [
+  {
+   "number": 112,
+   "title": "gap-fill S14 slice 16: B3 \u00a72.3 Garden-edge discovery read",
+   "merged_at": "2026-11-01T02:35:33Z"
+  },
+  {
+   "number": 111,
+   "title": "gap-fill S14 slice 15: B3 \u00a72.4 milestone unlock read (pure library)",
+   "merged_at": "2026-11-01T02:04:15Z"
+  },
+  {
+   "number": 110,
+   "title": "gap-fill S14 slice 14: B3 \u00a72.7 bond decay read (pure library)",
+   "merged_at": "2026-11-01T01:34:32Z"
+  },
+  {
+   "number": 109,
+   "title": "gap-fill S14 slice 13: B3 per-pair bond ledger (pure library)",
+   "merged_at": "2026-11-01T01:04:40Z"
+  },
+  {
+   "number": 108,
+   "title": "gap-fill S14 slice 12: B3 check-in news read (pure library)",
+   "merged_at": "2026-11-01T00:33:50Z"
+  }
+ ]
+}

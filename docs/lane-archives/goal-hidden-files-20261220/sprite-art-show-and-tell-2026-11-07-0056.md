@@ -1,0 +1,11 @@
+# Sprite Art show-and-tell — 2026-11-07 00:56 CST (scheduled, PR #370 merged — reported to lane)
+
+- NEW: PR #370 MERGED 2026-11-07 00:52:11 CST — "gap-fill S14 slice 270: garden outing bundle + honour-account-with reading". Merge SHA c048b5551c03d8e48f9234b433f7aeae1eac1b0c (head 803c7d93d37b, branch feature/gapfill-s14slice270-20261106). 2 files, +11,505/−0, all added: src/lib/s14slice270.ts (63 lines), src/lib/s14slice270.test.ts (11,442 lines). Verified via GitHub API (PR state closed, merged true, merged_at 2026-11-07T06:52:11Z). Main head moved 709bdf73c048 -> c048b5551c03.
+- Scope note: PR #370 is a gap-fill code/test slice on the same repo, not sprite-art files — no new art landed. Reported anyway per the standing KEEP-SENDING rule (report every new merge with number, files, merge SHA).
+- Open PRs still 15, same set [47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 223, 312, 363].
+- 0 new files in sprite-art/ or sprites-bake/ since 00:46 (find -newermt 00:46 CST, recursive, 0 hits). Lane log last entry still 2026-11-06 ~07:10 CST (PR #362 merge), mtime 2026-11-06 13:10 UTC; CHECKPOINT-V2-VERIFICATION.md (2026-10-27 06:19) and CHECKPOINT-COORDINATOR.md (2026-10-26 08:37) mtimes unchanged. MEMORY.md mtime unchanged (2026-11-02).
+- Bake counts identical to the 00:46 watermark (same recursive method): renders-v2 22/22 per creature (44 PNGs), sheets-v2 28 files/creature, v2-proof 67 files (66 PNGs), sprites-bake PNGs 534, sheets-rigged dorowani 63 files / gabu 68 files, rigged entries dorowani 47 / gabu 45.
+- No Blender running (pgrep -x blender: none); no active Sprite Art worker (subagent list: active empty; recent entries are unrelated autonomous-continue liveness checks, all done — GitHub Pages 404, site still not published).
+- No continuation spawned: owed items still Mars-decision / GPU-gated, same standing call as prior runs.
+- Lane message SENT to Sprite Art chat e982873e-de97-4499-a7d0-597f8019178d (submission de47f687-327d-4f24-89b0-c5a23f946130) with the PR #370 merge details.
+- Raw API dumps: sprite-art-check-20261107-0056.out (main commit + open PRs + recent commits), sprite-art-pr370-20261107-0056.out (PR #370 details/files); state JSON: sprite-art-check-20261107-0056.json.

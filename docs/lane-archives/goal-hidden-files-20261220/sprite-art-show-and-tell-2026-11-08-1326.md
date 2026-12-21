@@ -1,0 +1,9 @@
+# Sprite Art show-and-tell check — 2026-11-08 13:26 CST (no new Sprite Art progress)
+
+- Main head CHANGED since 13:16 watermark, but NOT Sprite Art: now 3391966d7a8220c3f5258156f4bf3533ce30f3fa (PR #398 merge, "Retire dead move data again (follow-through...)", 2026-11-08T19:25:58Z), vs dfdf92054c2c04829bbcea177371e8318f62e9db (PR #396). PR #398 files verified via API: 2 files, both removed — src/data/core/moves.json and src/data/core/schemas/moves.schema.json. No sprite/bake/art files touched.
+- Open PRs still 12, same set (#47-#49, #51-#58, #312), same numbers/titles; title scan for sprite/bake/dorowani/gabu/rig found nothing — none Sprite Art.
+- Lane sources unchanged (lane log mtime 2026-11-06 13:10 UTC, coordinator 2026-10-26, V2 verification 2026-10-27, MEMORY.md 2026-11-07 10:09 UTC); 0 new files in sprite-art/ or sprites-bake/ since 09:26 CST, and 0 new files in sprites-bake/ since 13:16 CST.
+- Bake counts unchanged, re-verified: sprites-bake PNGs recursive 534; v2-proof 67 files; sheets-rigged renders Dorowani 27, Gabu 31 (58 total); sheets-v2 56 files (28 each Dorowani+Gabu).
+- No Blender process running (pgrep -x blender exit 1); no active Sprite Art worker (subagent.list active: []; recent entries only autonomous-continue Pages liveness checks #49-#57 + daily repo-deploy watch, not Sprite Art); no continuation spawned (owed items remain decision-gated under show-first rule, same as 11:26–13:16 runs).
+- No lane message sent — no new Sprite Art progress since 13:16; the only main-head change (PR #398) is move-data retirement, outside this lane.
+- Raw API dump: ~/workspace/goals/mochiichao-fresh-start-repo/hidden_files/sprite-art-check-20261108-1326-raw.json (script sprite-art-check-20261108-1326.py). Prior watermark: sprite-art-show-and-tell-2026-11-08-1316.md.
