@@ -1,0 +1,38 @@
+{
+  "run": "2110",
+  "date": "2026-11-12",
+  "repo_private": false,
+  "repo_fork": false,
+  "main_sha": "de6184a7b316a5ba1582ddd82a64b4e5909a4d0f",
+  "main_date": "2026-11-13T02:03:34Z",
+  "main_msg": "Merge pull request #409 from mhvnsnt/feature/stormtalon-walk-manifest-fix-1",
+  "open_pr_count": 12,
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312
+  ],
+  "open_pr_heads": {
+    "312": "708e1e8",
+    "58": "3064b29",
+    "57": "ea12ce7",
+    "56": "0f518cf",
+    "55": "6dfecf3",
+    "54": "3353b19",
+    "53": "1080200",
+    "52": "c0e0d1a",
+    "51": "87d79d6",
+    "49": "a199b1d",
+    "48": "3ac3cf8",
+    "47": "b907346"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "run": "2026-11-11 08:35 CST",
+  "type": "check-only",
+  "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_head_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108",
+  "main_head_unchanged_since": "2026-11-09T09:06:05Z",
+  "open_prs": 13,
+  "open_pr_numbers": [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 407],
+  "pr_407_head": "eea2b5a (unchanged; DO NOT MERGE stands - budgets FAILURE, pending Mars via Sprite Art lane)",
+  "merges_since_0830": 0,
+  "pages": {"http": 404, "bytes": 9115, "md5": "1eb970ce5a18bec7165f016df8238566", "note": "identical to 08:25/08:30"},
+  "gh_pages_branch": "absent (API 404)",
+  "netlify": {"http": 503, "bytes": 95, "note": "still down"},
+  "workers_in_flight": 0,
+  "disk_home": "75% used, 38G avail",
+  "disk_tmp": "1% used, 510M free",
+  "v53_playtest": "still blocked on hosting; republish hold stands pending Mars hosting call",
+  "repo_api_flag": "private=false, fork=false, description 'Cleaned-history copy ... Stage B build 2026-10-29, pre-swap' - conflicts with canonical-private-swap record; flag carried",
+  "action_taken": "none - check-only; no PR batch started, nothing pushed/merged/deleted"
+}

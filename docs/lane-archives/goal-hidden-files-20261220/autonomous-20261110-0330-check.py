@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Autonomous continue check-only run 2026-11-10 03:30 CST. Re-runs the API/liveness checks."""
+import json, urllib.request, urllib.error, hashlib, subprocess
+R = "/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start"
+H = ["python3", "/home/hatch/workspace/custom-connectors/custom.github-api/bin/github_api.py", "read", "--path"]
+out = {"checked_at": "2026-11-10 03:30 CST"}
+
+def gh(path):
+    r = subprocess.run(H + [path], capture_output=True, text=True, timeout=60)
+    try:
+        return r.returncode, json.loads(r.stdout)
+    except Exception:
+        return r.returncode, {"raw": r.stdout[:300], "stderr": r.stderr[:300]}
+
+rc, main = gh(R + "/commits/main")
+out["main_rc"] = rc
+if rc == 0 and isinstance(main, dict) and "sha" in main:
+    out["main_status"] = 200
+    out["main_sha"] = main["sha"]
+    out["main_date"] = main["commit"]["committer"]["date"]
+    out["main_msg"] = main["commit"]["message"][:120]
+else:
+    out["main_status"] = None
+    out["main_body"] = json.dumps(main)[:300]
+
+rc2, prs = gh(R + "/pulls?state=open&per_page=100")
+out["prs_rc"] = rc2
+if rc2 == 0 and isinstance(prs, list):
+    out["prs_status"] = 200
+    out["open_prs"] = sorted(p["number"] for p in prs)
+    out["open_prs_count"] = len(prs)
+else:
+    out["prs_status"] = None
+    out["prs_body"] = json.dumps(prs)[:300]
+
+def fetch(u):
+    try:
+        with urllib.request.urlopen(u, timeout=30) as r:
+            b = r.read()
+            return r.status, len(b), hashlib.md5(b).hexdigest(), None
+    except urllib.error.HTTPError as e:
+        b = e.read()
+        return e.code, len(b), hashlib.md5(b).hexdigest(), None
+    except Exception as e:
+        return None, None, None, str(e)
+
+s, n, m, e = fetch("https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/")
+out["pages_http"] = s; out["pages_bytes"] = n; out["pages_md5"] = m; out["pages_error"] = e
+s, n, m, e = fetch("https://mochiichao-fresh-start.netlify.app/")
+out["netlify_http"] = s; out["netlify_bytes"] = n; out["netlify_error"] = e
+
+try:
+    d = subprocess.run(["df", "-h", "/home/hatch", "/tmp"], capture_output=True, text=True, timeout=15)
+    out["disk_df"] = d.stdout.strip()
+except Exception as e:
+    out["disk_error"] = str(e)
+
+print(json.dumps(out, indent=2))
+with open("/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/autonomous-20261110-0330-check.json", "w") as f:
+    json.dump(out, f, indent=2)

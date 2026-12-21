@@ -1,0 +1,43 @@
+{
+  "attempt": 1,
+  "run": "check-only",
+  "run_at_cst": "2026-11-10 09:10",
+  "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_head_pr": 406,
+  "main_head_title": "gap-fill S14 slice 304: garden outing bundle + job-labour-status reading",
+  "merges_since_last_check": 0,
+  "open_prs": [
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    312
+  ],
+  "open_prs_count": 12,
+  "repo_private": false,
+  "repo_visibility_flag_runs": 5,
+  "gh_pages_branch": "absent (API 404)",
+  "pages_http": 404,
+  "pages_bytes": 9115,
+  "pages_md5": "1eb970ce5a18bec7165f016df8238566",
+  "pages_liveness_check": 65,
+  "netlify_http": 503,
+  "disk_home": "111G used / 38G avail / 75%",
+  "disk_home_prev_0905": "110G used / 39G avail / 75%",
+  "disk_tmp": "36K used / 1%",
+  "quota_probe_ok": 16,
+  "workers_in_flight": 0,
+  "blocked": [
+    "v5.3 playtest (Pages 404 + Netlify 503, both deploys down)",
+    "gh-pages republish hold pending Mars hosting call",
+    "repo visibility: API says public:false/private:false vs 2026-10-28 swap record saying canonical private \u2014 flagged, not acted on"
+  ],
+  "next_step": "audit-plan coding PR (step 3b), gated on playtest/hosting unblock"
+}

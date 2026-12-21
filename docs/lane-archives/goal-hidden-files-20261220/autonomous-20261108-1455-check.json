@@ -1,0 +1,95 @@
+{
+ "main_sha": "feddb2356f3d234dab056d887148b39bb95ea277",
+ "main_msg": "Merge pull request #399 from mhvnsnt/feature/gapfill-s14slice297-20261108\n\ngap-fill S14 slice 297: garden outing bundle ",
+ "main_date": "2026-11-08T20:19:07Z",
+ "repo_private": false,
+ "repo_fork": false,
+ "repo_has_pages": false,
+ "repo_size_kb": 969828,
+ "open_prs": [
+  {
+   "number": 312,
+   "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+   "head": "708e1e8f05dcea79d037770038398ce54dce3a91",
+   "mergeable_state": null
+  },
+  {
+   "number": 58,
+   "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "head": "3064b29176bebb0a612312b986125bceee0c38e3",
+   "mergeable_state": null
+  },
+  {
+   "number": 57,
+   "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "head": "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb",
+   "mergeable_state": null
+  },
+  {
+   "number": 56,
+   "title": "teardown-bw2 T-B4: Habitat List derivation core",
+   "head": "0f518cf6584fa68b162f841b405bfb12726ad44f",
+   "mergeable_state": null
+  },
+  {
+   "number": 55,
+   "title": "teardown-fallout: companion affinity fragment (patterns only)",
+   "head": "6dfecf3d12e6242a20e1e0405858132934662315",
+   "mergeable_state": null
+  },
+  {
+   "number": 54,
+   "title": "teardown-yakuza PR-Y3: civic help effects table",
+   "head": "3353b19fdb597a057de73e981bbf6fe1f592d67a",
+   "mergeable_state": null
+  },
+  {
+   "number": 53,
+   "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "head": "108020040340828d21ed2db9e88764c968df14c2",
+   "mergeable_state": null
+  },
+  {
+   "number": 52,
+   "title": "teardown-spore T1/T2: part grammar + derivation core",
+   "head": "c0e0d1a07e9d77e3d513e36f2d926a98047f5792",
+   "mergeable_state": null
+  },
+  {
+   "number": 51,
+   "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "head": "87d79d643353cbe58f5958cddf9ceb130b4907ab",
+   "mergeable_state": null
+  },
+  {
+   "number": 49,
+   "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "head": "a199b1d1bd21a93e7bd6b8894fab8287222db241",
+   "mergeable_state": null
+  },
+  {
+   "number": 48,
+   "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "head": "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe",
+   "mergeable_state": null
+  },
+  {
+   "number": 47,
+   "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "head": "b9073460b65e126251069cf345acea037ad9fecc",
+   "mergeable_state": null
+  }
+ ],
+ "pages": {
+  "status": 404,
+  "bytes": 9115,
+  "final_url": "https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/"
+ },
+ "netlify": {
+  "status": 503,
+  "bytes": 95,
+  "final_url": "https://mochiichao-fresh-start.netlify.app/"
+ },
+ "disk_home_free_gb": 40.6,
+ "disk_tmp_free_mb": 530.0
+}
