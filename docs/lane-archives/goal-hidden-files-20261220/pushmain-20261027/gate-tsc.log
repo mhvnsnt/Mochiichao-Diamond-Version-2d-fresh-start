@@ -1,0 +1,12 @@
+src/lib/battle-math.test.ts(11,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+src/lib/combatPhase3.test.ts(13,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+src/lib/wiring/dialogue-ink.ts(10,23): error TS2307: Cannot find module 'inkjs' or its corresponding type declarations.
+src/lib/wiring/phase4-garden.ts(43,14): error TS2741: Property 'fruit' is missing in type '{ planted: number; sprout: number; growing: number; bloom: number; }' but required in type 'Record<"growing" | "planted" | "sprout" | "bloom" | "fruit", number>'.
+src/lib/wiring/save-store.ts(9,43): error TS2307: Cannot find module 'idb' or its corresponding type declarations.
+src/lib/wiring/tone-jingles.ts(10,23): error TS2307: Cannot find module 'tone' or its corresponding type declarations.
+tests/battle-math.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+tests/e2e/smoke.spec.ts(1,30): error TS2307: Cannot find module '@playwright/test' or its corresponding type declarations.
+tests/sound-creator.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+tests/trainer-teams.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+tests/wiring.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+TSC_EXIT:2

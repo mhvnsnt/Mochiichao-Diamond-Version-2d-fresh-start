@@ -1,0 +1,5 @@
+PR132 Multiplier record fix: RIFE defaults fp16/no-ensemble + runner_defaults measured statuses (post-PR #131) closed True bff7ee12eaa159d2c0fac076151232063e728001 4 3 3 2026-10-29T23:02:24Z 2026-10-29T23:02:51Z
+FILES [('show/production/agent-commons/CLAIMS.md', 1, 0), ('show/production/tooling/avatar-stack/freedom/rife_workflow.json', 1, 1), ('show/production/tooling/avatar-stack/parity/runner_defaults.json', 2, 2)]
+COMMIT bff7ee12eaa159d2c0fac076151232063e728001 Multiplier record fix: RIFE defaults fp16/no-ensemble + runner_defaults measured statuses (#132)
+
+* Multiplier record fix (owed from PR #131 measure harvest): RIFE defaults fp32+ensemble -> fp16/no-en

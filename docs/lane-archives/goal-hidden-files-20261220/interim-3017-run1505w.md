@@ -1,0 +1,11 @@
+# Interim checkpoint — 3017 WALK run1505w (2026-12-05 15:05 CST)
+- Status at checkpoint: land file NOT yet written; Pages browser task COMPLETED (browser-task:9846ae71-33e5-521b-a577-73b72177aff3, ran 3:07-3:07 PM CST, 21:07 UTC, Site not found 404).
+- Gate probes 3/3 = 100% passed: parent-probe-1505w-a.txt 56 B md5 e83e2542119831f7798d4e4b5fe6c83c; lane-home parent-probe-1505w-b.txt 56 B md5 bdba8f2ab12c5fa0c7c3e2457b80001d; parent-bulk-1505w.txt 5,500 B md5 23350b3ee6f02028c2d68babc7aa78b9. Disk 76% used, btime 1796500526 unchanged.
+- Connector: mhvnsnt id 197314870 rc=0.
+- Upstream fetch run1505w: 6 dirs / 62 entries, 0/62 = 0% changed (9,200 B md5 624099ffcbf609e540dd7239aad7c87d, cmp rc=0 vs 3016 and vs 3013). fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed (PR #432); western-heart fetch main 0495720f68be0bd37c497e93eb649e40d970df5d (PR #1886); parent-log 39c142e5 (PR #1889) discrepancy flagged, not resolved. 14 open PRs [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; #428/#429 merged 0/2 = 0%. gh-pages + Pages API 404. Title files unchanged.
+- Loader: 128 clips, 88/88 = 100% resolved both slots; WALK first-resolved quat-walk Walk_Loop frames 0-32 (preview previews/walk.png); strict walk 3 (indices 1, 114, 115), family walk 7 (1, 37, 72, 109, 113, 114, 115); guard corroboration cmu-guard-13-17 frames 3176-3296 TRIM (preview 3236); pending 3 (1687/1227/143); retarget 0/128 = 0%. Output 3,162 B md5 225948677ecf41106ded0085f6f9ef68, byte-identical to 3013 WALK baseline.
+- Eye-checks firsthand: strict walk 3/3 = 100% PASS, family walk 7/7 = 100% PASS, incl. GUARD corroboration 8/8 = 100% PASS.
+- Manifest 4/4 = 100% match before and after (wiring-manifest.json 158,555 B md5 5fea771b...). Staging 58 files / 115,629,453 B; previews 209.
+- Pages: browser.open 404 Page not found; delegated live browser check COMPLETED confirming Site not found. Pages live 0/1 = 0%. No playable/deployable claim.
+- Counts before land: lane-home entries 4,760; BATCH-*.md 2,921; BATCH-*-LAND-SUMMARY.md 470; BATCH-3017 absent; BATCH-3018 absent (checked 2026-12-05T21:07:45Z).
+- Next: write BATCH-3017-WALK-LAND-SUMMARY.md, then autonomous-continue-run-20261205-1505.md, goal entry, memory log. Next batch after 3017: 3018 RUN.

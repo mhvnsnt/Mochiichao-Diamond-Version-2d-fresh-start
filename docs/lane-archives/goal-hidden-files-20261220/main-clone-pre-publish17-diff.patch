@@ -1,0 +1,493 @@
+diff --git a/src/components/SaveMenu.tsx b/src/components/SaveMenu.tsx
+index 7f0cc14..81cbe98 100644
+--- a/src/components/SaveMenu.tsx
++++ b/src/components/SaveMenu.tsx
+@@ -17,6 +17,21 @@ export default function SaveMenu({ onClose }: SaveMenuProps) {
+     setSaves(getSaves(slotId));
+   }, [slotId]);
+ 
++  // Audit-plan Y/N scope: YES/NO key handling must cover ALL
++  // yes/no prompts, not only DialogueBox choices and Bag Toss.
++  // Save overwrite confirm: Y loads the save, N cancels back to
++  // the list. Wording and behaviour are otherwise unchanged.
++  useEffect(() => {
++    if (viewing !== "CONFIRM_LOAD") return;
++    const handler = (e: KeyboardEvent) => {
++      if (e.key === 'y' || e.key === 'Y') handleLoad();
++      else if (e.key === 'n' || e.key === 'N') setViewing("LIST");
++    };
++    window.addEventListener('keydown', handler);
++    return () => window.removeEventListener('keydown', handler);
++    // eslint-disable-next-line react-hooks/exhaustive-deps
++  }, [viewing, selectedSave]);
++
+   const handleSave = () => {
+     // Generate a Skyrim-like label based on location
+     const mapName = gameState.currentMap;
+diff --git a/src/components/views/BagView.tsx b/src/components/views/BagView.tsx
+index 8fc3995..bdb084d 100644
+--- a/src/components/views/BagView.tsx
++++ b/src/components/views/BagView.tsx
+@@ -42,6 +42,7 @@ export default function BagView({ onBack }: { onBack: () => void }) {
+   const updatePartyMember = useGameStore(s => s.updatePartyMember);
+   const [selected, setSelected] = useState(0);
+   const [confirmToss, setConfirmToss] = useState(false);
++  const [mendSelect, setMendSelect] = useState(false);
+   const [message, setMessage] = useState<string | null>(null);
+ 
+   const entries = Object.entries(inventory)
+@@ -74,6 +75,23 @@ export default function BagView({ onBack }: { onBack: () => void }) {
+     // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, [confirmToss, current]);
+ 
++  // Audit-plan Mend Patch selection (Pokemon bag flow shape):
++  // the player CHOOSES which damaged, non-fainted member to heal.
++  // 50 HP, clamped to maxHp, hp + currentHp in sync, fainted NOT
++  // revived, nothing consumed when nobody needs healing or only
++  // fainted members remain. Healing exactly one damaged member
++  // needs no picker — the choice is unambiguous.
++  const mendCur = (m: any) => m.hp ?? m.currentHp ?? 0;
++  const mendDamaged = () => party.map((m, i) => ({ m, i })).filter(({ m }) => mendCur(m) > 0 && mendCur(m) < m.maxHp);
++  const healMember = (idx: number) => {
++    if (!useItem('mend_patch')) return;
++    const m = party[idx];
++    const healed = Math.min(m.maxHp, mendCur(m) + 50);
++    updatePartyMember(idx, { ...m, hp: healed, currentHp: healed } as any);
++    setMessage(`Used Mend Patch. ${m.nickname || 'Your Mochiichao'} restored to ${healed}/${m.maxHp} HP.`);
++    setMendSelect(false);
++  };
++
+   return (
+     <div className="game-screen flex flex-col p-4 sm:p-6 overflow-hidden bg-[#0b1526]">
+       <div className="flex justify-between items-center mb-4 shrink-0">
+@@ -132,34 +150,21 @@ export default function BagView({ onBack }: { onBack: () => void }) {
+                     // fainted members remain. Other items keep the
+                     // old count-only behaviour and say so.
+                     if (current.id === 'mend_patch') {
+-                      // currentHp is a battle-copy field (v5.1 HP
+-                      // sync), not on the MochiiInstance type, so
+-                      // read it via any — hp is the store truth.
+-                      // v5.3 verified: this target selection already
+-                      // skips fainted members (cur > 0 required), so
+-                      // no target-logic change was needed. The v5.2
+-                      // playtest's "fainted healed first" is
+-                      // explained, not a code bug: a full-party loss
+-                      // blacks out and heals the party to 30% of
+-                      // maxHp (6/20), so the member was damaged,
+-                      // not fainted, when the Bag was used. A party
+-                      // with only fainted members is unreachable in
+-                      // the overworld (full loss triggers blackout),
+-                      // so the only-fainted refusal message below
++                      // Audit-plan selection: choose the target.
++                      // Fainted members are skipped (cur > 0
++                      // required). A party with only fainted
++                      // members is unreachable in the overworld
++                      // (full loss triggers blackout), so the
++                      // only-fainted refusal message below
+                       // remains untested in live play — stated
+                       // plainly, not claimed as verified.
+-                      const cur = (m: any) => m.hp ?? m.currentHp ?? 0;
+-                      const idx = party.findIndex(m => cur(m) > 0 && cur(m) < m.maxHp);
+-                      if (idx === -1) {
+-                        setMessage(party.length === 0 ? 'You have no Mochiichao yet.' : party.every(m => cur(m) <= 0) ? 'Mend Patch cannot revive a fainted Mochiichao.' : 'No Mochiichao needs healing right now.');
++                      const damaged = mendDamaged();
++                      if (damaged.length === 0) {
++                        setMessage(party.length === 0 ? 'You have no Mochiichao yet.' : party.every(m => mendCur(m) <= 0) ? 'Mend Patch cannot revive a fainted Mochiichao.' : 'No Mochiichao needs healing right now.');
+                         return;
+                       }
+-                      if (useItem(current.id)) {
+-                        const m = party[idx];
+-                        const healed = Math.min(m.maxHp, cur(m) + 50);
+-                        updatePartyMember(idx, { ...m, hp: healed, currentHp: healed } as any);
+-                        setMessage(`Used Mend Patch. ${m.nickname || 'Your Mochiichao'} restored to ${healed}/${m.maxHp} HP.`);
+-                      }
++                      if (damaged.length === 1) { healMember(damaged[0].i); return; }
++                      setMendSelect(true);
+                       return;
+                     }
+                     if (useItem(current.id)) setMessage(`Used ${current.name}. Count only — no item effect is wired through the bag in this build yet.`);
+@@ -172,12 +177,32 @@ export default function BagView({ onBack }: { onBack: () => void }) {
+                 <button onClick={() => setConfirmToss(true)} className="game-button px-3 py-2 text-sm min-h-[48px]">Toss</button>
+                 <button onClick={onBack} className="game-button px-3 py-2 text-sm min-h-[48px]">Quit</button>
+               </div>
+-              <p className="text-xs text-slate-400 mt-2">Mend Patch restores 50 HP to the first damaged party member. Other items' Use changes the count only in this build. Give is not available: there is no trade or held-item system yet.</p>
++              <p className="text-xs text-slate-400 mt-2">Mend Patch restores 50 HP to a party member you choose. Other items' Use changes the count only in this build. Give is not available: there is no trade or held-item system yet.</p>
+             </div>
+           )}
+           <MenuHelpLine text={current ? `${current.name} — ${current.desc}` : 'Select an item.'} />
+         </div>
+       )}
++      {mendSelect && (
++        <div className="absolute inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
++          <div className="game-panel p-6 w-full max-w-sm">
++            <div className="text-white font-bold text-lg mb-2">Heal who with a Mend Patch?</div>
++            <p className="text-sm text-slate-400 mb-4">Restores 50 HP. Fainted members cannot be revived by a Mend Patch.</p>
++            <div className="flex flex-col gap-2">
++              {party.map((m: any, i: number) => {
++                const cur = mendCur(m);
++                const usable = cur > 0 && cur < m.maxHp;
++                return (
++                  <button key={i} disabled={!usable} onClick={() => healMember(i)} className="game-button px-4 py-2 font-bold min-h-[48px] text-left disabled:opacity-40">
++                    {m.nickname || 'Your Mochiichao'} — {cur}/{m.maxHp} HP{usable ? '' : cur <= 0 ? ' (fainted)' : ' (full HP)'}
++                  </button>
++                );
++              })}
++              <button onClick={() => setMendSelect(false)} className="game-button px-4 py-2 font-bold min-h-[48px]">Cancel</button>
++            </div>
++          </div>
++        </div>
++      )}
+       {confirmToss && current && (
+         <div className="absolute inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+           <div className="game-panel p-6 w-full max-w-sm">
+diff --git a/src/components/views/CheatConsoleView.tsx b/src/components/views/CheatConsoleView.tsx
+index f740d18..f8c19b5 100644
+--- a/src/components/views/CheatConsoleView.tsx
++++ b/src/components/views/CheatConsoleView.tsx
+@@ -8,9 +8,14 @@ import { SPECIES_DB } from '../../lib/species';
+  * Real Action Replay / GameShark codes cannot run in a web game, so
+  * these are Mochiichao-native codes. Every successful code sets
+  * save.cheated = true (shown here and saved with the game).
+- * Codes: MOCHII-ALL (Dex flags only), MAX-LVL (clamped to 50),
++ * Codes: MOCHII-ALL (Dex flags only), MAX-LVL (to 100, decomp
++ * maximum — audit-plan CHANGE: 50 was an unlabelled clamp, not
++ * canon; WARNING: level 100 breaks the early-game level curve,
++ * use it only as a cheat, never as a balance target),
+  * SHINY-ON / SHINY-OFF, NOCLIP (toggle), WARP-SECTOR0,
+- * MONEY-1000 (+1000 CR, wallet clamped at 999,999).
++ * MONEY-1000 (+1000 CR, wallet clamped at 999,999 — the +1000
++ * amount is a labelled placeholder cheat amount, NOT canon;
++ * wallet cap 999,999 DOES match the decomp money cap).
+  * Save states: 4 local slots, save menu only in spirit — stored in
+  * localStorage, never in battle (this screen is not reachable in
+  * battle). Fast-forward here is world-only by construction: it only
+@@ -41,14 +46,14 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
+     } else if (c === 'MAX-LVL') {
+       const party = gameState.party.map(m => {
+         const copy = { ...m };
+-        const needed = Math.max(0, getExpNeeded(50, 'Medium Slow') - copy.experience);
++        const needed = Math.max(0, getExpNeeded(100, 'Medium Slow') - copy.experience);
+         gainExp(copy, needed);
+-        copy.level = Math.min(50, copy.level);
++        copy.level = Math.min(100, copy.level);
+         return copy;
+       });
+       useGameStore.setState({ party });
+       flagCheated();
+-      setMessage('MAX-LVL: party raised to level 50 (clamped, not 100). save.cheated = true.');
++      setMessage('MAX-LVL: party raised to level 100 (decomp maximum; breaks the early-game curve — cheat only). save.cheated = true.');
+     } else if (c === 'SHINY-ON') {
+       setFlags({ shiny: true });
+       flagCheated();
+@@ -69,7 +74,7 @@ export default function CheatConsoleView({ onBack }: { onBack: () => void }) {
+     } else if (c === 'MONEY-1000') {
+       useGameStore.setState(s => ({ wallet: Math.min(999999, s.wallet + 1000) }));
+       flagCheated();
+-      setMessage('MONEY-1000: +1000 CR (wallet clamped at 999,999). save.cheated = true.');
++      setMessage('MONEY-1000: +1000 CR (placeholder cheat amount, not canon; wallet clamped at 999,999). save.cheated = true.');
+     } else {
+       setMessage(`Unknown code "${c}". Allowlist only: MOCHII-ALL, MAX-LVL, SHINY-ON, SHINY-OFF, NOCLIP, WARP-SECTOR0, MONEY-1000.`);
+     }
+diff --git a/src/components/views/GardenView.tsx b/src/components/views/GardenView.tsx
+index 0f2c019..7dc406f 100644
+--- a/src/components/views/GardenView.tsx
++++ b/src/components/views/GardenView.tsx
+@@ -52,7 +52,12 @@ export default function GardenView({ onBack }: { onBack: () => void }) {
+     };
+     setGardenRecord(current.id, next);
+     setCompletedQuests(q => ({ ...q, [questId]: true }));
+-    setNote(`${quest.title} complete! Bond +${quest.bondReward}, ${quest.gardenStat} +${quest.gardenReward}.`);
++    // Audit-plan: quest rewards are placeholders (bond +0 / stat
++    // +0) until Mars gives numbers — completing a quest is a flag
++    // only, with no invented stat effect. Say so in-game.
++    setNote(quest.bondReward === 0 && quest.gardenReward === 0
++      ? `${quest.title} complete! (Quest rewards are placeholders — no stat effect until Mars sets them.)`
++      : `${quest.title} complete! Bond +${quest.bondReward}, ${quest.gardenStat} +${quest.gardenReward}.`);
+   };
+ 
+   const current = party[Math.min(selected, Math.max(0, party.length - 1))];
+diff --git a/src/components/views/ShopView.tsx b/src/components/views/ShopView.tsx
+index f648dda..d109917 100644
+--- a/src/components/views/ShopView.tsx
++++ b/src/components/views/ShopView.tsx
+@@ -1,4 +1,4 @@
+-import React, { useRef, useState } from 'react';
++import React, { useEffect, useRef, useState } from 'react';
+ import { useGameStore } from '../../store/gameStore';
+ import { DATA_CARD_COST, DATA_CARD_ID } from '../../lib/monster-tamer-systems';
+ import { ITEM_ICONS } from '../../lib/uiArt';
+@@ -12,12 +12,20 @@ import { MenuHelpLine } from '../game/MenuList';
+  * selected item, confirm window BEFORE money is taken, then back to
+  * the item list (NOT back to the world). CR is the money, same flow.
+  * Items and prices are the existing ShopView items only — nothing new.
++ * Audit-plan: ALL shop prices here are PLACEHOLDER prices, NOT
++ * Mars canon, until Mars sets the CR economy (starting wallet is
++ * 1000 CR in gameStore, verified in this PR; trainer rewards must
++ * be checked against that same economy in the same PR — reward
++ * numbers were NOT changed here, they have no source either).
++ * Tiers are kept (capture low, 50-HP heal mid, 50% revive high);
++ * no CR exchange rate is invented. The placeholder status is
++ * stated in the buy screen itself, not only in this comment.
+  */
+ const SHOP_ITEMS = [
+   { id: 'luigi_cube', name: 'Luigi Cube', cost: 250, desc: 'A sketchy syndicate-brand capture device.' },
+   { id: 'mend_patch', name: 'Mend Patch', cost: 150, desc: 'Restores 50 HP.' },
+   { id: 'revive_core', name: 'Revive Core', cost: 500, desc: 'Reboots a fainted Mochiichao to 50% capacity.' },
+-  { id: DATA_CARD_ID, name: 'Data Card', cost: DATA_CARD_COST, desc: 'Stores a captured creature\u2019s data. Swap it at the PC.' },
++  { id: DATA_CARD_ID, name: 'Data Card', cost: DATA_CARD_COST, desc: 'Stores a captured creature\u2019s data. Swap it at the PC. (Placeholder price — not Mars canon.)' },
+ ];
+ 
+ function ItemIcon({ id }: { id: string }) {
+@@ -53,6 +61,21 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
+   const buySelected = SHOP_ITEMS[Math.min(selected, SHOP_ITEMS.length - 1)];
+   const sellSelected = sellable[Math.min(selected, Math.max(0, sellable.length - 1))];
+ 
++  // Audit-plan Y/N scope: YES/NO key handling must cover ALL
++  // yes/no prompts, not only DialogueBox choices and Bag Toss.
++  // Shop buy/sell confirm: Y confirms, N cancels. Wording and
++  // behaviour are otherwise unchanged.
++  useEffect(() => {
++    if (!confirm) return;
++    const handler = (e: KeyboardEvent) => {
++      if (e.key === 'y' || e.key === 'Y') doConfirm();
++      else if (e.key === 'n' || e.key === 'N') setConfirm(null);
++    };
++    window.addEventListener('keydown', handler);
++    return () => window.removeEventListener('keydown', handler);
++    // eslint-disable-next-line react-hooks/exhaustive-deps
++  }, [confirm]);
++
+   const doConfirm = () => {
+     if (!confirm) return;
+     if (confirm.kind === 'buy') {
+@@ -93,6 +116,7 @@ export default function ShopView({ onBack }: { onBack: () => void }) {
+           <div className="flex gap-2 mb-3 shrink-0">
+             <button onClick={() => setMode('menu')} className="game-button px-3 py-2 text-sm min-h-[48px]">◄ Back to Buy / Sell / Quit</button>
+           </div>
++          <p className="text-xs text-slate-400 mb-3 shrink-0">Shop prices are placeholders until Mars sets the CR economy — not canon. Tiers only: capture low, 50-HP heal mid, 50% revive high.</p>
+           {canUp && <div className="text-center text-slate-300 text-sm shrink-0" aria-hidden="true">▲</div>}
+           <div ref={listRef} onScroll={updateArrows} className="flex-1 overflow-y-auto flex flex-col gap-2 pr-1">
+             {SHOP_ITEMS.map((item, i) => (
+diff --git a/src/lib/monster-tamer-systems.ts b/src/lib/monster-tamer-systems.ts
+index 276607b..d6fd457 100644
+--- a/src/lib/monster-tamer-systems.ts
++++ b/src/lib/monster-tamer-systems.ts
+@@ -11,10 +11,19 @@
+  * Spec: goals/mochiichao-fresh-start-repo/files/
+  * monster-tamer-pulls-canon-v1.md
+  *
+- * Implementation choices made HERE (not Mars canon, flag if disputed):
+- * - FUSION_BONUS = 0.10 (stats = average of the two, +10%).
+- * - DATA_CARD_COST = 300 CR (Shop price, see ShopView).
+- * - Memory Quest reward = bond +10 and one Garden stat +5.
++ * Audit-plan coding PR (Mars approved the plan): the three values
++ * below were NO SOURCE — no Pokemon-decomp, open-source, or
++ * research source gives them — so they are NOT kept as canon:
++ * - FUSION_BONUS = 0: the +10% bonus is REMOVED from the playable
++ *   path. fuseStats now returns a plain average only, with no
++ *   bonus. Mars must give a fusion bonus if he wants one; do not
++ *   restore 0.10 and call it canon.
++ * - DATA_CARD_COST = 300 CR: PLACEHOLDER price, labelled as such
++ *   in the Shop (see ShopView). Mars must set the CR economy;
++ *   do not call 300 canon and do not invent an exchange rate.
++ * - Memory Quest rewards = bond +0 / Garden stat +0: the +10/+5
++ *   rewards are REMOVED (no stat effect) until Mars gives
++ *   numbers. Quests still complete as flags (see GardenView).
+  * Fusion/variant forms use existing sheets + silhouette placeholders
+  * until the Sprite Art lane makes a sheet — no new likenesses.
+  */
+@@ -41,9 +50,12 @@ export type BattleStats = {
+   atk: number; def: number; spa: number; spd: number; spe: number;
+ };
+ 
+-export const FUSION_BONUS = 0.10;
++/** Audit-plan: fusion bonus placeholder, NOT Mars canon. 0 = no
++ *  bonus effect. Mars must give a bonus number to restore one. */
++export const FUSION_BONUS = 0;
+ 
+-/** Data Fusion: average the two creatures' battle stats, +10%. */
++/** Data Fusion: average the two creatures' battle stats, NO bonus
++ *  (FUSION_BONUS = 0, audit-plan removal of the invented +10%). */
+ export function fuseStats(a: BattleStats, b: BattleStats): BattleStats {
+   const avg = (x: number, y: number) =>
+     Math.floor(((x + y) / 2) * (1 + FUSION_BONUS));
+@@ -78,7 +90,8 @@ export function isTrueElement(v: string): v is TrueElement {
+   return (TRUE_ELEMENTS as readonly string[]).includes(v);
+ }
+ 
+-/** Data Cards: Shop price in CR (implementation choice, see header). */
++/** Data Cards: Shop price in CR — PLACEHOLDER, NOT Mars canon
++ *  (audit-plan NO SOURCE; Mars must set the CR economy). */
+ export const DATA_CARD_COST = 300;
+ export const DATA_CARD_ID = "data_card";
+ 
+@@ -98,19 +111,19 @@ export const MEMORY_QUESTS: MemoryQuest[] = [
+     id: "aeon-first-memory", giver: "Prof. Aeon",
+     title: "Aeon's First Memory",
+     text: "Prof. Aeon asks you to recover a lost Mainframe memory. Befriending — not capture — raises Garden Stats.",
+-    bondReward: 10, gardenStat: "endurance", gardenReward: 5,
++    bondReward: 0, gardenStat: "endurance", gardenReward: 0,
+   },
+   {
+     id: "mochiko-lost-lesson", giver: "Mochiko",
+     title: "Mochiko's Lost Lesson",
+     text: "Mochiko's academy lesson data is scattered in the Mainframe Region. Recover it through Garden Bonding.",
+-    bondReward: 10, gardenStat: "glide", gardenReward: 5,
++    bondReward: 0, gardenStat: "glide", gardenReward: 0,
+   },
+   {
+     id: "hex-rival-memory", giver: "Hex",
+     title: "Hex's Rival Memory",
+     text: "Hex challenges you to remember a rivalry spar. Bonding here is a quest reward, never a capture replacement.",
+-    bondReward: 10, gardenStat: "might", gardenReward: 5,
++    bondReward: 0, gardenStat: "might", gardenReward: 0,
+   },
+ ];
+ 
+diff --git a/src/world/WorldEngine.tsx b/src/world/WorldEngine.tsx
+index a1400b0..7002b8a 100644
+--- a/src/world/WorldEngine.tsx
++++ b/src/world/WorldEngine.tsx
+@@ -23,24 +23,48 @@ const TYPE_DISPLAY: Record<string, string> = {
+   WATER: 'Water', STEEL: 'Chrome', GROUND: 'Earth', FIRE: 'Flame', GRASS: 'Grass',
+ };
+ /**
+- * Hex starter choice (v4 IMPLEMENTATION CHOICE, not Mars canon):
+- * Hex picks the NEXT starter in table order after the player's pick
+- * (Mochii -> Razorgater -> Tyrage -> Kittember -> Sproutle -> Mochii),
+- * never mirroring the player. This replaces the broken rival code that
+- * read playerTeam[0].type (a field MochiiInstance does not have, so it
+- * always defaulted to Razorgater) and then looked that id up in
+- * GameData starters (ids 1/2/3, not 001/004/007, so it never matched).
+- * The team member is built from SPECIES_DB via createMochii at level 5
+- * and converted to the WorldEngine trainer-battle flat format
+- * (atk/def/spd, display move names, hp/maxHp) — no stats, types or
+- * moves are invented; they are the species' own data at level 5.
++ * Hex starter choice (audit-plan CHANGE, Pokemon-derived rule):
++ * Hex picks the starter whose primary type is super-effective
++ * against the player's starter — the rival counter-pick rule from
++ * the decomp (FireRed/HeartGold rival takes the starter strong
++ * against the player's), NOT table order. Starter primary types
++ * come from species.ts itself (no new mapping invented):
++ *   001 Mochii WATER, 004 Razorgater WATER/STEEL,
++ *   007 Tyrage GROUND, 010 Kittember FIRE, 038 Sproutle GRASS.
++ * Counter table (primary-type counter, classic trio + Water>Ground):
++ *   WATER (001, 004) -> GRASS 038 (Grass beats Water)
++ *   GROUND (007) -> WATER 001 (Water beats Ground)
++ *   FIRE (010) -> WATER 001 (Water beats Fire)
++ *   GRASS (038) -> FIRE 010 (Fire beats Grass)
++ * TIE-BREAK, TEMPORARY PLACEHOLDER, NOT Mars canon: where two
++ * starters share the counter type (both Water starters counter
++ * Ground and Fire), the FIRST Water starter in table order (001)
++ * is used. Mars must give the tie-break; do not call this canon.
++ * nextStarterForHex is kept below ONLY as that labelled
++ * placeholder helper — it is NOT the counter-pick rule, and it
++ * must not be used for Hex's team (it would pick a non-counter
++ * for Tyrage -> Kittember and Sproutle -> Mochii, i.e. a starter
++ * the player's type beats). Level 5 stays (rival starter at
++ * level 5 in the first lab battle). The team member is built
++ * from SPECIES_DB via createMochii at level 5 and converted to
++ * the WorldEngine trainer-battle flat format (atk/def/spd,
++ * display move names, hp/maxHp) — no stats, types or moves are
++ * invented; they are the species' own data at level 5.
+  */
++export const HEX_COUNTER_PICK: Record<string, string> = {
++  '001': '038', '004': '038', '007': '001', '010': '001', '038': '010',
++};
+ export function nextStarterForHex(playerSpeciesId: string): string {
++  // TEMPORARY PLACEHOLDER ONLY (see counter-pick comment above):
++  // table-order successor, kept for reference, NOT used for Hex.
+   const i = STARTER_TABLE.indexOf(playerSpeciesId);
+   return STARTER_TABLE[(i + 1) % STARTER_TABLE.length];
+ }
++export function counterPickForHex(playerSpeciesId: string): string {
++  return HEX_COUNTER_PICK[playerSpeciesId] || nextStarterForHex(playerSpeciesId);
++}
+ export function hexTeamMember(playerSpeciesId: string): any | null {
+-  const hexId = nextStarterForHex(playerSpeciesId);
++  const hexId = counterPickForHex(playerSpeciesId);
+   const sp: any = SPECIES_DB[hexId];
+   const m = createMochii(hexId, 5);
+   if (!sp || !m) return null;
+@@ -178,6 +202,11 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
+   // player presses Continue (or Enter/Space), so it cannot be
+   // missed by timing alone. No damage/catch/battle-flow change.
+   const pendingBattleEndRef = React.useRef<(() => void) | null>(null);
++  // Audit-plan blackout rule: last heal point visited (a healer
++  // NPC's map), recorded when finishDialog heals. No such tracking
++  // existed before this PR, so blackout used to return to the
++  // current map's start and heal 30% — both removed below.
++  const lastHealRef = React.useRef<{ map: string; pos: { x: number; y: number } } | null>(null);
+   const finishBattleEnd = () => {
+     const fn = pendingBattleEndRef.current;
+     pendingBattleEndRef.current = null;
+@@ -360,7 +389,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
+ 
+     const playerMon = playerTeam[aliveIdx];
+     // v4: Hex battles use the rival name from the store and the
+-    // table-order-next starter (hexTeamMember), not the fixed
++    // counter-pick starter (hexTeamMember), not the fixed
+     // Razorgater team in the map data, which contradicted the
+     // player's own pick when the player chose Razorgater.
+     const isHexBattle = npc.id === 'hex_battle_event' || npc.id === 'rival_hex' || npc.name === 'Hex';
+@@ -595,7 +624,7 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
+         return;
+       }
+       
+-      // v4 dynamic setup for rival hex: table-order-next starter
++      // dynamic setup for rival hex: counter-pick starter
+       // (hexTeamMember), never mirroring the player, and the rival
+       // name from the store. The old code read playerTeam[0].type
+       // (a field MochiiInstance does not have) and looked the id up
+@@ -662,6 +691,9 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
+       setDialog(null);
+     } else if (dialog.npc?.isHeal) {
+       healParty();
++      // Record this healer's map as the blackout return point
++      // (its playerStart is the map entrance, next to the healer).
++      lastHealRef.current = { map: currentMap, pos: mapData.playerStart };
+       setScreen("overworld");
+       setDialog(null);
+     } else {
+@@ -753,11 +785,22 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
+         // showed full HP while the next battle entered damaged).
+         pendingBattleEndRef.current = () => {
+           setBattleState(null);
+-          setMapState(currentMap, mapData.playerStart);
+-          setPlayerTeam(t => t.map(m => {
+-            const healed = Math.floor(m.maxHp * 0.3);
+-            return { ...m, currentHp: healed, hp: healed };
+-          }));
++          // Audit-plan blackout rule (decomp-derived, NOT the old
++          // 30% heal): lose HALF the wallet, rounded down, floor
++          // 0 — no cap value was verified in the decomp data
++          // audited, so no cap is invented here. Return to the
++          // last heal point visited (home Sector 0 if none yet:
++          // Mom heals there). Do NOT heal the party on blackout:
++          // fainted/damaged members stay that way until a healer
++          // NPC or an item heals them. SOLO-PLAYABILITY WARNING,
++          // stated plainly: a player who blacks out with an all-
++          // fainted party must walk to a healer before battling
++          // again; that is the decomp rule, not a softlock fix.
++          // (Mars gave no blackout-heal concession percentage, so
++          // the 30% heal is removed, not kept as a concession.)
++          useGameStore.setState(s => ({ wallet: Math.max(0, Math.floor(s.wallet / 2)) }));
++          const ret = lastHealRef.current || { map: 'sector0', pos: { x: 15, y: 18 } };
++          setMapState(ret.map, ret.pos);
+           notify("You blacked out and were sent back...", "#ff5252");
+           // v5: goal after a loss too (see hexGoalDialog above).
+           // This dialogue states the goal once, then finishDialog
+@@ -1200,7 +1243,12 @@ export default function WorldEngine({ setView, setBattleEnemy }: { setView?: any
+             Continue (button, Enter, or Space — see the battle
+             key handler). Flow continues either way — a loss
+             blacks out and returns to the map, a win goes to the
+-            goal dialogue or the overworld. */}
++            goal dialogue or the overworld. Audit-plan note: the
++            WIN sub-line below ("Flow continues — your journey
++            goes on.") is PLACEHOLDER wording, NOT Mars canon —
++            no clear win line was found in story-fill-region1.md,
++            so it is kept and labelled here, not replaced with
++            invented dialogue. */}
+         {bs.phase === "over" && (
+           <div className="absolute inset-0 z-50 bg-black/80 flex flex-col items-center justify-center gap-4">
+             <div className={`text-5xl font-black tracking-[0.25em] ${player.currentHp <= 0 ? "text-red-400" : "text-yellow-300"}`}>

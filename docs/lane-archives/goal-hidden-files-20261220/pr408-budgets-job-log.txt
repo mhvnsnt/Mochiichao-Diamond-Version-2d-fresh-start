@@ -1,0 +1,299 @@
+﻿2026-11-12T04:20:23.5857022Z Current runner version: '2.338.2'
+2026-11-12T04:20:23.5872688Z ##[group]Runner Image Provisioner
+2026-11-12T04:20:23.5873281Z Hosted Compute Agent
+2026-11-12T04:20:23.5873634Z Version: 20261028.624
+2026-11-12T04:20:23.5874028Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-12T04:20:23.5874496Z Build Date: 2026-10-28T21:51:42Z
+2026-11-12T04:20:23.5874897Z Worker ID: {cf4b028e-c710-4993-8c4d-b011c7476229}
+2026-11-12T04:20:23.5875482Z Region: centralus
+2026-11-12T04:20:23.5875830Z Cloud: Azure
+2026-11-12T04:20:23.5876197Z ##[endgroup]
+2026-11-12T04:20:23.5877207Z ##[group]Operating System
+2026-11-12T04:20:23.5877569Z Ubuntu
+2026-11-12T04:20:23.5878001Z 24.04.5
+2026-11-12T04:20:23.5878366Z LTS
+2026-11-12T04:20:23.5878663Z ##[endgroup]
+2026-11-12T04:20:23.5879125Z ##[group]Runner Image
+2026-11-12T04:20:23.5879485Z Image: ubuntu-24.04
+2026-11-12T04:20:23.5879841Z Version: 20261101.360.1
+2026-11-12T04:20:23.5880602Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-12T04:20:23.5881494Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+2026-11-12T04:20:23.5882039Z ##[endgroup]
+2026-11-12T04:20:23.5882718Z ##[group]GITHUB_TOKEN Permissions
+2026-11-12T04:20:23.5883871Z Contents: read
+2026-11-12T04:20:23.5884319Z Metadata: read
+2026-11-12T04:20:23.5884647Z ##[endgroup]
+2026-11-12T04:20:23.5886086Z Secret source: Actions
+2026-11-12T04:20:23.5886678Z Cache mode: write
+2026-11-12T04:20:23.5887082Z Prepare workflow directory
+2026-11-12T04:20:23.6082568Z Prepare all required actions
+2026-11-12T04:20:23.6112285Z Getting action download info
+2026-11-12T04:20:23.8385435Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-12T04:20:23.9157542Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-11-12T04:20:24.0712886Z Complete job name: budgets
+2026-11-12T04:20:24.1214872Z ##[group]Run actions/checkout@v4
+2026-11-12T04:20:24.1215397Z with:
+2026-11-12T04:20:24.1215705Z   repository: mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:20:24.1217704Z   token: ***
+2026-11-12T04:20:24.1217931Z   ssh-strict: true
+2026-11-12T04:20:24.1218163Z   ssh-user: git
+2026-11-12T04:20:24.1218401Z   persist-credentials: true
+2026-11-12T04:20:24.1218659Z   clean: true
+2026-11-12T04:20:24.1218899Z   sparse-checkout-cone-mode: true
+2026-11-12T04:20:24.1219175Z   fetch-depth: 1
+2026-11-12T04:20:24.1219402Z   fetch-tags: false
+2026-11-12T04:20:24.1219638Z   show-progress: true
+2026-11-12T04:20:24.1219878Z   lfs: false
+2026-11-12T04:20:24.1220099Z   submodules: false
+2026-11-12T04:20:24.1220340Z   set-safe-directory: true
+2026-11-12T04:20:24.1220607Z   allow-unsafe-pr-checkout: false
+2026-11-12T04:20:24.1220953Z ##[endgroup]
+2026-11-12T04:20:24.2974385Z Syncing repository: mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:20:24.2976150Z ##[group]Getting Git version info
+2026-11-12T04:20:24.2977040Z Working directory is '/home/runner/work/Mochiichao-Diamond-Version-2d-fresh-start/Mochiichao-Diamond-Version-2d-fresh-start'
+2026-11-12T04:20:24.2978368Z [command]/usr/bin/git version
+2026-11-12T04:20:24.3050645Z git version 2.56.0
+2026-11-12T04:20:24.3062790Z ##[endgroup]
+2026-11-12T04:20:24.3081210Z Temporarily overriding HOME='/home/runner/work/_temp/dc670731-6901-4d7a-9aab-6685f961d5dd' before making global git config changes
+2026-11-12T04:20:24.3082350Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-12T04:20:24.3084527Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Mochiichao-Diamond-Version-2d-fresh-start/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:20:24.3127533Z Deleting the contents of '/home/runner/work/Mochiichao-Diamond-Version-2d-fresh-start/Mochiichao-Diamond-Version-2d-fresh-start'
+2026-11-12T04:20:24.3130648Z ##[group]Initializing the repository
+2026-11-12T04:20:24.3133838Z [command]/usr/bin/git init /home/runner/work/Mochiichao-Diamond-Version-2d-fresh-start/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:20:24.3204260Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-12T04:20:24.3206603Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-12T04:20:24.3207386Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-12T04:20:24.3208018Z hint: call:
+2026-11-12T04:20:24.3208352Z hint:
+2026-11-12T04:20:24.3208782Z hint: 	git config --global init.defaultBranch <name>
+2026-11-12T04:20:24.3209272Z hint:
+2026-11-12T04:20:24.3209771Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-12T04:20:24.3210576Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-12T04:20:24.3211191Z hint:
+2026-11-12T04:20:24.3211525Z hint: 	git branch -m <name>
+2026-11-12T04:20:24.3211928Z hint:
+2026-11-12T04:20:24.3212482Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-12T04:20:24.3213700Z Initialized empty Git repository in /home/runner/work/Mochiichao-Diamond-Version-2d-fresh-start/Mochiichao-Diamond-Version-2d-fresh-start/.git/
+2026-11-12T04:20:24.3218978Z [command]/usr/bin/git remote add origin https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:20:24.3255826Z ##[endgroup]
+2026-11-12T04:20:24.3256460Z ##[group]Disabling automatic garbage collection
+2026-11-12T04:20:24.3258696Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-12T04:20:24.3286386Z ##[endgroup]
+2026-11-12T04:20:24.3287110Z ##[group]Setting up auth
+2026-11-12T04:20:24.3298173Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-12T04:20:24.3334604Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-12T04:20:24.3609995Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-12T04:20:24.3643721Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-12T04:20:24.3822781Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-12T04:20:24.3856585Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-12T04:20:24.4034061Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-12T04:20:24.4072772Z ##[endgroup]
+2026-11-12T04:20:24.4073270Z ##[group]Fetching the repository
+2026-11-12T04:20:24.4080956Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +195d3200e0f4a2a62a8a9a8a261776719d857f87:refs/remotes/pull/408/merge
+2026-11-12T04:20:38.0699610Z From https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:20:38.0700297Z  * [new ref]           195d3200e0f4a2a62a8a9a8a261776719d857f87 -> pull/408/merge
+2026-11-12T04:20:38.0702778Z ##[endgroup]
+2026-11-12T04:20:38.0703373Z ##[group]Determining the checkout info
+2026-11-12T04:20:38.0705783Z ##[endgroup]
+2026-11-12T04:20:38.0709964Z [command]/usr/bin/git sparse-checkout disable
+2026-11-12T04:20:38.0766063Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-12T04:20:38.0798001Z ##[group]Checking out the ref
+2026-11-12T04:20:38.0800674Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/408/merge
+2026-11-12T04:20:39.3161083Z Updating files:   8% (1652/20254)
+2026-11-12T04:20:39.3747562Z Updating files:   9% (1823/20254)
+2026-11-12T04:20:39.3963299Z Updating files:  10% (2026/20254)
+2026-11-12T04:20:39.4204286Z Updating files:  11% (2228/20254)
+2026-11-12T04:20:39.4757891Z Updating files:  12% (2431/20254)
+2026-11-12T04:20:39.5457908Z Updating files:  13% (2634/20254)
+2026-11-12T04:20:39.6081051Z Updating files:  14% (2836/20254)
+2026-11-12T04:20:39.6165729Z Updating files:  15% (3039/20254)
+2026-11-12T04:20:39.6289433Z Updating files:  16% (3241/20254)
+2026-11-12T04:20:39.6348474Z Updating files:  17% (3444/20254)
+2026-11-12T04:20:39.6472576Z Updating files:  18% (3646/20254)
+2026-11-12T04:20:39.6569631Z Updating files:  19% (3849/20254)
+2026-11-12T04:20:39.6664139Z Updating files:  20% (4051/20254)
+2026-11-12T04:20:39.7196346Z Updating files:  21% (4254/20254)
+2026-11-12T04:20:39.7301646Z Updating files:  22% (4456/20254)
+2026-11-12T04:20:39.7393752Z Updating files:  23% (4659/20254)
+2026-11-12T04:20:39.7688422Z Updating files:  24% (4861/20254)
+2026-11-12T04:20:39.7889202Z Updating files:  25% (5064/20254)
+2026-11-12T04:20:39.7943014Z Updating files:  26% (5267/20254)
+2026-11-12T04:20:39.8057672Z Updating files:  27% (5469/20254)
+2026-11-12T04:20:39.8194463Z Updating files:  28% (5672/20254)
+2026-11-12T04:20:39.8306788Z Updating files:  29% (5874/20254)
+2026-11-12T04:20:39.8436966Z Updating files:  30% (6077/20254)
+2026-11-12T04:20:39.8549118Z Updating files:  31% (6279/20254)
+2026-11-12T04:20:39.8650471Z Updating files:  32% (6482/20254)
+2026-11-12T04:20:39.8754103Z Updating files:  33% (6684/20254)
+2026-11-12T04:20:39.8852268Z Updating files:  34% (6887/20254)
+2026-11-12T04:20:39.8950526Z Updating files:  35% (7089/20254)
+2026-11-12T04:20:39.9075624Z Updating files:  36% (7292/20254)
+2026-11-12T04:20:39.9155526Z Updating files:  37% (7494/20254)
+2026-11-12T04:20:39.9206616Z Updating files:  38% (7697/20254)
+2026-11-12T04:20:39.9258106Z Updating files:  39% (7900/20254)
+2026-11-12T04:20:39.9309601Z Updating files:  40% (8102/20254)
+2026-11-12T04:20:39.9361037Z Updating files:  41% (8305/20254)
+2026-11-12T04:20:39.9469328Z Updating files:  42% (8507/20254)
+2026-11-12T04:20:39.9768798Z Updating files:  43% (8710/20254)
+2026-11-12T04:20:40.0126429Z Updating files:  44% (8912/20254)
+2026-11-12T04:20:40.0325130Z Updating files:  45% (9115/20254)
+2026-11-12T04:20:40.0727512Z Updating files:  46% (9317/20254)
+2026-11-12T04:20:40.0823831Z Updating files:  47% (9520/20254)
+2026-11-12T04:20:40.0873986Z Updating files:  48% (9722/20254)
+2026-11-12T04:20:40.0976981Z Updating files:  49% (9925/20254)
+2026-11-12T04:20:40.1163156Z Updating files:  49% (10015/20254)
+2026-11-12T04:20:40.1213764Z Updating files:  50% (10127/20254)
+2026-11-12T04:20:40.1268266Z Updating files:  51% (10330/20254)
+2026-11-12T04:20:40.1509080Z Updating files:  52% (10533/20254)
+2026-11-12T04:20:40.1767153Z Updating files:  53% (10735/20254)
+2026-11-12T04:20:40.1815856Z Updating files:  54% (10938/20254)
+2026-11-12T04:20:40.2126517Z Updating files:  55% (11140/20254)
+2026-11-12T04:20:40.2177418Z Updating files:  56% (11343/20254)
+2026-11-12T04:20:40.2269306Z Updating files:  57% (11545/20254)
+2026-11-12T04:20:40.2360421Z Updating files:  58% (11748/20254)
+2026-11-12T04:20:40.2483143Z Updating files:  59% (11950/20254)
+2026-11-12T04:20:40.2569058Z Updating files:  60% (12153/20254)
+2026-11-12T04:20:40.2638469Z Updating files:  61% (12355/20254)
+2026-11-12T04:20:40.2777778Z Updating files:  62% (12558/20254)
+2026-11-12T04:20:40.2852432Z Updating files:  63% (12761/20254)
+2026-11-12T04:20:40.2924620Z Updating files:  64% (12963/20254)
+2026-11-12T04:20:40.3003438Z Updating files:  65% (13166/20254)
+2026-11-12T04:20:40.3079928Z Updating files:  66% (13368/20254)
+2026-11-12T04:20:40.3203248Z Updating files:  67% (13571/20254)
+2026-11-12T04:20:40.3608699Z Updating files:  68% (13773/20254)
+2026-11-12T04:20:40.4258033Z Updating files:  69% (13976/20254)
+2026-11-12T04:20:40.4362730Z Updating files:  70% (14178/20254)
+2026-11-12T04:20:40.4425615Z Updating files:  71% (14381/20254)
+2026-11-12T04:20:40.4493129Z Updating files:  72% (14583/20254)
+2026-11-12T04:20:40.4556867Z Updating files:  73% (14786/20254)
+2026-11-12T04:20:40.4619293Z Updating files:  74% (14988/20254)
+2026-11-12T04:20:40.4681892Z Updating files:  75% (15191/20254)
+2026-11-12T04:20:40.4733019Z Updating files:  76% (15394/20254)
+2026-11-12T04:20:40.4811720Z Updating files:  77% (15596/20254)
+2026-11-12T04:20:40.4862628Z Updating files:  78% (15799/20254)
+2026-11-12T04:20:40.5379713Z Updating files:  79% (16001/20254)
+2026-11-12T04:20:40.5474435Z Updating files:  80% (16204/20254)
+2026-11-12T04:20:40.5558624Z Updating files:  81% (16406/20254)
+2026-11-12T04:20:40.6003676Z Updating files:  82% (16609/20254)
+2026-11-12T04:20:40.6549085Z Updating files:  83% (16811/20254)
+2026-11-12T04:20:40.6687696Z Updating files:  84% (17014/20254)
+2026-11-12T04:20:40.6746399Z Updating files:  85% (17216/20254)
+2026-11-12T04:20:40.6799956Z Updating files:  86% (17419/20254)
+2026-11-12T04:20:40.7308980Z Updating files:  87% (17621/20254)
+2026-11-12T04:20:40.8575673Z Updating files:  88% (17824/20254)
+2026-11-12T04:20:40.9147669Z Updating files:  89% (18027/20254)
+2026-11-12T04:20:40.9199237Z Updating files:  90% (18229/20254)
+2026-11-12T04:20:40.9271049Z Updating files:  91% (18432/20254)
+2026-11-12T04:20:40.9361563Z Updating files:  92% (18634/20254)
+2026-11-12T04:20:40.9701253Z Updating files:  93% (18837/20254)
+2026-11-12T04:20:41.0060752Z Updating files:  94% (19039/20254)
+2026-11-12T04:20:41.0407168Z Updating files:  95% (19242/20254)
+2026-11-12T04:20:41.0977346Z Updating files:  96% (19444/20254)
+2026-11-12T04:20:41.3041229Z Updating files:  96% (19555/20254)
+2026-11-12T04:20:41.3866970Z Updating files:  97% (19647/20254)
+2026-11-12T04:20:41.3958509Z Updating files:  98% (19849/20254)
+2026-11-12T04:20:41.4009542Z Updating files:  99% (20052/20254)
+2026-11-12T04:20:41.4009911Z Updating files: 100% (20254/20254)
+2026-11-12T04:20:41.4010181Z Updating files: 100% (20254/20254), done.
+2026-11-12T04:20:41.4424268Z Note: switching to 'refs/remotes/pull/408/merge'.
+2026-11-12T04:20:41.4424757Z 
+2026-11-12T04:20:41.4424912Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-12T04:20:41.4425674Z changes and commit them, and you can discard any commits you make in this
+2026-11-12T04:20:41.4426066Z state without impacting any branches by switching back to a branch.
+2026-11-12T04:20:41.4426298Z 
+2026-11-12T04:20:41.4426435Z If you want to create a new branch to retain commits you create, you may
+2026-11-12T04:20:41.4426677Z do so (now or later) by using -c with the switch command. Example:
+2026-11-12T04:20:41.4426808Z 
+2026-11-12T04:20:41.4426873Z   git switch -c <new-branch-name>
+2026-11-12T04:20:41.4426967Z 
+2026-11-12T04:20:41.4427024Z Or undo this operation with:
+2026-11-12T04:20:41.4427110Z 
+2026-11-12T04:20:41.4427158Z   git switch -
+2026-11-12T04:20:41.4427226Z 
+2026-11-12T04:20:41.4427335Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-12T04:20:41.4427498Z 
+2026-11-12T04:20:41.4427679Z HEAD is now at 195d3200 Merge cc6a39511e4b0fcf5b488c9f58ac19408653da8f into cce252c3206926b2e8202c35a6dcce063b837ea7
+2026-11-12T04:20:41.4651293Z ##[endgroup]
+2026-11-12T04:20:41.4702879Z [command]/usr/bin/git log -1 --format=%H
+2026-11-12T04:20:41.4734179Z 195d3200e0f4a2a62a8a9a8a261776719d857f87
+2026-11-12T04:20:41.4954692Z ##[group]Run actions/setup-node@v4
+2026-11-12T04:20:41.4954854Z with:
+2026-11-12T04:20:41.4954972Z   node-version: 22
+2026-11-12T04:20:41.4955085Z   cache: npm
+2026-11-12T04:20:41.4955196Z   always-auth: false
+2026-11-12T04:20:41.4955527Z   check-latest: false
+2026-11-12T04:20:41.4956788Z   token: ***
+2026-11-12T04:20:41.4956897Z ##[endgroup]
+2026-11-12T04:20:41.5863106Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+2026-11-12T04:20:41.5866600Z (node:2130) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-12T04:20:41.5867347Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-12T04:20:41.5868793Z ##[group]Environment details
+2026-11-12T04:20:41.9211134Z node: v22.23.4
+2026-11-12T04:20:41.9211339Z npm: 10.9.9
+2026-11-12T04:20:41.9211523Z yarn: 1.22.22
+2026-11-12T04:20:41.9211994Z ##[endgroup]
+2026-11-12T04:20:41.9229738Z [command]/opt/hostedtoolcache/node/22.23.4/x64/bin/npm config get cache
+2026-11-12T04:20:42.0186632Z /home/runner/.npm
+2026-11-12T04:20:42.1597467Z npm cache is not found
+2026-11-12T04:20:42.2234798Z ##[group]Run npm ci
+2026-11-12T04:20:42.2234998Z [36;1mnpm ci[0m
+2026-11-12T04:20:42.2278882Z shell: /usr/bin/bash -e {0}
+2026-11-12T04:20:42.2279042Z ##[endgroup]
+2026-11-12T04:20:45.0067487Z npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-11-12T04:20:48.6223973Z 
+2026-11-12T04:20:48.6224648Z added 280 packages, and audited 281 packages in 6s
+2026-11-12T04:20:48.6225105Z 
+2026-11-12T04:20:48.6231469Z 50 packages are looking for funding
+2026-11-12T04:20:48.6231891Z   run `npm fund` for details
+2026-11-12T04:20:48.6384697Z 
+2026-11-12T04:20:48.6385095Z 16 vulnerabilities (2 low, 3 moderate, 8 high, 3 critical)
+2026-11-12T04:20:48.6385471Z 
+2026-11-12T04:20:48.6385672Z To address issues that do not require attention, run:
+2026-11-12T04:20:48.6385955Z   npm audit fix
+2026-11-12T04:20:48.6386070Z 
+2026-11-12T04:20:48.6386285Z To address all issues (including breaking changes), run:
+2026-11-12T04:20:48.6386673Z   npm audit fix --force
+2026-11-12T04:20:48.6386802Z 
+2026-11-12T04:20:48.6386910Z Run `npm audit` for details.
+2026-11-12T04:20:48.7820839Z ##[group]Run npx tsc --noEmit
+2026-11-12T04:20:48.7821017Z [36;1mnpx tsc --noEmit[0m
+2026-11-12T04:20:48.7837327Z shell: /usr/bin/bash -e {0}
+2026-11-12T04:20:48.7837460Z ##[endgroup]
+2026-11-12T04:21:17.8346015Z 
+2026-11-12T04:21:17.8359311Z <--- Last few GCs --->
+2026-11-12T04:21:17.8367141Z 
+2026-11-12T04:21:17.8368284Z [2239:0x1df67000]    27821 ms: Mark-Compact 4064.7 (4134.3) -> 4050.7 (4136.1) MB, pooled: 0 MB, 1093.09 / 0.00 ms  (average mu = 0.115, current mu = 0.098) allocation failure; scavenge might not succeed
+2026-11-12T04:21:17.8369065Z [2239:0x1df67000]    28718 ms: Mark-Compact 4066.7 (4136.3) -> 4053.3 (4138.3) MB, pooled: 0 MB, 866.23 / 0.00 ms  (average mu = 0.078, current mu = 0.034) allocation failure; scavenge might not succeed
+2026-11-12T04:21:17.8369417Z 
+2026-11-12T04:21:17.8369422Z 
+2026-11-12T04:21:17.8369496Z <--- JS stacktrace --->
+2026-11-12T04:21:17.8369583Z 
+2026-11-12T04:21:17.8370265Z FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+2026-11-12T04:21:17.8370702Z ----- Native stack trace -----
+2026-11-12T04:21:17.8370847Z 
+2026-11-12T04:21:17.8371117Z  1: 0xe48bbe node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
+2026-11-12T04:21:17.8371682Z  2: 0x1248d00 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]
+2026-11-12T04:21:17.8372343Z  3: 0x1248fd7 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]
+2026-11-12T04:21:17.8372773Z  4: 0x1477ee5  [node]
+2026-11-12T04:21:17.8372959Z  5: 0x1477f13  [node]
+2026-11-12T04:21:17.8373146Z  6: 0x1490fea  [node]
+2026-11-12T04:21:17.8373326Z  7: 0x14941b8  [node]
+2026-11-12T04:21:17.8373515Z  8: 0x1cfcc61  [node]
+2026-11-12T04:21:42.8150384Z Aborted (core dumped)
+2026-11-12T04:21:42.8265961Z ##[error]Process completed with exit code 134.
+2026-11-12T04:21:42.8366532Z Post job cleanup.
+2026-11-12T04:21:42.8943157Z [command]/usr/bin/git version
+2026-11-12T04:21:42.8974672Z git version 2.56.0
+2026-11-12T04:21:42.9000410Z Temporarily overriding HOME='/home/runner/work/_temp/a58613c1-11c3-49c5-8793-27a93daf3b98' before making global git config changes
+2026-11-12T04:21:42.9001141Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-12T04:21:42.9003789Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Mochiichao-Diamond-Version-2d-fresh-start/Mochiichao-Diamond-Version-2d-fresh-start
+2026-11-12T04:21:42.9036840Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-12T04:21:42.9067129Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-12T04:21:42.9307704Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-12T04:21:42.9338510Z http.https://github.com/.extraheader
+2026-11-12T04:21:42.9356112Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-12T04:21:42.9382218Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-12T04:21:42.9619980Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-12T04:21:42.9663330Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-12T04:21:43.0012378Z Cleaning up orphan processes
+2026-11-12T04:21:43.0246683Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

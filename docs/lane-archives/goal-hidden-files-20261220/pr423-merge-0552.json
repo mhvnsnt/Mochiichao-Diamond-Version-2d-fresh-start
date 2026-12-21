@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "result": {
+    "sha": "cd4088f15bb22d5207b817121a4e4c7e4fa7af4c",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  }
+}

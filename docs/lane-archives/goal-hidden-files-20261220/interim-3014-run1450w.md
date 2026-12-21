@@ -1,0 +1,11 @@
+# Interim checkpoint — 3014 RUN run1450w (2026-12-05 14:50 CST)
+- Status at checkpoint: land file NOT yet written; Pages browser task pending delegation.
+- Gate probes 3/3 = 100% passed: parent-probe-1450w-a.txt 56 B md5 3d657e0589611b7a950d7908175d4591; lane-home parent-probe-1450w-b.txt 56 B md5 a47b5ae968a303158acf16b25de8f28a; parent-bulk-1450w.txt 5,500 B md5 23350b3ee6f02028c2d68babc7aa78b9. Disk 76% used, btime 1796500526 unchanged.
+- Connector: mhvnsnt id 197314870 rc=0.
+- Upstream fetch run1450w: 6 dirs / 62 entries, 0/62 = 0% changed (9,200 B md5 624099ffcbf609e540dd7239aad7c87d, cmp rc=0 vs 3013 and vs 3010). fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed (PR #432); western-heart fetch main 0495720f68be0bd37c497e93eb649e40d970df5d (PR #1886); parent-log 39c142e5 (PR #1889) discrepancy flagged, not resolved. 14 open PRs [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; #428/#429 merged 0/2 = 0%. gh-pages + Pages API 404. Title files unchanged.
+- Loader: 128 clips, 88/88 = 100% resolved both slots; RUN first-resolved quat-run frames 0-16; strict run 2 (indices 2, 116), family run 2 (indices 2, 116); dance + walk corroborations held; pending 3 (1687/1227/143); retarget 0/128 = 0%. Output 2,551 B md5 2bc434d6a85a2f152048dae575b89ff0, byte-identical to 3010 RUN baseline.
+- Eye-checks firsthand: strict run 2/2 = 100% PASS, family run 2/2 = 100% PASS, incl. DANCE + WALK corroborations 4/4 = 100% PASS.
+- Manifest 4/4 = 100% match before and after (wiring-manifest.json 158,555 B md5 5fea771b...). Staging 58 files / 115,629,453 B; previews 209.
+- Pages: browser.open + live browser check to follow; Pages live 0/1 = 0% pending that confirmation. No playable/deployable claim.
+- Counts before land: lane-home entries 4,752; BATCH-*.md 2,917; BATCH-*-LAND-SUMMARY.md 467; BATCH-3014 absent; BATCH-3015 absent.
+- Next after Pages confirmation: write BATCH-3014-RUN-LAND-SUMMARY.md, then autonomous-continue-run-20261205-1450.md, goal entry, memory log. Next batch after 3014: 3015 DANCE.

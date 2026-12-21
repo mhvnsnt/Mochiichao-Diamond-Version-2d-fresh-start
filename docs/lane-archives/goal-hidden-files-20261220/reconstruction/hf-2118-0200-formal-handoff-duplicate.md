@@ -1,0 +1,2 @@
+[2118] 02:00 FORMAL HANDOFF DUPLICATE (main parent, 2026-11-20 ~02:05 CST; RECONSTRUCTED — staged in /tmp during event 43, destroyed at reboot #39; rebuilt from the compaction summary)
+[2118] - The 02:00 formal handoff (delivered ~02:05) was a DUPLICATE delivery of the same 02:00 run as HF [2117]. No new check. Note: the run_history leading F is a delivery artifact, not a cron failure — do NOT repair the cron. No main post this turn.

@@ -1,0 +1,56 @@
+fresh repo: 200 private=False fork=False default=main size_kb=967674 has_pages=False
+crystal repo: 200 private=True fork=False default=main size_kb=1121342 has_pages=False
+mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start main: 200 52ce76b677a2d674dbbb82b8b952b5148980188e
+mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start feat/m1-playable-start: 200 1a3b06fd1824d5c0466aa14e0e2e31c960295088
+mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start feat/m1-dojo1-playthrough: 200 e60576ffb3bd20e53932cdb9282623025bd23a6d
+mhvnsnt/Mochiichao-Crystal-Version-2d main: 200 a7c0f9770eb54948d24956030d57f9dc93a350d0
+mhvnsnt/Mochiichao-Crystal-Version-2d feat/m1-playable-start: 200 bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840
+mhvnsnt/Mochiichao-Crystal-Version-2d feat/m1-dojo1-playthrough: 200 652408e11d6f9cf82e2da9cc6be26ba05f31c699
+mhvnsnt/Mochiichao-Crystal-Version-2d feat/m1-cover: 200 652408e11d6f9cf82e2da9cc6be26ba05f31c699
+crystal open PRs: 200 15
+  Crystal #143 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix base=main head=fix/battle-stage-frame-bleed-20261029@4e158eee
+  Crystal #141 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) base=main head=fix/whitebox-sprite-keying-20261029@883772e4
+  Crystal #140 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild base=main head=fix/pixi-static-layer-flicker-20261029@42c4e242
+  Crystal #130 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan base=main head=research/real-anime-movement-2026-10-29@e34c8fa8
+  Crystal #129 M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough) base=feat/m1-playable-start head=feat/m1-dojo1-playthrough@652408e1
+  Crystal #128 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29) base=main head=feature/pokemon-anime-production-research-20261029@4843e559
+  Crystal #127 Show pipeline spec + V3-072 multi-cut camera/acting layer test base=grok/clipgen-2026-10-28 head=grok/show-pipeline-2026-10-29@b4eb9d3f
+  Crystal #126 M1: playable start (Mochiichao) base=main head=feat/m1-playable-start@bd0fdc8a
+  Crystal #125 CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29) base=main head=feature/ci-budgets-raised-20261029@b07454f6
+  Crystal #124 docs: PROGRESSION-PLAN — build in player order (Milestone 1 first) base=main head=docs/progression-plan-20261029@4adac978
+  Crystal #123 Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay base=main head=feature/board-note-owner-decisions-20261029@d83623c8
+  Crystal #122 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) base=main head=feature/iwao-earth-chrome-ruling-20261029@c6e74a65
+  Crystal #121 docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao base=main head=grok/universe-convergence-2026-10-29@a3df5d9e
+  Crystal #108 clipgen accel: Colab T4 notebook for the V3-072 A/B base=grok/foundry-accel-2026-10-29 head=grok/foundry-accel-colab-20261029@1ea822c8
+  Crystal #102 clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match) base=grok/clipgen-2026-10-28 head=grok/foundry-accel-2026-10-29@2db7153c
+fresh open PRs: 200 13
+  Fresh #58 teardown-top10: programme ledger (10 teardown repos + wiring index) base=main head=teardown/top10-index-20261030@3064b291
+  Fresh #57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves base=main head=teardown/skyrim-place-marquee-20261030@ea12ce75
+  Fresh #56 teardown-bw2 T-B4: Habitat List derivation core base=main head=teardown/bw2-habitat-20261030@0f518cf6
+  Fresh #55 teardown-fallout: companion affinity fragment (patterns only) base=main head=teardown/fallout-affinity-20261030@6dfecf3d
+  Fresh #54 teardown-yakuza PR-Y3: civic help effects table base=main head=teardown/yakuza-help-table-20261030@3353b19f
+  Fresh #53 teardown-persona5 PR-P1+P3: register types/data + schedules schema base=main head=teardown/persona-register-schedules-20261030@10802004
+  Fresh #52 teardown-spore T1/T2: part grammar + derivation core base=main head=teardown/spore-part-grammar-20261030@c0e0d1a0
+  Fresh #51 teardown-shadow-of-war N1/N2: rivalry module + trait schema base=main head=teardown/sow-rivalry-20261030@87d79d64
+  Fresh #50 teardown-hgss T-H1: follower mood + findState on individual schema base=main head=teardown/hgss-mood-schema-20261030@a0dabe92
+  Fresh #49 records: battle-payoff lane records (audit, spec, in-game proof) base=main head=stage/battle-payoff-records-20261030@a199b1d1
+  Fresh #48 stage: 3D world full-tree snapshot — composition order 2 of 2 base=main head=stage/world-3d-20261030@3ac3cf87
+  Fresh #47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 base=main head=stage/traversal-build-20261030@b9073460
+  Fresh #6 M1: playable start (Mochiichao) base=main head=feat/m1-playable-start@1a3b06fd
+crystal pages API: 404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+crystal gh-pages: 200 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a
+tree fresh_main 52ce76b677a2d674dbbb82b8b952b5148980188e
+  tree 200 entries=21553 truncated=False
+tree crystal_main a7c0f9770eb54948d24956030d57f9dc93a350d0
+  tree 200 entries=26615 truncated=False
+tree crystal_m1_playable bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840
+  tree 200 entries=26548 truncated=False
+tree crystal_m1_dojo1 652408e11d6f9cf82e2da9cc6be26ba05f31c699
+  tree 200 entries=26559 truncated=False
+tree crystal_m1_cover 652408e11d6f9cf82e2da9cc6be26ba05f31c699
+  tree 200 entries=26559 truncated=False
+DIFF fresh_main -> crystal_main: missing=277 differ=121 extra_on_dest=4351 identical=19150
+DIFF fresh_main -> crystal_m1_playable: missing=337 differ=134 extra_on_dest=4354 identical=19077
+DIFF fresh_main -> crystal_m1_dojo1: missing=337 differ=136 extra_on_dest=4364 identical=19075
+DIFF fresh_main -> crystal_m1_cover: missing=337 differ=136 extra_on_dest=4364 identical=19075
+written audit json + tree jsons

@@ -1,0 +1,5 @@
+head sha 2f544714 Merge pull request #431 from mhvnsnt/grok/pull-in-first-law-20261127
+head date 2026-11-27T16:06:59Z
+open PRs 14 [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429]
+pages API 404 (not enabled, same as before)
+PR431: Add PULL-IN-FIRST LAW to agent docs (owner order, Nov 27 2026), merged 2026-11-27T16:07:00Z, merge_commit_sha 2f544714362d992a42947d9c76692859148ce281, 1 file AGENTS.md +3/-0

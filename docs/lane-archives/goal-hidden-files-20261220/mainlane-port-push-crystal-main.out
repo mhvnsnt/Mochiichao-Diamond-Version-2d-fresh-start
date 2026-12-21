@@ -1,0 +1,7 @@
+port set: 76 files (gapfillS0 excluded, split-out)
+crystal main head: 47326175f0098c103d494c1c24fc4594c71614d2
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/mainlane-port-push-crystal-main.py", line 27, in <module>
+    assert head.startswith("a7c0f977"), f"HEAD MOVED: {head} - abort, re-audit needed"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: HEAD MOVED: 47326175f0098c103d494c1c24fc4594c71614d2 - abort, re-audit needed
