@@ -1,0 +1,31 @@
+{
+ "repo": {
+  "status": 200,
+  "private": false,
+  "fork": false,
+  "created": "2026-10-30T02:56:19Z",
+  "pushed": "2026-10-30T09:20:59Z",
+  "default": "main",
+  "size": 0
+ },
+ "commit_7769803": {
+  "status": 422,
+  "msg": "{\"message\":\"No commit found for SHA: 7769803b72326b8c5dae73b21777c0270600902c\",\"documentation_url\":\"",
+  "parents": null
+ },
+ "commit_b0de249": {
+  "status": 200,
+  "msg": "Delta top-up to source main 7769803b72326b8c5dae73b21777c0270600902c (pre-swap completeness gate)",
+  "parents": 1
+ },
+ "commit_93114e0": {
+  "status": 422,
+  "msg": "{\"message\":\"No commit found for SHA: 93114e0d\",\"documentation_url\":\"https://docs.github.com/rest/com",
+  "parents": null
+ },
+ "branches_count_page1": 4,
+ "closed_recent": [],
+ "new_main_tree_entries": 21205,
+ "new_main_tree_truncated": false,
+ "new_main_sprite_files": 233
+}

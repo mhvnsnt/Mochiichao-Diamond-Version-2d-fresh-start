@@ -1,0 +1,83 @@
+{
+ "main_sha": "8bc7140ca5a37a11abb73d86028098d22e58946b",
+ "main_msg": "Merge pull request #34 from mhvnsnt/docs/donor-hunt-addendum-20261030\n\ndocs(show): donor hunt addendum \u2014 Harmony rig kit + settei/design-rules kit (2026-10-30)",
+ "main_date": "2026-10-30T14:01:22Z",
+ "private": false,
+ "fork": false,
+ "open_prs": [
+  {
+   "n": 12,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "sha": "e60576ffb3bd20e53932cdb9282623025bd23a6d"
+  },
+  {
+   "n": 11,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "sha": "65ea12fad2d3668865ba0eaefdc6a67ad68cd778"
+  },
+  {
+   "n": 10,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "sha": "d5d7bf9cf7c1c2d35caee582e01a4c33f3e41383"
+  },
+  {
+   "n": 9,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "sha": "879462a7a1c76cb5642a57d9df3b5c0d8b4dd540"
+  },
+  {
+   "n": 8,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "sha": "ff3ae1d3cb8aadf1c05840fbb295f5c83906ec42"
+  },
+  {
+   "n": 7,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "sha": "80b1bb95b1ded1be99f2c29b1d78196f89299c30"
+  },
+  {
+   "n": 6,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "sha": "842b5f67f808da2ca0aa47c537ea18f9372ba175"
+  },
+  {
+   "n": 5,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "sha": "e60ca4a87160075312af79c20fba3b6ae2616252"
+  },
+  {
+   "n": 4,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29",
+   "sha": "5b62a46412afef587bb7c5171ccf7dd0b0ca8018"
+  },
+  {
+   "n": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "sha": "1a9dd5077ff9b14640680989e432a98d27d0ec12"
+  },
+  {
+   "n": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "sha": "ffbf78bf3b16eee0f5d9d14b071ba671711abc8a"
+  },
+  {
+   "n": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "sha": "4120551a066812835c78ee89afbdb2d04a8a699b"
+  }
+ ],
+ "tree_entries": 21426,
+ "sprite_files": 233
+}

@@ -1,0 +1,29 @@
+repo: 200 private=False fork=False default=main has_pages=False
+main: 200 55183334b5a0d8a7c65197bc6c535e7c249140a6 Fix cries.test.ts reading pilot-six data from outside the repo (#61)
+
+The test read pilot_six_cries.json from a sibling 
+open PRs: 200 14
+  #58 teardown-top10: programme ledger (10 teardown repos + wiring index) head=3064b291
+  #57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves head=ea12ce75
+  #56 teardown-bw2 T-B4: Habitat List derivation core head=0f518cf6
+  #55 teardown-fallout: companion affinity fragment (patterns only) head=6dfecf3d
+  #54 teardown-yakuza PR-Y3: civic help effects table head=3353b19f
+  #53 teardown-persona5 PR-P1+P3: register types/data + schedules schema head=10802004
+  #52 teardown-spore T1/T2: part grammar + derivation core head=c0e0d1a0
+  #51 teardown-shadow-of-war N1/N2: rivalry module + trait schema head=87d79d64
+  #50 teardown-hgss T-H1: follower mood + findState on individual schema head=a0dabe92
+  #49 records: battle-payoff lane records (audit, spec, in-game proof) head=a199b1d1
+  #48 stage: 3D world full-tree snapshot — composition order 2 of 2 head=3ac3cf87
+  #47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 head=b9073460
+  #6 M1: playable start (Mochiichao) head=1a3b06fd
+  #3 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild head=1a9dd507
+recent closed PRs:
+  #61 merged=2026-10-30T20:53:48Z Fix cries.test.ts reading pilot-six data from outside the repo (ci-budgets red on every PR)
+  #60 merged=2026-10-30T20:26:41Z Item 62: retire stale guard test deadMoveData.test.ts (owner decision — keep the move files)
+  #59 merged=2026-10-30T19:45:48Z Gap-fill S6 step 7: battle convergence — live-path evolution hook on the victory path
+  #1 merged=2026-10-30T18:38:50Z fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+  #4 merged=2026-10-30T18:25:01Z docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo 
+pages API: 404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+gh-pages branch: 404 None
+tree: 200 entries=21552 sprites=177 truncated=False
+written autonomous-check-20261030-1555.json

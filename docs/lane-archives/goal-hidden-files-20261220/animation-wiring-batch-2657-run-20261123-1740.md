@@ -1,0 +1,21 @@
+# Animation-wiring batch 2657 RUN — land run log — 2026-11-23 ~17:40 CST
+
+- Run: autonomous-continue, batch 2657 RUN land worker. Session-firsthand only; no other session's claims adopted without re-verification.
+- Run window: 2026-11-23 ~17:44–17:46 CST / 23:44–23:46 UTC.
+- Verdict: **LANDED** — BATCH-2657-RUN-LAND-SUMMARY.md in the lane home.
+- Land file: ~/workspace/mochiichao-work/western-heart-anims/BATCH-2657-RUN-LAND-SUMMARY.md — 13,467 B, md5 a67b3b5482e0a85cd7f640a1402c13c4, mtime 2026-11-23 ~23:46 UTC (verified by read-back: stat + md5 + head/tail coherent).
+- Prior batch verified firsthand: 2656 WALK land file 12,278 B, md5 ea7f28f9ade56fb1f5a036d822975e21 (matches dispatch baseline).
+- Duplicate guard: CLEAR at ~23:44 UTC and re-checked ~23:45 UTC immediately before landing — no BATCH-2657* in lane home, /tmp, home root, goal files/, goal hidden_files/. Only 2657-named files are this run's own working files.
+- Gate probes (series animw-2657run-land-gate): hidden_files + /tmp creates + appends rc=0, tails verified; 5,500 B bulk md5 23350b3ee6f02028c2d68babc7aa78b9 (standing 'x' x 5500 value; first bulk write used 'B' fill, md5 aea41365, rewritten with 'x' fill before landing — own file only). FULL-OK.
+- Upstream (fetch_upstream_2657_land.py, custom.github-api route): fresh JSON wh_batch2657_land_fresh_upstream.json md5 624099ffcbf609e540dd7239aad7c87d — byte-identical to 2656 baseline (624099ff). 62/62 entries, 0 changed, all 6 dirs identical. Heads unchanged: western-heart ebfd81e1 (2026-11-23T22:41:26Z, PR #1854), fresh-start 9d97e909 (2026-11-22T15:53:40Z, PR #430).
+- Manifest: wiring-manifest.json md5 a0ae2efdfd3e18ffa7ce28066f7a1baf — UNCHANGED. Counts: files_pulled 58, total_bytes 115,629,453, clips_wired 127, verified-direct-preview 111, joint-render 10, partial 5, pending_actions 4, previews 205, FK-stick 1. Pending: intro, attack-kick (143_24), Pistol_Shoot, A_TPose.
+- Loader check (bun wh_batch2657_land_loader_check.mts, rc=0): log byte-identical to 2656 fresh log. RUN => quat-run | Sprint_Loop | frames 0-16 | verified-direct-preview | previews/run.png | pendingReason: null. NOT cmu-run (no CMU run clip exists; clip-name error #3 lesson). Clips 127, actions human-player 87.
+- Eye-check: previews/run.png, 375,270 B, md5 448f38ba530accb837cbf80d920beece — PASS. Forward-leaning sprint, front leg extended with foot off ground, rear leg trailing, arms pumping; distinct from walk/idle/sit/guard/dance/attack-punch. 1/1 viewed firsthand.
+- Live Pages: HTTP 404, 9,115 B (standing blocker; no republish — not this run's job). Record /tmp/2657-pages-animw.txt.
+- Sprite-run record: grep "2657" in sprite-art-lane-log.md = 0 — no record; absence inspected explicitly.
+- Counts: 2,520 total / 109 LAND before; 2,521 total / 110 LAND after (firsthand, lane home).
+- End probes: hidden_files + /tmp appends rc=0, tails verified; both 156 B; md5s 1e9b71392799f8ba6bf5f013b545ef44 / c01a7300f736ba1217fccfa75f3fc8ca.
+- Boot btime 1795474919 unchanged (start, gate, end). Disk 76% used / 37G free at start and end. No collapse observed; no event/reboot number claimed.
+- Frame discrepancy carried forward verbatim (NOT adjudicated by this run): parent MEMORY frame lists owed 1 slot (2566 AP) and next dispatch "a 2571 AP-label land run → 2566 AP", while the firsthand land chain continues through 2657 RUN. Parent adjudicates.
+- Next step: 2658 DANCE (rotation … 2656 WALK -> 2657 RUN -> 2658 DANCE). Not dispatched by this run; one step only.
+- Guardrails kept: local staging only; no push, no PR, no work-clone git changes, no src/assets changes, no repo writes. Open-origin clips only (Quaternius CC0 / CMU). Nothing overwritten from another session.

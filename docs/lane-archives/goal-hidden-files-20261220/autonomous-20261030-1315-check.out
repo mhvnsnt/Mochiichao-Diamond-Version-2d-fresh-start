@@ -1,0 +1,27 @@
+repo: 200 private= False fork= False default= main has_pages= False
+main: 200 923f237f85553d22be3dfcd5105292e5e1f0828e Merge pull request #46 from mhvnsnt/land-local-only-2026-10-30
+
+Land local-only piles: core moves data, editor backups, EP01 script + Tier-2 templates
+open PRs: 200 6
+  #10 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) head=d5d7bf9c mergeable=None
+  #6 M1: playable start (Mochiichao) head=1a3b06fd mergeable=None
+  #5 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-2 head=e60ca4a8 mergeable=None
+  #4 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo  head=5b62a464 mergeable=None
+  #3 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild head=1a9dd507 mergeable=None
+  #1 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix head=4120551a mergeable=None
+recent commits:
+  923f237f Merge pull request #46 from mhvnsnt/land-local-only-2026-10-30
+  d5b89cff Land local-only piles: reseat pull-over (core moves data + editor backups) and EP01 script + Tier-2 pipeline t
+  495debe6 Merge pull request #11 from mhvnsnt/grok/universe-convergence-2026-10-29
+  d6d46398 Merge pull request #9 from mhvnsnt/feature/board-note-owner-decisions-20261029
+  6e19b0ae Merge pull request #8 from mhvnsnt/docs/progression-plan-20261029
+recent closed PRs:
+  #46 merged=2026-10-30T17:58:23Z Land local-only piles: core moves data, editor backups, EP01 script + Tier-2 templates
+  #12 merged=2026-10-30T17:54:13Z M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)
+  #11 merged=2026-10-30T17:53:04Z docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao
+  #9 merged=2026-10-30T17:52:37Z Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay
+  #8 merged=2026-10-30T17:52:23Z docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)
+pages API: 404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+gh-pages branch: 404 None
+tree: 200 entries= 21538 sprites= 177 truncated= False
+written autonomous-check-20261030-1315.json

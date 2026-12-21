@@ -1,0 +1,3 @@
+animw-2655guard-land-1000a gate create
+animw-2655guard-land-1000a gate append
+animw-2655guard-land-1000a end append

@@ -1,0 +1,30 @@
+main_branch main 7769803b72326b8c5dae73b21777c0270600902c Merge PR #145: donor rig-and-sheet extraction — spec + provenance + open-movie kit
+
+docs(show): donor rig-and-sheet extr 2026-10-30T05:06:30Z
+gh_pages_branch 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages — Deletions: NONE 2026-10-27T12:53:38Z
+open_prs count 15
+ PR 143 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix head: fix/battle-stage-frame-bleed-20261029 mergeable_state: None
+ PR 141 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) head: fix/whitebox-sprite-keying-20261029 mergeable_state: None
+ PR 140 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild head: fix/pixi-static-layer-flicker-20261029 mergeable_state: None
+ PR 130 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan head: research/real-anime-movement-2026-10-29 mergeable_state: None
+ PR 129 M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough) head: feat/m1-dojo1-playthrough mergeable_state: None
+ PR 128 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29) head: feature/pokemon-anime-production-research-20261029 mergeable_state: None
+ PR 127 Show pipeline spec + V3-072 multi-cut camera/acting layer test head: grok/show-pipeline-2026-10-29 mergeable_state: None
+ PR 126 M1: playable start (Mochiichao) head: feat/m1-playable-start mergeable_state: None
+ PR 125 CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29) head: feature/ci-budgets-raised-20261029 mergeable_state: None
+ PR 124 docs: PROGRESSION-PLAN — build in player order (Milestone 1 first) head: docs/progression-plan-20261029 mergeable_state: None
+ PR 123 Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay head: feature/board-note-owner-decisions-20261029 mergeable_state: None
+ PR 122 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) head: feature/iwao-earth-chrome-ruling-20261029 mergeable_state: None
+ PR 121 docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao head: grok/universe-convergence-2026-10-29 mergeable_state: None
+ PR 108 clipgen accel: Colab T4 notebook for the V3-072 A/B head: grok/foundry-accel-colab-20261029 mergeable_state: None
+ PR 102 clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match) head: grok/foundry-accel-2026-10-29 mergeable_state: None
+ commit 7769803b7232 Merge PR #145: donor rig-and-sheet extraction — spec + provenance + open-movie kit 2026-10-30T05:06:30Z
+ commit 04fd18b17759 docs(show): donor rig-and-sheet extraction — measured spec, provenance, CC-BY constraint scripts 2026-10-30T05:03:53Z
+ commit 0c6a36d24548 Merge pull request #144 from mhvnsnt/sweep/horsepower-report-s7-fix-20261029 2026-10-30T01:52:16Z
+ commit 595ed2035353 Fix HORSEPOWER-REPORT §7 stale wording (follow-through sweep 2026-10-29): 2026-10-30T01:50:30Z
+ commit f72b9b3ed3c6 Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall 2026-10-30T01:01:28Z
+ commit 2dbd3bc37d68 Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall 2026-10-30T01:01:20Z
+ commit 3e359bf3fa1f Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen 2026-10-30T00:55:48Z
+ commit 2f615b935cb7 Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen 2026-10-30T00:55:40Z
+ commit 7bd39fcc0b5f Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges) 2026-10-30T00:38:22Z
+ commit bd022fa2402a Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges) 2026-10-30T00:38:15Z

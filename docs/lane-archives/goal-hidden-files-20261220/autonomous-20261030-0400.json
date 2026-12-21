@@ -1,0 +1,116 @@
+{
+ "main": {
+  "sha": "7769803b72326b8c5dae73b21777c0270600902c",
+  "msg": "Merge PR #145: donor rig-and-sheet extraction \u2014 spec + provenance + open-movie kit\n\ndocs(show): donor rig-and-sheet extraction \u2014 measured spec + provenance + CC",
+  "date": "2026-10-30T05:06:30Z"
+ },
+ "gh_pages": {
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+  "date": "2026-10-27T12:53:38Z"
+ },
+ "open_prs": [
+  {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029"
+  },
+  {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029"
+  },
+  {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029"
+  },
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29"
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough"
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029"
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "grok/show-pipeline-2026-10-29"
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start"
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029"
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029"
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029"
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029"
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29"
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029"
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "7769803b7232",
+   "msg": "Merge PR #145: donor rig-and-sheet extraction \u2014 spec + provenance + open-movie kit\n\ndocs(show): donor rig-and-sheet extr",
+   "date": "2026-10-30T05:06:30Z"
+  },
+  {
+   "sha": "04fd18b17759",
+   "msg": "docs(show): donor rig-and-sheet extraction \u2014 measured spec, provenance, CC-BY constraint scripts\n\nAdditions only; no del",
+   "date": "2026-10-30T05:03:53Z"
+  },
+  {
+   "sha": "0c6a36d24548",
+   "msg": "Merge pull request #144 from mhvnsnt/sweep/horsepower-report-s7-fix-20261029\n\nFix HORSEPOWER-REPORT \u00a77 stale Lightning/O",
+   "date": "2026-10-30T01:52:16Z"
+  },
+  {
+   "sha": "595ed2035353",
+   "msg": "Fix HORSEPOWER-REPORT \u00a77 stale wording (follow-through sweep 2026-10-29):\n\n\u00a77 now matches the report's own live-verified",
+   "date": "2026-10-30T01:50:30Z"
+  },
+  {
+   "sha": "f72b9b3ed3c6",
+   "msg": "Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall\n\nGap fix D: Dojo 2 exit lands in front of its doo",
+   "date": "2026-10-30T01:01:28Z"
+  }
+ ]
+}

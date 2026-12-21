@@ -1,0 +1,42 @@
+{
+ "main": {
+  "sha": "b0de24933abacabd93f785c66cfe39e90b658d0a",
+  "msg": "Delta top-up to source main 7769803b72326b8c5dae73b21777c0270600902c (pre-swap completeness gate)",
+  "date": "2026-10-30T09:16:59Z"
+ },
+ "gh_pages_error": "HTTP Error 404: Not Found",
+ "open_prs": [
+  {
+   "number": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029"
+  },
+  {
+   "number": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029"
+  },
+  {
+   "number": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "b0de24933aba",
+   "msg": "Delta top-up to source main 7769803b72326b8c5dae73b21777c0270600902c (pre-swap completeness gate)",
+   "date": "2026-10-30T09:16:59Z"
+  },
+  {
+   "sha": "a26e494e1bc3",
+   "msg": "Delta top-up to source main 7769803b72326b8c5dae73b21777c0270600902c (pre-swap completeness gate)",
+   "date": "2026-10-30T09:15:38Z"
+  },
+  {
+   "sha": "856a9fb4a6d4",
+   "msg": "Cleaned tree of Mochiichao-Diamond-Version-2d-fresh-start @ 0c6a36d24548c36608d88c5082fb8b468871d401 minus show/research",
+   "date": "2026-10-30T09:13:16Z"
+  }
+ ]
+}

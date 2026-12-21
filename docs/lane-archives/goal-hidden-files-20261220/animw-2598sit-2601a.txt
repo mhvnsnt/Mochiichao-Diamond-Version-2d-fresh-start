@@ -1,0 +1,3 @@
+PROBE-CREATE /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/animw-2598sit-2601a.txt
+PROBE-APPEND /home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/animw-2598sit-2601a.txt line2
+PROBE-END-APPEND animw-2598sit-2601 hidden_files

@@ -1,0 +1,183 @@
+{
+ "main": {
+  "name": "main",
+  "commit": {
+   "sha": "7769803b72326b8c5dae73b21777c0270600902c",
+   "node_id": "C_kwDOVauLddoAKDc3Njk4MDNiNzIzMjZiOGM1ZGFlNzNiMjE3NzdjMDI3MDYwMDkwMmM",
+   "commit": {
+    "author": {
+     "name": "mhvnsnt",
+     "email": "fmmg.mars@gmail.com",
+     "date": "2026-10-30T05:06:30Z"
+    },
+    "committer": {
+     "name": "GitHub",
+     "email": "noreply@github.com",
+     "date": "2026-10-30T05:06:30Z"
+    },
+    "message": "Merge PR #145: donor rig-and-sheet extraction \u2014 spec + provenance + open-movie kit\n\ndocs(show): donor rig-and-sheet extraction \u2014 measured spec + provenance + CC-BY kit",
+    "tree": {
+     "sha": "451d02f66cf13d46003563f44180797ff4bf2c3f",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/451d02f66cf13d46003563f44180797ff4bf2c3f"
+    },
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/7769803b72326b8c5dae73b21777c0270600902c",
+    "comment_count": 0,
+    "verification": {
+     "verified": true,
+     "reason": "valid",
+     "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq5CXWCRC1aQ7uu5UhlAAA4ZEQAFI399lpS10XOdoozqrxa94y\nF7G0SEcfQEaBm7aZAg0WieaQKfCASBUnnn1PdSIHzK9ssX4pQd/aI5yN4RX9/i7R\nTH/gP8VbQ0I77iHkJxarzVrQ9ExQadQN/gxX3P0pDzG4CO1JAY3ompXRFKpV+nX1\nLRP4qJy6r5AcH7X94DVbf3cvsVLC7xa2QNeCeKkOOY9ADjvwDe+BGi2DCWQy0hyD\nHqeyjYtxQs3E56u5S/rwJcmznXKdE9bgZXiVLdAicEuf6bXYiTh7mqWCJNjb3JAV\nwfXU5DjZCwbpnJoqPpopP+qmIN30GueS5qlCce4bhJwpyWu+czsq9964O/LVQlX5\nEFH6P+rug6cnf7KCl1nhs/TSBtQPwTQC4ilH+radTuQVUeQqie2AUGJyOXgTrXBC\nUs096YpfRvXvcdezklgs6IZBWelZsnrZx/kLolrWXFSnU5gMgAXa+TNijqEtjRKV\n6GOPWepGDyxazYUeT42wuTVZ8v4ujlDaPNB3bjkwJLe0vPS+XKREsNMmSF3qrZ5O\nIEvbt6xL4NCtqcKOwnpBZNkiHRjy4yNlRKHlMv0D6gUnxYMknD8rxGPRzijwtWTI\nxqorL9YJmUdfcKXzqKJ1HRJpBNRWxc3anEJ+A06IF73NoztgTO8MW8//igaO30dE\nRaf6t+K+buwhkaXosVrm\n=zJhT\n-----END PGP SIGNATURE-----\n",
+     "payload": "tree 451d02f66cf13d46003563f44180797ff4bf2c3f\nparent 0c6a36d24548c36608d88c5082fb8b468871d401\nparent 04fd18b17759e3a6bc5290bc23191f38e48a6494\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793336790 -0500\ncommitter GitHub <noreply@github.com> 1793336790 -0500\n\nMerge PR #145: donor rig-and-sheet extraction \u2014 spec + provenance + open-movie kit\n\ndocs(show): donor rig-and-sheet extraction \u2014 measured spec + provenance + CC-BY kit",
+     "verified_at": "2026-10-30T05:06:31Z"
+    }
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/7769803b72326b8c5dae73b21777c0270600902c",
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/7769803b72326b8c5dae73b21777c0270600902c",
+   "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/7769803b72326b8c5dae73b21777c0270600902c/comments",
+   "author": {
+    "login": "mhvnsnt",
+    "id": 197314870,
+    "node_id": "U_kgDOC8LJNg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/mhvnsnt",
+    "html_url": "https://github.com/mhvnsnt",
+    "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+    "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+    "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+    "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+    "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+    "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "parents": [
+    {
+     "sha": "0c6a36d24548c36608d88c5082fb8b468871d401",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/0c6a36d24548c36608d88c5082fb8b468871d401",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/0c6a36d24548c36608d88c5082fb8b468871d401"
+    },
+    {
+     "sha": "04fd18b17759e3a6bc5290bc23191f38e48a6494",
+     "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/04fd18b17759e3a6bc5290bc23191f38e48a6494",
+     "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/04fd18b17759e3a6bc5290bc23191f38e48a6494"
+    }
+   ]
+  },
+  "_links": {
+   "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches/main",
+   "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/tree/main"
+  },
+  "protected": false,
+  "protection": {
+   "enabled": false,
+   "required_status_checks": {
+    "enforcement_level": "off",
+    "contexts": [],
+    "checks": []
+   }
+  },
+  "protection_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches/main/protection"
+ },
+ "prs": [
+  {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029"
+  },
+  {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029"
+  },
+  {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029"
+  },
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29"
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough"
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029"
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "grok/show-pipeline-2026-10-29"
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start"
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029"
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029"
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029"
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029"
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29"
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029"
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29"
+  }
+ ]
+}

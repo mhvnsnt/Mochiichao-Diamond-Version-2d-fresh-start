@@ -1,0 +1,3 @@
+animw-2670dance-land-gate create [2670a]
+animw-2670dance-land-gate append [2670a]
+animw-2670dance-land-gate end-append [2670a]

@@ -1,0 +1,27 @@
+MAIN: 8b55364b731dfed91e022d6d1ad3dbc68403ef79
+MAIN MSG: Merge pull request #32 from mhvnsnt/feature/gapfill-s4-20261030
+
+Gap-fill S4: Habitat Landing 4 (place.ts) + Landing 5 (sound-ecology check)
+REPO private: False fork: False default: main
+MAIN COMMIT author date: 2026-10-30T13:31:23Z parents: ['0beb2a0c', 'aa435d99']
+OPEN PRs: 13
+  # 33 Wire the rig-and-sheet spec (PR #145) into the registries + BlairWitch implementation pointers | mergeable_state: None | head: 9b40c519 | base: main
+  # 12 M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough) | mergeable_state: None | head: e60576ff | base: feat/m1-playable-start
+  # 11 docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao | mergeable_state: None | head: 65ea12fa | base: main
+  # 10 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) | mergeable_state: None | head: d5d7bf9c | base: main
+  # 9 Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay | mergeable_state: None | head: 879462a7 | base: main
+  # 8 docs: PROGRESSION-PLAN — build in player order (Milestone 1 first) | mergeable_state: None | head: ff3ae1d3 | base: main
+  # 7 CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29) | mergeable_state: None | head: 80b1bb95 | base: main
+  # 6 M1: playable start (Mochiichao) | mergeable_state: None | head: 842b5f67 | base: main
+  # 5 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29) | mergeable_state: None | head: e60ca4a8 | base: main
+  # 4 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan | mergeable_state: None | head: 5b62a464 | base: main
+  # 3 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild | mergeable_state: None | head: 1a9dd507 | base: main
+  # 2 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) | mergeable_state: None | head: ffbf78bf | base: main
+  # 1 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix | mergeable_state: None | head: 4120551a | base: main
+  CLOSED # 32 2026-10-30T13:31:24Z Gap-fill S4: Habitat Landing 4 (place.ts) + Landing 5 (sound-ecology check)
+  CLOSED # 31 2026-10-30T12:30:37Z Gap-fill S2: Habitat Landings 1-3 (slot binding, enum alignment, zone + biome records), re-based ont
+  CLOSED # 30 2026-10-30T12:29:38Z fix(battle): remove stale enemy-turn setBattleAnim that black-screened battles
+  CLOSED # 29 2026-10-30T12:22:49Z Retire dead move data (stub-kill S-4/S-5): delete moves.json + moves.schema.json
+  CLOSED # 28 2026-10-30T11:56:47Z Gap-fill S1 + tails: world clock + exterior-only tint + menus/Garden as worldClock readers, re-based
+MAIN TREE entries: 21425 truncated: False sprites-2d: 233
+written check json

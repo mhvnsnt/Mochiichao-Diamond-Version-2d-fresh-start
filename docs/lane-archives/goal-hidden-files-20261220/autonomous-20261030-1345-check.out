@@ -1,0 +1,24 @@
+repo: 200 private= False fork= False default= main has_pages= False
+main: 200 f5db5e0f813cf31d1c4d78dfd9a635922b46ad27 Merge pull request #1 from mhvnsnt/fix/battle-stage-frame-bleed-20261029
+
+fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+open PRs: 200 3
+  #47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 head=ccc86b37 mergeable=None
+  #6 M1: playable start (Mochiichao) head=1a3b06fd mergeable=None
+  #3 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild head=1a9dd507 mergeable=None
+recent commits:
+  f5db5e0f Merge pull request #1 from mhvnsnt/fix/battle-stage-frame-bleed-20261029
+  6671f82b Merge main into fix/battle-stage-frame-bleed-20261029 - staging-audit mechanical resolution (PR #1): WorldEngi
+  a6b79abf Merge pull request #4 from mhvnsnt/research/real-anime-movement-2026-10-29
+  6abb1631 Merge main into research/real-anime-movement-2026-10-29 - staging-audit mechanical resolution (PR #4): CLAIMS.
+  7aebf190 Merge pull request #5 from mhvnsnt/feature/pokemon-anime-production-research-20261029
+recent closed PRs:
+  #1 merged=2026-10-30T18:38:50Z fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+  #4 merged=2026-10-30T18:25:01Z docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo 
+  #5 merged=2026-10-30T18:23:04Z docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-2
+  #10 merged=2026-10-30T18:20:50Z Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)
+  #46 merged=2026-10-30T17:58:23Z Land local-only piles: core moves data, editor backups, EP01 script + Tier-2 templates
+pages API: 404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+gh-pages branch: 404 None
+tree: 200 entries= 21553 sprites= 177 truncated= False
+written autonomous-check-20261030-1345.json

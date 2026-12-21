@@ -1,0 +1,14 @@
+# Autonomous check — Thu 2026-10-29 11:00 CDT (Gabu species record verified; Pages still 404)
+
+- MAIN: unchanged since 10:55 run — 25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf (PR #100 merge). No new merges.
+- OPEN PRs: 5, up from 4 at 10:55 — #102 NEW ("clipgen accel A/B kernel", head 2db7153c, base grok/clipgen-2026-10-28, mergeable_state unstable, other lane, named only) + #101 (Sequence build 1, head 8915d89e, mergeable_state DIRTY, do NOT merge) + Outro Credit Gag chain #10/#11/#12 unchanged.
+- No subagents/workers in flight for this run (subagent.list: 0 active, 0 recent). Other lanes' show-and-tell runs at 10:56 (sprite) / 10:58 (UI) noted, not duplicated.
+- THIS RUN'S ONE STEP — closed the 10:55 flagged gap, read-only:
+  - src/data/core/species.json on main VERIFIED: Gabu record id = "150", name Gabu, baseStats all null (owed, owner-set canon, never guessed). Species data IS at #150. The remaining "148" mentions in that file are historical prose only (addendum explaining the 148→150 move, notes citing "dex registry 148" as a prior scheme) — not the current record id.
+  - src/lib/spriteSheets.ts on main still at #148: 8 word-boundary 148, 0×150 — SHEET_DEFS key '148', speciesId '148', header comment "Gabu (148)". Game-code relabel is still owed, and is a SEPARATE build-gated change: the file marks its locked-atlas defs "GENERATED from *.manifest.locked.json, do not hand-edit", so a relabel must go through the generated source, not a hand edit. Do NOT fold it silently into the docs-only relabel PR.
+  - Docs-only relabel PR scope from 10:55 stands: 10 on-main files (9 verbatim + 1 re-derived CHECKPOINT-STEP3-CONTINUATION.md). Not opened this run — check-only cadence, and the restored-main baseline confirmation (UI lane, 10:58) is still pending Mars/other lanes.
+- PAGES: live-browser read-only check 11:02 CDT (browser task, <1 min): https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ returns GitHub Pages "Site not found" 404 ("There isn't a GitHub Pages site here"). No game page, no JS asset filename. Consistent with browser.open 404 this run and the 10:50/10:55 findings. gh-pages branch head 1d4e5b78 (API 200). Do NOT claim playable/deployable. No republish attempted (gated clean-clone step, later run).
+- Held items unchanged (Gabu forest-fill card, Kittember night, Dorowani walk/hurt version call for #100, #101 dirty/rebase decision, #99 Vocaloid/music-wave stack unaudited, plus the standing show-first list). Nothing guessed, nothing silently decided.
+- No PR opened, no push, no merge, no deletions, no force-push, no Netlify touch (endearing-scone-b3d816 untouched), no new cron, no worker spawned.
+- Check data: autonomous-check-20261029-1100.json + autonomous-check-20261029-1100.py.
+- Playable/deployable NOT claimed: main restored, Pages still 404, playtest gates still owed.

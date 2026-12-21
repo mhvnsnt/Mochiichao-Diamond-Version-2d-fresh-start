@@ -1,0 +1,130 @@
+{
+ "repo": {
+  "status": 200,
+  "private": false,
+  "fork": false,
+  "created": "2026-10-30T02:56:19Z",
+  "pushed": "2026-10-30T09:28:49Z",
+  "default": "main",
+  "size": 0
+ },
+ "main_branch": {
+  "status": 200,
+  "sha": "b0de24933abacabd93f785c66cfe39e90b658d0a"
+ },
+ "recent_commits": [
+  {
+   "sha": "b0de24933aba",
+   "date": "2026-10-30T09:16:59Z",
+   "msg": "Delta top-up to source main 7769803b72326b8c5dae73b21777c0270600902c (pre-swap completeness gate)"
+  },
+  {
+   "sha": "a26e494e1bc3",
+   "date": "2026-10-30T09:15:38Z",
+   "msg": "Delta top-up to source main 7769803b72326b8c5dae73b21777c0270600902c (pre-swap completeness gate)"
+  },
+  {
+   "sha": "856a9fb4a6d4",
+   "date": "2026-10-30T09:13:16Z",
+   "msg": "Cleaned tree of Mochiichao-Diamond-Version-2d-fresh-start @ 0c6a36d24548c36608d88c5082fb8b468871d401 minus show/research"
+  }
+ ],
+ "open_prs": [
+  {
+   "number": 12,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "state": "open"
+  },
+  {
+   "number": 11,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "state": "open"
+  },
+  {
+   "number": 10,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "state": "open"
+  },
+  {
+   "number": 9,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "state": "open"
+  },
+  {
+   "number": 8,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "state": "open"
+  },
+  {
+   "number": 7,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "state": "open"
+  },
+  {
+   "number": 6,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "state": "open"
+  },
+  {
+   "number": 5,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-2",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "state": "open"
+  },
+  {
+   "number": 4,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo ",
+   "head": "research/real-anime-movement-2026-10-29",
+   "state": "open"
+  },
+  {
+   "number": 3,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "state": "open"
+  },
+  {
+   "number": 2,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "state": "open"
+  },
+  {
+   "number": 1,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "state": "open"
+  }
+ ],
+ "branches": [
+  "docs/progression-plan-20261029",
+  "feat/m1-dojo1-playthrough",
+  "feat/m1-playable-start",
+  "feature/board-note-owner-decisions-20261029",
+  "feature/ci-budgets-raised-20261029",
+  "feature/iwao-earth-chrome-ruling-20261029",
+  "feature/pokemon-anime-production-research-20261029",
+  "fix/battle-stage-frame-bleed-20261029",
+  "fix/pixi-static-layer-flicker-20261029",
+  "fix/whitebox-sprite-keying-20261029",
+  "grok/universe-convergence-2026-10-29",
+  "main",
+  "research/real-anime-movement-2026-10-29"
+ ],
+ "gh_pages_branch": {
+  "status": 404
+ },
+ "old_head_reachable": {
+  "status": 422
+ },
+ "main_tree_entries": 21205,
+ "main_tree_truncated": false,
+ "main_sprite_files": 233
+}

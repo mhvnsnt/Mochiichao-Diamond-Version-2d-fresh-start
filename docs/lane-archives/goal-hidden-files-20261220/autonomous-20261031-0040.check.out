@@ -1,0 +1,57 @@
+repo: 200 private=False fork=False default=main has_pages=False
+main: 200 c37fd450471ccb5bd3a62f81d41477b0d4a9f4de Merge pull request #74 from mhvnsnt/feature/gapfill-s8slice5-20261031
+
+Gap-fill S8 slice 5: battle-item + poison-recover
+open PRs: 200 12
+  #58 teardown-top10: programme ledger (10 teardown repos + wiring index) head=3064b291
+  #57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves head=ea12ce75
+  #56 teardown-bw2 T-B4: Habitat List derivation core head=0f518cf6
+  #55 teardown-fallout: companion affinity fragment (patterns only) head=6dfecf3d
+  #54 teardown-yakuza PR-Y3: civic help effects table head=3353b19f
+  #53 teardown-persona5 PR-P1+P3: register types/data + schedules schema head=10802004
+  #52 teardown-spore T1/T2: part grammar + derivation core head=c0e0d1a0
+  #51 teardown-shadow-of-war N1/N2: rivalry module + trait schema head=87d79d64
+  #50 teardown-hgss T-H1: follower mood + findState on individual schema head=a0dabe92
+  #49 records: battle-payoff lane records (audit, spec, in-game proof) head=a199b1d1
+  #48 stage: 3D world full-tree snapshot — composition order 2 of 2 head=3ac3cf87
+  #47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 head=b9073460
+recent closed PRs:
+  #74 merged=2026-10-31T05:32:13Z Gap-fill S8 slice 5: battle-item + poison-recovery mood events at their real hosts
+  #73 merged=2026-10-31T05:00:46Z Gap-fill S8 slice 4: talk-to-follower host for the reaction selector
+  #72 merged=2026-10-31T04:41:00Z Gap-fill S8 slice 3: follower mood event economy + reaction selector
+  #71 merged=2026-10-31T04:07:38Z Gap-fill S8 slice 2: follower mood lead-change reset + world-clock drift tick in WorldEngine
+  #70 merged=2026-10-31T03:52:42Z Gap-fill S8 slice 1: follower mood seat + state machine on the individual record
+pages API: 404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+gh-pages branch: 404 None
+tree: 200 entries=21574 sprites=177 truncated=False
+written autonomous-check-20261031-0040.json
+crystal repo: 200 private=True fork=False default=main size_kb=1159407
+crystal main: 200 cff56b2b97676bbcaa3a694ba7b8333e189d6958 Merge PR #169: port(P16) CLAIMS.md board union (coordination log merge, never overwrite)
+
+port(P16): CLAIMS.md board uni
+crystal branches: 200 100
+  docs/m1-owner-directive-20261030 40b69a502fdd
+  feat/m1-cover 652408e11d6f
+  feat/m1-cover-q3 3c7f28f5951e
+  feat/m1-dojo1-playthrough 652408e11d6f
+  feat/m1-playable-start bd0fdc8aa300
+crystal open PRs: 200 19
+  #170 Q3: Fix 2 party panel behind M1 MOCHII slot (in-battle switching) base=feat/m1-cover head=feat/m1-cover-q3
+  #160 Title Creatures: port goddgachuu base cry (feat/m1-cover) base=feat/m1-cover head=title-creatures-port/goddgachuu-m1-cover-20261030
+  #159 Title Creatures: port goddgachuu base cry (feat/m1-dojo1-playthrough) base=feat/m1-dojo1-playthrough head=title-creatures-port/goddgachuu-m1-dojo1-playthrough-20261030
+  #158 Title Creatures: port goddgachuu base cry (feat/m1-playable-start) base=feat/m1-playable-start head=title-creatures-port/goddgachuu-m1-playable-start-20261030
+  #143 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix base=main head=fix/battle-stage-frame-bleed-20261029
+  #141 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) base=main head=fix/whitebox-sprite-keying-20261029
+  #140 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild base=main head=fix/pixi-static-layer-flicker-20261029
+  #130 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo  base=main head=research/real-anime-movement-2026-10-29
+  #129 M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough) base=feat/m1-playable-start head=feat/m1-dojo1-playthrough
+  #128 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-2 base=main head=feature/pokemon-anime-production-research-20261029
+  #127 Show pipeline spec + V3-072 multi-cut camera/acting layer test base=grok/clipgen-2026-10-28 head=grok/show-pipeline-2026-10-29
+  #126 M1: playable start (Mochiichao) base=main head=feat/m1-playable-start
+  #125 CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29) base=main head=feature/ci-budgets-raised-20261029
+  #124 docs: PROGRESSION-PLAN — build in player order (Milestone 1 first) base=main head=docs/progression-plan-20261029
+  #123 Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay base=main head=feature/board-note-owner-decisions-20261029
+  #122 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) base=main head=feature/iwao-earth-chrome-ruling-20261029
+  #121 docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao base=main head=grok/universe-convergence-2026-10-29
+  #108 clipgen accel: Colab T4 notebook for the V3-072 A/B base=grok/foundry-accel-2026-10-29 head=grok/foundry-accel-colab-20261029
+  #102 clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match) base=grok/clipgen-2026-10-28 head=grok/foundry-accel-2026-10-29

@@ -1,0 +1,14 @@
+{
+  "attempt": 24,
+  "target_sha": "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+  "total_files": 1888,
+  "total_bytes": 271275445,
+  "done_files": 1150,
+  "done_bytes": 94529656,
+  "next_index": 1150,
+  "failed": [],
+  "deleted_removed": [],
+  "started_cst": "2026-11-14 07:02:03",
+  "next_path": "src/assets/human-characters/in-game-sheets/media-generation-flame-tee-walk-frames-v1-2026-0-0ad65411-f12b-4b15-98ee-968dc09a1def.webp",
+  "updated_cst": "2026-11-14 20:28:54"
+}
