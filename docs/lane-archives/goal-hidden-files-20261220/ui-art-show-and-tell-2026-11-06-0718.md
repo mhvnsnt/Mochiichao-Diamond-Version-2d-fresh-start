@@ -1,0 +1,17 @@
+# UI Art show-and-tell run — Fri 2026-11-06 07:18 CST scheduled (job mochiichao-ui-art-show-and-tell)
+
+## Verdict: nothing UI changed since 07:08 — silent run
+- Full GitHub API check re-run (same script as 07:08, re-executed; outputs at ui-art-show-and-tell-2026-11-06-0718.check.out/.check.py, tree snapshot /tmp/ui0718_tree.json).
+- Only diff vs 07:08: main head 5858e849 -> 6e00b2f6 (PR #362 merged 2026-11-06T13:09:11Z). PR #362 is Sprite Art lane only: "Sprite Art: Dorowani #147 + Gabu #148 Blender bake v2 sheets", 56 files, +542/-0. Tree path diff confirms it: 58 added paths, 0 removed, ALL under src/assets/sprites/dorowani/bake-v2 + src/assets/sprites/gabu/bake-v2, 0 UI-related additions. Tree total 22120 -> 22178 (+58 paths: 56 blobs + 2 dirs), matching the sprite merge exactly.
+- Open PRs 16 -> 15 (only #362 closed). Open UI-relevant PR still just #223 (unchanged: head bc6a5fb3, base d2aa7194, still open, checks still green guard + budgets; `mergeable` read as None again this run vs True at 06:58 — GitHub recomputing on the new main head, not a state change; head/base/checks all identical). PR #137/#151 still closed/merged (garden slices in current numbering, not UI PRs — do not cite as UI).
+- Every UI TREE_PAT count identical to 07:08 (day-night 4, day_night 1, preset 21, title-screen 8, creator 19, skin 23, painted 1, menu-background 3). All KEYFILE SHAs identical (lockedV32Menu.ts 052f1859…, fonts.ts 1bbe6c92…, yellow-intro 76663f2f…, diamond-deep 71660bef…, color-neurochemistry b0259362…). Repo still public, main branch; gh-pages still 404. Note: path-only tree snapshot cannot detect in-place content edits to non-key files, but no UI file was added/removed and all 5 UI key files are SHA-identical.
+- Crystal main 3546e812, open 22, unchanged.
+- No new UI PR opened/merged, no new proof/screenshot, no new blocker, no new decision needing Mars in this lane.
+- Cross-lane note (not UI work, named only): Sprite Art lane applied the same stall rule today — its show-and-tell spawned a continuation worker that opened PR #362 and a second that merged it (verified on main). UI lane has no equivalent verified-ready batch: #223 is complete/green but its merge is Mars's decision, not a missing worker.
+
+## Decisions needing Mars (UNCHANGED)
+- PR #223 merge decision (green checks, mergeable clean, awaiting Mars's yes); new-lineage confirmation; publish f6205c18 live + phone re-test go-ahead; painted/title backgrounds show-first only; post-merge call on old #105; fonts remainder (Behance Y2K Typeface + custom logo font, 0/73 glyphs = 0%); review of old #126 / #129 against locked default.
+- Baseline reminder: 26/40 UI systems fully done = 65%, 6 partial, 8 not started — pre-swap baseline, NOT re-verified live.
+
+## Guards honoured
+- Merged/published/opened/closed nothing; default title/menu untouched; 0 deletions; no force-push; other lanes untouched (API reads only; PR #362 noted as Sprite Art lane, not touched). No worker spawned: PR #223 stall is a Mars merge decision, not a missing worker; remaining owed items gated on Mars decisions or would duplicate the main autonomous-continue cron (which is active — read-only Pages liveness checks at 07:11 CST, site still 404). No landable UI item was safe to land in this run without merging, publishing, or changing the default — all forbidden to this lane on its own. No chat report sent: nothing UI changed since the last run.

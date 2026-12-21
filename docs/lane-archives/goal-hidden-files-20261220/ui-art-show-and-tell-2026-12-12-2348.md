@@ -1,0 +1,13 @@
+# UI Art show-and-tell run — Sat 2026-12-12 23:48 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — NEW: PR #512 opened (Ring target select); main unchanged; UI baseline 26/40 = 65%; no worker spawned, nothing merged by this lane
+
+- Verified firsthand (authenticated GitHub API, rc=0, script hidden_files/ui_art_check_20261212_2348.py): main unchanged at 99d9bc8fa8941a56a7a6851d38d47e4a95913cd2 (PR #511 merge, https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/511). Open PRs 14 -> 15.
+- NEW PR #512 OPEN: "Ring Capture: target select (Left/Right, A/D, Prev/Next)" https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/512 — 1 file, +24/-2, updated 2026-12-13T05:49:17Z, not yet merged. This is the queued Ring cursor item from the autonomous lane (script hidden_files/ring-target-pr-20261212-2345.py). No PR #513+ (404 checked).
+- PR #428/#429 still open pending Mars, 0/2 = 0% merged.
+- Tree 22327 entries, not truncated, UI paths 1073; all 8 key files SHA-identical to 23:38 snapshot (lockedV32Menu.ts, fonts.ts, titleScreenPresets/menuSkins/dayNight/dayNightMenuVariants/menuEditorExport/RosterView unchanged — locked default title/menu untouched).
+- Live proof: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1791 bytes); Netlify still HTTP 401.
+- Drive order (carried from 23:38 verified log, Ring updated): (1) publish DONE live, desktop re-playtest 1/1 = 100%, phone-overflow gate merged 1/1 = 100%, visual phone playtest still owed 0/1 = 0%; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export 87/87 = 100%, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%. Queued cursor set (PC/Cheat/Load/Ring): merged 2/4 = 50%, Ring now in open PR #512 so 3/4 = 75% merged-or-in-PR, PC still owed. UI systems baseline 26/40 = 65% fully done, 6 partial, 8 not started — unchanged.
+- Decisions needing Mars unchanged: PRESS START contrast scrim vs art repaint, clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429, atlas cell-content, clock-advances-while-paused.
+- Guards: merged/published/opened nothing in this lane, no worker spawned (autonomous lane actively landing — PR #512 opened this interval; remaining UI owed items Mars-blocked or queued there — spawning would duplicate), other lanes untouched.
+- Next run: diff vs main 99d9bc8f; watch PR #512 merge, PC cursor, visual phone playtest proof, Mars decisions.

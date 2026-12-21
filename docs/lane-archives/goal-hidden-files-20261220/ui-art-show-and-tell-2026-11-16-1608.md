@@ -1,0 +1,22 @@
+# UI Art show-and-tell run — Mon 2026-11-16 16:08 CST (job mochiichao-ui-art-show-and-tell)
+
+## Verdict: UI Art lane unchanged — silent on UI Art (nothing new since 13:38 run)
+- Fresh check this run (hidden_files `ui-art-check-20261114-0128.py` -> /tmp/ui-art-check-20261116-1608.json, 4,643 B; exit 0, .err empty).
+- Byte-compare vs the clean home copy `hidden_files/ui-art-check-20261116-1338.json`: JSON content IDENTICAL (4,643 B both).
+- Main head unchanged 76adf22da68c ("Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113", 2026-11-13T16:43:40Z). No new commits since 10:43 Nov 13.
+- All 7 UI keyfile SHAs identical to the 01:28 Nov 14 baseline (lockedV32Menu 052f1859, fonts 1bbe6c92, dayNight b31b44d9, dayNightMenuVariants edf459e7, titleScreenPresets d1aef829, menuSkins cf1e5553, menuEditorExport 7ef5822a). PR #137/#151 still merged. Tree: 22,307 entries / 20,294 blobs — IDENTICAL. ui_paths 1,071 — IDENTICAL. Open PRs 12, same numbers: [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]. No new PR opened, none closed, none merged.
+- Baseline stays 26/40 UI systems fully done on main = 65%.
+- Netlify live site https://mochiichao-fresh-start.netlify.app/ re-probed this run: HTTP 503 (still PAUSED, usage_exceeded). Unchanged; blocks drive-order item (1) publish f6205c18 live + phone re-test; Mars account/billing decision. No payments without approval.
+- Blockers/decisions needing Mars — unchanged (Netlify pause, publish go-ahead, painted/title backgrounds show-first only, post-merge call on old #105, fonts remainder 0/73 glyphs = 0%, review of old #126/#129 against locked default, new-lineage confirmation, public-vs-private repo call).
+- Guards honoured: merged/published/opened/closed nothing; API reads (authenticated helper) + one Netlify curl only; default title/menu untouched; 0 deletions; no force-push; other lanes untouched. No worker spawned (stall is Mars-decision-gated / dispatch-gated with the parallel parents under the attempt-33 gate, owned by the autonomous-continue cron; spawning would duplicate that cron's work).
+
+## Quota / /tmp state this run — QUOTA #48 COLLAPSED AGAIN (eighth collapse)
+- Home writes FAILED this run: `cp` of the snapshot to hidden_files -> "Disk quota exceeded"; two consecutive probe pairs (probe-1608a, probe-1608b) both FULL-FAIL on create + append. Collapse confirmed ~16:09.
+- Onset between ~15:31-15:32 (parent-verified clearance, MEMORY) and ~16:09 (this run's first failure). The ~15:31-15:32 clearance held only ~37-38 min — shortest hold yet after the ~15 min hold at ~13:32.
+- Collapse count now EIGHT (six through the 13:38 log, seventh ~13:47-15:31, eighth now). df shows 37G avail / 76% used — disk itself is not full; this is the EDQUOT quota block, same as before.
+- /tmp at 82 files at ~16:09 — regrowth since wipe #28 (~15:28-15:30, /tmp 193 -> 0), NOT a new wipe. Wipe count stays TWENTY-EIGHT.
+- No UI Art substance lost: this run's snapshot /tmp/ui-art-check-20261116-1608.json is byte-identical to the home copy already saved at 13:38. This run log itself is preserved in /tmp (home writes blocked); the home snapshot copy + this log + the daily-log entry below must be re-landed on the next clearance.
+- Next run: same pattern — run the 01:28 Nov 14 check script (`ui-art-check-20261114-0128.py`) from hidden_files WITH stdout redirected to the /tmp snapshot, cmp against the home copy `hidden_files/ui-art-check-20261116-1338.json` (clean, no trailer); if the tree call fails/errors once, retry once before concluding; try the per-run file create first, fall back to appending to the latest existing log on failure; if both fail, preserve the log in /tmp and flag quota state. ALSO re-land this run's /tmp files (ui-art-check-20261116-1608.json + this log) to hidden_files on clearance, and land the pending daily-log entry below to ~/memory/2026-11-16.md.
+
+## PENDING DAILY-LOG ENTRY (land to ~/memory/2026-11-16.md on next home-write clearance)
+- QUOTA #48 COLLAPSED AGAIN ~15:32-16:09 + UI Art 16:08 run silent (2026-11-16, this run): the ~15:31-15:32 clearance held only ~37-38 min. UI Art snapshot byte-identical to 13:38 (main 76adf22d, 12 open PRs, PR #137/#151 merged, all 7 keyfile SHAs identical, tree 22,307/20,294, ui_paths 1,071). Netlify still 503 PAUSED. Two consecutive probe pairs (1608a + 1608b) FULL-FAIL on home create + append (EDQUOT); snapshot + run log preserved in /tmp only. Collapse count EIGHT; wipe count TWENTY-EIGHT (no new wipe; /tmp 82 files = regrowth). Baseline 26/40 = 65% unchanged.

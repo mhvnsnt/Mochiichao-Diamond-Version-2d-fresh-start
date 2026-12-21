@@ -1,0 +1,13 @@
+# UI Art show-and-tell run — Sat 2026-12-12 01:08 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — 1 landing since 00:58 (PR #438 merged + verification playtest 5/5 PASS); UI baseline 26/40 = 65%; no worker spawned
+
+- Verified firsthand (authenticated GitHub API, rc=0, snapshot ~/ui-art-check-20261212-0108.json, script hidden_files/ui_art_check_20261212_0108.py): main advanced 16ae14c7 -> 2924bab4435a550c49ae3e4814584b7332c2073e. Tree 22326 entries, not truncated. Open PRs 14 (47,48,49,51,52,53,54,55,56,57,58,312,428,429), unchanged.
+- LANDED: PR #438 MERGED 2026-12-12T07:04:51Z (01:04 CST) — "Title subtitle: SVG stars instead of tofu boxes" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/438 — merge commit = current main 2924bab4. Fourth title fix tonight (#435 tab title, #436 PRESS START crop, #437 logo overlap, #438 tofu stars), locked default layout untouched (inline SVG stars in both locked default + preset copy, kept in sync; × in RESET TITLE pill).
+- Proof: autonomous lane verification playtest 01:06-01:07 CST at 1920x959, 5/5 PASS (load/title, subtitle stars both sides no tofu, reset pill clean, PRESS START readable/logo clear, no new defects); deploy-pages success. Title re-playtest owed at 00:58 is now DONE; phone-size playtest still owed 0/1 (browser window cannot resize).
+- Live: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1081 bytes). Netlify still HTTP 401.
+- UI lane keyfiles unchanged: all 7 SHA-identical to 00:58 (lockedV32Menu, fonts, dayNight, dayNightMenuVariants, titleScreenPresets, menuSkins, menuEditorExport); default title/menu untouched. Disk 76% used, 37G free.
+- Drive order: (1) publish — DONE live, title fixes #435-#438 merged + verified, phone test owed; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export on main 87/87, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%.
+- Decisions needing Mars unchanged: clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429.
+- Guards: merged/published/opened nothing, no worker spawned (remaining owed items Mars-blocked, or autonomous lane's phone/deeper-gameplay playtest), 0 deletions, other lanes untouched. Landed: snapshot + this log.
+- Next run: diff vs ~/ui-art-check-20261212-0108.json; watch phone-size playtest, deeper gameplay proof, Mars decisions.

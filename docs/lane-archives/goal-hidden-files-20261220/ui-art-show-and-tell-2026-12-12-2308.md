@@ -1,0 +1,12 @@
+# UI Art show-and-tell run — Sat 2026-12-12 23:08 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — NEW since 22:58: PR #509 MERGED (pause cursor memory); UI baseline 26/40 = 65%; no worker spawned, nothing merged by this lane
+
+- Verified firsthand (authenticated GitHub API, rc=0, script hidden_files/ui_art_check_20261212_2308.py): main advanced 80e86d80 -> 063174a3cf5bebc325bda2b3a08f0f047953aaf0. PR #509 "Pause menu: remember cursor row across sub-screen returns" MERGED 2026-12-13T05:04:18Z (23:04 CST), 1 file +10/-1. https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/509 — pause cursor preservation, queued at 0/1 = 0% last run, now 1/1 = 100% merged. Live retest proof not yet in hand this run (autonomous lane's to report).
+- No PR #510+ yet (404 checked through #574). Open PRs 14; PR #428/#429 still open pending Mars, 0/2 = 0% merged.
+- Tree 22327 entries, not truncated, UI paths 1073; all 8 key files SHA-identical to prior snapshot (lockedV32Menu.ts, fonts.ts, titleScreenPresets/menuSkins/dayNight/dayNightMenuVariants/menuEditorExport/RosterView unchanged — locked default title/menu untouched).
+- Live proof: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1791 bytes); Netlify still HTTP 401.
+- Drive order (carried from 22:58 verified log): (1) publish DONE live, desktop re-playtest 1/1 = 100%, phone-overflow gate merged 1/1 = 100%, visual phone playtest still owed 0/1 = 0%; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export 87/87 = 100%, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%. UI systems baseline 26/40 = 65% fully done, 6 partial, 8 not started — unchanged.
+- Decisions needing Mars unchanged: PRESS START contrast scrim vs art repaint, clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429, atlas cell-content, clock-advances-while-paused.
+- Guards: merged/published/opened nothing in this lane (PR #509 is the autonomous lane's), no worker spawned (autonomous lane actively landing every ~10 min; remaining UI owed items Mars-blocked — spawning would duplicate), other lanes untouched. Landed this run: verification + this log; repo landing reported: PR #509 merged.
+- Next run: diff vs main 063174a3; watch PR #510+, PR #509 live retest, visual phone playtest proof, Mars decisions.

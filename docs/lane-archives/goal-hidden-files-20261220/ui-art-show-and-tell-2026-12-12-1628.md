@@ -1,0 +1,16 @@
+# UI Art show-and-tell run — Sat 2026-12-12 16:28 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — 3 merges since 14:58; main d72c90c9; UI baseline 26/40 = 65%; no worker spawned, nothing merged by this lane
+
+- Verified firsthand (authenticated GitHub API, rc=0, snapshot ~/ui-art-check-20261212-1628.json, script hidden_files/ui_art_check_20261212_1628.py): main d72c90c98f72f997cd0ee2fc1c079189904244f4 (PR #484 merge, 16:21 CST), changed from dea5cb8f at 14:58. Tree 22327 entries, not truncated, UI paths 1073 unchanged. Key files 8/8 SHA-identical to 14:58 (lockedV32Menu.ts 052f1859, fonts.ts c8f9cc6d, titleScreenPresets/menuSkins/dayNight/dayNightMenuVariants/menuEditorExport/RosterView unchanged — locked default title/menu untouched).
+- NEW since last run (by autonomous lane, not this lane; UI/menu-relevant):
+  - PR #482 "Movement: held direction clears on dialogue/battle/transition" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/482 — MERGED 15:21 CST, merge SHA cd60d2fc, 1 file +8/-1, 0 file deletions.
+  - PR #483 "Pause keyboard: arrows/WASD + Enter in pause, Escape/X backs out of sub-screens" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/483 — MERGED 16:03 CST, merge SHA 0e871c33, 2 files +46/-1, 0 file deletions. Desktop re-playtest (1920x959) all named steps PASS per autonomous worker summary.
+  - PR #484 "Pause menu: hover no longer steals keyboard cursor + keyboard hint line" — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/484 — MERGED 16:21 CST, merge SHA d72c90c9, 2 files +6/-1, 0 file deletions. Desktop re-playtest in flight at this check (autonomous lane worker running) — result not yet in.
+  - No PR #485+ yet (404 through #505).
+- Live proof: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1791 bytes); Netlify still HTTP 401. Disk 76% used, 37G free.
+- Open PRs 14 (47,48,49,51,52,53,54,55,56,57,58,312,428,429). PR #428/#429 still open pending Mars, 0/2 merged.
+- Drive order unchanged: (1) publish DONE live, desktop re-playtest DONE 1/1 = 100%, phone-size playtest still owed 0/1 = 0%; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export 87/87 = 100%, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%. UI systems baseline 26/40 = 65% fully done, 6 partial, 8 not started — unchanged (pause-keyboard merges are polish inside existing systems, not a new system completion).
+- Decisions needing Mars unchanged: PRESS START contrast scrim vs art repaint, clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429, atlas cell-content; plus clock-advances-while-paused held for Mars (autonomous lane).
+- Guards: merged/published/opened nothing, no worker spawned (autonomous lane actively landing — 3 merges + playtests in the last 90 min, #484 playtest in flight; remaining UI owed items Mars-blocked — spawning would duplicate), 0 deletions, other lanes untouched. Landed: snapshot + this log.
+- Next run: diff vs ~/ui-art-check-20261212-1628.json; watch PR #485+, #484 playtest result, phone-size playtest, Mars decisions.

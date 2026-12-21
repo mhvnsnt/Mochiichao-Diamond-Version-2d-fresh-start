@@ -1,0 +1,17 @@
+# UI Art show-and-tell run — Sun 2026-12-13 14:38 CST (job mochiichao-ui-art-show-and-tell)
+
+## Status: COMPLETE (check) — NEW since 08:58: PRs #554-#573 MERGED (20/20 = 100%), PR #574 OPEN; main 094c7a6b -> 381282fa; UI baseline 26/40 = 65%; no worker spawned; home writes quota-blocked
+
+- Verified firsthand (authenticated GitHub API, exit 0, script /tmp/ui_art_check_1438.py, snapshot /tmp/ui-art-check-20261213-1438.json): main 381282fa0c6d792d5ac856fcc8b173374c5b5898, merge of PR #573 at 2026-12-13T20:19:52Z. Open PRs 15. No PR #575+ in checked range through #639 (errors/404 for nonexistent).
+- BLOCKER (this run): home-directory writes return "Disk quota exceeded" (df shows 37G avail, so per-user quota) — log could not be written to hidden_files or ~/memory; this file lives in /tmp only until quota clears. Nothing deleted.
+- LANDED since 08:58, 20/20 = 100% merged (autonomous-continue lane, not this lane — not duplicated):
+  - #554 Intro/Settings held confirm once; #555 Creature Mode + Arena held keys; #556 Creator/Settings held back/confirm; #557 Held Tab/back Dex/Garden/PC; #558 Menu Editor held Left/Right; #559 Sound Creator arrows/Z; #560 Intro Video + Start Screen Creator arrows/Z; #561 Creators ArrowUp/Down past fields; #562 Intro/title held-key guard; #563 Title cry gate guard; #564 Cheat field held Enter; #565 Save menu held keys; #566 Cheat panel feedback wrap; #567 Cheat panel whiteSpace; #568 Music Creator held Q/E; #569 Roster + Music Mixer held D-pad; #570 PC Q/E switch boxes; #571 Overworld held Escape/X/F5/F9/PMD; #572 PC R/C + Bag held Q/E; #573 Arena turn lock.
+  - PR links: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/<554-573>
+- OPEN / in flight: #574 "Arena: turn timers cleared on leave, no off-screen victory reward" (1 file, +12/-4, updated 20:37:40Z = 14:37 CST, 1 min before this run) — https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/574 — autonomous lane active, not stalled; spawning a UI worker would duplicate it.
+- PR #428/#429 still open pending Mars, 0/2 = 0% merged.
+- Tree 22327 entries, not truncated, UI paths 1073 (unchanged). Key files 7/8 SHA-identical vs 08:58; only RosterView.tsx changed (19202 -> 19537 bytes, #569). lockedV32Menu.ts, titleScreenPresets.ts, menuSkins.ts, fonts.ts, dayNight.ts, dayNightMenuVariants.ts, menuEditorExport.ts identical — locked default title/menu untouched.
+- Live proof: Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 200 (1791 bytes); Netlify still HTTP 401.
+- Drive order unchanged: (1) publish live 100%, visual phone playtest owed 0/1 = 0%; (2) skins 5/5 = 100%; (3) presets 10, default untouched; (4) day/night 3/8 = 38% wired, 7/8 = 88% design, BLOCKED clone-processing go-ahead; (5) creator export 87/87 = 100%, MP4-default needs Mars; (6) painted backgrounds 0% show-first BLOCKED; (7) fonts 0/73 = 0% BLOCKED flat-redraw; (8) research 3/3 = 100%. UI systems 26/40 = 65% fully done, 6 partial, 8 not started.
+- Decisions needing Mars unchanged: PRESS START contrast scrim vs art repaint, clone-processing go-ahead, Netlify publish, painted backgrounds, fonts flat-redraw, MP4-as-default, PR #428/#429, atlas cell-content, clock-advances-while-paused.
+- Guards: merged/published/opened nothing in this lane; no worker spawned; other lanes untouched.
+- Next run: diff vs main 381282fa; watch #574 merge, visual phone playtest, Mars decisions; retry copying this log to hidden_files once home writes recover.

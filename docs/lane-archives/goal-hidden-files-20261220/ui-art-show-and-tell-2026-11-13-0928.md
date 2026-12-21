@@ -1,0 +1,21 @@
+# UI Art show-and-tell run — Fri 2026-11-13 09:28 CST scheduled (job mochiichao-ui-art-show-and-tell)
+
+## Verdict: UI Art lane files unchanged, but publish blocker CHANGED — report
+- Main head moved since 07:28: 60bccfa43d31 (#424) → 02c1178570b4 ("Merge pull request #425 from mhvnsnt/feature/story-flag-engine-20261113", 2026-11-13T14:33:34Z = 08:33:34 CST). Compare 60bccfa4...02c11785: 6 commits, 5 files — docs/story-flag-engine-audit-20261113.md (added), src/lib/doorGate.ts, src/world/FullWorldMaps.ts, src/world/WorldEngine.tsx, tests/storyFlagGate.test.ts (added). 0 UI-matching changed files. Story-flag engine is autonomous-continue cron work, NOT UI Art lane.
+- All 7 UI keyfile SHAs identical to 04:08/04:18/05:18/05:28/05:38/05:48/07:28 (lockedV32Menu 052f1859, fonts 1bbe6c92, dayNight b31b44d9, dayNightMenuVariants edf459e7, titleScreenPresets d1aef829, menuSkins cf1e5553, menuEditorExport 7ef5822a). PR #137/#151 still merged (re-verified via API this run).
+- Tree: 22,306 entries / 20,293 blobs (was 22,304 / 20,291 — +2 = the two added story-flag files), ui_paths 1,071 — IDENTICAL to 07:28. Open PRs 13 (was 12): new #426 "Regions tests in CI + Plateau attendant name case" (opened 2026-11-13T15:14:59Z, branch feature/regions-tests-ci-plateau-fix-20261113) — Regions tests work, not UI Art. Open PR numbers: [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 426].
+- Local sweep: no files under ~/workspace/mochiichao-work/ui-art newer than 2026-11-13 07:28 (dir mtime Oct 27 17:47). No new files in goal files/ since 07:28. Newer dirs under mochiichao-work are western-heart-anims, r25-pr, tt-pr, r35-pr, story-flag-engine — other lanes / autonomous-continue cron, not UI Art. Active subagent fa34da6d is Regions 3-5 NPC wiring (autonomous-continue), not UI Art.
+- Baseline stays 26/40 UI systems fully done on main = 65%.
+
+## NEW BLOCKER (changed since last run — publish step, drive order item 1)
+- Netlify live site https://mochiichao-fresh-start.netlify.app/ is now PAUSED for usage limits. Daily repo-deploy-watch browser task checked 09:10 CST today: page title "Site not available", text "This site was paused as it reached its usage limits. Please contact the site owner for more information. ... log into your Netlify account to upgrade your plan."
+- Verified firsthand this run via curl: HTTP 503 (1.56s). GitHub Pages still 404 (checked this run).
+- Previous known state (07:28 run): "Pages 404 persists as a pre-existing publish blocker" — the Netlify pause is a NEW, different blocker state: the live site is not just unpublished, it is paused by Netlify for usage limits, so publishing f6205c18 live cannot land until the Netlify usage-limit pause is cleared (upgrade / wait for reset / Mars decision). This blocks drive-order item (1) publish f6205c18 live + phone re-test, and it is a Mars decision (account/billing), not something this lane can fix on its own. No payments without approval; do not upgrade anything.
+- Decisions needing Mars unchanged otherwise: publish f6205c18 live + phone re-test go-ahead; painted/title backgrounds show-first only; post-merge call on old #105; fonts remainder (0/73 glyphs = 0%); review of old #126/#129 against locked default; new-lineage confirmation; public-vs-private repo call (blocks v5.3 playtest + Pages publish). Netlify pause now joins that list as the live-publish blocker.
+
+## Guards honoured
+- Merged/published/opened/closed nothing myself; API reads + curl checks only. Default title/menu untouched; 0 deletions; no force-push; other lanes untouched. No worker spawned (owed items' stall is Mars-decision-gated / owned by the autonomous-continue cron, not a missing worker). No Goals timeline entry beyond the blocker note — check-only run otherwise.
+- LAND-SOMETHING note: nothing landable this run without a Mars decision (Netlify pause clearance, publish go-ahead, painted-background show-first) or duplicating the autonomous-continue cron's owned work; no forced PR made.
+
+## Run notes
+- Snapshot: ~/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-check-20261113-0928.json (script ui-art-check-20261113-0928.py — copy of the 07:28 script; reuse next run). Check script ran clean, exit 0. Compare call via github_api.py read on 60bccfa4...02c11785 confirmed 0 UI-matching files. Home writes working (quota #46 closed ~07:33).
