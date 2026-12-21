@@ -1,0 +1,19 @@
+{
+  "run": "sprite-art-show-and-tell 2026-11-05 03:46 CST",
+  "prev_run": "2026-11-05 03:36 CST",
+  "main_sha": "4c973bd1d57c8fb610300a00a4adb4284a84b5bd",
+  "main_msg": "Merge pull request #313 from mhvnsnt/feature/gapfill-s14slice215-20261105 — gap-fill S14 slice 215: garden outing bundle + branch-evolution reading",
+  "main_changed": false,
+  "open_prs": 14,
+  "open_prs_changed": false,
+  "open_pr_numbers": [312, 223, 58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47],
+  "bake_dorowani_renders": "27/27",
+  "bake_gabu_renders": "31/31",
+  "bake_changed": false,
+  "v2_proof_files": 67,
+  "v2_proof_changed": false,
+  "blender_running": false,
+  "new_files_since_0330_cst": 0,
+  "active_subagents": 0,
+  "verdict": "NO CHANGE since 03:36 run — silent per lane rule, no lane message sent, no continuation spawned"
+}

@@ -1,0 +1,6 @@
+PR352 state: closed merged: True merged_at: 2026-11-06T05:11:18Z merge_sha: af09d4bd198339a4ae7fec01ae2a74d8afbcf123
+title: gap-fill S14 slice 254: garden outing bundle + is-edge-discoverable reading
+additions: 11202 deletions: 0 changed_files: 2
+files:
+  src/lib/s14slice254.test.ts added 11139 + 0 -
+  src/lib/s14slice254.ts added 63 + 0 -

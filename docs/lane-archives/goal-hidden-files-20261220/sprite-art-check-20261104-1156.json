@@ -1,0 +1,99 @@
+{
+ "main": "ac3d7107bbe0844c106ecd15a0564ee7334ebd5e",
+ "main_commit_date": "2026-11-04T17:30:33Z",
+ "main_message": "Merge pull request #280 from mhvnsnt/feature/gapfill-s14slice183-20261104",
+ "recent_commits": [
+  [
+   "ac3d7107bbe0844c106ecd15a0564ee7334ebd5e",
+   "2026-11-04T17:30:33Z",
+   "Merge pull request #280 from mhvnsnt/feature/gapfill-s14slice183-20261104"
+  ],
+  [
+   "8612f51ce5a449c99af1b92b039f2b372f38a593",
+   "2026-11-04T17:30:27Z",
+   "gap-fill S14 slice 183: s14slice183.test.ts"
+  ],
+  [
+   "837769f445db897c73e630042828c17c9634f38c",
+   "2026-11-04T17:30:24Z",
+   "gap-fill S14 slice 183: s14slice183.ts"
+  ],
+  [
+   "fdeca2cd953fdfd9d58d0aec7fb25618ed8641dc",
+   "2026-11-04T16:59:43Z",
+   "Merge pull request #279 from mhvnsnt/feature/gapfill-s14slice182-20261104"
+  ],
+  [
+   "e3951c11620bd39d341e8974059816ac18b085eb",
+   "2026-11-04T16:59:37Z",
+   "gap-fill S14 slice 182: s14slice182.test.ts"
+  ]
+ ],
+ "open_prs": [
+  [
+   223,
+   "Day/night per-menu variant table (additive only, no wiring, locked default exempt)",
+   "bc6a5fb3e8e57b9e7293745869f1fbb2238391cd"
+  ],
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "3064b29176bebb0a612312b986125bceee0c38e3"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core",
+   "0f518cf6584fa68b162f841b405bfb12726ad44f"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)",
+   "6dfecf3d12e6242a20e1e0405858132934662315"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table",
+   "3353b19fdb597a057de73e981bbf6fe1f592d67a"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "108020040340828d21ed2db9e88764c968df14c2"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core",
+   "c0e0d1a07e9d77e3d513e36f2d926a98047f5792"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "87d79d643353cbe58f5958cddf9ceb130b4907ab"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema",
+   "a0dabe929f60b5d6877fe172eefb46344a4639b2"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "a199b1d1bd21a93e7bd6b8894fab8287222db241"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "b9073460b65e126251069cf345acea037ad9fecc"
+  ]
+ ]
+}

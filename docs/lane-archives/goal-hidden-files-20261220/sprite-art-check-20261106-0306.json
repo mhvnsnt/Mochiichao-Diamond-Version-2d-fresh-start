@@ -1,0 +1,42 @@
+{
+  "check": "sprite-art-show-and-tell",
+  "time_cst": "2026-11-06 03:06",
+  "watermark": "2026-11-06 02:26 run (main 14f3df7a, PR #356)",
+  "main_head": "14f3df7a1bd21db7e434adf6bb4d11827ba62c49",
+  "main_changed": false,
+  "main_head_message": "Merge pull request #356 from mhvnsnt/feature/gapfill-s14slice258-20261106 (gap-fill S14 slice 258: garden outing bundle)",
+  "open_prs": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    223,
+    312
+  ],
+  "open_prs_changed": false,
+  "sprite_art_pr": false,
+  "lane_sources_unchanged": true,
+  "new_files_sprite_art_or_sprites_bake_since_watermark": 0,
+  "bake_counts": {
+    "sprites_bake_pngs_recursive": 534,
+    "v2_proof_files": 67,
+    "sheets_v2_files_each": 28,
+    "sheets_rigged_renders": {
+      "dorowani": 27,
+      "gabu": 31
+    }
+  },
+  "blender_running": false,
+  "active_sprite_art_worker": false,
+  "continuation_spawned": false,
+  "lane_message_sent": false,
+  "verdict": "no new Sprite Art progress since 02:26 watermark"
+}

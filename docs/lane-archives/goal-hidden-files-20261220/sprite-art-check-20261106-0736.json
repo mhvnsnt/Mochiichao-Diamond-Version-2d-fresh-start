@@ -1,0 +1,26 @@
+{
+  "run": "mochiichao-sprite-art-show-and-tell",
+  "scheduled_for_local": "Fri 2026-11-06 07:36:32 CST",
+  "checked_at_local": "Fri 2026-11-06 07:38 CST",
+  "main_head": "6e00b2f6d14fe558aa6921a52f5408c01468491c",
+  "main_head_message": "Merge pull request #362 from mhvnsnt/feature/sprite-bake-v2-dorowani-gabu",
+  "main_head_changed_since_last_run": false,
+  "open_prs": 15,
+  "newest_open_pr": {
+    "number": 363,
+    "title": "Register item 62 completion on CLAIMS.md",
+    "created_at": "2026-11-06T12:43:24Z"
+  },
+  "new_prs_since_last_run": 0,
+  "bake_renders": {
+    "dorowani": "27/27",
+    "gabu": "31/31",
+    "v2_proof_files": 67
+  },
+  "new_files_since_0726": 0,
+  "blender_workers_running": 0,
+  "lane_log_last_entry": "2026-11-06 ~07:10 CST PR #362 MERGED (already reported to lane chat ~07:11 CST)",
+  "pr362_reported_to_lane_chat": true,
+  "new_progress": null,
+  "action": "silent - nothing changed since 07:26 run; no spawn (owed items are Mars-decision-gated or GPU-gated, not worker-stalled)"
+}
