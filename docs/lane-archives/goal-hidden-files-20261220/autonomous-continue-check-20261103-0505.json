@@ -1,0 +1,25 @@
+{
+  "repo_private": false,
+  "repo_fork": false,
+  "repo_has_pages": false,
+  "repo_pushed_at": "2026-11-03T10:58:39Z",
+  "repo_open_issues": 12,
+  "main_sha": "bdee42c190dba3877855b00780df8971f709fb0b",
+  "main_commit_msg": "Merge pull request #220 from mhvnsnt/feature/gapfill-s14slice124-20261103\n\ngap-fill S14 slice 124: garden outing bundle + all residents",
+  "open_prs": [
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ],
+  "pages_status": null,
+  "pages_error": 404
+}

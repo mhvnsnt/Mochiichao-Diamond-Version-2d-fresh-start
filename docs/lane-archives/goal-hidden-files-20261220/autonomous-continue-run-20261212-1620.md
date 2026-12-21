@@ -1,0 +1,4 @@
+# Autonomous continue run 2026-12-12 16:20 CST
+- Start: main d72c90c9 (PR #484 merged 16:21 CST, pause hover no longer steals keyboard cursor + hint line), deploy-pages success, Pages 200 bundle assets/index-BFaKTE-M.js, 14 open PRs incl #428/#429 pending Mars, no worker in flight.
+- Desktop re-playtest PR #484 PASS 6/6: boot/title/CONTINUE TEST3 load; hint line exact "Arrows / W S move - Enter / Z select - Esc / X back"; keyboard nav TEAM->SHOP->BAG; stationary mouse over TEAM never stole cursor through full 9-item cycle (caveat: all 9 items fit at 1920x959, list-scroll-under-pointer trigger itself not reproduced); deliberate hover selects; Escape closes, WASD moves.
+- Known, unchanged: PRESS START partly clipped by snow at title bottom edge (baked into locked title art, needs Mars scrim-vs-repaint call). Phone-size playtest 0/1 = 0%. PR #428/#429 + held Mars decisions pending.

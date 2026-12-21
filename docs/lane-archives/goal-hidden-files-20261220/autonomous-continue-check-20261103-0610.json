@@ -1,0 +1,25 @@
+{
+  "repo_private": false,
+  "repo_fork": false,
+  "repo_has_pages": false,
+  "repo_pushed_at": "2026-11-03T11:59:02Z",
+  "repo_open_issues": 12,
+  "main_sha": "d2aa7194139049d0152112276f18562fb7abdc6f",
+  "main_commit_msg": "Merge pull request #222 from mhvnsnt/feature/gapfill-s14slice126-20261103\n\ngap-fill S14 slice 126: garden outing bundle + observations for creature",
+  "open_prs": [
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ],
+  "pages_status": null,
+  "pages_error": 404
+}

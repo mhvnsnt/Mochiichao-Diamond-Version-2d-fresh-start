@@ -1,0 +1,288 @@
+{
+  "main_commits": [
+    {
+      "sha": "3bad734db34c35544256e594a7c7f912d52c6c8a",
+      "msg": "Merge pull request #94 from mhvnsnt/feature/disk-guard-1",
+      "date": "2026-10-28T23:25:24Z"
+    },
+    {
+      "sha": "97441605c03a2c4f97a10e3d2a4d6ace6440ac16",
+      "msg": "Goddgachuu (400): types Mythic + Neon + rarest wiring \u2014 sealed habitat, no spawn row (#96)",
+      "date": "2026-10-28T23:21:36Z"
+    },
+    {
+      "sha": "00640e3b52e09862815d14e84b3fce3350012006",
+      "msg": "feat(show): disk-guard \u2014 preflight headroom gate, verify-then-evict publishing, classed reaper",
+      "date": "2026-10-28T23:11:23Z"
+    },
+    {
+      "sha": "24d99211d17d6702133827d8210b71a39b0bc6ef",
+      "msg": "Goddgachuu: design LOCKED on concept 5 + concept art staged + variant programme (owner, 2026-10-28) (#93)",
+      "date": "2026-10-28T23:02:40Z"
+    },
+    {
+      "sha": "4cd5e194325b59801f55900adbe8b39b273beff0",
+      "msg": "Goddgachuu design brief: pass-5 direction is CURRENT (owner, 2026-10-28) (#92)",
+      "date": "2026-10-28T22:58:23Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 29,
+  "open_prs": [
+    {
+      "n": 95,
+      "title": "Music & Voice Wave: Pedalboard/Basic Pitch/Whisper wired + smoked, AudioCraft verdict, delivery standards",
+      "head": "f56c0870",
+      "updated": "2026-10-28T23:18:02Z"
+    },
+    {
+      "n": 91,
+      "title": "Shows wave: VMAF gate wired + measured, Blender Studio organisation, studio teardowns, OBS profile",
+      "head": "869b8f1c",
+      "updated": "2026-10-28T22:57:53Z"
+    },
+    {
+      "n": 82,
+      "title": "Mobile deployment stack: Termux/adb/APK routes, delegate verdicts, signed phone-seat shell APK",
+      "head": "8a334bac",
+      "updated": "2026-10-28T22:18:47Z"
+    },
+    {
+      "n": 80,
+      "title": "Agents wave: MCP wired first-class (owned protocol core + Wielder server) + ecosystem teardowns",
+      "head": "41ef1d3e",
+      "updated": "2026-10-28T21:59:18Z"
+    },
+    {
+      "n": 79,
+      "title": "Games Wave: id/Valve/Epic/Sega-Capcom/Riot-Blizzard teardowns + native sim-core, content-pack, replay, fighting systems",
+      "head": "6a132a77",
+      "updated": "2026-10-28T21:53:25Z"
+    },
+    {
+      "n": 78,
+      "title": "Fuel stack: make our own fuel \u2014 map, distillation kit, speculative configs, RAG layer, router spec, BitNet evaluated",
+      "head": "ae694d44",
+      "updated": "2026-10-28T21:53:06Z"
+    },
+    {
+      "n": 69,
+      "title": "Fabless Stack \u2014 ten-link industry chain map, teardowns, wired configs, smoke record",
+      "head": "0cb03192",
+      "updated": "2026-10-28T21:29:16Z"
+    },
+    {
+      "n": 66,
+      "title": "Movement system: followers, visible encounters, battle motion (HGSS-first)",
+      "head": "d0cc4f3d",
+      "updated": "2026-10-28T20:14:29Z"
+    },
+    {
+      "n": 65,
+      "title": "Lighting cluster: NVIDIA-adjacent production software (Omniverse + OpenUSD/MaterialX/OCIO) pulled in and wired",
+      "head": "a7cd0679",
+      "updated": "2026-10-28T20:11:38Z"
+    },
+    {
+      "n": 64,
+      "title": "JoJo extension: cut grammar + colorway library (v2 \u2014 full palette shifts, owner ruling 2026-10-28)",
+      "head": "61166d5e",
+      "updated": "2026-10-28T20:15:14Z"
+    },
+    {
+      "n": 63,
+      "title": "Show dialect use: Syndicate register over the show's presentation furniture (spec + fragment)",
+      "head": "7e17a544",
+      "updated": "2026-10-28T20:04:44Z"
+    },
+    {
+      "n": 62,
+      "title": "Persona UI dialect: Syndicate register package (teardown, spec, fragment) + landing verification",
+      "head": "832bef89",
+      "updated": "2026-10-28T20:04:13Z"
+    },
+    {
+      "n": 60,
+      "title": "Grok-at-home: owned open-weights seat \u2014 serving, training, phone PWA, free-test, Wielder seat",
+      "head": "9a38a027",
+      "updated": "2026-10-28T20:35:24Z"
+    },
+    {
+      "n": 52,
+      "title": "Grok kit: xAI teardown, capability map, and the xai-grok brain seat wired into Wielder",
+      "head": "36e7166c",
+      "updated": "2026-10-28T19:09:58Z"
+    },
+    {
+      "n": 44,
+      "title": "Wielder gates: claim proof gate, instruction checker, circle detector, durable journal, repo index (+13 attack tests)",
+      "head": "27e9e3d6",
+      "updated": "2026-10-28T19:00:59Z"
+    },
+    {
+      "n": 38,
+      "title": "Horsepower programme: locked-run kernel v3 + turbo channel fix + preflight channel contract",
+      "head": "dd718b0b",
+      "updated": "2026-10-28T18:21:33Z"
+    },
+    {
+      "n": 19,
+      "title": "Docs: AGENTS.md DISC-TO-REPO wording follows repo swap (canonical repo now private standalone)",
+      "head": "37cf99e5",
+      "updated": "2026-10-28T16:39:20Z"
+    },
+    {
+      "n": 12,
+      "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+      "head": "b8794163",
+      "updated": "2026-10-28T16:02:55Z"
+    },
+    {
+      "n": 11,
+      "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+      "head": "6e365451",
+      "updated": "2026-10-28T16:02:52Z"
+    },
+    {
+      "n": 10,
+      "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+      "head": "40122af0",
+      "updated": "2026-10-28T16:02:50Z"
+    },
+    {
+      "n": 9,
+      "title": "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instance 1 built",
+      "head": "ef3e2799",
+      "updated": "2026-10-28T16:02:48Z"
+    },
+    {
+      "n": 8,
+      "title": "Canon sweep #2 (show): EP02 tablet + sweep record",
+      "head": "62ba425e",
+      "updated": "2026-10-28T16:02:46Z"
+    },
+    {
+      "n": 7,
+      "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)",
+      "head": "7c5566da",
+      "updated": "2026-10-28T16:02:44Z"
+    },
+    {
+      "n": 6,
+      "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)",
+      "head": "8c89efcd",
+      "updated": "2026-10-28T16:02:42Z"
+    },
+    {
+      "n": 5,
+      "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+      "head": "d334b644",
+      "updated": "2026-10-28T16:02:40Z"
+    },
+    {
+      "n": 4,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-28T16:02:37Z"
+    },
+    {
+      "n": 3,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "aa6812a1",
+      "updated": "2026-10-28T16:02:35Z"
+    },
+    {
+      "n": 2,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-28T16:02:33Z"
+    },
+    {
+      "n": 1,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "fe884233",
+      "updated": "2026-10-28T16:02:30Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 94,
+      "title": "Disk-guard \u2014 countermeasure for the Errno 122 disk-quota failure (preflight gate, verify-then-evict, classed reaper)",
+      "merged": "2026-10-28T23:25:24Z",
+      "state": "closed"
+    },
+    {
+      "n": 96,
+      "title": "Goddgachuu (400): types Mythic + Neon + rarest wiring (sealed habitat, no spawn row)",
+      "merged": "2026-10-28T23:21:36Z",
+      "state": "closed"
+    },
+    {
+      "n": 93,
+      "title": "Goddgachuu: design LOCKED on concept 5 + concept art staged + variant matrix build list",
+      "merged": "2026-10-28T23:02:40Z",
+      "state": "closed"
+    },
+    {
+      "n": 92,
+      "title": "Goddgachuu design brief: pass-5 direction (Japanese anime storm clouds, fur at chest/shoulders, sash PERFECT)",
+      "merged": "2026-10-28T22:58:23Z",
+      "state": "closed"
+    },
+    {
+      "n": 90,
+      "title": "Goddgachuu design brief: pass-4 addendum (blue antlers, yellow lips; retraction recorded)",
+      "merged": "2026-10-28T22:52:39Z",
+      "state": "closed"
+    },
+    {
+      "n": 89,
+      "title": "Goddgachuu design brief: pass-3 direction (no legs, tail + cloud restored, armor in skin/fur colour)",
+      "merged": "2026-10-28T22:51:25Z",
+      "state": "closed"
+    },
+    {
+      "n": 88,
+      "title": "Board: close Goddgachuu design-brief claim (PR #87)",
+      "merged": "2026-10-28T22:32:26Z",
+      "state": "closed"
+    },
+    {
+      "n": 87,
+      "title": "Goddgachuu design brief: storm-god dragon (concept 1 + pass-2 CURRENT)",
+      "merged": "2026-10-28T22:31:48Z",
+      "state": "closed"
+    },
+    {
+      "n": 86,
+      "title": "Data core tidy: species count 49 -> 50 + README coverage to current truth",
+      "merged": "2026-10-28T22:30:37Z",
+      "state": "closed"
+    },
+    {
+      "n": 85,
+      "title": "Key image: Dorowani with the Manual at the Gate (EP01 V3-005) \u2014 owner-graded PASS, 80% likeness",
+      "merged": "2026-10-28T22:26:32Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

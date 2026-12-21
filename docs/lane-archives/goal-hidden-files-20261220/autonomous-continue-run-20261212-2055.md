@@ -1,0 +1,7 @@
+# Autonomous continue run 2026-12-12 20:55 CST
+- Start: main 0e68b4cf (PR #500), Pages 200 bundle index-tDCz0I2B.js, 14 open PRs incl #428/#429 pending Mars, no worker in flight. PR #500 playtest PASS 4/4 (20:56). Queued: Arena cursor highlight visibility, intro scene counter off-by-one, world HUD squished.
+- Picked intro counter: header read "SCENE 2 / 4" over body "Scene 1". Root cause in IntroSequence.tsx: 4 steps = unnumbered studio beat + movie Scenes 1-3; header counted steps but labelled them scenes.
+- PR #501 merged: main 23a3833b, IntroSequence.tsx +1/-1, 0 file deletions, mergeable CLEAN, guard/playwright/budgets success, blob a969cc046bd0 size 68198 verified on main, Pages 200 new bundle index-CluKk7Er.js.
+- Change: header "INTRO MOVIE — SCENE n / 4" -> "INTRO MOVIE — STEP n / 4". Scene numbering in body unchanged.
+- Playtest: desktop keyboard intro playtest dispatched (browser-task 32c7e68c). Phone playtest 0/1 = 0%. PR #428/#429 pending Mars.
+- Playtest PR #501 (21:05-21:09 CST, keyboard-only): default path BOOT -> TITLE (intro is ?all-only by design, M1_SHOW_ALL). On ?all PASS 5/5: STEP 1/4 studio, STEP 2/4 over Scene 1, STEP 3/4 Scene 2, STEP 4/4 Scene 3, Enter to title. Old SCENE mismatch gone. New queued: intro numerals render as tiny dot-like marks in display font (text correct, digits illegible visually); PRESS START partially clipped at bottom edge (known). Remaining queue: Arena cursor highlight visibility, world HUD squished, intro numeral legibility, PRESS START clipping.

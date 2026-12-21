@@ -1,0 +1,7 @@
+LIVE MAIN HEAD: ba7157f0dced94aaaf819883fd9b2edd2d708914
+BRANCH CREATED: feature/lint-fix-introsequence-subtitle-font-20261028
+NO CONFLICT: branch file matches verified base blob
+UPLOADED: 06c106ba84cfc626180505f1bd2b2a65ca884946 f9c93f620ea744a5079a773a44422f6acf461dcb
+PR: 501 https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/501 state: open
+PR FILES: [('src/components/IntroSequence.tsx', 1, 1, 'modified')]
+MERGEABLE: True STATE: clean

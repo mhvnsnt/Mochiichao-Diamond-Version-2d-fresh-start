@@ -1,0 +1,174 @@
+{
+  "private_pr_details": {
+    "19": {
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "head": "37cf99e5c53e4abba7441122009d1825cf6a8911"
+    },
+    "20": {
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "head": "3ec4629dfd126ecf00b99abd85c7667cee8d5c7c"
+    },
+    "21": {
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "head": "bcbbdd9cbf05e4f0268a5755886cb33528310040"
+    },
+    "22": {
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "head": "12373f01eb5234587cf4839b6c0e1929af331e74"
+    }
+  },
+  "Mochiichao-Diamond-Version-2d-public-fork": {
+    "main_sha": "2adedde82d13f072927e278aeb06ed7af87629e0",
+    "main_message": "Merge PR #506: moved notice\n\nATTENTION ALL AGENTS: this repo has moved to the private repo",
+    "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "open_prs": [
+      [
+        501,
+        "Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line)"
+      ],
+      [
+        499,
+        "Lint fix: binary-woods placeName apostrophe in places.ts (1 line)"
+      ],
+      [
+        468,
+        "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left"
+      ],
+      [
+        465,
+        "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycl"
+      ],
+      [
+        464,
+        "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)"
+      ],
+      [
+        456,
+        "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instanc"
+      ],
+      [
+        407,
+        "Canon sweep #2 (show): EP02 tablet + sweep record"
+      ],
+      [
+        372,
+        "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archi"
+      ],
+      [
+        336,
+        "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, re"
+      ],
+      [
+        322,
+        "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (U"
+      ],
+      [
+        296,
+        "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word do"
+      ],
+      [
+        282,
+        "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse"
+      ],
+      [
+        256,
+        "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+      ],
+      [
+        186,
+        "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-I"
+      ]
+    ],
+    "private": false,
+    "fork": true,
+    "created_at": "2026-10-08T03:44:13Z",
+    "pushed_at": "2026-10-28T16:08:33Z"
+  },
+  "Mochiichao-Diamond-Version-2d-fresh-start": {
+    "main_sha": "b844f169820143480fa2e79753538c30f7fb1ab0",
+    "main_message": "EP01: complete generation package (#23)",
+    "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "open_prs": [
+      [
+        22,
+        "Docs: Black 2 migration gap \u2014 menu/wallpaper specs, start-screens plan, filled d"
+      ],
+      [
+        21,
+        "World Builder docs migration (13 docs, additions only)"
+      ],
+      [
+        20,
+        "Disc-to-repo batch 1: icons (megalochrome, shellguard) + megalochrome ripple VFX"
+      ],
+      [
+        19,
+        "Docs: AGENTS.md DISC-TO-REPO wording follows repo swap (canonical repo now priva"
+      ],
+      [
+        14,
+        "Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line)"
+      ],
+      [
+        13,
+        "Lint fix: binary-woods placeName apostrophe in places.ts (1 line)"
+      ],
+      [
+        12,
+        "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left"
+      ],
+      [
+        11,
+        "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycl"
+      ],
+      [
+        10,
+        "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)"
+      ],
+      [
+        9,
+        "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instanc"
+      ],
+      [
+        8,
+        "Canon sweep #2 (show): EP02 tablet + sweep record"
+      ],
+      [
+        7,
+        "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archi"
+      ],
+      [
+        6,
+        "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, re"
+      ],
+      [
+        5,
+        "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (U"
+      ],
+      [
+        4,
+        "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word do"
+      ],
+      [
+        3,
+        "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse"
+      ],
+      [
+        2,
+        "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+      ],
+      [
+        1,
+        "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-I"
+      ]
+    ],
+    "private": true,
+    "fork": false,
+    "created_at": "2026-10-28T15:55:27Z",
+    "pushed_at": "2026-10-28T16:50:34Z"
+  }
+}

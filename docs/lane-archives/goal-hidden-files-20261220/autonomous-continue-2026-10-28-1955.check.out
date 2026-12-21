@@ -1,0 +1,39 @@
+REPO True main has_pages= False
+MAIN_COMMITS [('6aa6c604', 'Merge pull request #97 from mhvnsnt/feature/wielder-parity-2', '2026-10-29T00:51:22Z'), ('44ca6c2b', 'Wielder parity round 2 — rebased onto current main (Grok seats preserved)', '2026-10-29T00:51:15Z'), ('3bad734d', 'Merge pull request #94 from mhvnsnt/feature/disk-guard-1', '2026-10-28T23:25:24Z'), ('97441605', 'Goddgachuu (400): types Mythic + Neon + rarest wiring — sealed habitat, no spawn row (#96)', '2026-10-28T23:21:36Z'), ('00640e3b', 'feat(show): disk-guard — preflight headroom gate, verify-then-evict publishing, classed reaper', '2026-10-28T23:11:23Z')]
+OPEN_COUNT 29
+ OPEN 95 f56c0870 False Music & Voice Wave: Pedalboard/Basic Pitch/Whisper wired + smoked, AudioCraft verdict, delivery standards
+ OPEN 91 869b8f1c False Shows wave: VMAF gate wired + measured, Blender Studio organisation, studio teardowns, OBS profile
+ OPEN 82 8a334bac False Mobile deployment stack: Termux/adb/APK routes, delegate verdicts, signed phone-seat shell APK
+ OPEN 80 41ef1d3e False Agents wave: MCP wired first-class (owned protocol core + Wielder server) + ecosystem teardowns
+ OPEN 79 6a132a77 False Games Wave: id/Valve/Epic/Sega-Capcom/Riot-Blizzard teardowns + native sim-core, content-pack, replay, fightin
+ OPEN 78 ae694d44 False Fuel stack: make our own fuel — map, distillation kit, speculative configs, RAG layer, router spec, BitNet eva
+ OPEN 69 0cb03192 False Fabless Stack — ten-link industry chain map, teardowns, wired configs, smoke record
+ OPEN 66 d0cc4f3d False Movement system: followers, visible encounters, battle motion (HGSS-first)
+ OPEN 65 a7cd0679 False Lighting cluster: NVIDIA-adjacent production software (Omniverse + OpenUSD/MaterialX/OCIO) pulled in and wired
+ OPEN 64 61166d5e False JoJo extension: cut grammar + colorway library (v2 — full palette shifts, owner ruling 2026-10-28)
+ OPEN 63 7e17a544 False Show dialect use: Syndicate register over the show's presentation furniture (spec + fragment)
+ OPEN 62 832bef89 False Persona UI dialect: Syndicate register package (teardown, spec, fragment) + landing verification
+ OPEN 60 9a38a027 False Grok-at-home: owned open-weights seat — serving, training, phone PWA, free-test, Wielder seat
+ OPEN 52 36e7166c False Grok kit: xAI teardown, capability map, and the xai-grok brain seat wired into Wielder
+ OPEN 44 27e9e3d6 False Wielder gates: claim proof gate, instruction checker, circle detector, durable journal, repo index (+13 attack
+ OPEN 38 dd718b0b False Horsepower programme: locked-run kernel v3 + turbo channel fix + preflight channel contract
+ OPEN 19 37cf99e5 False Docs: AGENTS.md DISC-TO-REPO wording follows repo swap (canonical repo now private standalone)
+ OPEN 12 b8794163 False Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, right segment
+ OPEN 11 6e365451 False Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)
+ OPEN 10 40122af0 False Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)
+ OPEN 9 ef3e2799 False ED gag format 'the chibi walk' — standing record + EP01 records updated, instance 1 built
+ OPEN 8 62ba425e False Canon sweep #2 (show): EP02 tablet + sweep record
+ OPEN 7 7c5566da False show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)
+ OPEN 6 8c89efcd False Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED pr
+ OPEN 5 d334b644 False Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal — Mars judges
+ OPEN 4 0b3916ef False [UNGATED — DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27
+ OPEN 3 aa6812a1 False CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons
+ OPEN 2 069c23cd True Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) — DRAFT
+ OPEN 1 fe884233 False [HELD] Batch 2: moves/learnsets/evolutions staged data — DO NOT MERGE (species-ID drift)
+PR 94 Disk-guard — countermeasure for the Errno 122 disk-quota failure (preflight gate, verify-then-evict, classed reaper) closed merged= True merge_sha= 3bad734d 
+PR 96 Goddgachuu (400): types Mythic + Neon + rarest wiring (sealed habitat, no spawn row) closed merged= True merge_sha= 97441605 
+PR 97 Wielder parity round 2 (rebased onto current main — Grok seats preserved) closed merged= True merge_sha= 6aa6c604 
+PR 98 None None merged= None merge_sha=  404
+CLOSED_RECENT [(97, 'Wielder parity round 2 (rebased onto current main — Grok seats preserved)', '2026-10-29T00:51:23Z'), (94, 'Disk-guard — countermeasure for the Errno 122 disk-quota failure (preflight gate, verify-t', '2026-10-28T23:25:24Z'), (96, 'Goddgachuu (400): types Mythic + Neon + rarest wiring (sealed habitat, no spawn row)', '2026-10-28T23:21:36Z'), (93, 'Goddgachuu: design LOCKED on concept 5 + concept art staged + variant matrix build list', '2026-10-28T23:02:40Z'), (92, 'Goddgachuu design brief: pass-5 direction (Japanese anime storm clouds, fur at chest/shoul', '2026-10-28T22:58:23Z'), (90, 'Goddgachuu design brief: pass-4 addendum (blue antlers, yellow lips; retraction recorded)', '2026-10-28T22:52:39Z'), (89, 'Goddgachuu design brief: pass-3 direction (no legs, tail + cloud restored, armor in skin/f', '2026-10-28T22:51:25Z'), (88, 'Board: close Goddgachuu design-brief claim (PR #87)', '2026-10-28T22:32:26Z'), (87, 'Goddgachuu design brief: storm-god dragon (concept 1 + pass-2 CURRENT)', '2026-10-28T22:31:48Z'), (86, 'Data core tidy: species count 49 -> 50 + README coverage to current truth', '2026-10-28T22:30:37Z')]
+GH_PAGES_INDEX_JS ['assets/index-hSqu3Sll.js']
+done

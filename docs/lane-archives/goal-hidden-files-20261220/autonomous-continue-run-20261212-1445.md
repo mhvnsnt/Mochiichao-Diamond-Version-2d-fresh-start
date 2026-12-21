@@ -1,0 +1,6 @@
+# Autonomous continue run 2026-12-12 14:45 CST
+- Start: main dea5cb8f (PR #481), 14 open PRs incl #428/#429 pending Mars, no worker in flight. Pages 200 bundle assets/index-Dcm4bcHB.js (matches last publish).
+- Arrow-key investigation: code shows arrows and WASD share one handler (WorldEngine.tsx 1972-1978, blob 5057d8b9), move() turns player before collision check, so no-turn means move() early-returned (screen/transition/pause/menu guard).
+- Focused desktop playtest (1920x959, TEST3 Route 1): arrows 0/4 directions moved or turned; WASD control S/D also 0/2; on-screen D-pad hold also no move; Enter worked (title, Talk dialogue, dialogue close); water-edge dialogue appeared 3x ambient. So this session movement was locked generally, NOT arrow-specific — contradicts 14:00 WASD-works report and 14:40 movement-resumes pass.
+- No code change this run: root cause not yet isolated (stuck dialog/transition state vs session input issue). Next run: fresh-session movement retest first (move before any dialogue), then dialogue-close-then-move sequence to isolate.
+- Still owed: movement-lock isolation 0/1 = 0%, phone-size playtest 0/1 = 0%, PR #428/#429 + held Mars decisions, clock-advances-while-paused held for Mars.

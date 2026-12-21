@@ -1,0 +1,9 @@
+2026-10-30 11:35 CDT run (check-only, no PR batch started):
+- Main head: 3ca4d42f7fe260328608b1b46b11173bfcdc1a52, "Merge PR #43 Gap-fill S6 step 4: battle convergence — paralysis can-act gate", pushed 2026-10-30T16:07:52Z (11:07 CDT). Repo API reports private=False, fork=False, default main.
+- Merged today before this run: #29-#39, #41-#43 (gap-fill S2/S4/S5/S6 steps 1-4, stub-kill, battle black-screen fix, cast-gaps build #35, registries #37/#38). S6 battle convergence (body step c area) actively landing — another lane/run is mid-sequence, so no new batch started this run per step-2 rule.
+- Open PRs: 12 (#1-#12, incl. #2 white-box keying, #6 M1 playable start, #12 M1 Dojo 1 playthrough). #40 unmerged (UI template kit).
+- Live Pages: STILL 404 ("There isn't a GitHub Pages site here"), HTTP 404, no JS bundle — playable NOT claimed. Pages rebuild still owed after main stabilises.
+- Sprites: src/assets/sprites-2d present on main (53 top entries incl. dorowani, gabu). Full 233-file count NOT re-verified this run (light check only).
+- Subagents in flight: none under this run. No worker spawned.
+- Still owed / gated: Gabu relabel PR (authorization-gated, diff must be recomputed vs 3ca4d42f before any PR); v5.3 playtest result; title second-action shots 0/10; Creature Mode live playtest on a Pages build containing PR #87 (blocked by Pages 404); Pages rebuild from clean clone.
+- Next step: wait for gap-fill sequence to settle, then verify main + recompute Gabu diff; do NOT start a heavy batch while merges are landing ~30 min apart.

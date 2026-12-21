@@ -1,0 +1,10 @@
+# Autonomous continue run 2026-12-12 21:15 CST
+- Start: main 8d915f7a (PR #502) unchanged, Pages 200 bundle index-6mUVV_eG.js, 14 open PRs incl #428/#429 pending Mars, no worker in flight. PR #502 playtest PASS 5/5 already logged by 21:05 run.
+- Queued: world HUD squished/clipped at desktop width, intro numeral legibility, PRESS START clipping (locked stage).
+- Code read: WorldHud in src/components/game/GameShell.tsx (blob 01e51430) — flex justify-between, left panel has no max-width/min-w-0, long goalLabel (up to ~70 chars), right cluster has no shrink-0. Plausible squish cause but unproven; no screenshot retained from the report.
+- Dispatched desktop visual HUD check (browser-task ed1c19cd) before coding any guessed fix. Intro STEP header at IntroSequence.tsx:422 inherits user display font (digits tiny/dot-like in that font); candidate small fix = readable font for counter only, held until HUD verdict.
+- Phone playtest 0/1 = 0%. PR #428/#429 pending Mars.
+- HUD visual check PASS/FAIL split: layout PASS (no clipping/overlap, goal 1 line, ~31% gap), digits FAIL (sector/clock/team/Route 1.0/wallet 1200 tiny dotted illegible in saved display font, lettering flattened). Root = display font, same class as intro numerals + A/B glyph pin.
+- PR #503 merged: main d4e111d4, GameShell.tsx +11/-2, IntroSequence.tsx +1/-1, 0 file deletions, mergeable CLEAN, guard/playwright/budgets success, blobs 362ef3e3 (17478) + d740a086 (68243) verified on main. Fix pins WorldHud left panel + wallet + intro STEP header to PINNED_SUBTITLE_FONT; buttons/titles/font choices untouched.
+- Pages 200 new bundle index-g0ONnz_N.js. Verification playtest dispatched (browser-task 60ef3f4a).
+- Playtest PR #503 PASS 5/5 (21:32-21:34 CST, keyboard-only, screenshots inspected): intro STEP 1/4 digits full-height legible, HUD left panel all digits clear (Sector 0, clock, 1 in team, Route 1.0), wallet 1200 CR legible, Team/Menu unclipped. HUD-squished + intro-numeral queue items CLOSED. Remaining queue: PRESS START clipping (locked stage), phone playtest 0/1 = 0%, PR #428/#429 pending Mars.

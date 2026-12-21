@@ -1,0 +1,14 @@
+[2026-11-19 ~12:37-12:40 CST] autonomous-continue run (scheduled 12:35:40 CST)
+- Parent gate probes 2488a/b FULL-OK firsthand (create rc=0 + append rc=0 both paths, tails verified). Boot Nov 19 18:02 UTC (reboot #31); collapse event 36 clearance HOLDING, no new collapse. Disk 76% used, 37G free.
+- 2487 VERIFIED LANDED firsthand: western-heart-anims/BATCH-2487-SUMMARY.md, 2655 B, md5 9391d74b3d6360318f1033efd059809c — IDLE PASS, 431st home-landed / 460th consecutive.
+- GitHub main head firsthand: 76adf22d (PR #427, 2026-11-13T16:43:40Z), unchanged. Open PRs 12 [47,48,49,51,52,53,54,55,56,57,58,312]. Live Pages fresh-start still HTTP 404 (curl firsthand).
+- No worker in flight (subagent.list: 0 active). Dispatched batch 2488 RUN re-run + LAND worker (subagent, pre-authored scripts wh_batch2488_check_run.py / loader_check.mts / gh_check_2488.py reused). Expected: 432nd home-landed / 461st consecutive; eye-check run.png md5 448f38ba.
+- Re-land queue after 2487: 2488-2530 confirmed (43 batches); 2531-2536 UNVERIFIED, do not adopt as passed without a summary.
+- Lane reports (main + Human lane) pending worker result; will send on handoff.
+[2026-11-19 ~12:42 CST] worker result reconciled (handoff)
+- Batch 2488 RUN LANDED as 432nd home-landed / 461st consecutive. Parent verified firsthand by read-back: western-heart-anims/BATCH-2488-SUMMARY.md, 2932 B, md5 92939b7a2fea4f8ec23b0005e6ba4d3d. Eye-check RUN PASS (run.png md5 448f38ba, 375,270 B). Upstream 13/16/11/15/2/5 identical vs 2487, md5 81dbbd3c; loader EXIT 0, vocab 83; gh check rc=0.
+- DUPLICATE DISPATCH: parallel parent also dispatched a 2488 worker ~12:37; parallel worker landed ~12:39, this run's worker verified and did NOT overwrite. Reconciled per 2529 precedent — one landing, no double-count. Both run logs on home: run-log-20261119-1238-anim2488.md (2760 B) + run-log-20261119-1240-anim2488-dup.md (3065 B).
+- Probe-path note: landed summary swaps probe paths (says 2488a western-heart-anims / 2488b hidden_files); per task naming 2488a = hidden_files, 2488b = western-heart-anims. Probe files from both workers now exist in both dirs — harmless clutter, no action.
+- Live Pages: worker curl 404 on / and /index.html; parallel worker curl 503. Reads flap 404/503; site down either way. No rebuild.
+- Human lane report SENT ~12:42 (chat 0dbbe749, submission 2d40692a). Main-chat status in this run's final message.
+- Next: batch 2489 ATTACK-PUNCH; scripts pre-authored on home (wh_batch2489_check_run.py, loader_check.mts, gh_check_2489.py). Queue 2489-2530 confirmed (42 batches); 2531-2536 UNVERIFIED.

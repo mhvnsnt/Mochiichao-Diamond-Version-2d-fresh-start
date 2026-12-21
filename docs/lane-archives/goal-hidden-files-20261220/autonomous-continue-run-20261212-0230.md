@@ -1,0 +1,7 @@
+# Autonomous-continue run 2026-12-12 02:30 CST
+
+- No workers in flight at start. Live verified: main a902956e (PR #444), 14 open PRs [429,428,312,58,57,56,55,54,53,52,51,49,48,47], Pages 200 (JS index-MqmsApKP.js).
+- Bag defect check (1920x959, CONTINUE Slot 3, no NEW GAME/manual save): BAG header PASS (no clipping, G right edge complete); corner marks 2/4 FAIL - top-left + bottom-right sparkles (U+2726) empty tofu boxes in chosen display font; heart (U+2665) + star (U+2605) PASS; rest of Bag PASS (rows/counts/CLOSE/description unclipped). Note: Mend Patch hint line shows while Luigi Cube selected (content oddity, queued).
+- PR #445 merged (main 2c2b2c37): BagView.tsx only, +16/-2, 0 file deletions, guard/playwright/budgets green, mergeable clean, blob 5863b620 size 20453 verified on main. Two sparkle glyphs -> inline SVG CornerSparkle, same colour/size/positions; heart/star untouched.
+- Pages redeployed JS index-DNQbScVC.js, 200. Visual re-check PASS 4/4 corners = 100%: both sparkles now solid 4-point shapes, heart/star intact, header clear, no new overlap.
+- Playtest defect queue: Bag tofu fixed (7/10 = 70% of 01:05 queue). Next: sprite scale, dialogue clipping, follower disappear/discoverability, Route spawn, clock jumps, encounter rate, Mend Patch hint context. Phone-size 390x844 still owed (browser not resizable). Mars pending: PR #428/#429, disk cleanup, held show-first items unchanged.

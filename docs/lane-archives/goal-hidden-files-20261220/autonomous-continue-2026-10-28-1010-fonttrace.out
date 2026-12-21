@@ -1,0 +1,102 @@
+PKG: "lint": "tsc --noEmit",
+PKG: "validate:reference": "tsx src/lib/validate-reference.ts"
+
+== src/components/IntroSequence.tsx (blob f309f2a4, 1113 lines) ==
+  L9: import { isConfirmKey, shoulderKey } from "../lib/buttonMode";
+  L10: import { fontById } from "../lib/fonts";
+  L11: import { getActiveMenuConfig, subtitleFontStack } from "../lib/menuEditor";
+  L12: import { pickRotation, readLastTitleCreature, writeLastTitleCreature, type TitleCreature } from "../lib/titleRotation";
+  L13: import YogifernoTitleWalk from "./game/YogifernoTitleWalk";
+  ---
+  L516:     // the uploaded PNG in its phi slot, never font text. The
+  L517:     // subtitle font reads the editor's subtitle row, whose DEFAULT
+  L518:     // is the pinned v32 stack (subtitleFontStack returns the pinned
+  L519:     // stack for 'pinned'); only Mars changing it in the editor
+  L520:     // changes it.
+  ---
+  L520:     // changes it.
+  L521:     const titleCfg = getActiveMenuConfig().title;
+  L522:     const subFont = subtitleFontStack(getActiveMenuConfig());
+  L523:     // Restored locked title (phi spec, 1200x1500 stage): logo PNG in
+  L524:     // its phi slot, DIAMOND VERSION banner, Heavensent logo in the
+  ---
+
+== src/components/IntroSequence.tsx (blob f309f2a4, 1113 lines) ==
+  L8: import { frameAccent } from "../lib/gameSettings";
+  L9: import { isConfirmKey, shoulderKey } from "../lib/buttonMode";
+  L10: import { fontById } from "../lib/fonts";
+  L11: import { getActiveMenuConfig, subtitleFontStack } from "../lib/menuEditor";
+  L12: import { pickRotation, readLastTitleCreature, writeLastTitleCreature, type TitleCreature } from "../lib/titleRotation";
+  ---
+  L699:       alignItems: 'flex-start', justifyContent: 'center', cursor: 'pointer',
+  L700:       paddingLeft: panel.labelMargin - LOCKED_V32_MENU.panelStyle.borderWidth, textAlign: 'left' as const,
+  L701:       fontFamily: menuCfg.panelStyle.panelFont === 'locked' ? LOCKED_V32_MENU.panelLabel.fontFamily : fontById(menuCfg.panelStyle.panelFont).family,
+  L702:       fontWeight: LOCKED_V32_MENU.panelLabel.fontWeight,
+  L703:       fontStyle: LOCKED_V32_MENU.panelLabel.fontStyle,
+  ---
+
+== src/lib/menuEditor.ts (blob 242620cb, 580 lines) ==
+  L352:       helpOn: true, accent: "#facc15",
+  L353:     },
+  L354:   };
+  L355: }
+  L356: 
+  L357: /** Subtitle font stack actually used for a config's subtitle. */
+  L358: export function subtitleFontStack(cfg: MenuEditorConfig): string {
+  L359:   if (cfg.title.subFont === "pinned") return PINNED_SUBTITLE_FONT;
+  L360:   return cfg.title.subFont;
+  L361: }
+  L362: 
+  L363: /* ------------------------------------------------------------------ */
+  L364: /* Working preset + library persistence (own keys, same pattern as
+  ---
+
+== src/lib/fonts.ts (blob 3ced72fe, 147 lines) ==
+  L94:   { id: 'turret-road', label: 'Turret Road', family: 'Turret Road', status: 'shipped', note: 'Shipped (Batch C): turret-road-regular.ttf (51,680 bytes; other weights exist upstream, not shipped), google/fonts ofl/turretroad, licence OFL verified, tech / digital Y2K.' },
+  L95:   { id: 'rajdhani', label: 'Rajdhani', family: 'Rajdhani', status: 'shipped', note: 'Shipped (Batch C): rajdhani-regular.ttf (377,860 bytes; other weights exist upstream, not shipped), google/fonts ofl/rajdhani, licence OFL verified, tech / digital Y2K.' },
+  L96:   { id: 'exo-2', label: 'Exo 2', family: 'Exo 2', status: 'shipped', note: 'Shipped (Batch C): exo2-variable.ttf (303,940 bytes, wght variable; italic variant exists upstream, not shipped), google/fonts ofl/exo2, licence OFL verified, tech / digital Y2K.' },
+  L97:   { id: 'press-start-2p', label: 'Press Start 2P (pixel, sparingly)', family: 'Press Start 2P', status: 'shipped', note: 'Shipped (Batch C): press-start-2p-regular.ttf (118,204 bytes), google/fonts ofl/pressstart2p, licence OFL verified, pixel / arcade Y2K branch — use sparingly, not as body text (fonts-settings-list.md §3).' },
+  L98:   // Locked default: the pre-existing main-menu look, not a new font.
+  L99:   { id: 'locked-default', label: 'Locked Default (v32 look)', family: 'Trebuchet MS', status: 'slot', note: 'Default until Mars locks a new one. Choosing a font is a preset, like every other Menu Creator choice.' },
+  L100: ];
+  L101: 
+  L102: export function fontById(id: string): FontOption {
+  L103:   return FONT_OPTIONS.find(f => f.id === id) || FONT_OPTIONS[FONT_OPTIONS.length - 1];
+  L104: }
+  L105: 
+  L106: export interface FontRoles {
+  L107:   mainFont: string;
+  L108:   menuFont: string;
+  L109:   dialogueFont: string;
+  L110:   smallFont: string;
+  ---
+  L133:     ['--menu-font', roles.menuFont],
+  L134:     ['--dialogue-font', roles.dialogueFont],
+  L135:     ['--small-font', roles.smallFont],
+  L136:     ['--bold-font', roles.boldFont],
+  L137:     ['--battle-font', roles.battleFont],
+  L138:   ];
+  L139:   try {
+  L140:     for (const [v, id] of vars) {
+  L141:       const opt = fontById(id);
+  L142:       document.documentElement.style.setProperty(v, `'${opt.family}', "Trebuchet MS", "Segoe UI", system-ui, sans-serif`);
+  L143:     }
+  L144:   } catch {
+  L145:     // Non-DOM environment (tests): choices are still saved by the caller.
+  L146:   }
+  L147: }
+  ---
+
+== src/components/game/TitleStartScreen.tsx (blob 932e99f3, 267 lines) ==
+  L234:           <div
+  L235:             className="absolute flex items-center justify-center text-teal-300 font-bold drop-shadow-lg"
+  L236:             style={{ left: 322, top: 698, width: 556, height: 74, fontSize: 44, letterSpacing: 4, animation: 'title-slide-up 0.6s ease-out 0.4s both', fontFamily: PINNED_SUBTITLE_FONT }}
+  L237:           >
+  L238:             ✦ DIAMOND VERSION ✦
+  L239:           </div>
+  L240:           {/* PRESS ANY KEY text removed 2026-10-27 per Mars: preset title screens already say PRESS START (video); key/click advance unchanged. */}
+  L241:           <img
+  L242:             src={heavensentLogo}
+  ---
+
+== src/lib/lockedV32Menu.ts (blob f6fa7c97, 315 lines) ==

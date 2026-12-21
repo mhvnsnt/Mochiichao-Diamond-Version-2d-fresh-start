@@ -1,0 +1,29 @@
+{
+  "branch_status": 200,
+  "main_sha": "915f2788ee83991671924e516f453c3d9754b7eb",
+  "main_commit_message": "Merge pull request #255 from mhvnsnt/feature/gapfill-s14slice158-20261103\n\ngap-fill S14 slice 158: garden outing bundle + gathering beat",
+  "repo_status": 200,
+  "private": false,
+  "visibility": "public",
+  "pushed_at": "2026-11-04T04:00:07Z",
+  "pulls_status": 200,
+  "open_pr_numbers": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    223
+  ],
+  "pages_status": 404,
+  "pages_body": {
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+  }
+}

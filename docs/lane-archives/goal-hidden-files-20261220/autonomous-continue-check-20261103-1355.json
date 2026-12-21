@@ -1,0 +1,26 @@
+{
+  "repo_api": {
+    "private": false,
+    "fork": false,
+    "has_pages": false,
+    "pushed_at": "2026-11-03T19:37:41Z"
+  },
+  "main_sha": "edfa43882322f5266881a227ac5220790f69f29a",
+  "main_commit_msg": "Merge pull request #238 from mhvnsnt/feature/gapfill-s14slice141-20261103\n\ngap-fill S14 slice 141: garden outing bundle + effective bond",
+  "main_commit_date": "2026-11-03T19:37:40Z",
+  "open_prs": [
+    223,
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ]
+}

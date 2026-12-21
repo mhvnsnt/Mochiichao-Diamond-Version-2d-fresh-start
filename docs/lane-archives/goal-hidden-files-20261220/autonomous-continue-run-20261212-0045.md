@@ -1,0 +1,7 @@
+# Autonomous-continue run 2026-12-12 00:45 CST
+
+- No workers in flight at start. Live verified: main 8bc88dc3 (PR #436), Pages HTTP 200 (JS index-HR9Yn-i1.js, title "Mochiichao: Diamond Version"), 14 open PRs [429,428,312,58,57,56,55,54,53,52,51,49,48,47]. PR #428/#429 pending Mars (0/2 merged). Disk 76% used, home writes healthy.
+- Step done: logo-over-PRESS-START defect from 00:40 playtest investigated + fixed. Root cause: studio logo is a movable overlay in TitleStartScreen.tsx at locked slot left 322/top 944/556x556 (stage 1200x1500, artwork alpha bbox y507-1792 of 2000px PNG, so artwork stage y1085-1442). Locked design puts press line at y927 above the logo, but preset videos bake PRESS START at the very bottom, inside the logo slot.
+- Fix shipped: PR #437 merged, main 16ae14c7, 1 file +11/-1, 0 file deletions, guard/playwright/budgets success (3 Netlify checks neutral), mergeable CLEAN, blob d955c5ec size 13103 verified on main. Preset screens only: logo 300x300 centred left 450/top 800 between subtitle (ends y772) and video PRESS START. Locked default title in IntroSequence untouched.
+- Pages redeployed: new JS index-B4x20lOf.js, HTTP 200, boot-sounds 200.
+- Next step: visual re-playtest of title (PRESS START fully readable? logo placement looks right? subtitle tofu boxes + RESET TITLE glyph still owed), then phone-size playtest (browser window not resizable — still owed). Mars decisions pending: PR #428/#429, disk cleanup approval, held show-first items unchanged.

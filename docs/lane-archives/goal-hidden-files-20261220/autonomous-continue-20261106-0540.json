@@ -1,0 +1,19 @@
+{
+ "run": "2026-11-06 05:40 CST",
+ "kind": "check-only",
+ "main_head": "2cf141e38bf40c5b1f3aaf62f4e12c73bc448ce5",
+ "main_head_pr": 359,
+ "main_head_merged_at": "2026-11-06T11:02:27Z",
+ "main_head_changed_since_last_run": false,
+ "open_prs": null,
+ "open_prs_note": "not re-verified this run: GitHub API unauthenticated rate limit exhausted (403, X-RateLimit-Remaining 0); last verified 05:35: 14 open [47,48,49,50,51,52,53,54,55,56,57,58,223,312]",
+ "pages_status": "404 (live check, this run)",
+ "pages_api_status": 404,
+ "gh_pages_branch_status": 404,
+ "v5_3_playtest": "blocked (no live Pages build)",
+ "workers_in_flight": 0,
+ "pr_batch_started": false,
+ "disk_home_free_gb": 39,
+ "disk_home_used_pct": 75,
+ "tmp_free_mb": 496
+}

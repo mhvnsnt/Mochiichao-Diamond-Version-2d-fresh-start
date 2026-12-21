@@ -1,0 +1,222 @@
+{
+  "main_commits": [
+    {
+      "sha": "b4355636229b3c45dd7b898a2b5c1a405647ba21",
+      "msg": "Merge PR #466: Save Doro avatar animations with background",
+      "date": "2026-10-28T05:17:19Z"
+    },
+    {
+      "sha": "351f8943a328c1c73378843bc1ae61a6b6635837",
+      "msg": "Save Doro avatar animation with background: README.md",
+      "date": "2026-10-28T05:16:58Z"
+    },
+    {
+      "sha": "962f41ae15a84f4cb817b72da593192a84472c9d",
+      "msg": "Save Doro avatar animation with background: manifest.json",
+      "date": "2026-10-28T05:16:54Z"
+    },
+    {
+      "sha": "0b9581fc5d53e29eadd296c0a8ff659481b396a8",
+      "msg": "Save Doro avatar animation with background: dorowani.webp",
+      "date": "2026-10-28T05:16:51Z"
+    },
+    {
+      "sha": "ba1bf0d2f919e47cec3a49b86ffb1044fc8e5ded",
+      "msg": "Save Doro avatar animation with background: dorowani-milestone_level_up.mp4",
+      "date": "2026-10-28T05:16:47Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 18,
+  "open_prs": [
+    {
+      "n": 465,
+      "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+      "head": "6e365451",
+      "updated": "2026-10-28T05:05:04Z"
+    },
+    {
+      "n": 464,
+      "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+      "head": "40122af0",
+      "updated": "2026-10-28T04:48:48Z"
+    },
+    {
+      "n": 456,
+      "title": "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instance 1 built",
+      "head": "ef3e2799",
+      "updated": "2026-10-28T04:09:50Z"
+    },
+    {
+      "n": 407,
+      "title": "Canon sweep #2 (show): EP02 tablet + sweep record",
+      "head": "62ba425e",
+      "updated": "2026-10-28T01:46:17Z"
+    },
+    {
+      "n": 406,
+      "title": "Canon sweep #2 (game): world-sense \"Mainframe\" cluster",
+      "head": "fd0375cf",
+      "updated": "2026-10-28T01:45:00Z"
+    },
+    {
+      "n": 372,
+      "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)",
+      "head": "7c5566da",
+      "updated": "2026-10-28T00:35:08Z"
+    },
+    {
+      "n": 337,
+      "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES",
+      "head": "b30572e3",
+      "updated": "2026-10-27T18:47:04Z"
+    },
+    {
+      "n": 336,
+      "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)",
+      "head": "8c89efcd",
+      "updated": "2026-10-27T18:18:53Z"
+    },
+    {
+      "n": 335,
+      "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it",
+      "head": "a4734f21",
+      "updated": "2026-10-27T18:12:27Z"
+    },
+    {
+      "n": 328,
+      "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+      "head": "37bf982e",
+      "updated": "2026-10-27T17:52:59Z"
+    },
+    {
+      "n": 327,
+      "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+      "head": "55a7f632",
+      "updated": "2026-10-27T17:51:40Z"
+    },
+    {
+      "n": 326,
+      "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+      "head": "0eccdc79",
+      "updated": "2026-10-27T17:43:26Z"
+    },
+    {
+      "n": 323,
+      "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+      "head": "c25a2ddd",
+      "updated": "2026-10-27T17:33:44Z"
+    },
+    {
+      "n": 322,
+      "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+      "head": "d334b644",
+      "updated": "2026-10-27T18:00:40Z"
+    },
+    {
+      "n": 296,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-27T14:54:06Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "aa6812a1",
+      "updated": "2026-10-27T16:27:41Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "fe884233",
+      "updated": "2026-10-27T16:33:11Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 466,
+      "title": "Save Doro avatar animations with background (original live set)",
+      "merged": "2026-10-28T05:17:20Z",
+      "state": "closed"
+    },
+    {
+      "n": 463,
+      "title": "List 36: conscience & counterplay systems (347-356) + wiring",
+      "merged": "2026-10-28T04:32:58Z",
+      "state": "closed"
+    },
+    {
+      "n": 462,
+      "title": "List 35: raised variation, hero/dark campaigns, music identity (337-346) + wiring",
+      "merged": "2026-10-28T04:30:32Z",
+      "state": "closed"
+    },
+    {
+      "n": 461,
+      "title": "List 34: gap-filling pull-in systems (327-336) + wiring",
+      "merged": "2026-10-28T04:27:09Z",
+      "state": "closed"
+    },
+    {
+      "n": 460,
+      "title": "Repair: restore List 30's #296 paragraph in #82 (lost in PR #459)",
+      "merged": "2026-10-28T04:17:45Z",
+      "state": "closed"
+    },
+    {
+      "n": 459,
+      "title": "List 33 systems (317\u2013326): masks & standouts \u2014 landed + wired",
+      "merged": "2026-10-28T04:15:43Z",
+      "state": "closed"
+    },
+    {
+      "n": 458,
+      "title": "List 32 systems (307\u2013316): the spectacle list \u2014 landed + wired",
+      "merged": "2026-10-28T04:13:03Z",
+      "state": "closed"
+    },
+    {
+      "n": 457,
+      "title": "List 31 systems (297\u2013306): the open-world layer \u2014 landed + wired",
+      "merged": "2026-10-28T04:09:55Z",
+      "state": "closed"
+    },
+    {
+      "n": 455,
+      "title": "List 30 systems (287\u2013296): closed hearts, raising depth, Sonic grammar \u2014 landed + wired",
+      "merged": "2026-10-28T04:07:37Z",
+      "state": "closed"
+    },
+    {
+      "n": 454,
+      "title": "List 29 systems (277\u2013286): parts, the anti-hero route, transitions \u2014 landed + wired",
+      "merged": "2026-10-28T04:04:18Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

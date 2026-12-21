@@ -1,0 +1,88 @@
+{
+ "main_sha": "e7c326956e961e45718c9c10b661248beeb70c64",
+ "main_commit_date": "2026-10-28T12:06:01Z",
+ "main_message": "Merge pull request #481 from mhvnsnt/feature/terabox-voiceweights-correction-1",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_commit_date": "2026-10-27T12:53:38Z",
+ "gh_pages_index_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "open_pr_count": 12,
+ "open_prs": [
+  {
+   "number": 468,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, rig"
+  },
+  {
+   "number": 465,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)"
+  },
+  {
+   "number": 464,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)"
+  },
+  {
+   "number": 456,
+   "title": "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instance 1 built"
+  },
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "e7c32695",
+   "date": "2026-10-28T12:06:01Z",
+   "msg": "Merge pull request #481 from mhvnsnt/feature/terabox-voiceweights-correction-1"
+  },
+  {
+   "sha": "0a55dc0f",
+   "date": "2026-10-28T12:05:49Z",
+   "msg": "Voice-weights TeraBox staging: dated completion correction (listing-level, 38/38)"
+  },
+  {
+   "sha": "fb4152f0",
+   "date": "2026-10-28T12:01:03Z",
+   "msg": "Merge pull request #480 from mhvnsnt/feature/new-deal-law-1"
+  },
+  {
+   "sha": "98359248",
+   "date": "2026-10-28T12:00:43Z",
+   "msg": "Land THE NEW DEAL as standing law (ORCHESTRATOR) + production log entry"
+  },
+  {
+   "sha": "378588e0",
+   "date": "2026-10-28T11:58:28Z",
+   "msg": "Merge PR #479: THE BAR \u2014 timing standard, Industry Method v1.1, timing checker"
+  }
+ ]
+}
