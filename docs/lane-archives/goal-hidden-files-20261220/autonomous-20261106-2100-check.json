@@ -1,0 +1,38 @@
+{
+ "run": "2026-11-06 21:00 CST",
+ "main_head": "709bdf73c048c5bda93e6ba859336910782f970d",
+ "main_head_msg": "Merge pull request #369 from mhvnsnt/feature/gapfill-s14slice269-20261106",
+ "main_head_date": "2026-11-07T01:52:31Z",
+ "open_prs": [
+  363,
+  312,
+  223,
+  58,
+  57,
+  56,
+  55,
+  54,
+  53,
+  52,
+  51,
+  50,
+  49,
+  48,
+  47
+ ],
+ "open_pr_count": 15,
+ "pages_http": 404,
+ "pages_note": "curl HTTP 404; browser liveness check #36 (14:03 CST) also GitHub Pages 404, 36th straight today",
+ "repo_flags": {
+  "private": false,
+  "fork": false,
+  "has_pages": false
+ },
+ "disk_home_free_gb": 38,
+ "disk_home_used_pct": 75,
+ "tmp_free_mb": 502,
+ "workers_active": 0,
+ "lane_activity_since_2055": "none",
+ "next_step": "v5.3 playtest blocked (no live build); audit-plan coding PR after staging refresh",
+ "pr_batch_started": false
+}

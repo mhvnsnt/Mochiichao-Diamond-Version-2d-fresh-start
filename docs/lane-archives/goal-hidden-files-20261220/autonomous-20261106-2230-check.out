@@ -1,0 +1,24 @@
+MAIN: 709bdf73c048c5bda93e6ba859336910782f970d | Merge pull request #369 from mhvnsnt/feature/gapfill-s14slice269-20261106
+
+gap-fill S14 slice 269: garden outing bundle  | 2026-11-07T01:52:31Z
+REPO private: False fork: False has_pages: False default: main size_kb: 970732
+OPEN PRs: 15 [363, 312, 223, 58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47]
+   363 Register item 62 completion on CLAIMS.md | mergeable_state: None | head: d349e402
+   312 Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05) | mergeable_state: None | head: 708e1e8f
+   223 Day/night per-menu variant table (additive only, no wiring, locked default exempt) | mergeable_state: None | head: bc6a5fb3
+   58 teardown-top10: programme ledger (10 teardown repos + wiring index) | mergeable_state: None | head: 3064b291
+   57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves | mergeable_state: None | head: ea12ce75
+   56 teardown-bw2 T-B4: Habitat List derivation core | mergeable_state: None | head: 0f518cf6
+   55 teardown-fallout: companion affinity fragment (patterns only) | mergeable_state: None | head: 6dfecf3d
+   54 teardown-yakuza PR-Y3: civic help effects table | mergeable_state: None | head: 3353b19f
+   53 teardown-persona5 PR-P1+P3: register types/data + schedules schema | mergeable_state: None | head: 10802004
+   52 teardown-spore T1/T2: part grammar + derivation core | mergeable_state: None | head: c0e0d1a0
+   51 teardown-shadow-of-war N1/N2: rivalry module + trait schema | mergeable_state: None | head: 87d79d64
+   50 teardown-hgss T-H1: follower mood + findState on individual schema | mergeable_state: None | head: a0dabe92
+   49 records: battle-payoff lane records (audit, spec, in-game proof) | mergeable_state: None | head: a199b1d1
+   48 stage: 3D world full-tree snapshot — composition order 2 of 2 | mergeable_state: None | head: 3ac3cf87
+   47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 | mergeable_state: None | head: b9073460
+PAGES: {'status': 404, 'bytes': 9115, 'head': '<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv="Content-type" content="text/html; charset=utf-8">\n    <meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-in'}
+DISK home: usage(total=161043427328, used=118559657984, free=40326754304)
+DISK tmp: usage(total=536870912, used=2859008, free=534011904)
+written /tmp check json
