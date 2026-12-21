@@ -1,0 +1,8 @@
+# [1655] 16:55 run — QUOTA COLLAPSE confirmed ~16:56-16:57 CST (fallback record, home EDQUOT — re-land to hidden_files + daily log after clearance)
+- Home probes: parent-probe-1655.txt CREATE-FAIL "Disk quota exceeded" ~16:56; parent-probe-1655b.txt CREATE-FAIL ~16:57; append to existing parent-probe-1525d.txt APPEND-FAIL (size stayed 38 B, though mtime moved — mtime is UNRELIABLE during EDQUOT, do not use it alone as clearance evidence). Two consecutive FULL-FAIL creates = COLLAPSE CONFIRMED.
+- Clearance ~15:31-15:32 held ~1h24m (~15:32 -> ~16:56). Last verified-good home write remains the 15:31-15:32 clearance (1525d/e FULL-OK). Parallel-parent probe files show mtimes as late as 16:49-16:56, but those are ambiguous per the mtime caveat above.
+- /tmp: 179 files at 16:57 (regrowth since wipe #28 ~15:28-15:30, 193 -> 0). No new wipe at this boundary. Wipe count stays TWENTY-EIGHT.
+- Repo/Pages unchanged: main 76adf22d (2026-11-13T16:43:40Z, Merge PR #427 Regions 3-5 NPC wiring), 12 open PRs [47,48,49,51,52,53,54,55,56,57,58,312], has_pages False, pages API 404, gh-pages branch 404, text fetch HTTP 404. Live-browser liveness check delegated (browser task, read-only) to re-confirm the 404; result pending as handoff.
+- No subagent/worker in flight (active: []). No PR batch started (dispatch is the parallel parents; quota block also bars home writes, so no file work this run).
+- Sync standing 1,156/1,888 = 61.2% (unchanged). Disk 76%/37G free (filesystem fine — this is the home QUOTA, not disk-full).
+- DELIVERED via final message; goal entry + daily-log entry could NOT be appended (home EDQUOT) — re-land this file's substance after clearance.

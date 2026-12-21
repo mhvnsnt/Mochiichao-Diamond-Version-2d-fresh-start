@@ -1,0 +1,184 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "f72b9b3ed3c69ce0c4e34a9019ccaec84da25394"
+ },
+ "open_prs": [
+  {
+   "number": 144,
+   "title": "Fix HORSEPOWER-REPORT \u00a77 stale Lightning/OAuth wording (follow-through sweep)",
+   "head": "sweep/horsepower-report-s7-fix-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "base": "feat/m1-playable-start",
+   "mergeable_state": null
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "grok/show-pipeline-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029",
+   "base": "grok/foundry-accel-2026-10-29",
+   "mergeable_state": null
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  }
+ ],
+ "open_pr_count": 16,
+ "pr_102": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+  "head_sha": "2db7153cf1fe2b6b65a447a845e10575964d6079"
+ },
+ "pr_101": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d"
+ },
+ "pr_140": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+  "head_sha": "42c4e24291ba2e9f29645b87669b9727074d67c8"
+ },
+ "pr_141": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+  "head_sha": "883772e472bad3883578b7e761d7e82cc46492af"
+ },
+ "pr_142": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall",
+  "head_sha": "2dbd3bc37d685079a7c73a9f2e93a34bfd9ffb22"
+ },
+ "pr_143": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+  "head_sha": "4e158eee68495a3e5538e7a67d3d046a82fc8a3a"
+ },
+ "pr_144": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Fix HORSEPOWER-REPORT \u00a77 stale Lightning/OAuth wording (follow-through sweep)",
+  "head_sha": "595ed2035353ee185fa6e2c34086c06bedb0d15a"
+ },
+ "gh_pages": {
+  "status": 200,
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a"
+ },
+ "species_fetch_status": 200,
+ "species_size": 42094,
+ "species_gabu_windows": [
+  "name. Abilities/eggGroups are owed for 47/47 (empty here, not invented). DexText/catchRate/expYield/growthRate present for 12/47; null elsewhere, not invented. Addendum 2026-10-28: Dorowani (147) and Gabu (148) added as the first two of Gen 2 per owner lock, landed from the species-data-system gap-fill drafts (not roster-derived); their base stats

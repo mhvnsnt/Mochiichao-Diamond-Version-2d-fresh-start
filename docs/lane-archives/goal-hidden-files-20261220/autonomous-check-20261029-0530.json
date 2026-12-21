@@ -1,0 +1,127 @@
+{
+ "repo": {
+  "status": 200,
+  "private": true,
+  "fork": false,
+  "default_branch": "main"
+ },
+ "main_branch": {
+  "status": 200,
+  "sha": "93114e0dd7729c7032dc0992b44cad6866d6d745",
+  "protected": false
+ },
+ "recent_commits": {
+  "status": 200,
+  "commits": [
+   [
+    "93114e0dd7729c7032dc0992b44cad6866d6d745",
+    "Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references"
+   ]
+  ]
+ },
+ "open_prs": {
+  "status": 200,
+  "prs": [
+   [
+    101,
+    "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+    "feature/sequence-build-1",
+    "main"
+   ],
+   [
+    100,
+    "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+    "feature/fork-dorowani-frames-restore-20261028",
+    "feature/restore-full-tree-from-orphan-20261028"
+   ],
+   [
+    99,
+    "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+    "feature/restore-full-tree-from-orphan-20261028",
+    "main"
+   ],
+   [
+    12,
+    "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment",
+    "feature/ed-gag-v4-1",
+    "feature/ed-gag-v3-1"
+   ],
+   [
+    11,
+    "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+    "feature/ed-gag-v3-1",
+    "feature/ed-gag-v2-1"
+   ],
+   [
+    10,
+    "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+    "feature/ed-gag-v2-1",
+    "feature/ed-gag-format-1"
+   ]
+  ]
+ },
+ "pr_99": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+  "head_sha": "220850ee589fd8dee5f787369d477e735157d953",
+  "base": "main"
+ },
+ "pr_100": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+  "head_sha": "ba0e84e851dd191252026a0b2def98a7c42050ee",
+  "base": "feature/restore-full-tree-from-orphan-20261028"
+ },
+ "pr_101": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d",
+  "base": "main"
+ },
+ "pr_10": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+  "head_sha": "40122af0f7676e83d4a5ad789578cdb7e4fc4170",
+  "base": "feature/ed-gag-format-1"
+ },
+ "pr_11": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+  "head_sha": "6e365451a8553bb6105009565011bf0f60dabb5e",
+  "base": "feature/ed-gag-v2-1"
+ },
+ "pr_12": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment",
+  "head_sha": "b879416383ffb8c41a6a445b9ec140696609ad7f",
+  "base": "feature/ed-gag-v3-1"
+ },
+ "sprites_on_main": {
+  "status": 404,
+  "count": {
+   "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  }
+ },
+ "free_stack_note": {
+  "status": 200,
+  "size": 23836
+ }
+}

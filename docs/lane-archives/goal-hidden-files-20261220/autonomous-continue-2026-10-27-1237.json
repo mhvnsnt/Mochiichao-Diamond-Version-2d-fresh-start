@@ -1,0 +1,89 @@
+{
+ "main_head": {
+  "sha": "e1eecd70280d7511221f6a61d0cdcf557dc2104c",
+  "msg": "Merge pull request #324 from mhvnsnt/feature/title-creatures-docs-batch-20261027\n\nTitle Creatures lane docs batch (disc-to-repo audit)",
+  "date": "2026-10-27T17:33:21Z"
+ },
+ "main_commits": [
+  {
+   "sha": "e1eecd70280d7511221f6a61d0cdcf557dc2104c",
+   "msg": "Merge pull request #324 from mhvnsnt/feature/title-creatures-docs-batch-20261027",
+   "date": "2026-10-27T17:33:21Z"
+  },
+  {
+   "sha": "977bbb357d89a75004efe0de91d3827c14787672",
+   "msg": "Merge pull request #321 from mhvnsnt/feature/repo-agents-disc-to-repo",
+   "date": "2026-10-27T17:16:16Z"
+  },
+  {
+   "sha": "74e6c8a1721a8d1ca2dd2f7c4f45e6ee9c73076a",
+   "msg": "Docs: record DISC-TO-REPO RULE in repo AGENTS.md (Mars, 2026-10-27) \u2014 Deletions: NONE",
+   "date": "2026-10-27T17:03:22Z"
+  },
+  {
+   "sha": "f5fa59a4136a92baef842228c4987eb49db09f85",
+   "msg": "Merge pull request #319 from mhvnsnt/wiring/learnsets-live",
+   "date": "2026-10-27T16:48:05Z"
+  },
+  {
+   "sha": "749af627c5fc61a9e58f5f793cb3dfc44f3660e2",
+   "msg": "Wiring: JSON level-up learnsets live via engine (47 species)",
+   "date": "2026-10-27T16:44:56Z"
+  }
+ ],
+ "gh_pages": {
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE"
+ },
+ "open_count": 8,
+ "open_prs": [
+  {
+   "n": 325,
+   "title": "Environment tiles step 4: brown dirt PATH, cave stone CAVE",
+   "head": "660e098e",
+   "updated": "2026-10-27T17:38:28Z"
+  },
+  {
+   "n": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+   "head": "c25a2ddd",
+   "updated": "2026-10-27T17:33:44Z"
+  },
+  {
+   "n": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+   "head": "89f219a9",
+   "updated": "2026-10-27T17:26:45Z"
+  },
+  {
+   "n": 320,
+   "title": "Show research: five-series production research layer (docs only)",
+   "head": "2e351b4a",
+   "updated": "2026-10-27T17:34:35Z"
+  },
+  {
+   "n": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "head": "0b3916ef",
+   "updated": "2026-10-27T14:54:06Z"
+  },
+  {
+   "n": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "head": "aa6812a1",
+   "updated": "2026-10-27T16:27:41Z"
+  },
+  {
+   "n": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "head": "069c23cd",
+   "updated": "2026-10-27T04:17:38Z"
+  },
+  {
+   "n": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "head": "fe884233",
+   "updated": "2026-10-27T16:33:11Z"
+  }
+ ]
+}

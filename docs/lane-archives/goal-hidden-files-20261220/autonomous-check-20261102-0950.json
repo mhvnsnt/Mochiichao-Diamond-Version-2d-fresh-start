@@ -1,0 +1,102 @@
+{
+  "repo_private": false,
+  "repo_fork": false,
+  "default_branch": "main",
+  "main": "2e21dfbfcdcd91f146359ed7df74ba6a5a9a5ed1",
+  "main_message": "Merge pull request #184 from mhvnsnt/feature/gapfill-s14slice88-20261102\n\ngap-fill S14 slice 88: garden outing bundle + phase-4 berry plant",
+  "recent_commits": [
+    [
+      "2e21dfb",
+      "2026-11-02T15:30:21Z",
+      "Merge pull request #184 from mhvnsnt/feature/gapfill-s14slice88-20261102\n\ngap-fill S14 slice 88: garden outing bundle + "
+    ],
+    [
+      "40a1c8f",
+      "2026-11-02T15:30:17Z",
+      "gap-fill S14 slice 88: garden-outing-attr-spawn-comp-story-arcs-labour-honor-reg-placem-cells-zone-hab-placem-summ-breed"
+    ],
+    [
+      "293085f",
+      "2026-11-02T15:30:15Z",
+      "gap-fill S14 slice 88: garden-outing-attr-spawn-comp-story-arcs-labour-honor-reg-placem-cells-zone-hab-placem-summ-breed"
+    ],
+    [
+      "def03ba",
+      "2026-11-02T15:02:19Z",
+      "Merge pull request #183 from mhvnsnt/feature/gapfill-s14slice87-20261102\n\ngap-fill S14 slice 87: garden outing bundle + "
+    ]
+  ],
+  "open_prs": [
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ],
+  "open_prs_count": 12,
+  "recently_closed": [
+    [
+      184,
+      "gap-fill S14 slice 88: garden outing bundle + phase-4 berry plant",
+      "2026-11-02T15:30:22Z"
+    ],
+    [
+      183,
+      "gap-fill S14 slice 87: garden outing bundle + phase-4 berry tick",
+      "2026-11-02T15:02:19Z"
+    ],
+    [
+      182,
+      "gap-fill S14 slice 86: garden outing bundle + phase-4 berry stage",
+      "2026-11-02T14:32:50Z"
+    ],
+    [
+      181,
+      "gap-fill S14 slice 85: garden outing bundle + fresh Garden record",
+      "2026-11-02T14:01:20Z"
+    ],
+    [
+      180,
+      "gap-fill S14 slice 84: garden outing bundle + empty placements",
+      "2026-11-02T13:32:39Z"
+    ],
+    [
+      179,
+      "gap-fill S14 slice 83: garden outing bundle + record upgrade",
+      "2026-11-02T13:02:45Z"
+    ],
+    [
+      178,
+      "gap-fill S14 slice 82: garden outing bundle + habitats recompute",
+      "2026-11-02T12:31:18Z"
+    ],
+    [
+      177,
+      "gap-fill S14 slice 81: garden outing bundle + cell removal",
+      "2026-11-02T12:03:13Z"
+    ],
+    [
+      176,
+      "gap-fill S14 slice 80: garden outing bundle + placement",
+      "2026-11-02T11:31:13Z"
+    ],
+    [
+      175,
+      "gap-fill S14 slice 79: garden outing bundle + farm harvest",
+      "2026-11-02T11:09:22Z"
+    ]
+  ],
+  "pages": {
+    "status": null,
+    "html_url": null,
+    "error": 404
+  },
+  "run": "2026-11-02 09:50 CST"
+}

@@ -1,0 +1,143 @@
+{
+  "main": "476a725d807c6acc9156b1bdea2996e068e70226",
+  "main_commit_date": "2026-11-02T21:09:17Z",
+  "main_message": "Merge pull request #195 from mhvnsnt/feature/gapfill-s14slice99-20261102\n\ngap-fill S14 slice 99: garden outing bundle + garden form",
+  "recent_commits": [
+    [
+      "476a725d",
+      "2026-11-02T21:09:17Z",
+      "Merge pull request #195 from mhvnsnt/feature/gapfill-s14slice99-20261102\n\ngap-fill S14 slice 99: garden outing bundle + "
+    ],
+    [
+      "000c6841",
+      "2026-11-02T21:09:12Z",
+      "gap-fill S14 slice 99: gard-out-attr-spn-comp-str-arcs-lab-honor-reg-placem-cells-zone-hab-placem-sum-breed-race-spar-in"
+    ],
+    [
+      "c7c90157",
+      "2026-11-02T21:09:09Z",
+      "gap-fill S14 slice 99: gard-out-attr-spn-comp-str-arcs-lab-honor-reg-placem-cells-zone-hab-placem-sum-breed-race-spar-in"
+    ],
+    [
+      "ca43bc7a",
+      "2026-11-02T20:35:19Z",
+      "Merge pull request #194 from mhvnsnt/feature/gapfill-s14slice98-20261102\n\ngap-fill S14 slice 98: garden outing bundle + "
+    ],
+    [
+      "e5cb4470",
+      "2026-11-02T20:35:11Z",
+      "gap-fill S14 slice 98: gard-out-attr-spn-comp-str-arcs-lab-honor-reg-placem-cells-zone-hab-placem-sum-breed-race-spar-in"
+    ]
+  ],
+  "open_prs": [
+    [
+      58,
+      "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+    ],
+    [
+      57,
+      "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+    ],
+    [
+      56,
+      "teardown-bw2 T-B4: Habitat List derivation core"
+    ],
+    [
+      55,
+      "teardown-fallout: companion affinity fragment (patterns only)"
+    ],
+    [
+      54,
+      "teardown-yakuza PR-Y3: civic help effects table"
+    ],
+    [
+      53,
+      "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+    ],
+    [
+      52,
+      "teardown-spore T1/T2: part grammar + derivation core"
+    ],
+    [
+      51,
+      "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+    ],
+    [
+      50,
+      "teardown-hgss T-H1: follower mood + findState on individual schema"
+    ],
+    [
+      49,
+      "records: battle-payoff lane records (audit, spec, in-game proof)"
+    ],
+    [
+      48,
+      "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+    ],
+    [
+      47,
+      "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+    ]
+  ],
+  "recently_closed": [
+    [
+      195,
+      "gap-fill S14 slice 99: garden outing bundle + garden form",
+      "2026-11-02T21:09:18Z"
+    ],
+    [
+      194,
+      "gap-fill S14 slice 98: garden outing bundle + clamp care",
+      "2026-11-02T20:35:20Z"
+    ],
+    [
+      193,
+      "gap-fill S14 slice 97: garden outing bundle + phase-4 garden self check",
+      "2026-11-02T20:09:00Z"
+    ],
+    [
+      192,
+      "gap-fill S14 slice 96: garden outing bundle + phase-4 berry ready to harvest",
+      "2026-11-02T19:41:58Z"
+    ],
+    [
+      191,
+      "gap-fill S14 slice 95: garden outing bundle + phase-4 berry tick all",
+      "2026-11-02T19:13:15Z"
+    ],
+    [
+      190,
+      "gap-fill S14 slice 94: garden outing bundle + phase-4 companion can rebirth",
+      "2026-11-02T18:32:31Z"
+    ],
+    [
+      189,
+      "gap-fill S14 slice 93: garden outing bundle + phase-4 daycare step tick",
+      "2026-11-02T18:02:27Z"
+    ],
+    [
+      188,
+      "gap-fill S14 slice 92: garden outing bundle + phase-4 companion apply",
+      "2026-11-02T17:31:52Z"
+    ],
+    [
+      187,
+      "gap-fill S14 slice 91: garden outing bundle + phase-4 companion tick",
+      "2026-11-02T17:01:53Z"
+    ],
+    [
+      186,
+      "gap-fill S14 slice 90: garden outing bundle + phase-4 berry harvest",
+      "2026-11-02T16:29:51Z"
+    ]
+  ],
+  "pages_api": {
+    "_http_error": 404
+  },
+  "pages_site": {
+    "status": 404,
+    "bytes": 9115,
+    "head": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'\">\n    <title>Site not found &middot; GitHub Pages</title>\n "
+  },
+  "run": "2026-11-02 15:15 CST"
+}

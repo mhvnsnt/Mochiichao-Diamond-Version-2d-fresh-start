@@ -1,0 +1,108 @@
+{
+  "repo_private": false,
+  "repo_fork": false,
+  "default_branch": "main",
+  "main": "c41ee5c28c00355e9e7aac3d3ed78e5881756845",
+  "main_commit_date": "2026-11-02T17:31:52Z",
+  "main_message": "Merge pull request #188 from mhvnsnt/feature/gapfill-s14slice92-20261102\n\ngap-fill S14 slice 92: garden outing bundle + phase-4 companion apply",
+  "recent_commits": [
+    [
+      "c41ee5c2",
+      "2026-11-02T17:31:52Z",
+      "Merge pull request #188 from mhvnsnt/feature/gapfill-s14slice92-20261102\n\ngap-fill S14 slice 92: garden outing bundle + "
+    ],
+    [
+      "ed257d42",
+      "2026-11-02T17:31:47Z",
+      "gap-fill S14 slice 92: gard-out-attr-spawn-comp-story-arcs-lab-honor-reg-placem-cells-zone-hab-placem-summ-breed-race-sp"
+    ],
+    [
+      "beebddb5",
+      "2026-11-02T17:31:45Z",
+      "gap-fill S14 slice 92: gard-out-attr-spawn-comp-story-arcs-lab-honor-reg-placem-cells-zone-hab-placem-summ-breed-race-sp"
+    ],
+    [
+      "45f18d29",
+      "2026-11-02T17:01:52Z",
+      "Merge pull request #187 from mhvnsnt/feature/gapfill-s14slice91-20261102\n\ngap-fill S14 slice 91: garden outing bundle + "
+    ],
+    [
+      "9636d8a5",
+      "2026-11-02T17:01:48Z",
+      "gap-fill S14 slice 91: gard-out-attr-spawn-comp-story-arcs-lab-honor-reg-placem-cells-zone-hab-placem-summ-breed-race-sp"
+    ]
+  ],
+  "open_prs": [
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ],
+  "open_prs_count": 12,
+  "recently_closed": [
+    [
+      188,
+      "gap-fill S14 slice 92: garden outing bundle + phase-4 companion apply",
+      "2026-11-02T17:31:52Z"
+    ],
+    [
+      187,
+      "gap-fill S14 slice 91: garden outing bundle + phase-4 companion tick",
+      "2026-11-02T17:01:53Z"
+    ],
+    [
+      186,
+      "gap-fill S14 slice 90: garden outing bundle + phase-4 berry harvest",
+      "2026-11-02T16:29:51Z"
+    ],
+    [
+      185,
+      "gap-fill S14 slice 89: garden outing bundle + phase-4 berry water",
+      "2026-11-02T16:01:15Z"
+    ],
+    [
+      184,
+      "gap-fill S14 slice 88: garden outing bundle + phase-4 berry plant",
+      "2026-11-02T15:30:22Z"
+    ],
+    [
+      183,
+      "gap-fill S14 slice 87: garden outing bundle + phase-4 berry tick",
+      "2026-11-02T15:02:19Z"
+    ],
+    [
+      182,
+      "gap-fill S14 slice 86: garden outing bundle + phase-4 berry stage",
+      "2026-11-02T14:32:50Z"
+    ],
+    [
+      181,
+      "gap-fill S14 slice 85: garden outing bundle + fresh Garden record",
+      "2026-11-02T14:01:20Z"
+    ],
+    [
+      180,
+      "gap-fill S14 slice 84: garden outing bundle + empty placements",
+      "2026-11-02T13:32:39Z"
+    ],
+    [
+      179,
+      "gap-fill S14 slice 83: garden outing bundle + record upgrade",
+      "2026-11-02T13:02:45Z"
+    ]
+  ],
+  "run": "2026-11-02 11:50 CST",
+  "pages": {
+    "status": null,
+    "html_url": null,
+    "error": 404
+  }
+}

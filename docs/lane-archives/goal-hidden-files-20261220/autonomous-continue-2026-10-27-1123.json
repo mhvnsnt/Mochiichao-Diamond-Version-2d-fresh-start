@@ -1,0 +1,71 @@
+{
+ "main_head": {
+  "sha": "26e38823680650ba33873f442a6c0949ac9b1df1",
+  "msg": "Merge pull request #318 from mhvnsnt/push-everything/title-work-20261027\n\nDocs: true-elements decision record 2026-10-26 (docs only, no wiring)",
+  "date": "2026-10-27T16:39:30Z"
+ },
+ "main_commits": [
+  {
+   "sha": "26e38823680650ba33873f442a6c0949ac9b1df1",
+   "msg": "Merge pull request #318 from mhvnsnt/push-everything/title-work-20261027",
+   "date": "2026-10-27T16:39:30Z"
+  },
+  {
+   "sha": "5f0ed2cbd0c357f26bcc828ece37032cbff440b7",
+   "msg": "Merge pull request #317 from mhvnsnt/push-everything/work-clones-20261027",
+   "date": "2026-10-27T16:39:14Z"
+  },
+  {
+   "sha": "f6159059d1fd64251da8c003116bd00a5abf2890",
+   "msg": "docs: true-elements decision record true-elements-wiring-note-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:39:11Z"
+  },
+  {
+   "sha": "e3a420accffc2e8143eff98b32beca80c24816b9",
+   "msg": "docs: true-elements decision record true-elements-side-by-side-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:39:07Z"
+  },
+  {
+   "sha": "09ab89a8dae40c82e542bc2c2ded9d4fc4c183e9",
+   "msg": "docs: true-elements decision record true-elements-matchup-chart-20261026.md (docs only, no game change)",
+   "date": "2026-10-27T16:39:03Z"
+  }
+ ],
+ "gh_pages": {
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE"
+ },
+ "open_count": 5,
+ "open_prs": [
+  {
+   "n": 319,
+   "title": "Wiring: JSON level-up learnsets live via engine (47 species)",
+   "head": "749af627",
+   "updated": "2026-10-27T16:46:10Z"
+  },
+  {
+   "n": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "head": "0b3916ef",
+   "updated": "2026-10-27T14:54:06Z"
+  },
+  {
+   "n": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "head": "aa6812a1",
+   "updated": "2026-10-27T16:27:41Z"
+  },
+  {
+   "n": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "head": "069c23cd",
+   "updated": "2026-10-27T04:17:38Z"
+  },
+  {
+   "n": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "head": "fe884233",
+   "updated": "2026-10-27T16:33:11Z"
+  }
+ ]
+}

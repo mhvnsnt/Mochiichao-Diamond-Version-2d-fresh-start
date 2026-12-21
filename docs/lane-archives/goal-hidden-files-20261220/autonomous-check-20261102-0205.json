@@ -1,0 +1,53 @@
+{
+ "main": "1b99b87819458e0e4f0b702b6b5e0f39b34a4200",
+ "main_commit_date": "2026-11-02T07:36:39Z",
+ "repo_private": false,
+ "repo_fork": false,
+ "recent_commits": [
+  [
+   "1b99b87819458e0e4f0b702b6b5e0f39b34a4200",
+   "2026-11-02T07:36:39Z",
+   "Merge pull request #168 from mhvnsnt/feature/gapfill-s14slice72-20261102\n\ngap-fill S14 slice 72: garden outing bundle + "
+  ],
+  [
+   "949f9a1cf16c133db32efb573a00dca5d1655685",
+   "2026-11-02T07:36:35Z",
+   "gap-fill S14 slice 72: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+  ],
+  [
+   "0f5fea5a8a846d99c525b7b238a579b7bb2cd49e",
+   "2026-11-02T07:36:33Z",
+   "gap-fill S14 slice 72: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+  ],
+  [
+   "beb8eafab7f6161f359ee425846de7c236e5a0ae",
+   "2026-11-02T07:06:29Z",
+   "Merge pull request #167 from mhvnsnt/feature/gapfill-s14slice71-20261102\n\ngap-fill S14 slice 71: garden outing bundle + "
+  ],
+  [
+   "5e6869e2df65bb3e10f0bf1436ecbf3637dec234",
+   "2026-11-02T07:06:25Z",
+   "gap-fill S14 slice 71: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+  ]
+ ],
+ "open_prs": [
+  58,
+  57,
+  56,
+  55,
+  54,
+  53,
+  52,
+  51,
+  50,
+  49,
+  48,
+  47
+ ],
+ "run": "2026-11-02 02:05 CST",
+ "batch_started": false,
+ "subagents_in_flight": 0,
+ "open_prs_count": 12,
+ "pages": "404 Site not found (browser.open + live-browser read-only check 02:06 CST, no JS bundle visible)",
+ "next_step": "v5.3 Pages playtest (blocked on Pages absence), then audit-plan coding PR"
+}

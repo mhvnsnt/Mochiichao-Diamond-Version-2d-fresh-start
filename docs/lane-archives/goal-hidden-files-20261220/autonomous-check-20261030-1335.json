@@ -1,0 +1,31 @@
+{
+ "main": "a6b79abf7f5c4dab2a15d2dcc89362e8e079c5ba",
+ "tree_entries": 21553,
+ "sprites": 177,
+ "open_prs": [
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  ],
+  [
+   6,
+   "M1: playable start (Mochiichao)"
+  ],
+  [
+   3,
+   "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild"
+  ],
+  [
+   1,
+   "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix"
+  ]
+ ],
+ "repo_private": false,
+ "repo_fork": false,
+ "pages_status": {
+  "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+ },
+ "gh_pages_branch": {
+  "error": "{\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}"
+ }
+}

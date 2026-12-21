@@ -1,0 +1,204 @@
+{
+  "main_commits": [
+    {
+      "sha": "28cbcdcd36e6a70a5fec38d74866d5a968bb770d",
+      "msg": "Merge pull request #303 from mhvnsnt/push-everything/mirror-fix-20261027",
+      "date": "2026-10-27T15:23:56Z"
+    },
+    {
+      "sha": "78ba8470b71c7dfed32f9936f7575e8c1074248e",
+      "msg": "mirror-fix: sync strikechamp_unsuited_full.manifest.locked.json to PR #291 values",
+      "date": "2026-10-27T15:23:36Z"
+    },
+    {
+      "sha": "0857e50b743fd2a1f74b03fae4cdd6ae38b1b965",
+      "msg": "mirror-fix: sync dorowani.hurt.json to PR #291 values",
+      "date": "2026-10-27T15:23:32Z"
+    },
+    {
+      "sha": "359dbe1dc5e7e7a7e9bd06ea1156b6b96fa6acc4",
+      "msg": "Group 9 remainder: research-sweep specs/docs (2026-10-26) (#298)",
+      "date": "2026-10-27T15:09:25Z"
+    },
+    {
+      "sha": "53b98cd399ae0cecdeb10b5e4356a990c34093b8",
+      "msg": "Trainer teams data (#297)",
+      "date": "2026-10-27T14:59:13Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 15,
+  "open_prs": [
+    {
+      "n": 302,
+      "title": "UI Art disc archive: lane specs, renders, proofs (additive only, 0 deletions)",
+      "head": "deb737a3",
+      "updated": "2026-10-27T15:21:17Z"
+    },
+    {
+      "n": 301,
+      "title": "Title lane archive batch1: disc originals preserved (additions only)",
+      "head": "a0342d20",
+      "updated": "2026-10-27T15:19:44Z"
+    },
+    {
+      "n": 300,
+      "title": "UI-art docs ship 2026-10-27: fonts/intro/skins/recount reports (docs only, additions only)",
+      "head": "50c88f68",
+      "updated": "2026-10-27T15:15:21Z"
+    },
+    {
+      "n": 299,
+      "title": "Human staged ship 2026-10-27: three-quarter x3, Player A portrait, Falk/Luigi docs, dialogue show sheets (additions only, no wiring)",
+      "head": "4b11c5f6",
+      "updated": "2026-10-27T15:14:17Z"
+    },
+    {
+      "n": 296,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-27T14:54:06Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "3bae2630",
+      "updated": "2026-10-27T11:32:19Z"
+    },
+    {
+      "n": 261,
+      "title": "UI Art: cloud exact-target + emblem slow speed + field + logo hearts",
+      "head": "510bb3bc",
+      "updated": "2026-10-27T14:52:11Z"
+    },
+    {
+      "n": 260,
+      "title": "UI Art: Menu Editor \u2014 edit everything from inside the game (live preview, templates, pause + Mochioteka)",
+      "head": "63d3be8d",
+      "updated": "2026-10-27T04:47:31Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 215,
+      "title": "Section O: logo orbit fix + side stars + stale comment (new dated logo asset, old asset untouched)",
+      "head": "c493e22a",
+      "updated": "2026-10-26T22:00:51Z"
+    },
+    {
+      "n": 212,
+      "title": "UI Art: day/night menu variants wiring (stacks on #153, DO NOT merge to main)",
+      "head": "123c3824",
+      "updated": "2026-10-27T14:52:24Z"
+    },
+    {
+      "n": 199,
+      "title": "UI Art: title-screen presets selectable \u2014 wiring only, stacks on #157",
+      "head": "9b8fad07",
+      "updated": "2026-10-27T14:52:17Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "48a3a9be",
+      "updated": "2026-10-26T19:13:42Z"
+    },
+    {
+      "n": 167,
+      "title": "UI Art: Persona-mode dialogue presentation, Tier 1 only (presentation only, opt-in)",
+      "head": "642ca8e5",
+      "updated": "2026-10-26T16:18:29Z"
+    },
+    {
+      "n": 92,
+      "title": "Pull-everything-then-swap rule (Mars standing rule, 2026-10-25)",
+      "head": "c770a83d",
+      "updated": "2026-10-26T04:57:22Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 303,
+      "title": "Mirror fix: sync dorowani hurt + strikechamp_unsuited_full manifest to PR #291 values",
+      "merged": "2026-10-27T15:23:57Z",
+      "state": "closed"
+    },
+    {
+      "n": 298,
+      "title": "Group 9 remainder: research-sweep specs/docs (2026-10-26)",
+      "merged": "2026-10-27T15:09:26Z",
+      "state": "closed"
+    },
+    {
+      "n": 297,
+      "title": "Trainer teams data: all 265 rows",
+      "merged": "2026-10-27T14:59:14Z",
+      "state": "closed"
+    },
+    {
+      "n": 214,
+      "title": "Formula symbols v2 + logo emblems (Mars: stop cheating, follow the formula)",
+      "merged": "2026-10-27T14:51:18Z",
+      "state": "closed"
+    },
+    {
+      "n": 206,
+      "title": "UI Art: panel text exact \u2014 left margins, measured sizes, derived spacing",
+      "merged": "2026-10-27T14:51:08Z",
+      "state": "closed"
+    },
+    {
+      "n": 233,
+      "title": "Cloud shape fix: calibrated frame lands original puffy cloud on locked box (transform only)",
+      "merged": "2026-10-27T14:50:22Z",
+      "state": "closed"
+    },
+    {
+      "n": 155,
+      "title": "Creator Phase 2: video export + open-source asset wiring for intro/start creators",
+      "merged": "2026-10-27T14:50:11Z",
+      "state": "closed"
+    },
+    {
+      "n": 249,
+      "title": "Phase 4: every other system + workspace mods (additions only, not merged)",
+      "merged": "2026-10-27T14:49:50Z",
+      "state": "closed"
+    },
+    {
+      "n": 96,
+      "title": "Add music system + 35-45-track soundtrack plan (plan section 5)",
+      "merged": "2026-10-27T14:49:39Z",
+      "state": "closed"
+    },
+    {
+      "n": 98,
+      "title": "Data-driven JSON core: species/moves/learnsets/evolutions/trainers/encounters + schemas (additions only)",
+      "merged": "2026-10-27T14:49:28Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

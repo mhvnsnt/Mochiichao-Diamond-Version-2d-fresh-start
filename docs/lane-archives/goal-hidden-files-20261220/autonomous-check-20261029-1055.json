@@ -1,0 +1,103 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf"
+ },
+ "open_prs": [
+  {
+   "number": 101,
+   "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+   "head": "feature/sequence-build-1",
+   "base": "main"
+  },
+  {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "feature/ed-gag-v4-1",
+   "base": "feature/ed-gag-v3-1"
+  },
+  {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "feature/ed-gag-v3-1",
+   "base": "feature/ed-gag-v2-1"
+  },
+  {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "feature/ed-gag-v2-1",
+   "base": "feature/ed-gag-format-1"
+  }
+ ],
+ "open_pr_count": 4,
+ "main_tree_total": 26243,
+ "main_tree_truncated": false,
+ "staged_count": 59,
+ "staged_present_on_main": [
+  "sprite-art/CANON-DRAFT-LIKENESSES.md",
+  "sprite-art/MARS-WORD-DOSSIER-20261027.md",
+  "sprite-art/game-ready/gabu/gabu.manifest.locked.json",
+  "sprite-art/animation/expanded-scope/pivot-2d-20261026/pivot-2d-20261026-manifest.json",
+  "sprite-art/animation/expanded-scope/pivot-2d-20261026/REPLACEMENT-MAPPING-2026-10-26.md",
+  "sprite-art/animation/treatments/creatureCries.js",
+  "sprite-art/animation/treatments/STEP4-VFX-SOUND-HOOKUP.md",
+  "sprite-art/animation/idle/IDLE-TIMING-RECONCILIATION.md",
+  "sprite-art/animation/idle/gabu/gabu.idle.timing-20261026.json",
+  "sprite-art/overworld/CHECKPOINT-STEP3-CONTINUATION.md"
+ ],
+ "staged_absent_from_main": [
+  "sprite-art/NEXT-STEPS-AUDIT.md",
+  "sprite-art/NEXT-STEPS-QA.md",
+  "sprite-art/GAME-INTEGRATION-ART-GAP.md",
+  "sprite-art/GAME-INTEGRATION-BUILD-QUEUE.md",
+  "sprite-art/PRODUCER-NEXT-STEPS.md",
+  "sprite-art/SPRITE-LANE-100-PERCENT-CHECKLIST.md",
+  "sprite-art/TITLE-SEQUENCE-ART-SPEC.md",
+  "sprite-art/TITLE-RECONCILIATION.md",
+  "sprite-art/CHECKPOINT-COORDINATOR.md",
+  "sprite-art/CHECKPOINT-IDLE-RECONCILIATION.md",
+  "sprite-art/CHECKPOINT-ATLAS-RECONCILIATION.md",
+  "sprite-art/CHECKPOINT-PHASE-A.md",
+  "sprite-art/ATLAS-RECONCILIATION-REPORT.md",
+  "sprite-art/sprite-art-lane-log.md",
+  "sprite-art/gabu/gabu_manifest.json",
+  "sprite-art/atlases/gabu/gabu.manifest.json",
+  "sprite-art/atlases/gabu/gabu.manifest-clean.json",
+  "sprite-art/atlases/gabu/gabu.manifest.locked.json",
+  "sprite-art/atlases/_tools/batch_run.py",
+  "sprite-art/game-ready-canonical/gabu/gabu.manifest.locked.json",
+  "sprite-art/animation/expanded-scope/walk-gate-black2-20261026/build_walk_gate_sheet_20261026.py",
+  "sprite-art/animation/expanded-scope/mochiodex-20261026/build_manifest.py",
+  "sprite-art/animation/expanded-scope/mochiodex-20261026/dexEntryMedia-20261026.json",
+  "sprite-art/animation/expanded-scope/mochiodex-20261026/DexView-mochiodex-staged-20261026.tsx",
+  "sprite-art/animation/idle/_audit_idle_reconciliation.py",
+  "sprite-art/animation/idle/gabu/gabu.idle.reconciled-20261025.json",
+  "sprite-art/title/starter-presentation-composition-v1.md",
+  "sprite-art/title/starter-descriptor-wording-s2-v1.md",
+  "sprite-art/_recon-scratch/main_manifests_summary.txt",
+  "sprite-art/_recon-scratch/per_set_table.json",
+  "sprite-art/_recon-scratch/write_report.py",
+  "sprites-bake/sheets/gabu/gabu.manifest.json",
+  "sprites-bake/sheets-v2/gabu/gabu.manifest-v2.json",
+  "sprites-bake/rigged/RIG-FIX-RESEARCH.md",
+  "sprites-bake/rigged/gabu/gabu_rig_manifest.json",
+  "sprites-bake/rigged/unirig-prep/kaggle_unirig_dorowani_gabu.py",
+  "sprites-bake/rigged/unirig-prep/RUNBOOK.md",
+  "sprites-bake/rigged/unirig-prep/launch-ready/kaggle_unirig_dorowani_gabu.py",
+  "sprites-bake/rigged/unirig-prep/launch-ready/upload-manifest.json",
+  "sprites-bake/rigged/unirig-prep/launch-ready/README-LAUNCH.md",
+  "sprites-bake/rigged/unirig-prep/launch-ready/unirig_dorowani_gabu.ipynb",
+  "sprites-bake/rigged/unirig-prep/revised-pins/kaggle_unirig_dorowani_gabu.py",
+  "sprites-bake/rigged/unirig-prep/revised-pins/unirig_dorowani_gabu.ipynb",
+  "sprites-bake/rigged/v2-work/REPAIR-DESIGN.md",
+  "sprites-bake/sheets-rigged/STRIP-EYECHECK-2026-10-27-0146-CDT.md",
+  "sprites-bake/sheets-2d-20261027/SOURCE-LABEL-2D.md",
+  "sprites-bake/sheets-2d-20261027/SOURCE-MAPPING-20261027.md",
+  "sprites-bake/sheets-2d-20261027/SUPERSEDED-DO-NOT-USE.md",
+  "sprites-bake/sheets-2d-20261027/build_sheets_2d.py"
+ ],
+ "present_count": 10,
+ "absent_count": 49,
+ "main_has_sprite_art_prefix": 11625,
+ "main_has_sprites_bake_prefix": 57
+}

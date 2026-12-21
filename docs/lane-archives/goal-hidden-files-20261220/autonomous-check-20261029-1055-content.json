@@ -1,0 +1,101 @@
+{
+ "sprite-art/CANON-DRAFT-LIKENESSES.md": {
+  "sha": "cef58bd5d5d2abac843af72dc76e117ef1f36ded",
+  "size": 15052,
+  "wb148": 1,
+  "wb150": 0,
+  "gabu148_lines": [
+   "Dorowani #147, Gabu #148, Mochii #001, Razorgater #004, Tyrage #007,"
+  ],
+  "gabu150_lines": []
+ },
+ "sprite-art/MARS-WORD-DOSSIER-20261027.md": {
+  "sha": "e6c32f9999091138199487a2e29d3b2653f3d0fc",
+  "size": 33661,
+  "wb148": 4,
+  "wb150": 3,
+  "gabu148_lines": [
+   "## 20. Dorowani (#147) + Gabu (#148) base stats / elements / evolutions"
+  ],
+  "gabu150_lines": []
+ },
+ "sprite-art/game-ready/gabu/gabu.manifest.locked.json": {
+  "sha": "5233491f4a0d7cec14305c9c74f972782afea905",
+  "size": 6177,
+  "wb148": 1,
+  "wb150": 0,
+  "gabu148_lines": [],
+  "gabu150_lines": []
+ },
+ "sprite-art/animation/expanded-scope/pivot-2d-20261026/pivot-2d-20261026-manifest.json": {
+  "sha": "353137db1e02ea3c63e005a11f9816ed111d543e",
+  "size": 7358,
+  "wb148": 1,
+  "wb150": 0,
+  "gabu148_lines": [],
+  "gabu150_lines": []
+ },
+ "sprite-art/animation/expanded-scope/pivot-2d-20261026/REPLACEMENT-MAPPING-2026-10-26.md": {
+  "sha": "98e77c8f2e11d6d5642fd77ecc5a393d926f9601",
+  "size": 8901,
+  "wb148": 8,
+  "wb150": 0,
+  "gabu148_lines": [
+   "Mars order 2026-10-26 ~12:53 CDT: Dorowani (#147) + Gabu (#148) 3D rig sprites",
+   "for dorowani/gabu/147/148 + rigged/glb/Tripo finds:",
+   "| 7 | `src/lib/spriteSheets.ts` imports + `SHEET_DEFS['147'/'148']` (sheetUrl, frames front 0 / back 64 / side 128, cellSize 64) | points at bake sheets | repoi"
+  ],
+  "gabu150_lines": []
+ },
+ "sprite-art/animation/treatments/creatureCries.js": {
+  "sha": "051e3de763df70e6a4f662c95ae570d6394ff017",
+  "size": 16939,
+  "wb148": 1,
+  "wb150": 0,
+  "gabu148_lines": [
+   "gabu: Object.freeze({ set: 'gabu', creatureId: '148', rosterElement: '\u2014', idleClass: 'grounded_standard', waveform: 'sawtooth', baseHz: 371, contour: Object.fre"
+  ],
+  "gabu150_lines": []
+ },
+ "sprite-art/animation/treatments/STEP4-VFX-SOUND-HOOKUP.md": {
+  "sha": "9d00b5a49c44a55dcf630ae0d89a82ffd25af9cf",
+  "size": 4602,
+  "wb148": 1,
+  "wb150": 0,
+  "gabu148_lines": [
+   "Dorowani (147) and Gabu (148) have no roster entry yet; their roster element"
+  ],
+  "gabu150_lines": []
+ },
+ "sprite-art/animation/idle/IDLE-TIMING-RECONCILIATION.md": {
+  "sha": "06b6d6616ef8eb4466dbdeadf8b670bd08d80c3d",
+  "size": 39434,
+  "wb148": 5,
+  "wb150": 0,
+  "gabu148_lines": [
+   "| 148 | gabu | grounded_standard | 2400 | 2400 | 700,500,700,500 | Calm baseline, grounded rows. Rig note as dorowani | verified |",
+   "| 148 | gabu | grounded_standard | 700,500,700,500 | 2400 | +0 | keep | \u2014 (keep current) |",
+   "- **148 gabu** (grounded_standard, 2400ms, delta +0ms) \u2014 KEEP: Grounded bob -2px + breath; 2400ms = calm baseline, inside grounded rows. Rig-idle-clip note as d"
+  ],
+  "gabu150_lines": []
+ },
+ "sprite-art/animation/idle/gabu/gabu.idle.timing-20261026.json": {
+  "sha": "c194a9928063ffc8b1b200890932a18476e7e462",
+  "size": 1740,
+  "wb148": 1,
+  "wb150": 0,
+  "gabu148_lines": [],
+  "gabu150_lines": []
+ },
+ "sprite-art/overworld/CHECKPOINT-STEP3-CONTINUATION.md": {
+  "sha": "d68ac9976dfee03ed201dfabfee55d07b3736865",
+  "size": 19341,
+  "wb148": 2,
+  "wb150": 0,
+  "gabu148_lines": [
+   "| gabu | #148 | redrawn-18 | 8 | loop-complete |",
+   "- BQ1c single-frame top-ups, 4/4 = 100% covered (loop-complete definition): Terrapod #037 (8 new-v1), Sproutle #038 (down top-up 2 new-v1; up already exactly 2 "
+  ],
+  "gabu150_lines": []
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "main_sha": "ef92271a4d4f0623ef0c651f68529e9c771c24a2",
+ "main_commit_date": "2026-10-28T03:59:54Z",
+ "main_message": "List 28 systems (267\u2013276): stealing, morale, reputation \u2014 landed + wired, both lanes (#453)",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_commit_date": "2026-10-27T12:53:38Z",
+ "gh_pages_index_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "open_pr_count": 15,
+ "open_prs": [
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record"
+  },
+  {
+   "number": 406,
+   "title": "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  },
+  {
+   "number": 337,
+   "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U"
+  },
+  {
+   "number": 335,
+   "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  },
+  {
+   "number": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 ro"
+  },
+  {
+   "number": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  },
+  {
+   "number": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  },
+  {
+   "number": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "ef92271a",
+   "date": "2026-10-28T03:59:54Z",
+   "msg": "List 28 systems (267\u2013276): stealing, morale, reputation \u2014 landed + wired, both lanes (#453)"
+  },
+  {
+   "sha": "66a7e71e",
+   "date": "2026-10-28T03:59:23Z",
+   "msg": "List 28 fix: #82 note stacks on List 27's note (re-based on current main; the first commit's base predated PR #452's app"
+  },
+  {
+   "sha": "b9954931",
+   "date": "2026-10-28T03:58:14Z",
+   "msg": "List 28 systems (267-276): stealing, morale, reputation \u2014 landed + wired both lanes"
+  },
+  {
+   "sha": "4dab7df8",
+   "date": "2026-10-28T03:52:15Z",
+   "msg": "List 27 systems (257\u2013266): bloom, growth, garden joins \u2014 landed + wired (#452)"
+  },
+  {
+   "sha": "a774aacb",
+   "date": "2026-10-28T03:51:25Z",
+   "msg": "List 27 systems (257-266): bloom, growth, garden joins \u2014 landed + wired"
+  }
+ ]
+}

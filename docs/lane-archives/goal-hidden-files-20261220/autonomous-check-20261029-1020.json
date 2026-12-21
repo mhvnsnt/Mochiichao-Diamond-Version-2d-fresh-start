@@ -1,0 +1,117 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "93114e0dd7729c7032dc0992b44cad6866d6d745",
+  "protected": false
+ },
+ "open_prs": [
+  {
+   "number": 101,
+   "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+   "state": "open",
+   "head": "feature/sequence-build-1",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 100,
+   "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+   "state": "open",
+   "head": "feature/fork-dorowani-frames-restore-20261028",
+   "base": "feature/restore-full-tree-from-orphan-20261028",
+   "mergeable_state": null
+  },
+  {
+   "number": 99,
+   "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+   "state": "open",
+   "head": "feature/restore-full-tree-from-orphan-20261028",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "state": "open",
+   "head": "feature/ed-gag-v4-1",
+   "base": "feature/ed-gag-v3-1",
+   "mergeable_state": null
+  },
+  {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "state": "open",
+   "head": "feature/ed-gag-v3-1",
+   "base": "feature/ed-gag-v2-1",
+   "mergeable_state": null
+  },
+  {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "state": "open",
+   "head": "feature/ed-gag-v2-1",
+   "base": "feature/ed-gag-format-1",
+   "mergeable_state": null
+  }
+ ],
+ "open_pr_count": 6,
+ "pr_101": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "merge_commit_sha": "be26987ff635f743be07700a2380bed8089cec4b",
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d"
+ },
+ "pr_99": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "merge_commit_sha": "074239721d0c0dd2ceaad755d165a5cbd706bd93",
+  "mergeable_state": "unstable",
+  "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+  "head_sha": "220850ee589fd8dee5f787369d477e735157d953"
+ },
+ "pr_100": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "merge_commit_sha": "2b4e9c440151fcff72c4274e76dc1e28709c212c",
+  "mergeable_state": "unstable",
+  "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+  "head_sha": "ba0e84e851dd191252026a0b2def98a7c42050ee"
+ },
+ "pr_76": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "08b3b9415db15b46392a3e39acf6873d4a9734b5",
+  "mergeable_state": "unknown",
+  "title": "Gabu dex 148 \u2192 150 \u2014 owner canonical ruling 2026-10-28 (Dorowani stays 147; 148/149 vacant)",
+  "head_sha": "ba39485ed5193b3c33a3f40dae450ec41d67d99d"
+ },
+ "pr_74": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "84011c1ff7b631722be477fd09279257024f55e6",
+  "mergeable_state": "unknown",
+  "title": "Species core: Dorowani (147) + Gabu (148) - first two of Gen 2 (owner lock 2026-10-28)",
+  "head_sha": "3e4ca46118063477d3da24072f9f26fdc1b59773"
+ },
+ "pr_20": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "4f34bd4942dfa59d58112f09bed0c5260b1f40ca",
+  "mergeable_state": "unknown",
+  "title": "Disc-to-repo batch 1: icons (megalochrome, shellguard) + megalochrome ripple VFX",
+  "head_sha": "3ec4629dfd126ecf00b99abd85c7667cee8d5c7c"
+ },
+ "main_tree": {
+  "total_entries": 2,
+  "truncated": false,
+  "sprite_files": 0
+ }
+}

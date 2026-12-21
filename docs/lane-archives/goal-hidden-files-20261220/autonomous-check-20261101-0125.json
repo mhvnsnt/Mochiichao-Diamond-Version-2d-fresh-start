@@ -1,0 +1,89 @@
+{
+ "main": "49b35a2310791050fd7efdc6e66c038d4030be7e",
+ "open_prs": [
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  ]
+ ],
+ "recent_closed": [
+  [
+   120,
+   "2026-11-01T07:24:02Z",
+   "gap-fill S14 slice 24: B3 2.2 Garden arrival read"
+  ],
+  [
+   119,
+   "2026-11-01T06:00:29Z",
+   "gap-fill S14 slice 23: B3 2.2 journey teacher read"
+  ],
+  [
+   118,
+   "2026-11-01T05:31:44Z",
+   "gap-fill S14 slice 22: B3 2.6 per-creature bond summary read"
+  ],
+  [
+   117,
+   "2026-11-01T05:02:04Z",
+   "gap-fill S14 slice 21: B3 2.5 resident-arc read"
+  ],
+  [
+   116,
+   "2026-11-01T04:32:49Z",
+   "gap-fill S14 slice 20: B3 \u00a72.5 story-beat composition read"
+  ]
+ ],
+ "repo_private": false,
+ "repo_fork": false,
+ "has_pages": false,
+ "pages_status": {
+  "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+ },
+ "gh_pages_branch": {
+  "error": "{\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}"
+ }
+}

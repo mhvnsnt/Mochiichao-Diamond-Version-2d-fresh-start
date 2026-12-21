@@ -1,0 +1,144 @@
+{
+  "main": "23f31934de426c5f6c423fb918daf68b01bc8176",
+  "main_commit_date": "2026-11-03T01:26:16Z",
+  "main_message": "Merge pull request #201 from mhvnsnt/feature/gapfill-s14slice105-20261102\n\ngap-fill S14 slice 105: garden outing bundle + ring capture chance",
+  "recent_commits": [
+    [
+      "23f31934",
+      "2026-11-03T01:26:16Z",
+      "Merge pull request #201 from mhvnsnt/feature/gapfill-s14slice105-20261102\n\ngap-fill S14 slice 105: garden outing bundle "
+    ],
+    [
+      "5db22a9f",
+      "2026-11-03T01:26:10Z",
+      "gap-fill S14 slice 105: gard-out-attr-spn-comp-str-arcs-lab-honor-reg-placem-cls-zone-hab-placem-sum-breed-race-spar-inh"
+    ],
+    [
+      "1728b395",
+      "2026-11-03T01:26:07Z",
+      "gap-fill S14 slice 105: gard-out-attr-spn-comp-str-arcs-lab-honor-reg-placem-cls-zone-hab-placem-sum-breed-race-spar-inh"
+    ],
+    [
+      "d9ac3e7b",
+      "2026-11-03T01:00:20Z",
+      "Merge pull request #200 from mhvnsnt/feature/gapfill-s14slice104-20261102\n\ngap-fill S14 slice 104: garden outing bundle "
+    ],
+    [
+      "52798e07",
+      "2026-11-03T01:00:15Z",
+      "gap-fill S14 slice 104: gard-out-attr-spn-comp-str-arcs-lab-honor-reg-placem-cls-zone-hab-placem-sum-breed-race-spar-inh"
+    ]
+  ],
+  "open_prs": [
+    [
+      58,
+      "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+    ],
+    [
+      57,
+      "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+    ],
+    [
+      56,
+      "teardown-bw2 T-B4: Habitat List derivation core"
+    ],
+    [
+      55,
+      "teardown-fallout: companion affinity fragment (patterns only)"
+    ],
+    [
+      54,
+      "teardown-yakuza PR-Y3: civic help effects table"
+    ],
+    [
+      53,
+      "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+    ],
+    [
+      52,
+      "teardown-spore T1/T2: part grammar + derivation core"
+    ],
+    [
+      51,
+      "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+    ],
+    [
+      50,
+      "teardown-hgss T-H1: follower mood + findState on individual schema"
+    ],
+    [
+      49,
+      "records: battle-payoff lane records (audit, spec, in-game proof)"
+    ],
+    [
+      48,
+      "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+    ],
+    [
+      47,
+      "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+    ]
+  ],
+  "recently_closed": [
+    [
+      201,
+      "gap-fill S14 slice 105: garden outing bundle + ring capture chance",
+      "2026-11-03T01:26:16Z"
+    ],
+    [
+      200,
+      "gap-fill S14 slice 104: garden outing bundle + colorway",
+      "2026-11-03T01:00:20Z"
+    ],
+    [
+      199,
+      "gap-fill S14 slice 103: garden outing bundle + alignment",
+      "2026-11-02T23:17:21Z"
+    ],
+    [
+      198,
+      "gap-fill S14 slice 102: garden outing bundle + garden battle bonus",
+      "2026-11-02T22:45:59Z"
+    ],
+    [
+      197,
+      "gap-fill S14 slice 101: garden outing bundle + type variant",
+      "2026-11-02T22:05:25Z"
+    ],
+    [
+      196,
+      "gap-fill S14 slice 100: garden outing bundle + dominant stat",
+      "2026-11-02T21:32:58Z"
+    ],
+    [
+      195,
+      "gap-fill S14 slice 99: garden outing bundle + garden form",
+      "2026-11-02T21:09:18Z"
+    ],
+    [
+      194,
+      "gap-fill S14 slice 98: garden outing bundle + clamp care",
+      "2026-11-02T20:35:20Z"
+    ],
+    [
+      193,
+      "gap-fill S14 slice 97: garden outing bundle + phase-4 garden self check",
+      "2026-11-02T20:09:00Z"
+    ],
+    [
+      192,
+      "gap-fill S14 slice 96: garden outing bundle + phase-4 berry ready to harvest",
+      "2026-11-02T19:41:59Z"
+    ]
+  ],
+  "pages_api": {
+    "_http_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+  },
+  "run": "2026-11-02 19:40 CST",
+  "pages_site": {
+    "status": 404,
+    "bytes": 9115,
+    "head": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-in"
+  }
+}

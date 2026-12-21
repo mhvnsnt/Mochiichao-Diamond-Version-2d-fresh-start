@@ -1,0 +1,198 @@
+{
+  "main_commits": [
+    {
+      "sha": "4604e69d44b3199022b946e6adcccc2ac28582b8",
+      "msg": "Merge pull request #362 from mhvnsnt/feature/kaggle-consistency-kit-1",
+      "date": "2026-10-27T23:17:53Z"
+    },
+    {
+      "sha": "167a7eb06e5dca7621fc833ec88b7b33cd2bcd74",
+      "msg": "Merge main into feature/kaggle-consistency-kit-1 \u2014 production log conflict resolved by union (current main log verbatim, incl. the CHARACTER SHEETS entry this branch's stale copy had dropped, + Kaggle consistency kit addendum appended; the branch's -28 rewrite does NOT land)",
+      "date": "2026-10-27T23:17:42Z"
+    },
+    {
+      "sha": "36a6f8b860e0e1b0a5250600d29ddd5f3ec1f8ca",
+      "msg": "Merge pull request #361 from mhvnsnt/feature/episode-build-1",
+      "date": "2026-10-27T23:17:21Z"
+    },
+    {
+      "sha": "fcd12c1dcbf2bc103646b1f7ebec9494221ea545",
+      "msg": "Merge main into feature/episode-build-1 \u2014 production log conflict resolved by union (current main log verbatim + EPISODE BUILDER entry appended; no entries dropped)",
+      "date": "2026-10-27T23:17:13Z"
+    },
+    {
+      "sha": "8480590cbaef91eb3b0003a481f8b72d04f9173e",
+      "msg": "Merge pull request #366 from mhvnsnt/feature/machine-registry-1",
+      "date": "2026-10-27T23:15:23Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 14,
+  "open_prs": [
+    {
+      "n": 367,
+      "title": "Battle doctrine (autonomous-action model): Bible \u00a75 Law 8 + arena spec \u00a79 + production log",
+      "head": "ad7602d6",
+      "updated": "2026-10-27T23:21:02Z"
+    },
+    {
+      "n": 364,
+      "title": "Rename GameData island move vocabulary to Mochiichao names",
+      "head": "a874a759",
+      "updated": "2026-10-27T23:20:53Z"
+    },
+    {
+      "n": 337,
+      "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES",
+      "head": "b30572e3",
+      "updated": "2026-10-27T18:47:04Z"
+    },
+    {
+      "n": 336,
+      "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)",
+      "head": "8c89efcd",
+      "updated": "2026-10-27T18:18:53Z"
+    },
+    {
+      "n": 335,
+      "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it",
+      "head": "a4734f21",
+      "updated": "2026-10-27T18:12:27Z"
+    },
+    {
+      "n": 328,
+      "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+      "head": "37bf982e",
+      "updated": "2026-10-27T17:52:59Z"
+    },
+    {
+      "n": 327,
+      "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+      "head": "55a7f632",
+      "updated": "2026-10-27T17:51:40Z"
+    },
+    {
+      "n": 326,
+      "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+      "head": "0eccdc79",
+      "updated": "2026-10-27T17:43:26Z"
+    },
+    {
+      "n": 323,
+      "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+      "head": "c25a2ddd",
+      "updated": "2026-10-27T17:33:44Z"
+    },
+    {
+      "n": 322,
+      "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+      "head": "d334b644",
+      "updated": "2026-10-27T18:00:40Z"
+    },
+    {
+      "n": 296,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-27T14:54:06Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "aa6812a1",
+      "updated": "2026-10-27T16:27:41Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "fe884233",
+      "updated": "2026-10-27T16:33:11Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 362,
+      "title": "Kaggle consistency kit: VACE-1.3B + FLF eval, image-LoRA plan, post/music components",
+      "merged": "2026-10-27T23:17:54Z",
+      "state": "closed"
+    },
+    {
+      "n": 361,
+      "title": "episode_build.py: one-command episode assembler",
+      "merged": "2026-10-27T23:17:21Z",
+      "state": "closed"
+    },
+    {
+      "n": 366,
+      "title": "Machine-set import programme phase 1: master registry \u2014 General Moves / Rare Moves",
+      "merged": "2026-10-27T23:15:24Z",
+      "state": "closed"
+    },
+    {
+      "n": 365,
+      "title": "BiRefNet measurement: split verdict vs white-matte",
+      "merged": "2026-10-27T23:12:44Z",
+      "state": "closed"
+    },
+    {
+      "n": 363,
+      "title": "Move rename batch 1: Hydro Rush / Leaf Blast / Dark Wave / Water Orb / Tremor",
+      "merged": "2026-10-27T23:03:07Z",
+      "state": "closed"
+    },
+    {
+      "n": 360,
+      "title": "production: character-sheet clip bundles for the pilot six",
+      "merged": "2026-10-27T22:52:44Z",
+      "state": "closed"
+    },
+    {
+      "n": 359,
+      "title": "staging: rig previews, clean-Sproutle composite finals, rejected Wan test evidence, gate debug, persona-band",
+      "merged": "2026-10-27T22:43:32Z",
+      "state": "closed"
+    },
+    {
+      "n": 358,
+      "title": "production: staging law + canon cutouts staged (md5-verified)",
+      "merged": "2026-10-27T22:39:46Z",
+      "state": "closed"
+    },
+    {
+      "n": 357,
+      "title": "Retire cropped references (gate scrubbed, full-body only) + Sproutle texture v2 shadow-free",
+      "merged": "2026-10-27T22:29:31Z",
+      "state": "closed"
+    },
+    {
+      "n": 356,
+      "title": "tooling: headless stack verified (Xvfb/Ardour/MuseScore/weights/VapourSynth) + Kitsu capability verdict",
+      "merged": "2026-10-27T22:22:08Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

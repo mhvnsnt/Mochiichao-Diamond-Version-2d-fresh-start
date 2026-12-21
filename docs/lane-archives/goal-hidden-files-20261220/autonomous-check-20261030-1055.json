@@ -1,0 +1,67 @@
+{
+ "main": "c95f05af833cd79c71b87047359491e50f8cb206",
+ "tree_entries": 21515,
+ "sprites": 177,
+ "open_prs": [
+  [
+   40,
+   "UI template kit + menu flesh-out (owner order 2026-10-30)"
+  ],
+  [
+   12,
+   "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)"
+  ],
+  [
+   11,
+   "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao"
+  ],
+  [
+   10,
+   "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)"
+  ],
+  [
+   9,
+   "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay"
+  ],
+  [
+   8,
+   "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)"
+  ],
+  [
+   7,
+   "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)"
+  ],
+  [
+   6,
+   "M1: playable start (Mochiichao)"
+  ],
+  [
+   5,
+   "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)"
+  ],
+  [
+   4,
+   "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan"
+  ],
+  [
+   3,
+   "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild"
+  ],
+  [
+   2,
+   "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)"
+  ],
+  [
+   1,
+   "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix"
+  ]
+ ],
+ "repo_private": false,
+ "repo_fork": false,
+ "pages_status": {
+  "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+ },
+ "gh_pages_branch": {
+  "error": "{\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}"
+ }
+}

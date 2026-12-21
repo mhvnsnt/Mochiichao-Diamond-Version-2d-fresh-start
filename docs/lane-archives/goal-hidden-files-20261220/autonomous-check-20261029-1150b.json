@@ -1,0 +1,42 @@
+{
+ "main_commit": {
+  "status": 200,
+  "message": "Merge pull request #111 from mhvnsnt/land/fabless-stack-1-20261029\n\nLand: Fabless Stack \u2014 ten-link industry chain map, teardowns, wired configs, smoke record",
+  "author_date": "2026-10-29T16:50:45Z"
+ },
+ "pr_106": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "49024d1e32b0a91bc8af0a7811d673593f9be322",
+  "title": "Land: Mobile deployment stack: Termux/adb/APK routes, delegate verdicts, signed phone-seat shell APK"
+ },
+ "pr_107": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "bb6e8f4e540398b0b74902e72319f6a54631ddb1",
+  "title": "Land: Agents wave: MCP wired first-class (owned protocol core + Wielder server) + ecosystem teardowns"
+ },
+ "pr_109": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "34e64dd61d10e39b2071e67a0ca71c41ce304316",
+  "title": "Land: Games Wave: id/Valve/Epic/Sega-Capcom/Riot-Blizzard teardowns + native sim-core, content-pack, replay, fighting systems"
+ },
+ "pr_110": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "cacbc7559e98595be7b2c77530ff35b2d685e1c0",
+  "title": "Land: Fuel stack: make our own fuel \u2014 map, distillation kit, speculative configs, RAG layer, router spec, BitNet evaluated"
+ },
+ "pr_111": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "merge_commit_sha": "1d321542f554a7b6adbb7c1d0761908547638682",
+  "title": "Land: Fabless Stack \u2014 ten-link industry chain map, teardowns, wired configs, smoke record"
+ }
+}

@@ -1,0 +1,198 @@
+{
+  "main_commits": [
+    {
+      "sha": "a92496eb0bc901d28a399682610f623029d2cf6d",
+      "msg": "Merge pull request #363 from mhvnsnt/feature/move-rename-batch1-1",
+      "date": "2026-10-27T23:03:06Z"
+    },
+    {
+      "sha": "3892d1f657b977a0c4899bbabfe4444c3e39dfdc",
+      "msg": "Move rename batch 1: Hydro Rush / Leaf Blast / Dark Wave / Water Orb / Tremor",
+      "date": "2026-10-27T23:01:54Z"
+    },
+    {
+      "sha": "709a4b5ac5046d0192688b1b4ec7d481d4c9c36f",
+      "msg": "Merge pull request #360 from mhvnsnt/feature/character-sheets-1",
+      "date": "2026-10-27T22:52:43Z"
+    },
+    {
+      "sha": "f5d6eaf1cd4f12e8a88de3ac877b79172cb415db",
+      "msg": "production: character-sheet clip bundles for the pilot six",
+      "date": "2026-10-27T22:51:11Z"
+    },
+    {
+      "sha": "8d1984e35623161ba1e9d46de6b71fe01ed7844a",
+      "msg": "Merge pull request #359 from mhvnsnt/feature/staging-followthrough-1",
+      "date": "2026-10-27T22:43:31Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 14,
+  "open_prs": [
+    {
+      "n": 362,
+      "title": "Kaggle consistency kit: VACE-1.3B + FLF eval, image-LoRA plan, post/music components",
+      "head": "08c90819",
+      "updated": "2026-10-27T22:57:19Z"
+    },
+    {
+      "n": 361,
+      "title": "episode_build.py: one-command episode assembler",
+      "head": "ed0e5aad",
+      "updated": "2026-10-27T22:53:52Z"
+    },
+    {
+      "n": 337,
+      "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES",
+      "head": "b30572e3",
+      "updated": "2026-10-27T18:47:04Z"
+    },
+    {
+      "n": 336,
+      "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)",
+      "head": "8c89efcd",
+      "updated": "2026-10-27T18:18:53Z"
+    },
+    {
+      "n": 335,
+      "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it",
+      "head": "a4734f21",
+      "updated": "2026-10-27T18:12:27Z"
+    },
+    {
+      "n": 328,
+      "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+      "head": "37bf982e",
+      "updated": "2026-10-27T17:52:59Z"
+    },
+    {
+      "n": 327,
+      "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+      "head": "55a7f632",
+      "updated": "2026-10-27T17:51:40Z"
+    },
+    {
+      "n": 326,
+      "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+      "head": "0eccdc79",
+      "updated": "2026-10-27T17:43:26Z"
+    },
+    {
+      "n": 323,
+      "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+      "head": "c25a2ddd",
+      "updated": "2026-10-27T17:33:44Z"
+    },
+    {
+      "n": 322,
+      "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+      "head": "d334b644",
+      "updated": "2026-10-27T18:00:40Z"
+    },
+    {
+      "n": 296,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-27T14:54:06Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "aa6812a1",
+      "updated": "2026-10-27T16:27:41Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "fe884233",
+      "updated": "2026-10-27T16:33:11Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 363,
+      "title": "Move rename batch 1: Hydro Rush / Leaf Blast / Dark Wave / Water Orb / Tremor",
+      "merged": "2026-10-27T23:03:07Z",
+      "state": "closed"
+    },
+    {
+      "n": 360,
+      "title": "production: character-sheet clip bundles for the pilot six",
+      "merged": "2026-10-27T22:52:44Z",
+      "state": "closed"
+    },
+    {
+      "n": 359,
+      "title": "staging: rig previews, clean-Sproutle composite finals, rejected Wan test evidence, gate debug, persona-band",
+      "merged": "2026-10-27T22:43:32Z",
+      "state": "closed"
+    },
+    {
+      "n": 358,
+      "title": "production: staging law + canon cutouts staged (md5-verified)",
+      "merged": "2026-10-27T22:39:46Z",
+      "state": "closed"
+    },
+    {
+      "n": 357,
+      "title": "Retire cropped references (gate scrubbed, full-body only) + Sproutle texture v2 shadow-free",
+      "merged": "2026-10-27T22:29:31Z",
+      "state": "closed"
+    },
+    {
+      "n": 356,
+      "title": "tooling: headless stack verified (Xvfb/Ardour/MuseScore/weights/VapourSynth) + Kitsu capability verdict",
+      "merged": "2026-10-27T22:22:08Z",
+      "state": "closed"
+    },
+    {
+      "n": 355,
+      "title": "rigs: pilot-five TextRig v1 builds (mochii, gabu, kittember, sproutle, dorowani)",
+      "merged": "2026-10-27T22:20:32Z",
+      "state": "closed"
+    },
+    {
+      "n": 354,
+      "title": "tooling: composite_shot.py - headless FFmpeg shot compositor",
+      "merged": "2026-10-27T22:19:58Z",
+      "state": "closed"
+    },
+    {
+      "n": 353,
+      "title": "canon: Wispkin reference of record (owner-confirmed)",
+      "merged": "2026-10-27T22:13:47Z",
+      "state": "closed"
+    },
+    {
+      "n": 352,
+      "title": "avatar-stack: Option A \u2014 pose-matched references + debug alignment export",
+      "merged": "2026-10-27T22:06:15Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

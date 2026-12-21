@@ -1,0 +1,38 @@
+import json, sys, urllib.request
+sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
+from dynamic_credentials import add_surrogate_to_request
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        raise RuntimeError("redirect refused")
+
+def get(path):
+    req = urllib.request.Request("https://api.github.com" + path)
+    req.add_header("Accept", "application/vnd.github+json")
+    req.add_header("X-GitHub-Api-Version", "2022-11-28")
+    req.add_header("User-Agent", "Muse-GitHub-Api")
+    add_surrogate_to_request(req, "custom.github-api", allowed_hosts=["api.github.com"])
+    with urllib.request.build_opener(NoRedirect()).open(req, timeout=30) as r:
+        return json.loads(r.read().decode())
+
+REPO = "mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start"
+main = get(f"/repos/{REPO}/branches/main")
+commits = get(f"/repos/{REPO}/commits?sha=main&per_page=5")
+prs = get(f"/repos/{REPO}/pulls?state=open&per_page=100")
+ghp = get(f"/repos/{REPO}/branches/gh-pages")
+out = {
+    "main_head": {"sha": main["commit"]["sha"], "msg": main["commit"]["commit"]["message"][:200],
+                  "date": main["commit"]["commit"]["committer"]["date"]},
+    "main_commits": [{"sha": c["sha"], "msg": c["commit"]["message"].splitlines()[0],
+                      "date": c["commit"]["committer"]["date"]} for c in commits],
+    "gh_pages": {"sha": ghp["commit"]["sha"], "msg": ghp["commit"]["commit"]["message"][:200]},
+    "open_count": len(prs),
+    "open_prs": [{"n": p["number"], "title": p["title"], "head": p["head"]["sha"][:8],
+                  "updated": p["updated_at"]} for p in prs],
+}
+json.dump(out, open("/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/autonomous-continue-2026-10-27-1325.json", "w"), indent=1)
+print("main:", out["main_head"]["sha"], "|", out["main_head"]["msg"])
+print("gh-pages:", out["gh_pages"]["sha"], "|", out["gh_pages"]["msg"])
+print("open PRs:", out["open_count"])
+for p in out["open_prs"]:
+    print(f"  #{p['n']} {p['title']}")
