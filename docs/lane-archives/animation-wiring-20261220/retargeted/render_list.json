@@ -1,0 +1,3135 @@
+[
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-quat-idle.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-idle",
+  "action": "idle",
+  "proof_time": 1.25,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-quat-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/idle-quat-idle.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-idle",
+  "action": "idle",
+  "proof_time": 1.25,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-idle-quat-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/idle-quat-idle.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-idle",
+  "action": "idle",
+  "proof_time": 1.25,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-idle-quat-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/walk-quat-walk.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-walk",
+  "action": "walk",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-walk-quat-walk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/walk-quat-walk.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-walk",
+  "action": "walk",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-walk-quat-walk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/walk-quat-walk.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-walk",
+  "action": "walk",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-walk-quat-walk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/run-quat-run.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-run",
+  "action": "run",
+  "proof_time": 0.3333333432674408,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-run-quat-run"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/run-quat-run.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-run",
+  "action": "run",
+  "proof_time": 0.3333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-run-quat-run"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/run-quat-run.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-run",
+  "action": "run",
+  "proof_time": 0.3333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-run-quat-run"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/talk-quat-talk.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-talk",
+  "action": "talk",
+  "proof_time": 1.4583333730697632,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-talk-quat-talk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-quat-sit.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-sit",
+  "action": "sit",
+  "proof_time": 0.8333333134651184,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-quat-sit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/hit-quat-hit.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-hit",
+  "action": "hit",
+  "proof_time": 0.1666666716337204,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-hit-quat-hit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/hit-quat-hit.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-hit",
+  "action": "hit",
+  "proof_time": 0.1666666716337204,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-hit-quat-hit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/hit-quat-hit.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-hit",
+  "action": "hit",
+  "proof_time": 0.1666666716337204,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-hit-quat-hit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/faint-quat-faint.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-faint",
+  "action": "faint",
+  "proof_time": 1.2083333730697632,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-faint-quat-faint"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/faint-quat-faint.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-faint",
+  "action": "faint",
+  "proof_time": 1.2083333730697632,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-faint-quat-faint"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/faint-quat-faint.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-faint",
+  "action": "faint",
+  "proof_time": 1.2083333730697632,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-faint-quat-faint"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-quat-attack-punch.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-punch",
+  "action": "attack-punch",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-quat-attack-punch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-quat-attack-punch.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-attack-punch",
+  "action": "attack-punch",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-quat-attack-punch.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-attack-punch",
+  "action": "attack-punch",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-quat-attack-punch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-cmu-attack-punch-14-01.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-punch-14-01",
+  "action": "attack-punch",
+  "proof_time": 23.3,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-14-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-cmu-attack-punch-14-01.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-punch-14-01",
+  "action": "attack-punch",
+  "proof_time": 23.3,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-14-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-cmu-attack-punch-14-01.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-punch-14-01",
+  "action": "attack-punch",
+  "proof_time": 23.3,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-14-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-cmu-attack-punch-144-20.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-punch-144-20",
+  "action": "attack-punch",
+  "proof_time": 9.466666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-20"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-cmu-attack-punch-144-20.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-punch-144-20",
+  "action": "attack-punch",
+  "proof_time": 9.466666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-20"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-cmu-attack-punch-144-20.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-punch-144-20",
+  "action": "attack-punch",
+  "proof_time": 9.466666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-20"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-cmu-attack-punch-144-13.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-punch-144-13",
+  "action": "attack-punch",
+  "proof_time": 8.1,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-13"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-cmu-attack-punch-144-13.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-punch-144-13",
+  "action": "attack-punch",
+  "proof_time": 8.1,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-13"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-cmu-attack-punch-144-13.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-punch-144-13",
+  "action": "attack-punch",
+  "proof_time": 8.1,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-13"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-karate-kick-cmu-attack-karate-kick-135-11.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-karate-kick-135-11",
+  "action": "attack-karate-kick",
+  "proof_time": 10.2,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-karate-kick-cmu-attack-karate-kick-135-11"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-karate-kick-cmu-attack-karate-kick-135-11.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-karate-kick-135-11",
+  "action": "attack-karate-kick",
+  "proof_time": 10.2,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-karate-kick-cmu-attack-karate-kick-135-11"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-karate-kick-cmu-attack-karate-kick-135-11.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-karate-kick-135-11",
+  "action": "attack-karate-kick",
+  "proof_time": 10.2,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-karate-kick-cmu-attack-karate-kick-135-11"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-block-cmu-attack-block-144-26.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-block-144-26",
+  "action": "attack-block",
+  "proof_time": 13.933333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-26"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-block-cmu-attack-block-144-26.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-block-144-26",
+  "action": "attack-block",
+  "proof_time": 13.933333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-26"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-block-cmu-attack-block-144-26.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-block-144-26",
+  "action": "attack-block",
+  "proof_time": 13.933333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-26"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-block-cmu-attack-block-144-07.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-block-144-07",
+  "action": "attack-block",
+  "proof_time": 10.2,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-block-cmu-attack-block-144-07.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-block-144-07",
+  "action": "attack-block",
+  "proof_time": 10.2,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-block-cmu-attack-block-144-07.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-block-144-07",
+  "action": "attack-block",
+  "proof_time": 10.2,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-mixed-cmu-attack-mixed-86-06.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-mixed-86-06",
+  "action": "attack-mixed",
+  "proof_time": 41.4,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-mixed-cmu-attack-mixed-86-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-mixed-cmu-attack-mixed-86-06.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-mixed-86-06",
+  "action": "attack-mixed",
+  "proof_time": 41.4,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-mixed-cmu-attack-mixed-86-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-mixed-cmu-attack-mixed-86-06.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-mixed-86-06",
+  "action": "attack-mixed",
+  "proof_time": 41.4,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-mixed-cmu-attack-mixed-86-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-fbx-attack-punch-144-20.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-punch-144-20",
+  "action": "attack-punch",
+  "proof_time": 9.466666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-20"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-fbx-attack-punch-144-20.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-punch-144-20",
+  "action": "attack-punch",
+  "proof_time": 9.466666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-20"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-fbx-attack-punch-144-20.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-punch-144-20",
+  "action": "attack-punch",
+  "proof_time": 9.466666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-20"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-fbx-attack-punch-144-13.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-punch-144-13",
+  "action": "attack-punch",
+  "proof_time": 8.1,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-13"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-fbx-attack-punch-144-13.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-punch-144-13",
+  "action": "attack-punch",
+  "proof_time": 8.1,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-13"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-fbx-attack-punch-144-13.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-punch-144-13",
+  "action": "attack-punch",
+  "proof_time": 8.1,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-13"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-mixed-fbx-attack-mixed-86-01.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-mixed-86-01",
+  "action": "attack-mixed",
+  "proof_time": 19.066666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-mixed-fbx-attack-mixed-86-01.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-mixed-86-01",
+  "action": "attack-mixed",
+  "proof_time": 19.066666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-mixed-fbx-attack-mixed-86-01.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-mixed-86-01",
+  "action": "attack-mixed",
+  "proof_time": 19.066666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-mixed-fbx-attack-mixed-86-06.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-mixed-86-06",
+  "action": "attack-mixed",
+  "proof_time": 41.4,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-mixed-fbx-attack-mixed-86-06.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-mixed-86-06",
+  "action": "attack-mixed",
+  "proof_time": 41.4,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-mixed-fbx-attack-mixed-86-06.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-mixed-86-06",
+  "action": "attack-mixed",
+  "proof_time": 41.4,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-front-kick-cmu-attack-front-kick-144-05.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-front-kick-144-05",
+  "action": "attack-front-kick",
+  "proof_time": 6.666666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-front-kick-cmu-attack-front-kick-144-05.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-front-kick-144-05",
+  "action": "attack-front-kick",
+  "proof_time": 6.666666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-front-kick-cmu-attack-front-kick-144-05.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-front-kick-144-05",
+  "action": "attack-front-kick",
+  "proof_time": 6.666666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-front-kick-cmu-attack-front-kick-144-09.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-front-kick-144-09",
+  "action": "attack-front-kick",
+  "proof_time": 16.3,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-front-kick-cmu-attack-front-kick-144-09.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-front-kick-144-09",
+  "action": "attack-front-kick",
+  "proof_time": 16.3,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-front-kick-cmu-attack-front-kick-144-09.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-front-kick-144-09",
+  "action": "attack-front-kick",
+  "proof_time": 16.3,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/guard-cmu-guard-13-17.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-guard-13-17",
+  "action": "guard",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-guard-cmu-guard-13-17"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/guard-cmu-guard-13-17.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-guard-13-17",
+  "action": "guard",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-guard-cmu-guard-13-17"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/guard-cmu-guard-13-17.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-guard-13-17",
+  "action": "guard",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-guard-cmu-guard-13-17"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-front-kick-cmu-attack-front-kick-135-04.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-front-kick-135-04",
+  "action": "attack-front-kick",
+  "proof_time": 4.833333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-135-04"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-front-kick-cmu-attack-front-kick-135-04.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-front-kick-135-04",
+  "action": "attack-front-kick",
+  "proof_time": 4.833333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-135-04"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-front-kick-cmu-attack-front-kick-135-04.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-front-kick-135-04",
+  "action": "attack-front-kick",
+  "proof_time": 4.833333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-135-04"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-roundhouse-kick-135-07",
+  "action": "attack-roundhouse-kick",
+  "proof_time": 3.6666666666666665,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-roundhouse-kick-135-07",
+  "action": "attack-roundhouse-kick",
+  "proof_time": 3.6666666666666665,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-roundhouse-kick-135-07",
+  "action": "attack-roundhouse-kick",
+  "proof_time": 3.6666666666666665,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-cmu-attack-punch-17-10.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-punch-17-10",
+  "action": "attack-punch",
+  "proof_time": 17.966666666666665,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-17-10"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-cmu-attack-punch-17-10.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-punch-17-10",
+  "action": "attack-punch",
+  "proof_time": 17.966666666666665,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-17-10"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-cmu-attack-punch-17-10.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-punch-17-10",
+  "action": "attack-punch",
+  "proof_time": 17.966666666666665,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-17-10"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-cmu-attack-punch-143-23.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-punch-143-23",
+  "action": "attack-punch",
+  "proof_time": 1.8666666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-143-23"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-cmu-attack-punch-143-23.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-punch-143-23",
+  "action": "attack-punch",
+  "proof_time": 1.8666666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-143-23"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-cmu-attack-punch-143-23.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-punch-143-23",
+  "action": "attack-punch",
+  "proof_time": 1.8666666666666667,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-143-23"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-cmu-attack-punch-135-09.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-punch-135-09",
+  "action": "attack-punch",
+  "proof_time": 8.166666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-135-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-cmu-attack-punch-135-09.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-punch-135-09",
+  "action": "attack-punch",
+  "proof_time": 8.166666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-135-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-cmu-attack-punch-135-09.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-punch-135-09",
+  "action": "attack-punch",
+  "proof_time": 8.166666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-135-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-knee-cmu-attack-knee-143-24.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-attack-knee-143-24",
+  "action": "attack-knee",
+  "proof_time": 2.433333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-knee-cmu-attack-knee-143-24"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-knee-cmu-attack-knee-143-24.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cmu-attack-knee-143-24",
+  "action": "attack-knee",
+  "proof_time": 2.433333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-knee-cmu-attack-knee-143-24"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-knee-cmu-attack-knee-143-24.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cmu-attack-knee-143-24",
+  "action": "attack-knee",
+  "proof_time": 2.433333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-knee-cmu-attack-knee-143-24"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/dance-cmu-dance-lambada.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cmu-dance-lambada",
+  "action": "dance",
+  "proof_time": 1.4583333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-dance-cmu-dance-lambada"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/wave-cj-wave-13-26.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-wave-13-26",
+  "action": "wave",
+  "proof_time": 11.233333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-wave-cj-wave-13-26"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/reaction-anger-cj-reaction-anger-18-10.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-reaction-anger-18-10",
+  "action": "reaction-anger",
+  "proof_time": 12.666666666666666,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-reaction-anger-cj-reaction-anger-18-10"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/reaction-laugh-cj-reaction-laugh-13-14.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-reaction-laugh-13-14",
+  "action": "reaction-laugh",
+  "proof_time": 9.7,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-reaction-laugh-cj-reaction-laugh-13-14"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-front-kick-fbx-attack-front-kick-144-05.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-front-kick-144-05",
+  "action": "attack-front-kick",
+  "proof_time": 4.833333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-front-kick-fbx-attack-front-kick-144-05.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-front-kick-144-05",
+  "action": "attack-front-kick",
+  "proof_time": 4.833333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-front-kick-fbx-attack-front-kick-144-05.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-front-kick-144-05",
+  "action": "attack-front-kick",
+  "proof_time": 4.833333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-front-kick-fbx-attack-front-kick-144-09.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-front-kick-144-09",
+  "action": "attack-front-kick",
+  "proof_time": 16.333333333333332,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-front-kick-fbx-attack-front-kick-144-09.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-front-kick-144-09",
+  "action": "attack-front-kick",
+  "proof_time": 16.333333333333332,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-front-kick-fbx-attack-front-kick-144-09.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-front-kick-144-09",
+  "action": "attack-front-kick",
+  "proof_time": 16.333333333333332,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-spin-fbx-attack-spin-144-28.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-spin-144-28",
+  "action": "attack-spin",
+  "proof_time": 3.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-spin-fbx-attack-spin-144-28"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-spin-fbx-attack-spin-144-28.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-spin-144-28",
+  "action": "attack-spin",
+  "proof_time": 3.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-spin-fbx-attack-spin-144-28"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-spin-fbx-attack-spin-144-28.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-spin-144-28",
+  "action": "attack-spin",
+  "proof_time": 3.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-spin-fbx-attack-spin-144-28"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-spin-kick-fbx-attack-spin-kick-88-06.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-spin-kick-88-06",
+  "action": "attack-spin-kick",
+  "proof_time": 0.6666666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-spin-kick-fbx-attack-spin-kick-88-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-spin-kick-fbx-attack-spin-kick-88-06.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-spin-kick-88-06",
+  "action": "attack-spin-kick",
+  "proof_time": 0.6666666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-spin-kick-fbx-attack-spin-kick-88-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-spin-kick-fbx-attack-spin-kick-88-06.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-spin-kick-88-06",
+  "action": "attack-spin-kick",
+  "proof_time": 0.6666666666666666,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-spin-kick-fbx-attack-spin-kick-88-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-jump-kick-fbx-attack-jump-kick-90-05.glb",
+  "rig": "human-canonical22",
+  "clip_id": "fbx-attack-jump-kick-90-05",
+  "action": "attack-jump-kick",
+  "proof_time": 2.3333333333333335,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-jump-kick-fbx-attack-jump-kick-90-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-jump-kick-fbx-attack-jump-kick-90-05.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "fbx-attack-jump-kick-90-05",
+  "action": "attack-jump-kick",
+  "proof_time": 2.3333333333333335,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-jump-kick-fbx-attack-jump-kick-90-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-jump-kick-fbx-attack-jump-kick-90-05.glb",
+  "rig": "gabu-v1",
+  "clip_id": "fbx-attack-jump-kick-90-05",
+  "action": "attack-jump-kick",
+  "proof_time": 2.3333333333333335,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-jump-kick-fbx-attack-jump-kick-90-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/crouch-walk-quat-crouch-walk.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-crouch-walk",
+  "action": "crouch-walk",
+  "proof_time": 1.0,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-crouch-walk-quat-crouch-walk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/crouch-walk-quat-crouch-walk.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-crouch-walk",
+  "action": "crouch-walk",
+  "proof_time": 1.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-crouch-walk-quat-crouch-walk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/crouch-walk-quat-crouch-walk.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-crouch-walk",
+  "action": "crouch-walk",
+  "proof_time": 1.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-crouch-walk-quat-crouch-walk"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/crouch-quat-crouch.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-crouch",
+  "action": "crouch",
+  "proof_time": 1.4583333730697632,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-crouch-quat-crouch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/crouch-quat-crouch.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-crouch",
+  "action": "crouch",
+  "proof_time": 1.4583333730697632,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-crouch-quat-crouch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/crouch-quat-crouch.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-crouch",
+  "action": "crouch",
+  "proof_time": 1.4583333730697632,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-crouch-quat-crouch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/dance-quat-dance.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-dance",
+  "action": "dance",
+  "proof_time": 0.5,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-dance-quat-dance"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/drive-quat-drive.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-drive",
+  "action": "drive",
+  "proof_time": 0.8333333134651184,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-drive-quat-drive"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/kneel-quat-kneel.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-kneel",
+  "action": "kneel",
+  "proof_time": 2.5833332538604736,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-kneel-quat-kneel"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/hit-quat-hit-head.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-hit-head",
+  "action": "hit",
+  "proof_time": 0.2083333283662796,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-hit-quat-hit-head"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/hit-quat-hit-head.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-hit-head",
+  "action": "hit",
+  "proof_time": 0.2083333283662796,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-hit-quat-hit-head"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/hit-quat-hit-head.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-hit-head",
+  "action": "hit",
+  "proof_time": 0.2083333283662796,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-hit-quat-hit-head"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-hold-quat-idle-hold.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-idle-hold",
+  "action": "idle-hold",
+  "proof_time": 0.625,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-hold-quat-idle-hold"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/interact-quat-interact.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-interact",
+  "action": "interact",
+  "proof_time": 1.0,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-interact-quat-interact"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/jog-quat-jog.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-jog",
+  "action": "jog",
+  "proof_time": 0.4583333432674408,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-jog-quat-jog"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/jog-quat-jog.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-jog",
+  "action": "jog",
+  "proof_time": 0.4583333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-jog-quat-jog"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/jog-quat-jog.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-jog",
+  "action": "jog",
+  "proof_time": 0.4583333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-jog-quat-jog"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/jump-land-quat-jump-land.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-jump-land",
+  "action": "jump-land",
+  "proof_time": 0.625,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-jump-land-quat-jump-land"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/jump-land-quat-jump-land.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-jump-land",
+  "action": "jump-land",
+  "proof_time": 0.625,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-jump-land-quat-jump-land"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/jump-land-quat-jump-land.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-jump-land",
+  "action": "jump-land",
+  "proof_time": 0.625,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-jump-land-quat-jump-land"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/jump-quat-jump.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-jump",
+  "action": "jump",
+  "proof_time": 1.25,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-jump-quat-jump"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/jump-quat-jump.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-jump",
+  "action": "jump",
+  "proof_time": 1.25,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-jump-quat-jump"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/jump-quat-jump.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-jump",
+  "action": "jump",
+  "proof_time": 1.25,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-jump-quat-jump"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/jump-start-quat-jump-start.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-jump-start",
+  "action": "jump-start",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-jump-start-quat-jump-start"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/jump-start-quat-jump-start.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-jump-start",
+  "action": "jump-start",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-jump-start-quat-jump-start"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/jump-start-quat-jump-start.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-jump-start",
+  "action": "jump-start",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-jump-start-quat-jump-start"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/pickup-quat-pickup.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-pickup",
+  "action": "pickup",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-pickup-quat-pickup"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-pistol-aim-quat-attack-pistol-aim-down.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-pistol-aim-down",
+  "action": "attack-pistol-aim",
+  "proof_time": 0.1666666716337204,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-down"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-pistol-aim-quat-attack-pistol-aim-neutral.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-pistol-aim-neutral",
+  "action": "attack-pistol-aim",
+  "proof_time": 0.1666666716337204,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-neutral"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-pistol-aim-quat-attack-pistol-aim-up.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-pistol-aim-up",
+  "action": "attack-pistol-aim",
+  "proof_time": 0.1666666716337204,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-up"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-pistol-idle-quat-attack-pistol-idle.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-pistol-idle",
+  "action": "attack-pistol-idle",
+  "proof_time": 0.8333333134651184,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-pistol-idle-quat-attack-pistol-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-pistol-reload-quat-attack-pistol-reload.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-pistol-reload",
+  "action": "attack-pistol-reload",
+  "proof_time": 0.8333333134651184,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-pistol-reload-quat-attack-pistol-reload"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-punch-quat-attack-punch-cross.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-punch-cross",
+  "action": "attack-punch",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-cross"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-punch-quat-attack-punch-cross.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-attack-punch-cross",
+  "action": "attack-punch",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-cross"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-punch-quat-attack-punch-cross.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-attack-punch-cross",
+  "action": "attack-punch",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-cross"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/guard-quat-guard-enter.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-guard-enter",
+  "action": "guard",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-guard-quat-guard-enter"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/guard-quat-guard-enter.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-guard-enter",
+  "action": "guard",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-guard-quat-guard-enter"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/guard-quat-guard-enter.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-guard-enter",
+  "action": "guard",
+  "proof_time": 0.4166666567325592,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-guard-quat-guard-enter"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/push-quat-push.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-push",
+  "action": "push",
+  "proof_time": 1.3333333730697632,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-push-quat-push"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/roll-quat-roll.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-roll",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-roll-quat-roll"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/roll-quat-roll.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-roll",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-roll-quat-roll"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/roll-quat-roll.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-roll",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-roll-quat-roll"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/roll-quat-roll-rm.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-roll-rm",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-roll-quat-roll-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/roll-quat-roll-rm-rm.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-roll-rm-rm",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-roll-quat-roll-rm-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/roll-quat-roll-rm.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-roll-rm",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-roll-quat-roll-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/roll-quat-roll-rm-rm.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-roll-rm-rm",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-roll-quat-roll-rm-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/roll-quat-roll-rm.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-roll-rm",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-roll-quat-roll-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/roll-quat-roll-rm-rm.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-roll-rm-rm",
+  "action": "roll",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-roll-quat-roll-rm-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-enter-quat-sit-enter.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-sit-enter",
+  "action": "sit-enter",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-enter-quat-sit-enter"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-exit-quat-sit-exit.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-sit-exit",
+  "action": "sit-exit",
+  "proof_time": 0.5,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-exit-quat-sit-exit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/talk-quat-talk-seated.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-talk-seated",
+  "action": "talk",
+  "proof_time": 1.4583333730697632,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-talk-quat-talk-seated"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-spell-enter-quat-attack-spell-enter.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-spell-enter",
+  "action": "attack-spell-enter",
+  "proof_time": 0.25,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-spell-enter-quat-attack-spell-enter"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-spell-exit-quat-attack-spell-exit.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-spell-exit",
+  "action": "attack-spell-exit",
+  "proof_time": 0.2083333283662796,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-spell-exit-quat-attack-spell-exit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-spell-idle-quat-attack-spell-idle.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-spell-idle",
+  "action": "attack-spell-idle",
+  "proof_time": 1.0416666269302368,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-spell-idle-quat-attack-spell-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-spell-shoot-quat-attack-spell-shoot.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-spell-shoot",
+  "action": "attack-spell-shoot",
+  "proof_time": 0.25,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-spell-shoot-quat-attack-spell-shoot"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/swim-quat-swim.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-swim",
+  "action": "swim",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-swim-quat-swim"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/swim-idle-quat-swim-idle.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-swim-idle",
+  "action": "swim-idle",
+  "proof_time": 1.6666666269302368,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-swim-idle-quat-swim-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-quat-attack-sword.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-sword",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-quat-attack-sword"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-quat-attack-sword.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-attack-sword",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-quat-attack-sword.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-attack-sword",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-quat-attack-sword"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-quat-attack-sword-rm.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-sword-rm",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-quat-attack-sword-rm-rm.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-sword-rm-rm",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-quat-attack-sword-rm.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-attack-sword-rm",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-quat-attack-sword-rm-rm.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "quat-attack-sword-rm-rm",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-quat-attack-sword-rm.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-attack-sword-rm",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-quat-attack-sword-rm-rm.glb",
+  "rig": "gabu-v1",
+  "clip_id": "quat-attack-sword-rm-rm",
+  "action": "attack-sword",
+  "proof_time": 0.75,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-rm"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-idle-quat-attack-sword-idle.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-attack-sword-idle",
+  "action": "attack-sword-idle",
+  "proof_time": 0.8333333134651184,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-idle-quat-attack-sword-idle"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/walk-formal-quat-walk-formal.glb",
+  "rig": "human-canonical22",
+  "clip_id": "quat-walk-formal",
+  "action": "walk-formal",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-walk-formal-quat-walk-formal"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/interact-chest-ual2-chest-open.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-chest-open",
+  "action": "interact-chest",
+  "proof_time": 0.699999988079071,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-interact-chest-ual2-chest-open"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/climb-ual2-climb.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-climb",
+  "action": "climb",
+  "proof_time": 0.3333333432674408,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-climb-ual2-climb"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/consume-ual2-consume.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-consume",
+  "action": "consume",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-consume-ual2-consume"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/farm-harvest-ual2-farm-harvest.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-farm-harvest",
+  "action": "farm-harvest",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-farm-harvest-ual2-farm-harvest"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/farm-plant-ual2-farm-plant.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-farm-plant",
+  "action": "farm-plant",
+  "proof_time": 1.399999976158142,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-farm-plant-ual2-farm-plant"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/farm-water-ual2-farm-water.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-farm-water",
+  "action": "farm-water",
+  "proof_time": 1.899999976158142,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-farm-water-ual2-farm-water"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/hit-knockback-ual2-hit-knockback.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-hit-knockback",
+  "action": "hit-knockback",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-hit-knockback-ual2-hit-knockback"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/hit-knockback-ual2-hit-knockback.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-hit-knockback",
+  "action": "hit-knockback",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-hit-knockback-ual2-hit-knockback"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/hit-knockback-ual2-hit-knockback.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-hit-knockback",
+  "action": "hit-knockback",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-hit-knockback-ual2-hit-knockback"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-foldarms-ual2-idle-foldarms.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-idle-foldarms",
+  "action": "idle-foldarms",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-foldarms-ual2-idle-foldarms"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-lantern-ual2-idle-lantern.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-idle-lantern",
+  "action": "idle-lantern",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-lantern-ual2-idle-lantern"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/call-ual2-call.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-call",
+  "action": "call",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-call-ual2-call"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-lean-ual2-idle-lean.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-idle-lean",
+  "action": "idle-lean",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-lean-ual2-idle-lean"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/shield-break-ual2-shield-break.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-shield-break",
+  "action": "shield-break",
+  "proof_time": 0.5333333611488342,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-shield-break-ual2-shield-break"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/shield-break-ual2-shield-break.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-shield-break",
+  "action": "shield-break",
+  "proof_time": 0.5333333611488342,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-shield-break-ual2-shield-break"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/shield-break-ual2-shield-break.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-shield-break",
+  "action": "shield-break",
+  "proof_time": 0.5333333611488342,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-shield-break-ual2-shield-break"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-shield-ual2-idle-shield.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-idle-shield",
+  "action": "idle-shield",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-shield-ual2-idle-shield"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/talk-phone-ual2-talk-phone.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-talk-phone",
+  "action": "talk-phone",
+  "proof_time": 1.4666666984558105,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-talk-phone-ual2-talk-phone"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/rise-ual2-rise.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-rise",
+  "action": "rise",
+  "proof_time": 0.7666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-rise-ual2-rise"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/rise-ual2-rise.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-rise",
+  "action": "rise",
+  "proof_time": 0.7666666507720947,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-rise-ual2-rise"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/rise-ual2-rise.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-rise",
+  "action": "rise",
+  "proof_time": 0.7666666507720947,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-rise-ual2-rise"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-hook-ual2-attack-hook.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-hook",
+  "action": "attack-hook",
+  "proof_time": 0.23333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-hook-ual2-attack-hook"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-hook-ual2-attack-hook.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-hook",
+  "action": "attack-hook",
+  "proof_time": 0.23333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-hook-ual2-attack-hook"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-hook-ual2-attack-hook.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-hook",
+  "action": "attack-hook",
+  "proof_time": 0.23333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-hook-ual2-attack-hook"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-hook-recover-ual2-attack-hook-recover.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-hook-recover",
+  "action": "attack-hook-recover",
+  "proof_time": 0.30000001192092896,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-hook-recover-ual2-attack-hook-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-hook-recover-ual2-attack-hook-recover.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-hook-recover",
+  "action": "attack-hook-recover",
+  "proof_time": 0.30000001192092896,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-hook-recover-ual2-attack-hook-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-hook-recover-ual2-attack-hook-recover.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-hook-recover",
+  "action": "attack-hook-recover",
+  "proof_time": 0.30000001192092896,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-hook-recover-ual2-attack-hook-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-ninja-ual2-idle-ninja.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-idle-ninja",
+  "action": "idle-ninja",
+  "proof_time": 1.0,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-ninja-ual2-idle-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/jump-land-ual2-jump-land-ninja.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-jump-land-ninja",
+  "action": "jump-land",
+  "proof_time": 0.6333333253860474,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-jump-land-ual2-jump-land-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/jump-land-ual2-jump-land-ninja.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-jump-land-ninja",
+  "action": "jump-land",
+  "proof_time": 0.6333333253860474,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-jump-land-ual2-jump-land-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/jump-land-ual2-jump-land-ninja.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-jump-land-ninja",
+  "action": "jump-land",
+  "proof_time": 0.6333333253860474,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-jump-land-ual2-jump-land-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/jump-start-ual2-jump-start-ninja.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-jump-start-ninja",
+  "action": "jump-start",
+  "proof_time": 0.5,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-jump-start-ual2-jump-start-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/jump-start-ual2-jump-start-ninja.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-jump-start-ninja",
+  "action": "jump-start",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-jump-start-ual2-jump-start-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/jump-start-ual2-jump-start-ninja.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-jump-start-ninja",
+  "action": "jump-start",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-jump-start-ual2-jump-start-ninja"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/throw-ual2-throw.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-throw",
+  "action": "throw",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-throw-ual2-throw"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/shield-dash-ual2-shield-dash.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-shield-dash",
+  "action": "shield-dash",
+  "proof_time": 0.5666666626930237,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-shield-dash-ual2-shield-dash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/shield-dash-ual2-shield-dash.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-shield-dash",
+  "action": "shield-dash",
+  "proof_time": 0.5666666626930237,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-shield-dash-ual2-shield-dash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/shield-dash-ual2-shield-dash.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-shield-dash",
+  "action": "shield-dash",
+  "proof_time": 0.5666666626930237,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-shield-dash-ual2-shield-dash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-shield-bash-ual2-attack-shield-bash.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-shield-bash",
+  "action": "attack-shield-bash",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-shield-bash-ual2-attack-shield-bash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-shield-bash-ual2-attack-shield-bash.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-shield-bash",
+  "action": "attack-shield-bash",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-shield-bash-ual2-attack-shield-bash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-shield-bash-ual2-attack-shield-bash.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-shield-bash",
+  "action": "attack-shield-bash",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-shield-bash-ual2-attack-shield-bash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/slide-exit-ual2-slide-exit.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-slide-exit",
+  "action": "slide-exit",
+  "proof_time": 0.2666666805744171,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-slide-exit-ual2-slide-exit"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/slide-ual2-slide.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-slide",
+  "action": "slide",
+  "proof_time": 1.0,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-slide-ual2-slide"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/slide-start-ual2-slide-start.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-slide-start",
+  "action": "slide-start",
+  "proof_time": 0.4333333373069763,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-slide-start-ual2-slide-start"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/guard-sword-ual2-guard-sword.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-guard-sword",
+  "action": "guard-sword",
+  "proof_time": 0.6333333253860474,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-guard-sword-ual2-guard-sword"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/guard-sword-ual2-guard-sword.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-guard-sword",
+  "action": "guard-sword",
+  "proof_time": 0.6333333253860474,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-guard-sword-ual2-guard-sword"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/guard-sword-ual2-guard-sword.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-guard-sword",
+  "action": "guard-sword",
+  "proof_time": 0.6333333253860474,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-guard-sword-ual2-guard-sword"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-dash-ual2-attack-sword-dash.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-dash",
+  "action": "attack-sword-dash",
+  "proof_time": 0.800000011920929,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-dash-ual2-attack-sword-dash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-dash-ual2-attack-sword-dash.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-dash",
+  "action": "attack-sword-dash",
+  "proof_time": 0.800000011920929,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-dash-ual2-attack-sword-dash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-dash-ual2-attack-sword-dash.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-dash",
+  "action": "attack-sword-dash",
+  "proof_time": 0.800000011920929,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-dash-ual2-attack-sword-dash"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-heavy-ual2-attack-sword-heavy.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-heavy",
+  "action": "attack-sword-heavy",
+  "proof_time": 2.1666667461395264,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-heavy-ual2-attack-sword-heavy"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-heavy-ual2-attack-sword-heavy.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-heavy",
+  "action": "attack-sword-heavy",
+  "proof_time": 2.1666667461395264,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-heavy-ual2-attack-sword-heavy"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-heavy-ual2-attack-sword-heavy.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-heavy",
+  "action": "attack-sword-heavy",
+  "proof_time": 2.1666667461395264,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-heavy-ual2-attack-sword-heavy"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-ual2-attack-sword-a.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-a",
+  "action": "attack-sword",
+  "proof_time": 0.23333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-a"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-ual2-attack-sword-a.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-a",
+  "action": "attack-sword",
+  "proof_time": 0.23333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-a"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-ual2-attack-sword-a.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-a",
+  "action": "attack-sword",
+  "proof_time": 0.23333333432674408,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-a"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-recover-ual2-attack-sword-a-recover.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-a-recover",
+  "action": "attack-sword-recover",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-a-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-recover-ual2-attack-sword-a-recover.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-a-recover",
+  "action": "attack-sword-recover",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-a-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-recover-ual2-attack-sword-a-recover.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-a-recover",
+  "action": "attack-sword-recover",
+  "proof_time": 0.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-a-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-ual2-attack-sword-b.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-b",
+  "action": "attack-sword",
+  "proof_time": 0.2666666805744171,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-b"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-ual2-attack-sword-b.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-b",
+  "action": "attack-sword",
+  "proof_time": 0.2666666805744171,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-b"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-ual2-attack-sword-b.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-b",
+  "action": "attack-sword",
+  "proof_time": 0.2666666805744171,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-b"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-recover-ual2-attack-sword-b-recover.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-b-recover",
+  "action": "attack-sword-recover",
+  "proof_time": 0.5333333611488342,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-b-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-recover-ual2-attack-sword-b-recover.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-b-recover",
+  "action": "attack-sword-recover",
+  "proof_time": 0.5333333611488342,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-b-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-recover-ual2-attack-sword-b-recover.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-b-recover",
+  "action": "attack-sword-recover",
+  "proof_time": 0.5333333611488342,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-b-recover"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-ual2-attack-sword-c.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-c",
+  "action": "attack-sword",
+  "proof_time": 1.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-c"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-ual2-attack-sword-c.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-c",
+  "action": "attack-sword",
+  "proof_time": 1.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-c"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-ual2-attack-sword-c.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-c",
+  "action": "attack-sword",
+  "proof_time": 1.0,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-c"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-sword-combo-ual2-attack-sword-combo.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-sword-combo",
+  "action": "attack-sword-combo",
+  "proof_time": 1.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-sword-combo-ual2-attack-sword-combo"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-sword-combo-ual2-attack-sword-combo.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-sword-combo",
+  "action": "attack-sword-combo",
+  "proof_time": 1.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-sword-combo-ual2-attack-sword-combo"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-sword-combo-ual2-attack-sword-combo.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-sword-combo",
+  "action": "attack-sword-combo",
+  "proof_time": 1.5,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-sword-combo-ual2-attack-sword-combo"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/farm-chop-ual2-farm-chop.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-farm-chop",
+  "action": "farm-chop",
+  "proof_time": 0.5,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-farm-chop-ual2-farm-chop"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/walk-carry-ual2-walk-carry.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-walk-carry",
+  "action": "walk-carry",
+  "proof_time": 1.0,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-walk-carry-ual2-walk-carry"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/reaction-yes-ual2-reaction-yes.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-reaction-yes",
+  "action": "reaction-yes",
+  "proof_time": 1.2666666507720947,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-reaction-yes-ual2-reaction-yes"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-zombie-ual2-idle-zombie.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-idle-zombie",
+  "action": "idle-zombie",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-zombie-ual2-idle-zombie"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/attack-zombie-scratch-ual2-attack-zombie-scratch.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-attack-zombie-scratch",
+  "action": "attack-zombie-scratch",
+  "proof_time": 0.8999999761581421,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-attack-zombie-scratch-ual2-attack-zombie-scratch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/attack-zombie-scratch-ual2-attack-zombie-scratch.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "ual2-attack-zombie-scratch",
+  "action": "attack-zombie-scratch",
+  "proof_time": 0.8999999761581421,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-attack-zombie-scratch-ual2-attack-zombie-scratch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/attack-zombie-scratch-ual2-attack-zombie-scratch.glb",
+  "rig": "gabu-v1",
+  "clip_id": "ual2-attack-zombie-scratch",
+  "action": "attack-zombie-scratch",
+  "proof_time": 0.8999999761581421,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-attack-zombie-scratch-ual2-attack-zombie-scratch"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/walk-zombie-ual2-walk-zombie.glb",
+  "rig": "human-canonical22",
+  "clip_id": "ual2-walk-zombie",
+  "action": "walk-zombie",
+  "proof_time": 0.6666666865348816,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-walk-zombie-ual2-walk-zombie"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/walk-cj-walk-02-01.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-walk-02-01",
+  "action": "walk",
+  "proof_time": 1.4333333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-walk-cj-walk-02-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/walk-cj-walk-02-01.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cj-walk-02-01",
+  "action": "walk",
+  "proof_time": 1.4333333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-walk-cj-walk-02-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/walk-cj-walk-02-01.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cj-walk-02-01",
+  "action": "walk",
+  "proof_time": 1.4333333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-walk-cj-walk-02-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/walk-cj-walk-07-01.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-walk-07-01",
+  "action": "walk",
+  "proof_time": 1.3333333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-walk-cj-walk-07-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/walk-cj-walk-07-01.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cj-walk-07-01",
+  "action": "walk",
+  "proof_time": 1.3333333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-walk-cj-walk-07-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/walk-cj-walk-07-01.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cj-walk-07-01",
+  "action": "walk",
+  "proof_time": 1.3333333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-walk-cj-walk-07-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/run-cj-run-02-03.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-run-02-03",
+  "action": "run",
+  "proof_time": 0.7333333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-run-cj-run-02-03"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/run-cj-run-02-03.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cj-run-02-03",
+  "action": "run",
+  "proof_time": 0.7333333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-run-cj-run-02-03"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/run-cj-run-02-03.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cj-run-02-03",
+  "action": "run",
+  "proof_time": 0.7333333333333333,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-run-cj-run-02-03"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-cj-idle-140-06.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-idle-140-06",
+  "action": "idle",
+  "proof_time": 14.833333333333334,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-cj-idle-140-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/idle-cj-idle-140-06.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cj-idle-140-06",
+  "action": "idle",
+  "proof_time": 14.833333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-idle-cj-idle-140-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/idle-cj-idle-140-06.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cj-idle-140-06",
+  "action": "idle",
+  "proof_time": 14.833333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-idle-cj-idle-140-06"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/idle-cj-idle-140-07.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-idle-140-07",
+  "action": "idle",
+  "proof_time": 5.133333333333334,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-idle-cj-idle-140-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/dorowani-v1/idle-cj-idle-140-07.glb",
+  "rig": "dorowani-v1",
+  "clip_id": "cj-idle-140-07",
+  "action": "idle",
+  "proof_time": 5.133333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/dorowani-v1-idle-cj-idle-140-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/gabu-v1/idle-cj-idle-140-07.glb",
+  "rig": "gabu-v1",
+  "clip_id": "cj-idle-140-07",
+  "action": "idle",
+  "proof_time": 5.133333333333334,
+  "cameras": [
+   "front",
+   "side"
+  ],
+  "png_base": "retargeted/previews/gabu-v1-idle-cj-idle-140-07"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-cj-sit-13-05.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-sit-13-05",
+  "action": "sit",
+  "proof_time": 18.333333333333332,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-cj-sit-13-05"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-exit-cj-sit-stand-13-01.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-sit-stand-13-01",
+  "action": "sit-exit",
+  "proof_time": 9.633333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-exit-cj-sit-stand-13-01"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-cj-sit-stand-13-29.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-sit-stand-13-29",
+  "action": "sit",
+  "proof_time": 19.133333333333333,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-cj-sit-stand-13-29"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/talk-cj-talk-18-08.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-talk-18-08",
+  "action": "talk",
+  "proof_time": 8.7,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-talk-cj-talk-18-08"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/drink-cj-drink-13-09.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-drink-13-09",
+  "action": "drink",
+  "proof_time": 4.6,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-drink-cj-drink-13-09"
+ },
+ {
+  "glb": "/home/hatch/workspace/mochiichao-work/western-heart-anims/retargeted/human-canonical22/sit-couch-cj-sit-couch-113-15.glb",
+  "rig": "human-canonical22",
+  "clip_id": "cj-sit-couch-113-15",
+  "action": "sit-couch",
+  "proof_time": 3.5,
+  "cameras": [
+   "front"
+  ],
+  "png_base": "retargeted/previews/human-canonical22-sit-couch-cj-sit-couch-113-15"
+ }
+]
