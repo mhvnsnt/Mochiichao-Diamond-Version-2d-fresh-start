@@ -1,0 +1,151 @@
+{
+  "run": "1235",
+  "date": "2026-11-12",
+  "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "open_pr_count": 15,
+  "open_prs": [
+    {
+      "number": 409,
+      "head": "89fe948",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 408,
+      "head": "cc6a395",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 407,
+      "head": "eea2b5a",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 312,
+      "head": "708e1e8",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 58,
+      "head": "3064b29",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 57,
+      "head": "ea12ce7",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 56,
+      "head": "0f518cf",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 55,
+      "head": "6dfecf3",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 54,
+      "head": "3353b19",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 53,
+      "head": "1080200",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 52,
+      "head": "c0e0d1a",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 51,
+      "head": "87d79d6",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 49,
+      "head": "a199b1d",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 48,
+      "head": "3ac3cf8",
+      "mergeable": null,
+      "mergeable_state": null
+    },
+    {
+      "number": 47,
+      "head": "b907346",
+      "mergeable": null,
+      "mergeable_state": null
+    }
+  ],
+  "gh_pages": {
+    "error": 404,
+    "body": "{\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}"
+  },
+  "pr407": [
+    {
+      "name": "budgets",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "guard",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "pr408": [
+    {
+      "name": "budgets",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "guard",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "pr409": [
+    {
+      "name": "budgets",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "guard",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "pages": {
+    "status": 404,
+    "bytes": 9115,
+    "md5": "1eb970ce5a18bec7165f016df8238566"
+  },
+  "pages_head": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-in",
+  "netlify": {
+    "status": 503,
+    "bytes": 95,
+    "md5": "c6a290a35d2023cabbce6c5b4692524b"
+  },
+  "netlify_head": "{\"error\":\"usage_exceeded\",\"message\":\"Usage exceeded\",\"request_id\":\"01M78GS34MXQKBJT9XYEV3RWWZ\"}"
+}

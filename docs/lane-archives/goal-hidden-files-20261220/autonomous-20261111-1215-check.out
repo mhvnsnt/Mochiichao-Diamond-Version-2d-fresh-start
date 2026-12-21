@@ -1,0 +1,97 @@
+{
+  "repo_status": 200,
+  "repo_private": false,
+  "repo_fork": false,
+  "repo_description": "Cleaned-history copy of Mochiichao-Diamond-Version-2d-fresh-start (dialogue-kit removed) \u2014 Stage B build 2026-10-29, pre-swap.",
+  "repo_default_branch": "main",
+  "main_status": 200,
+  "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle + job-labour-status reading",
+  "open_prs": [
+    {
+      "number": 407,
+      "title": "Wispkin #042 V1-restore: V1 as default, V2 state + V3 trait folders",
+      "head": "eea2b5a305d8",
+      "mergeable_state": null
+    },
+    {
+      "number": 312,
+      "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+      "head": "708e1e8f05dc",
+      "mergeable_state": null
+    },
+    {
+      "number": 58,
+      "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+      "head": "3064b29176be",
+      "mergeable_state": null
+    },
+    {
+      "number": 57,
+      "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+      "head": "ea12ce75b2ae",
+      "mergeable_state": null
+    },
+    {
+      "number": 56,
+      "title": "teardown-bw2 T-B4: Habitat List derivation core",
+      "head": "0f518cf6584f",
+      "mergeable_state": null
+    },
+    {
+      "number": 55,
+      "title": "teardown-fallout: companion affinity fragment (patterns only)",
+      "head": "6dfecf3d12e6",
+      "mergeable_state": null
+    },
+    {
+      "number": 54,
+      "title": "teardown-yakuza PR-Y3: civic help effects table",
+      "head": "3353b19fdb59",
+      "mergeable_state": null
+    },
+    {
+      "number": 53,
+      "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+      "head": "108020040340",
+      "mergeable_state": null
+    },
+    {
+      "number": 52,
+      "title": "teardown-spore T1/T2: part grammar + derivation core",
+      "head": "c0e0d1a07e9d",
+      "mergeable_state": null
+    },
+    {
+      "number": 51,
+      "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+      "head": "87d79d643353",
+      "mergeable_state": null
+    },
+    {
+      "number": 49,
+      "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+      "head": "a199b1d1bd21",
+      "mergeable_state": null
+    },
+    {
+      "number": 48,
+      "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+      "head": "3ac3cf8794af",
+      "mergeable_state": null
+    },
+    {
+      "number": 47,
+      "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+      "head": "b9073460b65e",
+      "mergeable_state": null
+    }
+  ],
+  "pr407": {
+    "state": "open",
+    "head": "eea2b5a305d8",
+    "mergeable_state": "unstable"
+  },
+  "gh_pages_branch_status": 404
+}

@@ -1,0 +1,86 @@
+{
+  "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_message": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle ",
+  "open_pr_count": 13,
+  "open_prs": [
+    {
+      "number": 407,
+      "head": "eea2b5a305d8d0985547095ced9dc432456c8298",
+      "title": "Wispkin #042 V1-restore: V1 as default, V2 state + V3 trait "
+    },
+    {
+      "number": 312,
+      "head": "708e1e8f05dcea79d037770038398ce54dce3a91",
+      "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-"
+    },
+    {
+      "number": 58,
+      "head": "3064b29176bebb0a612312b986125bceee0c38e3",
+      "title": "teardown-top10: programme ledger (10 teardown repos + wiring"
+    },
+    {
+      "number": 57,
+      "head": "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb",
+      "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster"
+    },
+    {
+      "number": 56,
+      "head": "0f518cf6584fa68b162f841b405bfb12726ad44f",
+      "title": "teardown-bw2 T-B4: Habitat List derivation core"
+    },
+    {
+      "number": 55,
+      "head": "6dfecf3d12e6242a20e1e0405858132934662315",
+      "title": "teardown-fallout: companion affinity fragment (patterns only"
+    },
+    {
+      "number": 54,
+      "head": "3353b19fdb597a057de73e981bbf6fe1f592d67a",
+      "title": "teardown-yakuza PR-Y3: civic help effects table"
+    },
+    {
+      "number": 53,
+      "head": "108020040340828d21ed2db9e88764c968df14c2",
+      "title": "teardown-persona5 PR-P1+P3: register types/data + schedules "
+    },
+    {
+      "number": 52,
+      "head": "c0e0d1a07e9d77e3d513e36f2d926a98047f5792",
+      "title": "teardown-spore T1/T2: part grammar + derivation core"
+    },
+    {
+      "number": 51,
+      "head": "87d79d643353cbe58f5958cddf9ceb130b4907ab",
+      "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+    },
+    {
+      "number": 49,
+      "head": "a199b1d1bd21a93e7bd6b8894fab8287222db241",
+      "title": "records: battle-payoff lane records (audit, spec, in-game pr"
+    },
+    {
+      "number": 48,
+      "head": "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe",
+      "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of "
+    },
+    {
+      "number": 47,
+      "head": "b9073460b65e126251069cf345acea037ad9fecc",
+      "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 comp"
+    }
+  ],
+  "pr407": {
+    "number": 407,
+    "state": "open",
+    "head": "eea2b5a305d8d0985547095ced9dc432456c8298",
+    "mergeable": true,
+    "mergeable_state": "unstable"
+  },
+  "gh_pages_branch": null,
+  "gh_pages_error": {
+    "error": 404,
+    "body": "{\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}"
+  },
+  "pages_http": "404 9115"
+}

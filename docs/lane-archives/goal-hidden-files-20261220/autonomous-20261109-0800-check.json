@@ -1,0 +1,86 @@
+{
+ "checked_at_cst": "2026-11-09 08:00 CST",
+ "main_sha": "cce252c",
+ "main_full_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+ "main_msg": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle + job-labour-status reading",
+ "main_date": "2026-11-09T09:06:05Z",
+ "repo_private": false,
+ "repo_fork": false,
+ "repo_has_pages": false,
+ "repo_size_kb": 971893,
+ "open_pr_count": 12,
+ "open_prs": [
+  {
+   "number": 312,
+   "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+   "head": "708e1e8"
+  },
+  {
+   "number": 58,
+   "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "head": "3064b29"
+  },
+  {
+   "number": 57,
+   "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "head": "ea12ce7"
+  },
+  {
+   "number": 56,
+   "title": "teardown-bw2 T-B4: Habitat List derivation core",
+   "head": "0f518cf"
+  },
+  {
+   "number": 55,
+   "title": "teardown-fallout: companion affinity fragment (patterns only)",
+   "head": "6dfecf3"
+  },
+  {
+   "number": 54,
+   "title": "teardown-yakuza PR-Y3: civic help effects table",
+   "head": "3353b19"
+  },
+  {
+   "number": 53,
+   "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "head": "1080200"
+  },
+  {
+   "number": 52,
+   "title": "teardown-spore T1/T2: part grammar + derivation core",
+   "head": "c0e0d1a"
+  },
+  {
+   "number": 51,
+   "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "head": "87d79d6"
+  },
+  {
+   "number": 49,
+   "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "head": "a199b1d"
+  },
+  {
+   "number": 48,
+   "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "head": "3ac3cf8"
+  },
+  {
+   "number": 47,
+   "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "head": "b907346"
+  }
+ ],
+ "pages": {
+  "status": 404,
+  "bytes": 9115,
+  "final_url": "https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/"
+ },
+ "netlify": {
+  "status": 503,
+  "bytes": 95,
+  "final_url": "https://mochiichao-fresh-start.netlify.app/"
+ },
+ "disk_home_free_gb": 40.2,
+ "disk_tmp_free_mb": 531.2
+}

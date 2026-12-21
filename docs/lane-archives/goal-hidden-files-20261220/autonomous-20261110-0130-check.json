@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-10 01:30 CST",
+  "main_sha": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_pr": 406,
+  "main_date": "2026-11-09T09:06:05Z",
+  "open_prs": 12,
+  "open_pr_numbers": [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312],
+  "open_pr_heads_7char": {"47": "b907346", "48": "3ac3cf8", "49": "a199b1d", "51": "87d79d6", "52": "c0e0d1a", "53": "1080200", "54": "3353b19", "55": "6dfecf3", "56": "0f518cf", "57": "ea12ce7", "58": "3064b29", "312": "708e1e8"},
+  "pages_status": 404,
+  "pages_bytes": 9115,
+  "netlify_status": 503,
+  "netlify_bytes": 95,
+  "repo": {"private": false, "fork": false, "has_pages": false, "size_kb": 971893},
+  "disk_home_free_gb": 38,
+  "disk_home_used_pct": 75,
+  "tmp_free_mb": 511,
+  "workers_in_flight": 0,
+  "lane_files_changed_since_2026-11-09_1250": false,
+  "action": "check-only, no PR batch started"
+}

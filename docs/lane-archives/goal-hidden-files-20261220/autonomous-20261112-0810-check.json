@@ -1,0 +1,125 @@
+{
+  "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_date": "2026-11-09T09:06:05Z",
+  "main_message": "Merge pull request #406 from mhvnsnt/feature/gapfill-s14slice304-20261108\n\ngap-fill S14 slice 304: garden outing bundle ",
+  "open_pr_count": 15,
+  "open_prs": [
+    {
+      "number": 409,
+      "head": "89fe948f5653a1ac7b6b3a281facb6d3ae2f5edd"
+    },
+    {
+      "number": 408,
+      "head": "cc6a39511e4b0fcf5b488c9f58ac19408653da8f"
+    },
+    {
+      "number": 407,
+      "head": "eea2b5a305d8d0985547095ced9dc432456c8298"
+    },
+    {
+      "number": 312,
+      "head": "708e1e8f05dcea79d037770038398ce54dce3a91"
+    },
+    {
+      "number": 58,
+      "head": "3064b29176bebb0a612312b986125bceee0c38e3"
+    },
+    {
+      "number": 57,
+      "head": "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb"
+    },
+    {
+      "number": 56,
+      "head": "0f518cf6584fa68b162f841b405bfb12726ad44f"
+    },
+    {
+      "number": 55,
+      "head": "6dfecf3d12e6242a20e1e0405858132934662315"
+    },
+    {
+      "number": 54,
+      "head": "3353b19fdb597a057de73e981bbf6fe1f592d67a"
+    },
+    {
+      "number": 53,
+      "head": "108020040340828d21ed2db9e88764c968df14c2"
+    },
+    {
+      "number": 52,
+      "head": "c0e0d1a07e9d77e3d513e36f2d926a98047f5792"
+    },
+    {
+      "number": 51,
+      "head": "87d79d643353cbe58f5958cddf9ceb130b4907ab"
+    },
+    {
+      "number": 49,
+      "head": "a199b1d1bd21a93e7bd6b8894fab8287222db241"
+    },
+    {
+      "number": 48,
+      "head": "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe"
+    },
+    {
+      "number": 47,
+      "head": "b9073460b65e126251069cf345acea037ad9fecc"
+    }
+  ],
+  "pr407": {
+    "head": "eea2b5a305d8d0985547095ced9dc432456c8298",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pr408": {
+    "head": "cc6a39511e4b0fcf5b488c9f58ac19408653da8f",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "pr409": {
+    "head": "89fe948f5653a1ac7b6b3a281facb6d3ae2f5edd",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "runs": [
+      {
+        "name": "budgets",
+        "conclusion": "failure",
+        "status": "completed"
+      },
+      {
+        "name": "guard",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "gh_pages_branch": null,
+  "pages_http": "404 9115",
+  "pages_md5": "1eb970ce5a18bec7165f016df8238566",
+  "netlify_http": "503",
+  "netlify_request_id": "01M781R5G7HKKG14SX82YMMWQ2",
+  "netlify_body_snippet": "{\"error\":\"usage_exceeded\",\"message\":\"Usage exceeded\",\"request_id\":\"01M781R5G7HKKG14SX82YMMWQ2\"}"
+}

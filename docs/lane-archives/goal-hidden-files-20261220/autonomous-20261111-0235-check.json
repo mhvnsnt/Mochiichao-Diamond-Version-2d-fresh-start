@@ -1,0 +1,25 @@
+{
+  "run": "mochiichao-autonomous-continue",
+  "checked_at": "2026-11-11 02:35 CST",
+  "auth": "github-api helper (authenticated)",
+  "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+  "main_head_pr": 406,
+  "main_head_date": "2026-11-09T09:06:05Z",
+  "main_changed_since_0230": false,
+  "open_prs": 13,
+  "open_pr_numbers": [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 407],
+  "merges_since_0230": 0,
+  "pr_407": {
+    "head": "eea2b5a305d8",
+    "mergeable": true,
+    "mergeable_state": "unstable",
+    "checks": {"budgets": "failure", "guard": "success"},
+    "changed_since_0230": false,
+    "do_not_merge": true
+  },
+  "gh_pages_branch": "absent (API 404)",
+  "pages_browser_open": "HTTP 404 upstream (browser.open failed, upstream_status=404)",
+  "pages_browser_task": "browser-task:08ed1b92-4227-5649-bb7e-d0d0e698a177 (completed 02:36-02:37 CST: GitHub Pages 404, title 'Site not found · GitHub Pages', no game content)",
+  "workers_in_flight": 0,
+  "action": "check-only; no PR batch, nothing pushed/merged/deleted"
+}
