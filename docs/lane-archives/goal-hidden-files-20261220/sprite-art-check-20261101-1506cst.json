@@ -1,0 +1,19 @@
+{
+ "main": "82a2436297174590667ff95b29c8376d8bdc36cd",
+ "main_commit_date": "2026-11-01T21:02:36Z",
+ "main_pr": 148,
+ "main_pr_sprite_art": false,
+ "main_pr_files": ["src/lib/garden-outing-attraction.ts", "src/lib/garden-outing-attraction.test.ts"],
+ "previous_main": "bb0f27c32ea671891f2ec0088fbfe726d52163a0",
+ "repo_private": false,
+ "repo_fork": false,
+ "open_prs": [47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58],
+ "lane_md5": {
+  "sprite-art-lane-log.md": "b43e6dfe4bb81b4e4933b1f64d169b2e",
+  "CHECKPOINT-COORDINATOR.md": "205caa19de044c23ab7f5f1226c387d2",
+  "CHECKPOINT-V2-VERIFICATION.md": "420767fb8e0ee0ce84b6955276463ab0"
+ },
+ "counts": {"2d_sheets": 385, "sheets_v2": 56, "v2_proof": 67, "sprites_bake_total": 10621, "sheets_rigged_dorowani": 27, "sheets_rigged_gabu": 31},
+ "newer_files_since_1456cst": 0,
+ "sprite_art_workers": 0
+}

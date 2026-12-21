@@ -1,0 +1,11 @@
+{
+  "main": "c8078969aa769ce729177a8231aeae52d8ca51b6",
+  "main_commit_date": "2026-11-02T09:37:00Z",
+  "main_message": "Merge pull request #172 from mhvnsnt/feature/gapfill-s14slice76-20261102\n\ngap-fill S14 slice 76: garden outing bundle + cocoon entry",
+  "pr171_merged": true,
+  "pr171_merge_commit_sha": "5fa8136ce5213fbcba46d88760aef5246f91f5de",
+  "pr171_title": "gap-fill S14 slice 75: garden outing bundle + data rebirth",
+  "pr171_files_count": 2,
+  "pr171_sprite_files": [],
+  "run": "2026-11-02 03:36 CST"
+}

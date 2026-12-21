@@ -1,0 +1,22 @@
+# Autonomous-continue run log — 2026-11-28 03:10 CST (09:10 UTC)
+
+Verdict: CHECK + DISPATCH — batch 2746 DANCE land worker spawned; nothing merged, nothing published this run yet.
+
+Firsthand checks this run:
+- GitHub API (custom.github-api, auth mhvnsnt id 197314870, gh_check_20261128_0310.py rc=0): fresh-start main head 2f544714362d992a42947d9c76692859148ce281 (2026-11-27T16:06:59Z, Merge PR #431) — UNCHANGED. western-heart (mhvnsnt/western-heart) main 54cf05f4e1ecdbaf76aad15b01f2139627a2ee8a (2026-11-27T22:08:24Z, Merge PR #1868) — UNCHANGED. Open PRs 14, identical set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429]; PR #428 (Docs: sourcing rule) + PR #429 (Docs: pre-made parts first rule) still pending Mars. Pages API 404 (has_pages false). Note: API reports fresh-start private=false; MEMORY private claim discrepancy already flagged, not acted on.
+- Title lane files verified on main via API: src/lib/titleCardEffects.ts 13,998 B sha e7ff877d4321daf2152a374a29913bd537868f34; docs/title-backgrounds-layer-map.md 13,164 B sha 436868255a28e4fc26e5801f82d2cc774d4969a6. Goal files present: verified-100pct-audit.md 15,285 B; implementation-values-canon-fill-plan.md 38,128 B; five-region-progression-wiring-master.md 25,549 B; unpulled-improvements-pull-list.md 10,075 B.
+- Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ : HTTP 404, 9,115 B (curl firsthand, /tmp/pages0310.html md5 1eb970ce5a18bec7165f016df8238566). No live build exists. Playable/deployable NOT claimed.
+- No worker active at check (subagent.list direct 0 active). Previous batch 2745 RUN verified firsthand: BATCH-2745-RUN-LAND-SUMMARY.md 10,787 B, md5 4cf25bbfda67685c0dedd7b5e1dae0a1, 93 lines. Lane-home counts: BATCH-*.md 2,615; LAND-SUMMARY 199.
+- BATCH-2746* land file absent from lane home, hidden_files, /tmp, home root (ls No such file each) — no duplicate land.
+- Gate probes FULL-OK firsthand: hidden_files parent-probe-run0310-2746a.txt (create+append rc=0, 46 B, md5 8beed971c77b4bf36308af7ddb821d60, tail verified) + /tmp parent-probe-run0310-2746b.txt (create+append rc=0, 46 B, md5 2e9da46e8959dac80f9357c3ee82eeb5, tail verified) + 5,500 B bulk parent-bulk-run0310-2746.txt (md5 23350b3ee6f02028c2d68babc7aa78b9). No EDQUOT. All writes used printf with text as argument.
+- Boot btime 1795851032, no new reboot. Disk /home/hatch 76 percent used, 36G free of 150G; /tmp 15 percent used, 438M free.
+- wiring-manifest.json 158,555 B, md5 5fea771be977af36996052af5091355d — unchanged.
+- Dispatching ONE step (previous verified done, no worker in flight): animation-wiring LAND worker for batch 2746 DANCE (local-staging-only, no push/PR/deletions/overwrites), rotation WALK -> RUN -> DANCE -> GUARD, next 2747 GUARD. Result arrives as handoff; NOT claimed landed until verified.
+- Owed, unchanged, with counts: retarget 0/128 = 0 percent; pending_not_wired 3 (intro, attack-kick from 143_24, A_TPose) held; Pages still 404; PR #428 + PR #429 pending Mars; walk frames 15/50 = 30 percent (sprite lane); title second action shots 0/10 = 0 percent; no heavy PR batch started this run.
+- No repo touched, no push, no PR, no deletions this run.
+
+## Completion (appended after worker handoff, verified firsthand by parent)
+
+- Batch 2746 DANCE LANDED by parallel worker run0317 (03:17 CST) while this run's worker run0310 was mid-verification; run0310 correctly stopped FULL-FAIL duplicate and did not overwrite. Parent re-measured every value firsthand: BATCH-2746-DANCE-LAND-SUMMARY.md 11,224 B, md5 7d001816ce27dbf292871802cd1268c4, 93 lines; upstream wh_batch2746 (run0310 + run0317) 9,200 B md5 624099ff, cmp vs 2745 baseline rc=0 identical, 0/62 = 0 percent changed; manifest unchanged md5 5fea771b; loader log 4,734 B md5 6292b3a3 (128 clips, 88/88 both slots, dance => cmu-dance-lambada frames 1-72 verified in log); counts BATCH 2,616 / LAND 200. 2746 = LANDED, do NOT re-land.
+- DANCE eye-check 3/3 = 100 percent PASS per worker; parent re-measured all three preview files firsthand (b2-dance-lambada-36 337,824 B md5 8605a798; b3-quat-Dance_Loop 382,405 B md5 f1500b40; b1073-dance-1504-12800 58,265 B md5 07a02d3d) and viewed b2-dance-lambada-36.png firsthand (grey stick skeleton arms-wide dance pose, legs stepping — clear dance pose, PASS).
+- Next dispatch: 2747 GUARD. Pages still HTTP 404; playable/deployable NOT claimed. No repo touched, no push, no PR, no deletions.

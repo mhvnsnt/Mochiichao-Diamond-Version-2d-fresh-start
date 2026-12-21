@@ -1,0 +1,19 @@
+{
+  "main": "17eb933ce4db70429f62e6793d16dbe76c048666",
+  "main_commit_date": "2026-11-03T06:07:04Z",
+  "main_message": "Merge pull request #211 from mhvnsnt/feature/gapfill-s14slice115-20261102 gap-fill S14 slice 115: garden outing bundle + check-in news",
+  "open_prs_count": 12,
+  "open_prs_range": "47-58",
+  "latest_closed_merged": 211,
+  "tree_files": 21822,
+  "sprites_2d_on_main": 233,
+  "rigged_render_files_local": 206,
+  "sprites_bake_png_local": 534,
+  "new_files_since_0036": 0,
+  "lane_log_mtime": "2026-10-27 09:19:56 -0500",
+  "checkpoint_v2_mtime": "2026-10-27 01:19:11 -0500",
+  "checkpoint_coordinator_mtime": "2026-10-26 03:37:30 -0500",
+  "running_workers": 0,
+  "changed_since_last_run": false,
+  "run": "2026-11-03 00:46 CST"
+}

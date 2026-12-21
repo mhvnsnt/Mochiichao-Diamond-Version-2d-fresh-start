@@ -1,0 +1,31 @@
+{
+  "main": "4ee9d428dad30fd2a41b9a48d4f1471a9c62ed49",
+  "main_commit_date": "2026-11-02T08:38:39Z",
+  "main_message": "Merge pull request #170 from mhvnsnt/feature/gapfill-s14slice74-20261102\n\ngap-fill S14 slice 74: garden outing bundle + critter application",
+  "pr170_merged": true,
+  "pr170_merge_commit_sha": "4ee9d428dad30fd2a41b9a48d4f1471a9c62ed49",
+  "pr170_title": "gap-fill S14 slice 74: garden outing bundle + critter application",
+  "pr170_files_count": 2,
+  "pr170_sprite_files": [],
+  "run": "2026-11-02 02:46 CST",
+  "bake_counts": {
+    "renders_v2_dorowani": 22,
+    "renders_v2_gabu": 22,
+    "rigged_v2_proof_files": 67,
+    "sheets_rigged_renders_dorowani": 27,
+    "sheets_rigged_renders_gabu": 31,
+    "sheets_rigged_top_level_dorowani": 37,
+    "sheets_rigged_top_level_gabu": 38
+  },
+  "blender_running": false,
+  "lane_md5": {
+    "sprite-art-lane-log.md": "b43e6dfe4bb81b4e4933b1f64d169b2e",
+    "sprite-art/CHECKPOINT-COORDINATOR.md": "205caa19de044c23ab7f5f1226c387d2",
+    "sprites-bake/rigged/CHECKPOINT-V2-VERIFICATION.md": "420767fb8e0ee0ce84b6955276463ab0"
+  },
+  "main_previous": "218909d141aa6e8cf7e6168363833ebbbfe1e786",
+  "main_advanced_non_lane": true,
+  "new_files_since_0236": 0,
+  "sprite_art_progress": false,
+  "subagents": []
+}

@@ -1,0 +1,63 @@
+{
+  "main": "bdee42c190dba3877855b00780df8971f709fb0b",
+  "main_commit_date": "2026-11-03T10:58:39Z",
+  "main_message": "Merge pull request #220 from mhvnsnt/feature/gapfill-s14slice124-20261103\n\ngap-fill S14 slice 124: garden outing bundle + all residents",
+  "open_prs": [
+    [
+      58,
+      "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+    ],
+    [
+      57,
+      "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+    ],
+    [
+      56,
+      "teardown-bw2 T-B4: Habitat List derivation core"
+    ],
+    [
+      55,
+      "teardown-fallout: companion affinity fragment (patterns only)"
+    ],
+    [
+      54,
+      "teardown-yakuza PR-Y3: civic help effects table"
+    ],
+    [
+      53,
+      "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+    ],
+    [
+      52,
+      "teardown-spore T1/T2: part grammar + derivation core"
+    ],
+    [
+      51,
+      "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+    ],
+    [
+      50,
+      "teardown-hgss T-H1: follower mood + findState on individual schema"
+    ],
+    [
+      49,
+      "records: battle-payoff lane records (audit, spec, in-game proof)"
+    ],
+    [
+      48,
+      "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+    ],
+    [
+      47,
+      "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+    ]
+  ],
+  "run": "2026-11-03 05:26 CST",
+  "bake_renders": {
+    "dorowani": 27,
+    "gabu": 31
+  },
+  "v2_proof_files": 67,
+  "workers_running": 0,
+  "changed_since_last_run": false
+}

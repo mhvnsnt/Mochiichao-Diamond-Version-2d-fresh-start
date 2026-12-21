@@ -1,0 +1,58 @@
+{
+ "main": "8d3fe6f3df4fae892c632c0f13aa045cacfbfe76",
+ "main_commit_date": "2026-11-01T23:35:53Z",
+ "recent_commits": [
+  [
+   "8d3fe6f3df4fae892c632c0f13aa045cacfbfe76",
+   "2026-11-01T23:35:53Z",
+   "Merge pull request #153 from mhvnsnt/feature/gapfill-s14slice57-20261101"
+  ],
+  [
+   "61f53582d41be8ca0eaa473e8c2c1bf23b6241ad",
+   "2026-11-01T23:35:48Z",
+   "gap-fill S14 slice 57: B3 outing + attraction + spawn + composition + story + arcs + labour bundle (pure library)"
+  ],
+  [
+   "6413fbc423bdea102218ad5751e863edc64189df",
+   "2026-11-01T23:03:35Z",
+   "Merge pull request #152 from mhvnsnt/feature/gapfill-s14slice56-20261101"
+  ],
+  [
+   "ea3a7964636643507ab1d97b19c3725054766f67",
+   "2026-11-01T23:03:31Z",
+   "gap-fill S14 slice 56: B3 outing + attraction + spawn + composition + story + arcs bundle (pure library)"
+  ],
+  [
+   "a1c87155c7a0bad954bb80cfc96bc36bb4a8fc4e",
+   "2026-11-01T22:33:11Z",
+   "Merge pull request #151 from mhvnsnt/feature/gapfill-s14slice55-20261101"
+  ]
+ ],
+ "closed_recent": [
+  [
+   153,
+   "2026-11-01T23:35:54Z",
+   "gap-fill S14 slice 57: B3 outing + attraction + spawn + composition + story + arcs + labour bundle"
+  ],
+  [
+   152,
+   "2026-11-01T23:03:35Z",
+   "gap-fill S14 slice 56: B3 outing + attraction + spawn + composition + story + arcs bundle"
+  ],
+  [
+   151,
+   "2026-11-01T22:33:11Z",
+   "gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bundle"
+  ],
+  [
+   150,
+   "2026-11-01T22:01:13Z",
+   "gap-fill S14 slice 54: B3 outing + attraction + spawn + composition bundle"
+  ],
+  [
+   149,
+   "2026-11-01T21:32:32Z",
+   "gap-fill S14 slice 53: B3 outing + attraction + spawn bundle"
+  ]
+ ]
+}

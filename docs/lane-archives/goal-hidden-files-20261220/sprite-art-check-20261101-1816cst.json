@@ -1,0 +1,122 @@
+{
+ "main": "e2d9ced9a423faf1b3eb605874c1090d01d9cc17",
+ "main_commit_date": "2026-11-02T00:03:20Z",
+ "repo_private": false,
+ "repo_fork": false,
+ "recent_commits": [
+  [
+   "e2d9ced9a423faf1b3eb605874c1090d01d9cc17",
+   "2026-11-02T00:03:20Z",
+   "Merge pull request #154 from mhvnsnt/feature/gapfill-s14slice58-20261101"
+  ],
+  [
+   "0d958fa4e4f554a7a83d63afe7cc07523899612a",
+   "2026-11-02T00:03:15Z",
+   "gap-fill S14 slice 58: B3 outing + attraction + spawn + composition + story + arcs + labour + honour bundle (pure library)"
+  ],
+  [
+   "8d3fe6f3df4fae892c632c0f13aa045cacfbfe76",
+   "2026-11-01T23:35:53Z",
+   "Merge pull request #153 from mhvnsnt/feature/gapfill-s14slice57-20261101"
+  ],
+  [
+   "61f53582d41be8ca0eaa473e8c2c1bf23b6241ad",
+   "2026-11-01T23:35:48Z",
+   "gap-fill S14 slice 57: B3 outing + attraction + spawn + composition + story + arcs + labour bundle (pure library)"
+  ],
+  [
+   "6413fbc423bdea102218ad5751e863edc64189df",
+   "2026-11-01T23:03:35Z",
+   "Merge pull request #152 from mhvnsnt/feature/gapfill-s14slice56-20261101"
+  ]
+ ],
+ "open_prs": [
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "3064b29176bebb0a612312b986125bceee0c38e3"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "ea12ce75b2ae172b0b01bfbc3a88f2ea030e36eb"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core",
+   "0f518cf6584fa68b162f841b405bfb12726ad44f"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)",
+   "6dfecf3d12e6242a20e1e0405858132934662315"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table",
+   "3353b19fdb597a057de73e981bbf6fe1f592d67a"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "108020040340828d21ed2db9e88764c968df14c2"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core",
+   "c0e0d1a07e9d77e3d513e36f2d926a98047f5792"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "87d79d643353cbe58f5958cddf9ceb130b4907ab"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema",
+   "a0dabe929f60b5d6877fe172eefb46344a4639b2"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "a199b1d1bd21a93e7bd6b8894fab8287222db241"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "3ac3cf8794af6dd8ad6cb61a10331ef9d2c7eefe"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "b9073460b65e126251069cf345acea037ad9fecc"
+  ]
+ ],
+ "closed_recent": [
+  [
+   154,
+   "2026-11-02T00:03:20Z",
+   "gap-fill S14 slice 58: B3 outing + attraction + spawn + composition + story + arcs + labour + honour bundle"
+  ],
+  [
+   153,
+   "2026-11-01T23:35:54Z",
+   "gap-fill S14 slice 57: B3 outing + attraction + spawn + composition + story + arcs + labour bundle"
+  ],
+  [
+   152,
+   "2026-11-01T23:03:35Z",
+   "gap-fill S14 slice 56: B3 outing + attraction + spawn + composition + story + arcs bundle"
+  ],
+  [
+   151,
+   "2026-11-01T22:33:11Z",
+   "gap-fill S14 slice 55: B3 outing + attraction + spawn + composition + story bundle"
+  ],
+  [
+   150,
+   "2026-11-01T22:01:13Z",
+   "gap-fill S14 slice 54: B3 outing + attraction + spawn + composition bundle"
+  ]
+ ]
+}

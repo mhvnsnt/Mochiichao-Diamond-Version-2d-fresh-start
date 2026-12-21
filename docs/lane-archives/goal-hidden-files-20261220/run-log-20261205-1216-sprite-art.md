@@ -1,0 +1,22 @@
+# Sprite Art show-and-tell run log — 2026-12-05 12:16 CST
+
+Run: mochiichao-sprite-art-show-and-tell, scheduled 2026-12-05 12:16:32 CST (America/Chicago). Last recorded Sprite Art check 2026-12-05 12:06 CST (no material sprite-art change; writes FULL-OK). Watermark: hidden_files/sprite-art-check-20261205-1206.json. This run compares against the 12:06 watermark. New watermark: hidden_files/sprite-art-check-20261205-1216.json. Check script: hidden_files/sprite_art_check_20261205_1216.py.
+
+## Checks performed (firsthand)
+- GitHub API via custom.github-api helper (fresh reads this run): login mhvnsnt id 197314870; fresh-start main head UNCHANGED 4d43886e6b0122c8160409a41c6a2b096ec63fed (Merge PR #432, commit date 2026-12-05T02:59:21Z). Open PRs 14 unchanged [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429] (PR #428 sourcing rule + PR #429 pre-made parts first, both open, pending Mars). No PR merged since the 12:06 run (most recent merge still PR #432 at 02:59:21Z). Pages HTTP 404 (fresh unauthenticated fetch this run; recent autonomous-continue browser checks same morning also returned Site not found).
+- File mtimes/sizes unchanged: MEMORY.md 2026-11-22 02:50 UTC 1952228 B (md5 6b3810e1b81bec85f7ddad5b87c23f4e), sprite-art-lane-log.md 2026-11-17 22:48 UTC 453054 B (md5 ad779cf0f044fbe81141650a61f680a9), CHECKPOINT-V2-VERIFICATION.md 2026-10-27 06:19 UTC 12879 B (md5 420767fb8e0ee0ce84b6955276463ab0), CHECKPOINT-COORDINATOR.md 2026-10-26 08:37 UTC 82262 B (md5 205caa19de044c23ab7f5f1226c387d2).
+- Bake counts unchanged (verified this run): sheets-rigged dorowani 64 files / 27 renders, gabu 69 files / 31 renders; renders-v2 46 files / 44 PNGs; sheets-v2 58 files / 54 PNGs; rigged/v2-proof 67 files / 66 PNGs.
+- New sprite-art/sprites-bake files since last run (newer than the 12:06 watermark file, cutoff 2026-12-05 18:07:54 UTC): 0.
+- Blender: none running (pgrep -x blender rc=1).
+- VM: btime 1796494084 — CHANGED from previous run 1796485433; VM REBOOTED since last run (~18:08 UTC, between the 12:06 and 12:10 checks; /tmp wiped by the reboot). Writes verified healthy after reboot (probes below).
+- Write probes (this run, new names): sprite-art-probe-1216a-20261205.txt (hidden_files) create+append rc=0 65 B md5 42d73606750513913ce72b005175a066, sprite-art-probe-1216b-20261205.txt (home root) create+append rc=0 65 B md5 f77c8d75492aea8b83885e71370fc1fb, bulk sprite-art-bulk-1216-20261205.txt 5493 B md5 099ead5c55117ffae511a6d879b84f35 rc=0. Tails verified. Writes FULL-OK.
+- Workers: subagent.list direct showed 0 active at check; no sprite-art worker running; no duplicate spawned.
+
+## Other-lane activity (not Sprite Art) — NEW since 12:06
+- Animation-wiring landings in ~/workspace/mochiichao-work/western-heart-anims/: batch 2983 DANCE (BATCH-2983-DANCE-LAND-SUMMARY.md 13395 B, md5 fb235bf0c85d07cb3fd20a311d38a369, mtime 2026-12-05 18:10:05 UTC), batch 2984 GUARD (14698 B, md5 8e38f4fb948bd99a5270be50ce79858c, mtime 2026-12-05 18:13:12 UTC), batch 2985 WALK (14575 B, md5 f9001e8d7170be1c0fdc06ef8e088da5, mtime 2026-12-05 18:17:54 UTC; landed during this run). All local-staging verification only per headers; no push/PR/repo writes. Next in chain: 2986 RUN (not yet landed). No Sprite Art landing, no sprite PR merged, no bake change, no proof file, no decision staged in this lane. No new art image to show.
+
+## Owed / continuation decision
+- Owed list below 100 percent (distinct-walk-complete 33/51 = 65 percent; retarget 70/125 = 56 percent; walk frames 15/50 = 30 percent; EEVEE textured proof 0/2 = 0 percent; Region 1 walk staging under matrix definition 32/46 = 70 percent full, 13/46 = 28 percent none; source CHECKPOINT-COORDINATOR.md unchanged since 2026-10-26, figures carried from prior verified runs, file mtime/size/md5 re-verified this run). Phase A PR remains gated on the gate-definition decision staged for Mars per CHECKPOINT-COORDINATOR.md. No continuation spawned, consistent with prior runs (spawning would presume the gate definition). No repo writes. NEXT-PLAN RULE not triggered (owed list not at 100 percent).
+
+## Result
+Nothing changed in the Sprite Art lane since the 12:06 run (repo head, bake counts, lane files all identical); 3 other-lane animation batches (2983 DANCE, 2984 GUARD, 2985 WALK) landed as local-staging verification only. VM rebooted once since last run (btime 1796485433 to 1796494084); writes FULL-OK after reboot. No art image to show (no new art landed). Next batch owed in animation chain: 2986 RUN.

@@ -1,0 +1,21 @@
+# Sprite Art show-and-tell run — 2026-11-23 09:46 CST
+
+- NEW since last show-and-tell run (08:16): ONE landing — **2642 DANCE LAND PASS**.
+  - Land file: `~/workspace/mochiichao-work/western-heart-anims/BATCH-2642-DANCE-LAND-SUMMARY.md`, 11,922 B, md5 afbf2bd675c8d5db7fb88a53671bf161, mtime 2026-11-23 14:21 UTC (08:21 CST).
+  - Counts firsthand: BATCH-*-SUMMARY.md 2,506 (was 2,505), LAND-only 95 (was 94).
+  - Verified firsthand from the land file: gate probes FULL-OK at land time; upstream 62/62 entries identical to 2641 baseline (md5 624099ff); loader bun rc=0, log byte-identical to 2641; dance => cmu-dance-lambada | cmu_55_02_lambada_loop | frames 1-72 (preview 36); manifest a0ae2efd unchanged; no pull, no push, no repo touch.
+  - Eye-check corroborated firsthand: previews/b2-dance-lambada-36.png exists, md5 8605a798974b15b0f1d8233aeb517660 (matches standing eyes-verified hash), 337,824 B.
+  - Slot adjudication (main parent frame, not this run): lands 2653 DANCE by action/family, earliest unlanded DANCE slot; file label 2642 is NOT adopted as a slot number (2642 is WALK in that frame, unlanded). Worker file says next 2643 GUARD; main parent frame says next dispatch remains 2610 IDLE. Adjudication stays with parent.
+- **EVENT 72 HOME-WRITE BLOCK CLEARED — via VM reboot #73 (firsthand this run).**
+  - Boot btime changed: 1795441480 (13:44:40 UTC, reboot #72) → 1795448692 (15:44:52 UTC = 09:44:52 CST, reboot #73). /proc/1 start 15:45:08 UTC confirms.
+  - My gate probes 0946a/b at 15:48:08 UTC: create + append rc=0 on BOTH home paths (goal hidden_files + home root), tails verified; 5,500 B bulk rc=0, md5 23350b3e (standing bulk value). FULL-OK.
+  - Clearance bracket: last FULL-FAIL probe 3204a/b 14:54:37 UTC (per parent frame) → first post-reboot FULL-OK parent probes 5065 ~15:46 UTC, mine 15:48:08 UTC. Block held ~1h15m from onset (14:29:35 UTC) to reboot (15:44:52 UTC).
+  - /tmp WIPED by reboot #73: /tmp/HF-330*.md gone — the parent's staged HF notes [3301]–[3307] pending append after clearance are DESTROYED; re-land = fresh re-runs, not copy-back (same lesson as prior reboots).
+- Next step IN FLIGHT: 2643 GUARD worker started post-clearance — fetch_upstream_2643_land.py + wh_batch2643_land_loader_check.mts created in the lane home at 15:48 UTC. No spawn from this run (worker already running; autonomous-continue owns dispatch).
+- Repo unchanged: main 9d97e90949c6fe49ffa09e1d58f1147c7fac8399 (PR #430) via git ls-remote. Open PRs freshly verified via GitHub API this run (no rate limit): 14 open, same set [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; #428 (sourcing rule) + #429 (pre-made parts first) still open, pending Mars.
+- Boot #73, no new reboot since. No Blender running (pgrep matched only my own shell). Disk 76% / 37G free — same.
+- Bake renders unchanged: Dorowani 27 PNGs, Gabu 31 PNGs in sheets-rigged; v2-proof 67 files.
+- Pages: live HTTP 404, verified by my own curl this run (9,115 B, 0.37s, standing, unchanged).
+- Sprite-art lane log / coordinator checkpoint unchanged (lane log mtime Nov 17 22:48). No new sprite-art sheets or PRs.
+- Frame discrepancy carried forward (not resolved here): parent MEMORY frame lists owed 1 slot (2566 AP) and next dispatch 2610 IDLE, while the firsthand land chain continues through 2642 DANCE → 2643 GUARD. Adjudication stays with parent.
+- Result: one new landing (2642 DANCE) + Event 72 clearance via reboot #73 since 08:16. No lane message sent from this run (execution-phase fence: final message is the internal result, resolution decides delivery).

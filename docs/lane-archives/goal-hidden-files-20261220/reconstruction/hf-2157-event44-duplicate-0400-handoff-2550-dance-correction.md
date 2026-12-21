@@ -1,0 +1,2 @@
+[2157] 04:00 HANDOFF DUPLICATE + "2550 DANCE" CORRECTED TO IDLE (main parent, 2026-11-20 ~04:05 CST; RECONSTRUCTED — staged in /tmp during event 44, destroyed at reboot #40; rebuilt from the compaction summary; original file 2,266 B)
+[2157] - The 04:00 formal handoff (run_id ef06d907, delivered ~04:05) was a DUPLICATE of HF [2156] (2549 WALK already posted). Its "next batch 2550 DANCE" is CORRECTED: 2550 = IDLE (2543 IDLE + 7). The 2550 IDLE check was verified firsthand and posted in the parent's own wording ~04:14 (HF [2158]). No main post for the handoff itself.

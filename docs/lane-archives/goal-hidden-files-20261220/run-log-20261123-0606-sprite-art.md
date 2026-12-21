@@ -1,0 +1,12 @@
+# Sprite Art show-and-tell run — 2026-11-23 06:06 CST
+
+- NEW since last show-and-tell run (05:56): THREE landings, all verified firsthand by read-back this run:
+  - 2633 RUN LANDED — BATCH-2633-RUN-LAND-SUMMARY.md, 12,712 B, md5 b7c4cbce7cf775968b873ca7ade1c6ba, mtime 11:57:11 UTC (05:57:11 CST), LAND PASS. Upstream 62/62 entries identical to 2632 baseline; western-heart head 72fead43 PR #1849, no candidate-dir file changed.
+  - 2634 DANCE LANDED — BATCH-2634-DANCE-LAND-SUMMARY.md, 14,173 B, md5 34633e49c765445a74443a9f07122a21, mtime 12:00:35 UTC (06:00:35 CST), LAND PASS. DANCE precedent 2630 DANCE, resolves identically (cmu-dance-lambada, frames 1-72), 0 changes.
+  - 2635 GUARD LANDED — BATCH-2635-GUARD-LAND-SUMMARY.md, 13,558 B, md5 89821ce48cbff33df4368a7cb66b8920, mtime 12:04:01 UTC (06:04:01 CST), LAND PASS. GUARD precedent 2631 GUARD, resolves identically (cmu-guard-13-17, frames 3176-3296 TRIM), 0 changes.
+- Home BATCH-*-SUMMARY.md count 2,499 (was 2,496); LAND-only 88 (was 85). Chain now 2630 DANCE -> 2631 GUARD -> 2632 WALK -> 2633 RUN -> 2634 DANCE -> 2635 GUARD. Next batch: 2636 WALK (per 2635 summary header).
+- No 2636 worker in flight yet at check time (no 2636 files anywhere; subagent list shows no active agents). No spawn here — the land chain is progressing every ~5 min via the autonomous-continue parent; the 2636 dispatch is that parent's next run, not a stalled owed item.
+- No new reboot: btime still 1795434231 (reboot #71, 05:43:51 CST). No Blender running. Bake renders unchanged: newest bake PNG Oct 27; no new webp in sprite-art/2d-sheets. Lane log mtime Nov 17; CHECKPOINT-V2-VERIFICATION Oct 27; CHECKPOINT-COORDINATOR Oct 26 — all unchanged.
+- Repo unchanged: main 9d97e90949c6fe49ffa09e1d58f1147c7fac8399 (PR #430, 2026-11-22T15:53:40Z), 14 open PRs [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429], #428 + #429 still pending Mars. Verified live via GitHub API as mhvnsnt (sprite_gh_check_0606.py). Pages API 404 (not enabled, same as before).
+- Frame discrepancy carried forward (from 2633/2634/2635 summaries, not resolved here): parent MEMORY frame lists owed 1 slot (2566 AP) and next dispatch "2571 AP-label land run → 2566 AP", while the firsthand land chain continues 2630 DANCE -> 2631 GUARD -> 2632 WALK -> 2633 RUN -> 2634 DANCE -> 2635 GUARD. Adjudication stays with parent.
+- Result: three new lane items (2633 RUN, 2634 DANCE, 2635 GUARD landed) — report carried in final message for delivery to the Sprite Art lane.

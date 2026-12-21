@@ -1,0 +1,83 @@
+{
+  "main": "b558bb486770d0eb5ee4cbc5d6b65fb17580765d",
+  "main_commit_date": "2026-11-03T05:09:47Z",
+  "main_message": "Merge pull request #209 from mhvnsnt/feature/gapfill-s14slice113-20261102\n\ngap-fill S14 slice 113: garden outing bundle + comfort after days",
+  "recent_commits": [
+    [
+      "b558bb48",
+      "2026-11-03T05:09:47Z",
+      "Merge pull request #209 from mhvnsnt/feature/gapfill-s14slice113-20261102\n\ngap-fill S14 slice 113: garden outing bundle "
+    ],
+    [
+      "889a8460",
+      "2026-11-03T05:09:41Z",
+      "gap-fill S14 slice 113: gard-out-attr-spn-comp-str-arc-lab-hon-reg-plac-cls-zn-hab-plac-sum-brd-race-spar-inh-eg-htc-scr"
+    ],
+    [
+      "6dec2154",
+      "2026-11-03T05:09:39Z",
+      "gap-fill S14 slice 113: gard-out-attr-spn-comp-str-arc-lab-hon-reg-plac-cls-zn-hab-plac-sum-brd-race-spar-inh-eg-htc-scr"
+    ],
+    [
+      "a1b7d305",
+      "2026-11-03T04:34:28Z",
+      "Merge pull request #208 from mhvnsnt/feature/gapfill-s14slice112-20261102\n\ngap-fill S14 slice 112: garden outing bundle "
+    ],
+    [
+      "3f8d429c",
+      "2026-11-03T04:34:23Z",
+      "gap-fill S14 slice 112: gard-out-attr-spn-comp-str-arc-lab-hon-reg-plac-cls-zn-hab-plac-sum-brd-race-spar-inh-eg-hatch-s"
+    ]
+  ],
+  "open_prs": [
+    [
+      58,
+      "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+    ],
+    [
+      57,
+      "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+    ],
+    [
+      56,
+      "teardown-bw2 T-B4: Habitat List derivation core"
+    ],
+    [
+      55,
+      "teardown-fallout: companion affinity fragment (patterns only)"
+    ],
+    [
+      54,
+      "teardown-yakuza PR-Y3: civic help effects table"
+    ],
+    [
+      53,
+      "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+    ],
+    [
+      52,
+      "teardown-spore T1/T2: part grammar + derivation core"
+    ],
+    [
+      51,
+      "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+    ],
+    [
+      50,
+      "teardown-hgss T-H1: follower mood + findState on individual schema"
+    ],
+    [
+      49,
+      "records: battle-payoff lane records (audit, spec, in-game proof)"
+    ],
+    [
+      48,
+      "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+    ],
+    [
+      47,
+      "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+    ]
+  ],
+  "run": "2026-11-02 23:26 CST"
+}

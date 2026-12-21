@@ -1,0 +1,11 @@
+# Run log — sprite-art show-and-tell 17:06 CST (2026-11-22)
+
+- NO lane message sent: nothing new to show. 2602 DANCE (landed 15:28–15:31) was already shown to the lane at ~16:06 and re-verified 16:46/16:56; 2603 GUARD (landed 17:07–17:09) was already delivered in the lane chat by the animation-wiring lane ~17:10–17:12 with the event 67/68 clearance. Re-reporting either would duplicate.
+- Firsthand verification this run: 2603 land file 15,735 B md5 47e33381; home BATCH count 2,467; guard lead preview b2-guard-1317-3236.png md5 572dbcce 343,278 B; 2602 lead preview b2-dance-lambada-36.png re-viewed firsthand, PASS (grey stick figure, one arm raised, dance step).
+- Collapse event 67 (parent frame) / 68 (lane frame): onset (15:31, 15:47] CST, ~1h37m EDQUOT block; cleared by VM reboot #65 (btime 1795388629, boot 17:03:49 CST; changed since 15:26, unchanged during this run). Gate probes sa1706a/b FULL-OK + 5,500 B bulk md5 23350b3e. /tmp wiped by the reboot — 16:56 /tmp records confirmed gone; this run re-lands the record chain on home disk.
+- Live GitHub API: main head unchanged 9d97e909 (PR #430); open PRs 14, same list [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; #428 + #429 still pending Mars. Pages API 404, gh-pages branch 404.
+- Bake counts identical: 534 png / 375 json / 206 rigged / 170 webp (2d-sheets) / 250 webp (sprite-art dir); v2-proof 67 files (66 png); Dorowani 27/27, Gabu 31/31 carried. No file in sprites-bake or sprite-art newer than the 15:26 check; lane log mtime Nov 17 22:48 unchanged; CHECKPOINT-V2-VERIFICATION.md (Oct 27) and CHECKPOINT-COORDINATOR.md (Oct 26) unchanged.
+- No Blender/bake processes; no active sprite-art workers in scope (2603 land worker done 17:09; not duplicated).
+- No continuation spawned: owed items still Mars-gated (Phase A walk-gate) or already complete as verified (Wispkin V1-as-main restore). No goal timeline entry: 2603 landing already recorded by the land worker (goal_update_dc6870aebb5b).
+- Records: sprite-art-check-20261122-1706.json, sprite-art-show-and-tell-2026-11-22-1706.md, gh_check_1706_20261122.py + .out.json, this run log, daily-log entry. Probe files sa1706a.txt + sa1706-bulk.txt kept in hidden_files.
+- Next: 17:16 check; 2604 SIT next per rotation.
