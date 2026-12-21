@@ -1,0 +1,198 @@
+{
+  "main_commits": [
+    {
+      "sha": "caf87979c7b81728a83340d1e1cf59b689648af6",
+      "msg": "Merge PR #389: Generative retry bundles \u2014 six PENDING_GATE avatar-stack bundles",
+      "date": "2026-10-28T01:13:25Z"
+    },
+    {
+      "sha": "c2f434af78d918ad95dcb8eb772501f624931b79",
+      "msg": "Merge PR #388: Merv lock (show lane) \u2014 season canon map + log",
+      "date": "2026-10-28T01:07:35Z"
+    },
+    {
+      "sha": "ba9bc78a5cd8a15c31e1d7e6905f11eb6ba32069",
+      "msg": "Merge PR #387: Merv lock (game lane) \u2014 R2-08 dojo leader",
+      "date": "2026-10-28T01:07:31Z"
+    },
+    {
+      "sha": "70919b686415d049b3a07b5e1252a1dab3d8b6e4",
+      "msg": "feat(show-bundles): generative retry batch \u2014 hosted avatar route restored, 6 bundles",
+      "date": "2026-10-28T01:06:34Z"
+    },
+    {
+      "sha": "ea80373aef7d6680109f43f2d58789cecd671d36",
+      "msg": "Name lock 7 (show lane): season canon map records Merv + production log append (2026-10-27)",
+      "date": "2026-10-28T01:04:59Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 14,
+  "open_prs": [
+    {
+      "n": 390,
+      "title": "Human rigs \u2014 Mochiko / Hex / Aeon (v1, CURRENT)",
+      "head": "a8c602c8",
+      "updated": "2026-10-28T01:09:46Z"
+    },
+    {
+      "n": 372,
+      "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)",
+      "head": "7c5566da",
+      "updated": "2026-10-28T00:35:08Z"
+    },
+    {
+      "n": 337,
+      "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES",
+      "head": "b30572e3",
+      "updated": "2026-10-27T18:47:04Z"
+    },
+    {
+      "n": 336,
+      "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)",
+      "head": "8c89efcd",
+      "updated": "2026-10-27T18:18:53Z"
+    },
+    {
+      "n": 335,
+      "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it",
+      "head": "a4734f21",
+      "updated": "2026-10-27T18:12:27Z"
+    },
+    {
+      "n": 328,
+      "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+      "head": "37bf982e",
+      "updated": "2026-10-27T17:52:59Z"
+    },
+    {
+      "n": 327,
+      "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+      "head": "55a7f632",
+      "updated": "2026-10-27T17:51:40Z"
+    },
+    {
+      "n": 326,
+      "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+      "head": "0eccdc79",
+      "updated": "2026-10-27T17:43:26Z"
+    },
+    {
+      "n": 323,
+      "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+      "head": "c25a2ddd",
+      "updated": "2026-10-27T17:33:44Z"
+    },
+    {
+      "n": 322,
+      "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+      "head": "d334b644",
+      "updated": "2026-10-27T18:00:40Z"
+    },
+    {
+      "n": 296,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-27T14:54:06Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "aa6812a1",
+      "updated": "2026-10-27T16:27:41Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "fe884233",
+      "updated": "2026-10-27T16:33:11Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 389,
+      "title": "Generative retry batch: hosted avatar route restored \u2014 6 avatar-stack bundles (PENDING_GATE)",
+      "merged": "2026-10-28T01:13:28Z",
+      "state": "closed"
+    },
+    {
+      "n": 388,
+      "title": "Name lock 7 (show lane): season canon map records Merv beside the six locks + log append",
+      "merged": "2026-10-28T01:07:35Z",
+      "state": "closed"
+    },
+    {
+      "n": 387,
+      "title": "Name lock 7 (game lane): Merv \u2014 ferry captain revealed as Region 2 Dojo 5 leader (Olivine)",
+      "merged": "2026-10-28T01:07:31Z",
+      "state": "closed"
+    },
+    {
+      "n": 386,
+      "title": "Dialogue wiring R1: wire 18 fabric line-sets into Region 1 maps (additive only)",
+      "merged": "2026-10-28T00:59:32Z",
+      "state": "closed"
+    },
+    {
+      "n": 385,
+      "title": "Name locks (show lane): season canon map records six locks + brainstorm filed marked OWNER-LOCKED",
+      "merged": "2026-10-28T00:55:07Z",
+      "state": "closed"
+    },
+    {
+      "n": 384,
+      "title": "Name locks (game lane): Rin & Ren, Shimo, Kairos, Nagisa, Delta, Bannon into Region 2-5 dialogue slots",
+      "merged": "2026-10-28T00:53:42Z",
+      "state": "closed"
+    },
+    {
+      "n": 383,
+      "title": "Mochichao Design lane: charter + complete data for 60 concepts (considered, not canon)",
+      "merged": "2026-10-28T00:52:04Z",
+      "state": "closed"
+    },
+    {
+      "n": 382,
+      "title": "Big-weights staging table \u2014 byte-exact homes for all production weights",
+      "merged": "2026-10-28T00:48:50Z",
+      "state": "closed"
+    },
+    {
+      "n": 381,
+      "title": "EP01 script v3 \u2014 full-length pilot (locked spine verbatim)",
+      "merged": "2026-10-28T00:47:45Z",
+      "state": "closed"
+    },
+    {
+      "n": 380,
+      "title": "Transplant roster \u2014 owner's casts by name (134 named persons)",
+      "merged": "2026-10-28T00:45:19Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "main": "24bc24e61323f6297c790aec4442bcdf303d6e86",
+  "main_commit_date": "2026-11-03T01:43:24Z",
+  "main_message": "Merge pull request #202 from mhvnsnt/feature/gapfill-s14slice106-20261102\n\ngap-fill S14 slice 106: garden outing bundle + mochi link validation",
+  "recent_commits": [
+    [
+      "24bc24e6",
+      "2026-11-03T01:43:24Z",
+      "Merge pull request #202"
+    ],
+    [
+      "4dd8f740",
+      "2026-11-03T01:43:19Z",
+      "gap-fill S14 slice 106"
+    ],
+    [
+      "cc9bfd0e",
+      "2026-11-03T01:43:17Z",
+      "gap-fill S14 slice 106"
+    ],
+    [
+      "23f31934",
+      "2026-11-03T01:26:16Z",
+      "Merge pull request #201"
+    ],
+    [
+      "5db22a9f",
+      "2026-11-03T01:26:10Z",
+      "gap-fill S14 slice 105"
+    ]
+  ],
+  "open_prs": [
+    [
+      58,
+      "teardown-top10: programme ledger"
+    ],
+    [
+      57,
+      "teardown-skyrim-se T-K8+T-K10"
+    ],
+    [
+      56,
+      "teardown-bw2 T-B4"
+    ],
+    [
+      55,
+      "teardown-fallout"
+    ],
+    [
+      54,
+      "teardown-yakuza PR-Y3"
+    ],
+    [
+      53,
+      "teardown-persona5 PR-P1+P3"
+    ],
+    [
+      52,
+      "teardown-spore T1/T2"
+    ],
+    [
+      51,
+      "teardown-shadow-of-war N1/N2"
+    ],
+    [
+      50,
+      "teardown-hgss T-H1"
+    ],
+    [
+      49,
+      "records: battle-payoff lane records"
+    ],
+    [
+      48,
+      "stage: 3D world full-tree snapshot 2 of 2"
+    ],
+    [
+      47,
+      "stage: traversal build 1 of 2"
+    ]
+  ],
+  "recently_closed": [
+    [
+      202,
+      "gap-fill S14 slice 106",
+      "2026-11-03T01:43:25Z"
+    ],
+    [
+      201,
+      "gap-fill S14 slice 105",
+      "2026-11-03T01:26:16Z"
+    ],
+    [
+      200,
+      "gap-fill S14 slice 104",
+      "2026-11-03T01:00:20Z"
+    ],
+    [
+      199,
+      "gap-fill S14 slice 103",
+      "2026-11-02T23:17:21Z"
+    ],
+    [
+      198,
+      "gap-fill S14 slice 102",
+      "2026-11-02T22:45:59Z"
+    ]
+  ],
+  "pages_api": {
+    "_http_error": 404,
+    "body": "Not Found"
+  },
+  "pages_site": {
+    "status": 404,
+    "bytes": 9115
+  },
+  "run": "2026-11-02 20:00 CST",
+  "subagents_in_flight": []
+}

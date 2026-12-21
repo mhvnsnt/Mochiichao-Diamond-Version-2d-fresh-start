@@ -1,0 +1,107 @@
+{
+ "main_head": {
+  "sha": "3afb9846313404afbe0e11f456063df0f8c45ad9",
+  "msg": "Scene map: FULL_WORLD key -> SceneId (no call-site) (#332)\n\n* scene map: src/lib/sceneMap.ts\n\n* scene map: tests/scene-map.test.ts",
+  "date": "2026-10-27T17:50:36Z"
+ },
+ "main_commits": [
+  {
+   "sha": "3afb9846313404afbe0e11f456063df0f8c45ad9",
+   "msg": "Scene map: FULL_WORLD key -> SceneId (no call-site) (#332)",
+   "date": "2026-10-27T17:50:36Z"
+  },
+  {
+   "sha": "2c5b42323d476fa45a42f3480cad9d5d8cffd561",
+   "msg": "Merge pull request #330 from mhvnsnt/feature/player-vfx-bw2-30-use-these-20261027",
+   "date": "2026-10-27T17:49:40Z"
+  },
+  {
+   "sha": "94eb6806d9faffce6c487615904804a63961576b",
+   "msg": "Add working method statement",
+   "date": "2026-10-27T17:47:15Z"
+  },
+  {
+   "sha": "d187870c1fcd63c2cfe987a50b3de69313d23fbe",
+   "msg": "Add working method statement",
+   "date": "2026-10-27T17:47:08Z"
+  },
+  {
+   "sha": "da665b20dc9e65345d5c54549f6d63e54f942c9f",
+   "msg": "Dialogue attribution Region 1 (no display change) (#329)",
+   "date": "2026-10-27T17:46:20Z"
+  }
+ ],
+ "gh_pages": {
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE"
+ },
+ "open_count": 11,
+ "open_prs": [
+  {
+   "n": 333,
+   "title": "Archive title-lane work leftovers (seg-test/show-100/dark/kittember-bubbles + lane logs, additions only)",
+   "head": "d26b1ff9",
+   "updated": "2026-10-27T17:49:54Z"
+  },
+  {
+   "n": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+   "head": "37bf982e",
+   "updated": "2026-10-27T17:43:53Z"
+  },
+  {
+   "n": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+   "head": "55a7f632",
+   "updated": "2026-10-27T17:47:37Z"
+  },
+  {
+   "n": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+   "head": "0eccdc79",
+   "updated": "2026-10-27T17:43:26Z"
+  },
+  {
+   "n": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+   "head": "c25a2ddd",
+   "updated": "2026-10-27T17:33:44Z"
+  },
+  {
+   "n": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+   "head": "d334b644",
+   "updated": "2026-10-27T17:48:20Z"
+  },
+  {
+   "n": 320,
+   "title": "Show research: five-series production research layer (docs only)",
+   "head": "31aa68bd",
+   "updated": "2026-10-27T17:50:27Z"
+  },
+  {
+   "n": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "head": "0b3916ef",
+   "updated": "2026-10-27T14:54:06Z"
+  },
+  {
+   "n": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "head": "aa6812a1",
+   "updated": "2026-10-27T16:27:41Z"
+  },
+  {
+   "n": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "head": "069c23cd",
+   "updated": "2026-10-27T04:17:38Z"
+  },
+  {
+   "n": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "head": "fe884233",
+   "updated": "2026-10-27T16:33:11Z"
+  }
+ ]
+}

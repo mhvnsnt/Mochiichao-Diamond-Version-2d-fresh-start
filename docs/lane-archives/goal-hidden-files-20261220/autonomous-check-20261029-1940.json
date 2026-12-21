@@ -1,0 +1,239 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "7bd39fcc0b5fa699c4f0795aff608f83aa44cc38"
+ },
+ "open_prs": [
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "base": "feat/m1-playable-start",
+   "mergeable_state": null
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "grok/show-pipeline-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029",
+   "base": "grok/foundry-accel-2026-10-29",
+   "mergeable_state": null
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  }
+ ],
+ "open_pr_count": 12,
+ "pr_102": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+  "head_sha": "2db7153cf1fe2b6b65a447a845e10575964d6079"
+ },
+ "pr_101": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d"
+ },
+ "pr_133": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Fix 1: battle command box stays on screen at phone size",
+  "head_sha": "10da0edae2336fec19668b25c5ea4bb2091187f0"
+ },
+ "pr_132": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unknown",
+  "title": "Multiplier record fix: RIFE defaults fp16/no-ensemble + runner_defaults measured statuses (post-PR #131)",
+  "head_sha": "fbdc9c680ec108beaac607b27057efdfd1eca7c5"
+ },
+ "pr_134": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Fix 2: in-battle BAG and PARTY submenus with working BACK (no turn consumed)",
+  "head_sha": "74ee52084846a52dd304700d80f927ed210338ad"
+ },
+ "pr_135": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Fix 3: wire the confirmed boy atlas (player_boy was a silhouette); land the full variant set",
+  "head_sha": "47da60df0af19ddaeee2e00674f553adef0d5d9c"
+ },
+ "pr_136": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Fix 4: wire the dead half of the Binary Dojo front door (15,8)",
+  "head_sha": "73f6915dac8e1d14fd8e11afd76da13040c9aeee"
+ },
+ "pr_137": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls",
+  "head_sha": "db5cbedfbb68a90c91a259af8f9a36ab167e343b"
+ },
+ "pr_138": {
+  "status": 200,
+  "state": "closed",
+  "merged": true,
+  "mergeable_state": "unstable",
+  "title": "Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)",
+  "head_sha": "bd022fa2402a676386c4d9c79b7799f6af57a33b"
+ },
+ "pr_139": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "mergeable_state": null,
+  "title": null,
+  "head_sha": null
+ },
+ "pr_140": {
+  "status": 404,
+  "state": null,
+  "merged": null,
+  "mergeable_state": null,
+  "title": null,
+  "head_sha": null
+ },
+ "gh_pages": {
+  "status": 200,
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a"
+ },
+ "species_fetch_status": 200,
+ "species_size": 42094,
+ "species_gabu_windows": [
+  "name. Abilities/eggGroups are owed for 47/47 (empty here, not invented). DexText/catchRate/expYield/growthRate present for 12/47; null elsewhere, not invented. Addendum 2026-10-28: Dorowani (147) and Gabu (148) added as the first two of Gen 2 per owner lock, landed from the species-data-system gap-fill drafts (not roster-derived); their base stats and dexText are owed (owner-set canon) and null here, and their types are signature-derived, flagged on their records. Species count 47 to 49. Addendum 2026-10-28 (later): Gabu moved from dex 148 to dex 150 by the owner's canonical ruling (up two spo",
+  "-derived); their base stats and dexText are owed (owner-set canon) and null here, and their types are signature-derived, flagged on their records. Species count 47 to 49. Addendum 2026-10-28 (later): Gabu moved from dex 148 to dex 150 by the owner's canonical ruling (up two spots to 150); 148/149 are vacant and Dorowani stays 147. Count stays 49. Addendum 2026-10-28 (later): Goddgachuu (400) added per owner canon \u2014 a mystical Mochiichao at number 400, named by the owner with its type given by the owner (Mythic, owner-confirmed); base stats and dexText are owed (owner-set canon) and null here, ",
+  "ir and 331 for Mythar (core 047): the three-scheme conflict (GAP-AUDIT Conflict 2; TBD register D1) is named here, not resolved by this record.\"       ]     },     {       \"id\": \"150\",       \"name\": \"Gabu\",       \"types\": [         \"Earth\"       ],       \"baseStats\": {         \"hp\": null,         \"atk\": null,         \"def\": null,         \"spa\": null,         \"spd\": null,         \"spe\": null       },       \"hpStatus\": \"pending-decision: no canon base stats for this species exist in any repo source (absent from species.json and global_roster.json); null here, never guessed \u2014 same convention as P",
+  "RTH_TREMOR) \u2014 signature-derived, flag retained from the draft. Landed 2026-10-28 per owner lock: first two of Gen 2, dex 147/148. Moved the same day to dex 150 by the owner's canonical ruling (\\\"move Gabu up two spots to 150\\\"); 148/149 now vacant. Base stats + dexText owed (owner-set canon); null here, never invented.\",       \"notes\": [         \"Exists in: dex registry 148, footprints (PR #237), silhouettes (PR #175), cries (PR #193), idle/garden/title assets, pilot cast. Was absent from species.json + global_roster.json \u2014 this record is the gap fill for that absence.\",         \"Signature mov",
+  "  \"Signature move: Tremor (owner-locked name). Cry law: pure cries only.\",         \"Numbering: dex 150 per owner canonical ruling 2026-10-28 \u2014 Gen 2 #2, with 148/149 vacant between Dorowani (147) and Gabu (150); record 49 of 49 in this file. Sequence: drafted at dex 148 from the dex registry (gap audit 2026-10-27), landed as 148 earlier on 2026-10-28 under the first-two-of-Gen-2 owner lock, then moved up two spots to 150 by the owner's ruling the same day. Core ids ran 001\u2013047 sequentially while the dex registry carried 147/148 for this pair and 331 for Mythar (core 047): the three-scheme conf",
+  "dgachuu, double-d). Type Mythic is OWNER-GIVEN by the owner's ruling the same day (~17:18 CT: \u201cMythic \u2014 land Goddgachuu at 400\u201d) \u2014 owner-confirmed on this record, NOT derived (contrast Dorowani 147 / Gabu 150, whose types are signature-derived and still flagged as awaiting owner confirmation). Base stats + dexText owed (owner-set canon); null here, never invented. TYPE UPDATE \u2014 owner ruling 2026-10-28 (~18:06 CT: \u201cOkay, he can be mythic and neon\u201d): Neon added as second type; types are now Mythic + Neon, both owner-ruled (Mythic owner-given ~17:18 CT as recorded above; Neon ruled ~18:06 CT \u2014 th",
+  " per owner ruling 2026-10-28; record 50 of 50 in this file. The number sits outside every existing range and was verified free in every scheme before landing: core ids ran 001\u2013047 plus Dorowani 147 / Gabu 150, the global roster and the dex registry top out at 331 (Mythar, core 047), and the roster-lock register stands in the 050s. The three-scheme conflict (GAP-AUDIT Conflict 2; TBD register D1) is named here, not resolved by this record.\",         \"Rarity (owner ruling 2026-10-28, ~18:04 CT): Goddgachuu is the RAREST Mochiichao \u2014 wired on the Pok\u00e9mon Mythical pattern at the owner\u2019s direction "
+ ],
+ "species_gabu_window_count": 7,
+ "species_has_150_near_gabu": true,
+ "species_has_148_near_gabu": true,
+ "spritesheets_fetch_status": 200,
+ "spritesheets_size": 28164,
+ "spritesheets_148_count": 8,
+ "spritesheets_150_count": 0,
+ "spritesheets_gabu_windows": [
+  "/**  * Sprite-sheet loader \u2014 \"looks 3D, runs 2D\".  *  * The game ONLY eats 2D sprite sheets. Dorowani (147) and Gabu (148) are  * Mars's own creatures, and since the Phase 3 pivot (2026-10-26) their  * game-path art is their LOCKED 2D-sheet atlases  * (src/assets/sprite-atlases/dorowani + gabu, *.manifest.locke",
+  "e 3 pivot (2026-10-26) their  * game-path art is their LOCKED 2D-sheet atlases  * (src/assets/sprite-atlases/dorowani + gabu, *.manifest.locked.json) \u2014  * the Blender bakes of his Tripo models left the game path (the bake PNGs  * stay in src/assets/sprites/ as history, unreferenced; 0 files deleted).  * No GLBs are loa",
+  "nced history. import atlas_dorowani from '../assets/sprite-atlases/dorowani/dorowani_atlas_64_locked.png'; import atlas_gabu from '../assets/sprite-atlases/gabu/gabu_atlas_64_locked.png'; // Battle-only three-quarter cuts. These are CROPS cut straight from the // Sprite Art lane's 2d-sheets (no new likeness, no AI mock",
+  "from '../assets/sprite-atlases/dorowani/dorowani_atlas_64_locked.png'; import atlas_gabu from '../assets/sprite-atlases/gabu/gabu_atlas_64_locked.png'; // Battle-only three-quarter cuts. These are CROPS cut straight from the // Sprite Art lane's 2d-sheets (no new likeness, no AI mock creature): // - Dorowani player: an",
+  "'../assets/sprite-atlases/dorowani/dorowani_atlas_64_locked.png'; import atlas_gabu from '../assets/sprite-atlases/gabu/gabu_atlas_64_locked.png'; // Battle-only three-quarter cuts. These are CROPS cut straight from the // Sprite Art lane's 2d-sheets (no new likeness, no AI mock creature): // - Dorowani player: angles+",
+  "ting sheet, 4x2 grid, cell (2,0) \u2014 //   three-quarter, shell on back/left, head profile right, red frill, red eye. // - Gabu opponent: angles sheet, 4x2 grid, cell (3,0) \u2014 //   three-quarter, facing left toward the player. // Phase 3 decision (default KEEP, per the pivot task): the cuts stay as the // battle overrides ",
+  "views. import dorowaniBattlePlayer from '../assets/sprites/dorowani/dorowani-player-threequarter-right-cut.png'; import gabuBattleOpponent from '../assets/sprites/gabu/gabu-threequarter-left-cut.png'; // Locked-atlas imports (generated from *.manifest.locked.json). import atlas_mochii from '../assets/sprite-atlases/moc",
+  "/assets/sprites/dorowani/dorowani-player-threequarter-right-cut.png'; import gabuBattleOpponent from '../assets/sprites/gabu/gabu-threequarter-left-cut.png'; // Locked-atlas imports (generated from *.manifest.locked.json). import atlas_mochii from '../assets/sprite-atlases/mochii/mochii_atlas_64_locked.png'; import atl",
+  "ts/sprites/dorowani/dorowani-player-threequarter-right-cut.png'; import gabuBattleOpponent from '../assets/sprites/gabu/gabu-threequarter-left-cut.png'; // Locked-atlas imports (generated from *.manifest.locked.json). import atlas_mochii from '../assets/sprite-atlases/mochii/mochii_atlas_64_locked.png'; import atlas_ti",
+  " 192, y: 0 }, side: { x: 256, y: 0 } }, battle: { player: dorowaniBattlePlayer } },   '148': { speciesId: '148', name: 'Gabu', sheetUrl: atlas_gabu, cellSize: 64, frames: { front: 128, back: 192, side: 128 }, cells: { front: { x: 128, y: 0 }, back: { x: 192, y: 0 }, side: { x: 128, y: 64 } }, atlasWidth: 384, atlasHeig",
+  ": 256, y: 0 } }, battle: { player: dorowaniBattlePlayer } },   '148': { speciesId: '148', name: 'Gabu', sheetUrl: atlas_gabu, cellSize: 64, frames: { front: 128, back: 192, side: 128 }, cells: { front: { x: 128, y: 0 }, back: { x: 192, y: 0 }, side: { x: 128, y: 64 } }, atlasWidth: 384, atlasHeight: 256, worldCells: { ",
+  "Height: 256, worldCells: { front: { x: 64, y: 0 }, back: { x: 0, y: 0 }, side: { x: 128, y: 64 } }, battle: { opponent: gabuBattleOpponent } },   // Locked-atlas defs below \u2014 GENERATED from *.manifest.locked.json, do not hand-edit. '001': { speciesId: '001', name: \"Mochii\", sheetUrl: atlas_mochii, cellSize: 64, frames:"
+ ],
+ "recent_commits": [
+  {
+   "sha": "7bd39fcc0b5f",
+   "message": "Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)\n\nGap fix B: conditioned exi"
+  },
+  {
+   "sha": "bd022fa2402a",
+   "message": "Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)"
+  },
+  {
+   "sha": "d0243b2cd68d",
+   "message": "Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls\n\nGap fix A: Route 1 return crossings lan"
+  },
+  {
+   "sha": "db5cbedfbb68",
+   "message": "Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls"
+  },
+  {
+   "sha": "76442675c198",
+   "message": "Fix 4: wire the dead half of the Binary Dojo front door (15,8)\n\nFix 4: wire the dead half of the Binary Dojo front door "
+  }
+ ]
+}

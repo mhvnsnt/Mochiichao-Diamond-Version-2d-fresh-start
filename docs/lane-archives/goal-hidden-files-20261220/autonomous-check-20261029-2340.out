@@ -1,0 +1,22 @@
+MAIN 0c6a36d24548c36608d88c5082fb8b468871d401 Merge pull request #144 from mhvnsnt/sweep/horsepower-report-s7-fix-20261029
+
+Fix HORSEPOWER-REPORT §7 stale Lightning/O
+OPEN_PRS 15
+PR 143 fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix mergeable_state= None head= fix/battle-stage-frame-bleed-20261029
+PR 141 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) mergeable_state= None head= fix/whitebox-sprite-keying-20261029
+PR 140 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild mergeable_state= None head= fix/pixi-static-layer-flicker-20261029
+PR 130 docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo  mergeable_state= None head= research/real-anime-movement-2026-10-29
+PR 129 M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough) mergeable_state= None head= feat/m1-dojo1-playthrough
+PR 128 docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-2 mergeable_state= None head= feature/pokemon-anime-production-research-20261029
+PR 127 Show pipeline spec + V3-072 multi-cut camera/acting layer test mergeable_state= None head= grok/show-pipeline-2026-10-29
+PR 126 M1: playable start (Mochiichao) mergeable_state= None head= feat/m1-playable-start
+PR 125 CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29) mergeable_state= None head= feature/ci-budgets-raised-20261029
+PR 124 docs: PROGRESSION-PLAN — build in player order (Milestone 1 first) mergeable_state= None head= docs/progression-plan-20261029
+PR 123 Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay mergeable_state= None head= feature/board-note-owner-decisions-20261029
+PR 122 Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29) mergeable_state= None head= feature/iwao-earth-chrome-ruling-20261029
+PR 121 docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao mergeable_state= None head= grok/universe-convergence-2026-10-29
+PR 108 clipgen accel: Colab T4 notebook for the V3-072 A/B mergeable_state= None head= grok/foundry-accel-colab-20261029
+PR 102 clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match) mergeable_state= None head= grok/foundry-accel-2026-10-29
+TREE_ENTRIES 26548 SPRITES 233
+GHPAGES 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages — Deletions: NONE
+PAGES_API_ERROR HTTPError HTTP Error 404: Not Found

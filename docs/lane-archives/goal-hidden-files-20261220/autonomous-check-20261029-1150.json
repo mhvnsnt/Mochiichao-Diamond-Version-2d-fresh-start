@@ -1,0 +1,138 @@
+{
+ "main": {
+  "status": 200,
+  "sha": "1d321542f554a7b6adbb7c1d0761908547638682"
+ },
+ "open_prs": [
+  {
+   "number": 117,
+   "title": "Land: Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "land/ed-gag-v4-1-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 116,
+   "title": "Land: Persona UI dialect: Syndicate register package (teardown, spec, fragment) + landing verification",
+   "head": "land/persona-dialect-1-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 115,
+   "title": "Land: Show dialect use: Syndicate register over the show's presentation furniture (spec + fragment)",
+   "head": "land/show-dialect-1-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 114,
+   "title": "Land: Lighting cluster: NVIDIA-adjacent production software (Omniverse + OpenUSD/MaterialX/OCIO) pulled in and wired",
+   "head": "land/lighting-cluster-1-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 113,
+   "title": "Land: Movement system: followers, visible encounters, battle motion (HGSS-first)",
+   "head": "land/movement-system-1-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 112,
+   "title": "Land: JoJo extension: cut grammar + colorway library (v2 \u2014 full palette shifts, owner ruling 2026-10-28)",
+   "head": "land/jojo-cuts-colorways-1-20261029",
+   "base": "main",
+   "mergeable_state": null
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029",
+   "base": "grok/foundry-accel-2026-10-29",
+   "mergeable_state": null
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "mergeable_state": null
+  },
+  {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "head": "feature/ed-gag-v4-1",
+   "base": "feature/ed-gag-v3-1",
+   "mergeable_state": null
+  },
+  {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "head": "feature/ed-gag-v3-1",
+   "base": "feature/ed-gag-v2-1",
+   "mergeable_state": null
+  },
+  {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "head": "feature/ed-gag-v2-1",
+   "base": "feature/ed-gag-format-1",
+   "mergeable_state": null
+  }
+ ],
+ "open_pr_count": 11,
+ "pr_102": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+  "head_sha": "2db7153cf1fe2b6b65a447a845e10575964d6079"
+ },
+ "pr_101": {
+  "status": 200,
+  "state": "closed",
+  "merged": false,
+  "mergeable_state": "clean",
+  "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+  "head_sha": "8915d89ebd3f4f7eeec26bdb9689da646c512a4d"
+ },
+ "gh_pages": {
+  "status": 200,
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a"
+ },
+ "species_fetch_status": 200,
+ "species_size": 42094,
+ "species_gabu_windows": [
+  "name. Abilities/eggGroups are owed for 47/47 (empty here, not invented). DexText/catchRate/expYield/growthRate present for 12/47; null elsewhere, not invented. Addendum 2026-10-28: Dorowani (147) and Gabu (148) added as the first two of Gen 2 per owner lock, landed from the species-data-system gap-fill drafts (not roster-derived); their base stats and dexText are owed (owner-set canon) and null here, and their types are signature-derived, flagged on their records. Species count 47 to 49. Addendum 2026-10-28 (later): Gabu moved from dex 148 to dex 150 by the owner's canonical ruling (up two spo",
+  "-derived); their base stats and dexText are owed (owner-set canon) and null here, and their types are signature-derived, flagged on their records. Species count 47 to 49. Addendum 2026-10-28 (later): Gabu moved from dex 148 to dex 150 by the owner's canonical ruling (up two spots to 150); 148/149 are vacant and Dorowani stays 147. Count stays 49. Addendum 2026-10-28 (later): Goddgachuu (400) added per owner canon \u2014 a mystical Mochiichao at number 400, named by the owner with its type given by the owner (Mythic, owner-confirmed); base stats and dexText are owed (owner-set canon) and null here, ",
+  "ir and 331 for Mythar (core 047): the three-scheme conflict (GAP-AUDIT Conflict 2; TBD register D1) is named here, not resolved by this record.\"       ]     },     {       \"id\": \"150\",       \"name\": \"Gabu\",       \"types\": [         \"Earth\"       ],       \"baseStats\": {         \"hp\": null,         \"atk\": null,         \"def\": null,         \"spa\": null,         \"spd\": null,         \"spe\": null       },       \"hpStatus\": \"pending-decision: no canon base stats for this species exist in any repo source (absent from species.json and global_roster.json); null here, never guessed \u2014 same convention as P",
+  "RTH_TREMOR) \u2014 signature-derived, flag retained from the draft. Landed 2026-10-28 per owner lock: first two of Gen 2, dex 147/148. Moved the same day to dex 150 by the owner's canonical ruling (\\\"move Gabu up two spots to 150\\\"); 148/149 now vacant. Base stats + dexText owed (owner-set canon); null here, never invented.\",       \"notes\": [         \"Exists in: dex registry 148, footprints (PR #237), silhouettes (PR #175), cries (PR #193), idle/garden/title assets, pilot cast. Was absent from species.json + global_roster.json \u2014 this record is the gap fill for that absence.\",         \"Signature mov",
+  "  \"Signature move: Tremor (owner-locked name). Cry law: pure cries only.\",         \"Numbering: dex 150 per owner canonical ruling 2026-10-28 \u2014 Gen 2 #2, with 148/149 vacant between Dorowani (147) and Gabu (150); record 49 of 49 in this file. Sequence: drafted at dex 148 from the dex registry (gap audit 2026-10-27), landed as 148 earlier on 2026-10-28 under the first-two-of-Gen-2 owner lock, then moved up two spots to 150 by the owner's ruling the same day. Core ids ran 001\u2013047 sequentially while the dex registry carried 147/148 for this pair and 331 for Mythar (core 047): the three-scheme conf",
+  "dgachuu, double-d). Type Mythic is OWNER-GIVEN by the owner's ruling the same day (~17:18 CT: \u201cMythic \u2014 land Goddgachuu at 400\u201d) \u2014 owner-confirmed on this record, NOT derived (contrast Dorowani 147 / Gabu 150, whose types are signature-derived and still flagged as awaiting owner confirmation). Base stats + dexText owed (owner-set canon); null here, never invented. TYPE UPDATE \u2014 owner ruling 2026-10-28 (~18:06 CT: \u201cOkay, he can be mythic and neon\u201d): Neon added as second type; types are now Mythic + Neon, both owner-ruled (Mythic owner-given ~17:18 CT as recorded above; Neon ruled ~18:06 CT \u2014 th",
+  " per owner ruling 2026-10-28; record 50 of 50 in this file. The number sits outside every existing range and was verified free in every scheme before landing: core ids ran 001\u2013047 plus Dorowani 147 / Gabu 150, the global roster and the dex registry top out at 331 (Mythar, core 047), and the roster-lock register stands in the 050s. The three-scheme conflict (GAP-AUDIT Conflict 2; TBD register D1) is named here, not resolved by this record.\",         \"Rarity (owner ruling 2026-10-28, ~18:04 CT): Goddgachuu is the RAREST Mochiichao \u2014 wired on the Pok\u00e9mon Mythical pattern at the owner\u2019s direction "
+ ],
+ "species_gabu_window_count": 7,
+ "species_has_150_near_gabu": true,
+ "species_has_148_near_gabu": true,
+ "spritesheets_fetch_status": 200,
+ "spritesheets_size": 28164,
+ "spritesheets_148_count": 8,
+ "spritesheets_150_count": 0,
+ "spritesheets_gabu_windows": [
+  "/**  * Sprite-sheet loader \u2014 \"looks 3D, runs 2D\".  *  * The game ONLY eats 2D sprite sheets. Dorowani (147) and Gabu (148) are  * Mars's own creatures, and since the Phase 3 pivot (2026-10-26) their  * game-path art is their LOCKED 2D-sheet atlases  * (src/assets/sprite-atlases/dorowani + gabu, *.manifest.locke",
+  "e 3 pivot (2026-10-26) their  * game-path art is their LOCKED 2D-sheet atlases  * (src/assets/sprite-atlases/dorowani + gabu, *.manifest.locked.json) \u2014  * the Blender bakes of his Tripo models left the game path (the bake PNGs  * stay in src/assets/sprites/ as history, unreferenced; 0 files deleted).  * No GLBs are loa",
+  "nced history. import atlas_dorowani from '../assets/sprite-atlases/dorowani/dorowani_atlas_64_locked.png'; import atlas_gabu from '../assets/sprite-atlases/gabu/gabu_atlas_64_locked.png'; // Battle-only three-quarter cuts. These are CROPS cut straight from the // Sprite Art lane's 2d-sheets (no new likeness, no AI mock",
+  "from '../assets/sprite-atlases/dorowani/dorowani_atlas_64_locked.png'; import atlas_gabu from '../assets/sprite-atlases/gabu/gabu_atlas_64_locked.png'; // Battle-only three-quarter cuts. These are CROPS cut straight from the // Sprite Art lane's 2d-sheets (no new likeness, no AI mock creature): // - Dorowani player: an",
+  "'../assets/sprite-atlases/dorowani/dorowani_atlas_64_locked.png'; import atlas_gabu from '../assets/sprite-atlases/gabu/gabu_atlas_64_locked.png'; // Battle-only three-quarter cuts. These are CROPS cut straight from the // Sprite Art lane's 2d-sheets (no new likeness, no AI mock creature): // - Dorowani player: angles+",
+  "ting sheet, 4x2 grid, cell (2,0) \u2014 //   three-quarter, shell on back/left, head profile right, red frill, red eye. // - Gabu opponent: angles sheet, 4x2 grid, cell (3,0) \u2014 //   three-quarter, facing left toward the player. // Phase 3 decision (default KEEP, per the pivot task): the cuts stay as the // battle overrides ",
+  "views. import dorowaniBattlePlayer from '../assets/sprites/dorowani/dorowani-player-threequarter-right-cut.png'; import gabuBattleOpponent from '../assets/sprites/gabu/gabu-threequarter-left-cut.png'; // Locked-atlas imports (generated from *.manifest.locked.json). import atlas_mochii from '../assets/sprite-atlases/moc",
+  "/assets/sprites/dorowani/dorowani-player-threequarter-right-cut.png'; import gabuBattleOpponent from '../assets/sprites/gabu/gabu-threequarter-left-cut.png'; // Locked-atlas imports (generated from *.manifest.locked.json). import atlas_mochii from '../assets/sprite-atlases/mochii/mochii_atlas_64_locked.png'; import atl",
+  "ts/sprites/dorowani/dorowani-player-threequarter-right-cut.png'; import gabuBattleOpponent from '../assets/sprites/gabu/gabu-threequarter-left-cut.png'; // Locked-atlas imports (generated from *.manifest.locked.json). import atlas_mochii from '../assets/sprite-atlases/mochii/mochii_atlas_64_locked.png'; import atlas_ti",
+  " 192, y: 0 }, side: { x: 256, y: 0 } }, battle: { player: dorowaniBattlePlayer } },   '148': { speciesId: '148', name: 'Gabu', sheetUrl: atlas_gabu, cellSize: 64, frames: { front: 128, back: 192, side: 128 }, cells: { front: { x: 128, y: 0 }, back: { x: 192, y: 0 }, side: { x: 128, y: 64 } }, atlasWidth: 384, atlasHeig",
+  ": 256, y: 0 } }, battle: { player: dorowaniBattlePlayer } },   '148': { speciesId: '148', name: 'Gabu', sheetUrl: atlas_gabu, cellSize: 64, frames: { front: 128, back: 192, side: 128 }, cells: { front: { x: 128, y: 0 }, back: { x: 192, y: 0 }, side: { x: 128, y: 64 } }, atlasWidth: 384, atlasHeight: 256, worldCells: { ",
+  "Height: 256, worldCells: { front: { x: 64, y: 0 }, back: { x: 0, y: 0 }, side: { x: 128, y: 64 } }, battle: { opponent: gabuBattleOpponent } },   // Locked-atlas defs below \u2014 GENERATED from *.manifest.locked.json, do not hand-edit. '001': { speciesId: '001', name: \"Mochii\", sheetUrl: atlas_mochii, cellSize: 64, frames:"
+ ]
+}

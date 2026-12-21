@@ -1,0 +1,104 @@
+{
+ "main_sha": "c7876bf83026599c56941b73d06036d0211a7f09",
+ "main_commit_date": "2026-10-28T02:30:41Z",
+ "main_message": "Merge: List 10 teardowns (items 87-96) \u2014 land + wire",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_commit_date": "2026-10-27T12:53:38Z",
+ "gh_pages_index_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "open_pr_count": 16,
+ "open_prs": [
+  {
+   "number": 426,
+   "title": "Pull-in: Kenney CC0 SFX seed candidates + brand fonts (OFL) + FluidR3 doc"
+  },
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record"
+  },
+  {
+   "number": 406,
+   "title": "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  },
+  {
+   "number": 337,
+   "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U"
+  },
+  {
+   "number": 335,
+   "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  },
+  {
+   "number": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 ro"
+  },
+  {
+   "number": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  },
+  {
+   "number": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  },
+  {
+   "number": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "c7876bf8",
+   "date": "2026-10-28T02:30:41Z",
+   "msg": "Merge: List 10 teardowns (items 87-96) \u2014 land + wire"
+  },
+  {
+   "sha": "7626bb6f",
+   "date": "2026-10-28T02:30:30Z",
+   "msg": "List 10 teardowns (items 87-96): land + wire"
+  },
+  {
+   "sha": "fda63779",
+   "date": "2026-10-28T02:29:10Z",
+   "msg": "Merge: Wispkin registry \u2014 expanded Dark Wave CURRENT (owner verdict)"
+  },
+  {
+   "sha": "0d43182d",
+   "date": "2026-10-28T02:29:00Z",
+   "msg": "Wispkin registry: expanded Dark Wave CURRENT; cropped wideframe deleted (owner order)"
+  },
+  {
+   "sha": "c05bdb81",
+   "date": "2026-10-28T02:26:57Z",
+   "msg": "Merge PR #423: Wispkin Dark Wave EXPANDED bundle (PENDING_GATE)"
+  }
+ ]
+}

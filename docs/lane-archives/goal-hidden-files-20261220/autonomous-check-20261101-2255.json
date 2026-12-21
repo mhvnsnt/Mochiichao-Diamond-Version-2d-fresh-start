@@ -1,0 +1,171 @@
+{
+  "main_commits": [
+    {
+      "sha": "99cf1a8e63a7a4a6bfe3261e45b2dc18aec58866",
+      "msg": "Merge pull request #162 from mhvnsnt/feature/gapfill-s14slice66-20261101",
+      "date": "2026-11-02T04:37:41Z"
+    },
+    {
+      "sha": "db76fc6416df0a67770ef12b766b3e5194e6060d",
+      "msg": "gap-fill S14 slice 66: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone-habitat-placement-summary-breeding-race.test.ts",
+      "date": "2026-11-02T04:37:37Z"
+    },
+    {
+      "sha": "aa9fdab3de29d2d12bd3bdfc743d0d8c0b250fda",
+      "msg": "gap-fill S14 slice 66: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone-habitat-placement-summary-breeding-race.ts",
+      "date": "2026-11-02T04:37:35Z"
+    },
+    {
+      "sha": "5e0fd78aaf7445bdbea58b8179315948996def3f",
+      "msg": "Merge pull request #161 from mhvnsnt/feature/gapfill-s14slice65-20261101",
+      "date": "2026-11-02T04:05:26Z"
+    },
+    {
+      "sha": "2d7e6a260ce373d7fa206444160c7b670931d921",
+      "msg": "gap-fill S14 slice 65: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone-habitat-placement-summary-breeding.test.ts",
+      "date": "2026-11-02T04:05:22Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": null,
+    "msg": null,
+    "protected": null
+  },
+  "open_count": 12,
+  "open_prs": [
+    {
+      "n": 58,
+      "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+      "head": "3064b291",
+      "updated": "2026-10-30T19:38:12Z"
+    },
+    {
+      "n": 57,
+      "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+      "head": "ea12ce75",
+      "updated": "2026-10-30T19:36:57Z"
+    },
+    {
+      "n": 56,
+      "title": "teardown-bw2 T-B4: Habitat List derivation core",
+      "head": "0f518cf6",
+      "updated": "2026-10-30T19:35:48Z"
+    },
+    {
+      "n": 55,
+      "title": "teardown-fallout: companion affinity fragment (patterns only)",
+      "head": "6dfecf3d",
+      "updated": "2026-10-30T19:30:51Z"
+    },
+    {
+      "n": 54,
+      "title": "teardown-yakuza PR-Y3: civic help effects table",
+      "head": "3353b19f",
+      "updated": "2026-10-30T19:29:46Z"
+    },
+    {
+      "n": 53,
+      "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+      "head": "10802004",
+      "updated": "2026-10-30T19:28:38Z"
+    },
+    {
+      "n": 52,
+      "title": "teardown-spore T1/T2: part grammar + derivation core",
+      "head": "c0e0d1a0",
+      "updated": "2026-10-30T19:27:35Z"
+    },
+    {
+      "n": 51,
+      "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+      "head": "87d79d64",
+      "updated": "2026-10-30T19:26:31Z"
+    },
+    {
+      "n": 50,
+      "title": "teardown-hgss T-H1: follower mood + findState on individual schema",
+      "head": "a0dabe92",
+      "updated": "2026-10-30T19:23:34Z"
+    },
+    {
+      "n": 49,
+      "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+      "head": "a199b1d1",
+      "updated": "2026-10-30T19:18:49Z"
+    },
+    {
+      "n": 48,
+      "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+      "head": "3ac3cf87",
+      "updated": "2026-10-30T19:12:27Z"
+    },
+    {
+      "n": 47,
+      "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+      "head": "b9073460",
+      "updated": "2026-10-30T19:09:41Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 162,
+      "title": "gap-fill S14 slice 66: garden outing bundle + race winner",
+      "merged": "2026-11-02T04:37:41Z",
+      "state": "closed"
+    },
+    {
+      "n": 161,
+      "title": "gap-fill S14 slice 65: garden outing bundle + breeding gate",
+      "merged": "2026-11-02T04:05:26Z",
+      "state": "closed"
+    },
+    {
+      "n": 160,
+      "title": "gap-fill S14 slice 64: garden outing bundle + Garden record summary",
+      "merged": "2026-11-02T03:39:59Z",
+      "state": "closed"
+    },
+    {
+      "n": 159,
+      "title": "gap-fill S14 slice 63: garden outing bundle + zone-placement conversion",
+      "merged": "2026-11-02T03:03:30Z",
+      "state": "closed"
+    },
+    {
+      "n": 158,
+      "title": "gap-fill S14 slice 62: garden outing bundle + single-zone habitat solve",
+      "merged": "2026-11-02T02:26:51Z",
+      "state": "closed"
+    },
+    {
+      "n": 157,
+      "title": "gap-fill S14 slice 61: B3 outing + attraction + spawn + composition + story + arcs + labour + honour + register + placements + cells bundle",
+      "merged": "2026-11-02T01:34:28Z",
+      "state": "closed"
+    },
+    {
+      "n": 156,
+      "title": "gap-fill S14 slice 60: B3 outing + attraction + spawn + composition + story + arcs + labour + honour + register + placements bundle",
+      "merged": "2026-11-02T01:08:45Z",
+      "state": "closed"
+    },
+    {
+      "n": 155,
+      "title": "gap-fill S14 slice 59: B3 outing + attraction + spawn + composition + story + arcs + labour + honour + register bundle",
+      "merged": "2026-11-02T00:37:15Z",
+      "state": "closed"
+    },
+    {
+      "n": 154,
+      "title": "gap-fill S14 slice 58: B3 outing + attraction + spawn + composition + story + arcs + labour + honour bundle",
+      "merged": "2026-11-02T00:03:20Z",
+      "state": "closed"
+    },
+    {
+      "n": 153,
+      "title": "gap-fill S14 slice 57: B3 outing + attraction + spawn + composition + story + arcs + labour bundle",
+      "merged": "2026-11-01T23:35:54Z",
+      "state": "closed"
+    }
+  ]
+}

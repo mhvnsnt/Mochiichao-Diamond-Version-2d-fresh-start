@@ -1,0 +1,100 @@
+{
+ "main_sha": "892750b557329191a25040b08b4fa35755c178ae",
+ "main_commit_date": "2026-10-28T03:25:18Z",
+ "main_message": "Merge pull request #448 from mhvnsnt/feature/dialogue-kit-1",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_commit_date": "2026-10-27T12:53:38Z",
+ "gh_pages_index_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "open_pr_count": 15,
+ "open_prs": [
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record"
+  },
+  {
+   "number": 406,
+   "title": "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  },
+  {
+   "number": 337,
+   "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U"
+  },
+  {
+   "number": 335,
+   "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  },
+  {
+   "number": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 ro"
+  },
+  {
+   "number": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  },
+  {
+   "number": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  },
+  {
+   "number": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "892750b5",
+   "date": "2026-10-28T03:25:18Z",
+   "msg": "Merge pull request #448 from mhvnsnt/feature/dialogue-kit-1"
+  },
+  {
+   "sha": "e652f2c4",
+   "date": "2026-10-28T03:24:57Z",
+   "msg": "Package 28: dialogue kit (English-template subset) \u2014 REFERENCE ONLY"
+  },
+  {
+   "sha": "f86d4de4",
+   "date": "2026-10-28T03:22:18Z",
+   "msg": "Merge pull request #447 from mhvnsnt/feature/list25-systems-1"
+  },
+  {
+   "sha": "b7c34fd4",
+   "date": "2026-10-28T03:21:52Z",
+   "msg": "List 25 teardowns (items 237-246): land + wire"
+  },
+  {
+   "sha": "b7fc392b",
+   "date": "2026-10-28T03:19:04Z",
+   "msg": "Merge pull request #446 from mhvnsnt/feature/list24-systems-1"
+  }
+ ]
+}

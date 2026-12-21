@@ -1,0 +1,150 @@
+{
+ "main_head": {
+  "sha": "b1308009637caa1e930002a651d2f562cca33859",
+  "msg": "Merge pull request #338 from mhvnsnt/feature/opponent-vfx-codetrue-20261026\n\nOpponent VFX code-true sets (confirmed 2026-10-27)",
+  "date": "2026-10-27T19:37:35Z"
+ },
+ "main_commits": [
+  {
+   "sha": "b1308009637caa1e930002a651d2f562cca33859",
+   "msg": "Merge pull request #338 from mhvnsnt/feature/opponent-vfx-codetrue-20261026",
+   "date": "2026-10-27T19:37:35Z"
+  },
+  {
+   "sha": "f843ea7ff56419164954b07a4a6f7cc19011ba15",
+   "msg": "opponent codetrue: zephling-codetrue-before-after-20261026.png",
+   "date": "2026-10-27T19:35:53Z"
+  },
+  {
+   "sha": "66fc0aa047cea458890226233f107d0bcf9b33cf",
+   "msg": "opponent codetrue: yogiferno-codetrue-before-after-20261026.png",
+   "date": "2026-10-27T19:35:51Z"
+  },
+  {
+   "sha": "62b57cbaddc2f91748c118b481ce19fa1c411124",
+   "msg": "opponent codetrue: wispkin-codetrue-before-after-20261026.png",
+   "date": "2026-10-27T19:35:49Z"
+  },
+  {
+   "sha": "5354fac8ac03aaab920f28f65bbda68f2c2c960a",
+   "msg": "opponent codetrue: tyrage-codetrue-before-after-20261026.png",
+   "date": "2026-10-27T19:35:48Z"
+  }
+ ],
+ "gh_pages": {
+  "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+  "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE"
+ },
+ "open_count": 14,
+ "open_prs": [
+  {
+   "n": 339,
+   "title": "Canon renames: The Dark Forest / Illuminate / Mochiioteca (owner rulings 2026-10-27)",
+   "head": "0802b4e1",
+   "updated": "2026-10-27T20:30:41Z"
+  },
+  {
+   "n": 337,
+   "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES",
+   "head": "b30572e3",
+   "updated": "2026-10-27T18:47:04Z"
+  },
+  {
+   "n": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (UNMERGED proposal \u2014 Mars judges screenshots first)",
+   "head": "8c89efcd",
+   "updated": "2026-10-27T18:18:53Z"
+  },
+  {
+   "n": 335,
+   "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it",
+   "head": "a4734f21",
+   "updated": "2026-10-27T18:12:27Z"
+  },
+  {
+   "n": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 row",
+   "head": "37bf982e",
+   "updated": "2026-10-27T17:52:59Z"
+  },
+  {
+   "n": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)",
+   "head": "55a7f632",
+   "updated": "2026-10-27T17:51:40Z"
+  },
+  {
+   "n": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)",
+   "head": "0eccdc79",
+   "updated": "2026-10-27T17:43:26Z"
+  },
+  {
+   "n": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)",
+   "head": "c25a2ddd",
+   "updated": "2026-10-27T17:33:44Z"
+  },
+  {
+   "n": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 Mars judges renders first)",
+   "head": "d334b644",
+   "updated": "2026-10-27T18:00:40Z"
+  },
+  {
+   "n": 320,
+   "title": "Show research: five-series production research layer (docs only)",
+   "head": "9318ec50",
+   "updated": "2026-10-27T20:31:50Z"
+  },
+  {
+   "n": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+   "head": "0b3916ef",
+   "updated": "2026-10-27T14:54:06Z"
+  },
+  {
+   "n": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+   "head": "aa6812a1",
+   "updated": "2026-10-27T16:27:41Z"
+  },
+  {
+   "n": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+   "head": "069c23cd",
+   "updated": "2026-10-27T04:17:38Z"
+  },
+  {
+   "n": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+   "head": "fe884233",
+   "updated": "2026-10-27T16:33:11Z"
+  }
+ ],
+ "pr338": {
+  "mergeable": true,
+  "mergeable_state": "clean",
+  "merged": true,
+  "merged_at": "2026-10-27T19:37:36Z",
+  "merge_commit": "b1308009637c",
+  "head": "f843ea7f",
+  "updated": "2026-10-27T19:37:36Z"
+ },
+ "pr339": {
+  "mergeable": true,
+  "mergeable_state": "clean",
+  "merged": false,
+  "additions": 41,
+  "deletions": 41,
+  "changed_files": 26,
+  "head": "0802b4e1",
+  "updated": "2026-10-27T20:30:41Z"
+ },
+ "pr337": {
+  "mergeable": true,
+  "mergeable_state": "clean",
+  "head": "b30572e3",
+  "updated": "2026-10-27T18:47:04Z"
+ }
+}

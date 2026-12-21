@@ -1,0 +1,240 @@
+{
+  "main_commits": [
+    {
+      "sha": "7f1167025b06feb68616cd23c370b26b28721533",
+      "msg": "World: Phase B group 2 maps + regions 1-5 dialogue content (#279)",
+      "date": "2026-10-27T12:43:36Z"
+    },
+    {
+      "sha": "383d8fb59126f1694b2a0c67ed46820c50a265f5",
+      "msg": "Merge pull request #285 from mhvnsnt/feature/title-press-any-key-remove",
+      "date": "2026-10-27T12:40:23Z"
+    },
+    {
+      "sha": "ce35ccf1a4407fc72e300a3d5d6f98f75971b496",
+      "msg": "Remove PRESS ANY KEY text from main title screens (Mars 2026-10-27) \u2014 docs/title-press-prompt-removed.md",
+      "date": "2026-10-27T12:39:02Z"
+    },
+    {
+      "sha": "c507a19424ee0fdecde793c54e6e1475a681e0a4",
+      "msg": "Remove PRESS ANY KEY text from main title screens (Mars 2026-10-27) \u2014 src/components/game/TitleStartScreen.tsx",
+      "date": "2026-10-27T12:38:59Z"
+    },
+    {
+      "sha": "4e694654a4e0fb79fe94afcbaaa9e879f834a87c",
+      "msg": "Remove PRESS ANY KEY text from main title screens (Mars 2026-10-27) \u2014 src/components/IntroSequence.tsx",
+      "date": "2026-10-27T12:38:56Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 21,
+  "open_prs": [
+    {
+      "n": 286,
+      "title": "Human 432 art-ship: staged 16 characters to main (115 files + manifest, 0 deletions)",
+      "head": "9250f054",
+      "updated": "2026-10-27T12:46:16Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "3bae2630",
+      "updated": "2026-10-27T11:32:19Z"
+    },
+    {
+      "n": 261,
+      "title": "UI Art: cloud exact-target + emblem slow speed + field + logo hearts",
+      "head": "510bb3bc",
+      "updated": "2026-10-27T04:09:33Z"
+    },
+    {
+      "n": 260,
+      "title": "UI Art: Menu Editor \u2014 edit everything from inside the game (live preview, templates, pause + Mochioteka)",
+      "head": "63d3be8d",
+      "updated": "2026-10-27T04:47:31Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 249,
+      "title": "Phase 4: every other system + workspace mods (additions only, not merged)",
+      "head": "0c627212",
+      "updated": "2026-10-27T02:23:43Z"
+    },
+    {
+      "n": 233,
+      "title": "Cloud shape fix: calibrated frame lands original puffy cloud on locked box (transform only)",
+      "head": "fd2516c4",
+      "updated": "2026-10-27T00:28:11Z"
+    },
+    {
+      "n": 215,
+      "title": "Section O: logo orbit fix + side stars + stale comment (new dated logo asset, old asset untouched)",
+      "head": "c493e22a",
+      "updated": "2026-10-26T22:00:51Z"
+    },
+    {
+      "n": 214,
+      "title": "Formula symbols v2 + logo emblems (Mars: stop cheating, follow the formula)",
+      "head": "f362bcd0",
+      "updated": "2026-10-26T21:52:24Z"
+    },
+    {
+      "n": 212,
+      "title": "UI Art: day/night menu variants wiring (stacks on #153, DO NOT merge to main)",
+      "head": "123c3824",
+      "updated": "2026-10-26T21:09:19Z"
+    },
+    {
+      "n": 206,
+      "title": "UI Art: panel text exact \u2014 left margins, measured sizes, derived spacing",
+      "head": "b66be1e1",
+      "updated": "2026-10-26T20:35:41Z"
+    },
+    {
+      "n": 199,
+      "title": "UI Art: title-screen presets selectable \u2014 wiring only, stacks on #157",
+      "head": "9b8fad07",
+      "updated": "2026-10-26T20:07:26Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "48a3a9be",
+      "updated": "2026-10-26T19:13:42Z"
+    },
+    {
+      "n": 167,
+      "title": "UI Art: Persona-mode dialogue presentation, Tier 1 only (presentation only, opt-in)",
+      "head": "642ca8e5",
+      "updated": "2026-10-26T16:18:29Z"
+    },
+    {
+      "n": 157,
+      "title": "UI Art: interchangeable title-screen preset assembly (definitions only, 10 presets)",
+      "head": "3adf59b7",
+      "updated": "2026-10-26T14:09:47Z"
+    },
+    {
+      "n": 155,
+      "title": "Creator Phase 2: video export + open-source asset wiring for intro/start creators",
+      "head": "2f9823a7",
+      "updated": "2026-10-26T13:48:38Z"
+    },
+    {
+      "n": 154,
+      "title": "docs: UI lane research finish \u2014 Yellow intro + Diamond title logic + color lab studies",
+      "head": "ca8c3df6",
+      "updated": "2026-10-26T13:36:25Z"
+    },
+    {
+      "n": 153,
+      "title": "UI Art: day/night menu spec + variants sketch (spec only, not wired)",
+      "head": "c2895724",
+      "updated": "2026-10-26T13:28:18Z"
+    },
+    {
+      "n": 98,
+      "title": "Data-driven JSON core: species/moves/learnsets/evolutions/trainers/encounters + schemas (additions only)",
+      "head": "a1822fdc",
+      "updated": "2026-10-26T05:31:02Z"
+    },
+    {
+      "n": 96,
+      "title": "Add music system + 35-45-track soundtrack plan (plan section 5)",
+      "head": "f7c3c11e",
+      "updated": "2026-10-26T05:30:14Z"
+    },
+    {
+      "n": 92,
+      "title": "Pull-everything-then-swap rule (Mars standing rule, 2026-10-25)",
+      "head": "c770a83d",
+      "updated": "2026-10-26T04:57:22Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 279,
+      "title": "World: Phase B group 2 maps + regions 1-5 dialogue content",
+      "merged": "2026-10-27T12:43:37Z",
+      "state": "closed"
+    },
+    {
+      "n": 285,
+      "title": "Remove PRESS ANY KEY text from main title screens (Mars 2026-10-27)",
+      "merged": "2026-10-27T12:40:24Z",
+      "state": "closed"
+    },
+    {
+      "n": 284,
+      "title": "Overworld walk manifests: remaining 36/51 + dangling right stands",
+      "merged": "2026-10-27T12:36:54Z",
+      "state": "closed"
+    },
+    {
+      "n": 281,
+      "title": "Opponent VFX: code-true origin + angle table (table first, no art flips)",
+      "merged": "2026-10-27T12:11:01Z",
+      "state": "closed"
+    },
+    {
+      "n": 280,
+      "title": "Ink dialogue: exit/flag checks + game wiring hookup",
+      "merged": "2026-10-27T11:59:29Z",
+      "state": "closed"
+    },
+    {
+      "n": 278,
+      "title": "Overworld manifests: 7 redrawn-wired creatures + 3 right-stand PNGs",
+      "merged": "2026-10-27T11:58:18Z",
+      "state": "closed"
+    },
+    {
+      "n": 277,
+      "title": "Wiring: Zustand + IndexedDB saves (localStorage-compatible) + Pixi v8 verification",
+      "merged": "2026-10-27T11:57:08Z",
+      "state": "closed"
+    },
+    {
+      "n": 276,
+      "title": "Garden wiring follow-through: egg tick/hatch, breeding Bond gate, critter application",
+      "merged": "2026-10-27T11:56:15Z",
+      "state": "closed"
+    },
+    {
+      "n": 275,
+      "title": "Trainer wiring + species promotion: 265 teams, 35 promoted species, roster JSON fix",
+      "merged": "2026-10-27T11:55:15Z",
+      "state": "closed"
+    },
+    {
+      "n": 274,
+      "title": "Tiled maps: 22 missing FullWorldMaps keys + script validator",
+      "merged": "2026-10-27T11:54:19Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}

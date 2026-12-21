@@ -1,0 +1,108 @@
+{
+ "main_sha": "98534997a1bc016a418452e84a51917440fd786c",
+ "main_commit_date": "2026-10-28T04:17:45Z",
+ "main_message": "Repair: restore List 30's #296 paragraph in #82 (lost in PR #459) (#460)",
+ "gh_pages_sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+ "gh_pages_commit_date": "2026-10-27T12:53:38Z",
+ "gh_pages_index_js_refs": [
+  "<script type=\"module\" crossorigin src=\"./assets/index-hSqu3Sll.js\"></script>"
+ ],
+ "open_pr_count": 17,
+ "open_prs": [
+  {
+   "number": 461,
+   "title": "List 34: gap-filling pull-in systems (327-336) + wiring"
+  },
+  {
+   "number": 456,
+   "title": "ED gag format 'the chibi walk' \u2014 standing record + EP01 records updated, instance 1 built"
+  },
+  {
+   "number": 407,
+   "title": "Canon sweep #2 (show): EP02 tablet + sweep record"
+  },
+  {
+   "number": 406,
+   "title": "Canon sweep #2 (game): world-sense \"Mainframe\" cluster"
+  },
+  {
+   "number": 372,
+   "title": "show/production: Tartakovsky method + CRAFT-EP01 mirror (Jack/Primal study archive)"
+  },
+  {
+   "number": 337,
+   "title": "Fix lint: missing 'fruit' key in phase4-garden BERRY_STAGE_MINUTES"
+  },
+  {
+   "number": 336,
+   "title": "Menu Editor expansion follow-up: pinch/scale, preview-behind, deeper library, retro + access rows (U"
+  },
+  {
+   "number": 335,
+   "title": "MENU LIVE WIRING: catalogue 45/45 -> views actually read it"
+  },
+  {
+   "number": 328,
+   "title": "Locked v32 FULL SNAPSHOT preset (Item 4): persisted loadable preset + Settings RESTORE LOCKED V32 ro"
+  },
+  {
+   "number": 327,
+   "title": "Human: Mysterious Figure scene slot (slot only, no scene placed)"
+  },
+  {
+   "number": 326,
+   "title": "Menu Customisation: wire 10 v2 painted backgrounds as menu background options (item 9)"
+  },
+  {
+   "number": 323,
+   "title": "Match editor preview blink to Pokemon-style tempo (60-first / 30 on / 30 off)"
+  },
+  {
+   "number": 322,
+   "title": "Menu stack follow-up: pink heart mirrored, panel labels white + black outline (UNMERGED proposal \u2014 M"
+  },
+  {
+   "number": 296,
+   "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27"
+  },
+  {
+   "number": 282,
+   "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons"
+  },
+  {
+   "number": 256,
+   "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT"
+  },
+  {
+   "number": 186,
+   "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)"
+  }
+ ],
+ "recent_commits": [
+  {
+   "sha": "98534997",
+   "date": "2026-10-28T04:17:45Z",
+   "msg": "Repair: restore List 30's #296 paragraph in #82 (lost in PR #459) (#460)"
+  },
+  {
+   "sha": "d6e067c9",
+   "date": "2026-10-28T04:17:16Z",
+   "msg": "Repair: restore List 30's #296 proposals paragraph in #82, lost in the List 33 landing"
+  },
+  {
+   "sha": "e3c6aae7",
+   "date": "2026-10-28T04:15:43Z",
+   "msg": "List 33 systems (317\u2013326): masks & standouts \u2014 landed + wired (#459)"
+  },
+  {
+   "sha": "9044511d",
+   "date": "2026-10-28T04:15:26Z",
+   "msg": "List 33 systems (317-326): masks & standouts \u2014 landed + wired"
+  },
+  {
+   "sha": "0c5d799d",
+   "date": "2026-10-28T04:13:02Z",
+   "msg": "List 32 systems (307\u2013316): the spectacle list \u2014 landed + wired (#458)"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "main": "79aef14d41ca56e34c7e069bac7d31871e357d83",
+ "tree_entries": 21688,
+ "sprites": 177,
+ "open_prs": [
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  ]
+ ],
+ "repo_private": false,
+ "repo_fork": false,
+ "pages_status": {
+  "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+ },
+ "gh_pages_branch": {
+  "error": "{\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}"
+ }
+}

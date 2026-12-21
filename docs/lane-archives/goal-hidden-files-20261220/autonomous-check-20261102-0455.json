@@ -1,0 +1,103 @@
+{
+  "repo_private": false,
+  "repo_fork": false,
+  "default_branch": "main",
+  "main": "6a3f1fda3a9752990e627c8d4cc67550ed8d0283",
+  "main_commit_date": "2026-11-02T10:41:03Z",
+  "main_message": "Merge pull request #174 from mhvnsnt/feature/gapfill-s14slice78-20261102\n\ngap-fill S14 slice 78: garden outing bundle + cocoon tick",
+  "recent_commits": [
+    [
+      "6a3f1fda",
+      "2026-11-02T10:41:03Z",
+      "Merge pull request #174 from mhvnsnt/feature/gapfill-s14slice78-20261102\n\ngap-fill S14 slice 78: garden outing bundle + "
+    ],
+    [
+      "3e6289bb",
+      "2026-11-02T10:40:58Z",
+      "gap-fill S14 slice 78: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+    ],
+    [
+      "5bad96df",
+      "2026-11-02T10:40:56Z",
+      "gap-fill S14 slice 78: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+    ],
+    [
+      "c60caf43",
+      "2026-11-02T10:06:07Z",
+      "Merge pull request #173 from mhvnsnt/feature/gapfill-s14slice77-20261102\n\ngap-fill S14 slice 77: garden outing bundle + "
+    ],
+    [
+      "3451b2f9",
+      "2026-11-02T10:06:02Z",
+      "gap-fill S14 slice 77: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+    ]
+  ],
+  "open_prs": [
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47
+  ],
+  "open_prs_count": 12,
+  "recently_closed": [
+    [
+      174,
+      "gap-fill S14 slice 78: garden outing bundle + cocoon tick",
+      "2026-11-02T10:41:03Z"
+    ],
+    [
+      173,
+      "gap-fill S14 slice 77: garden outing bundle + cocoon tick",
+      "2026-11-02T10:06:07Z"
+    ],
+    [
+      172,
+      "gap-fill S14 slice 76: garden outing bundle + cocoon entry",
+      "2026-11-02T09:37:00Z"
+    ],
+    [
+      171,
+      "gap-fill S14 slice 75: garden outing bundle + data rebirth",
+      "2026-11-02T09:04:43Z"
+    ],
+    [
+      170,
+      "gap-fill S14 slice 74: garden outing bundle + critter application",
+      "2026-11-02T08:38:39Z"
+    ],
+    [
+      169,
+      "gap-fill S14 slice 73: garden outing bundle + garden now reading",
+      "2026-11-02T08:06:52Z"
+    ],
+    [
+      168,
+      "gap-fill S14 slice 72: garden outing bundle + spar scores reading",
+      "2026-11-02T07:36:39Z"
+    ],
+    [
+      167,
+      "gap-fill S14 slice 71: garden outing bundle + race scores reading",
+      "2026-11-02T07:06:30Z"
+    ],
+    [
+      166,
+      "gap-fill S14 slice 70: garden outing bundle + hatch reading",
+      "2026-11-02T06:36:05Z"
+    ],
+    [
+      165,
+      "gap-fill S14 slice 69: garden outing bundle + stepped egg record",
+      "2026-11-02T06:14:14Z"
+    ]
+  ],
+  "run": "2026-11-02 04:55 CST"
+}

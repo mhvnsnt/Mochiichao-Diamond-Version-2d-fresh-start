@@ -1,0 +1,111 @@
+{
+ "sprite-art/CANON-DRAFT-LIKENESSES.md": {
+  "main_wb148": 1,
+  "staged_wb148": 0,
+  "staged_wb150": 1,
+  "diff_changed_lines": 2,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/MARS-WORD-DOSSIER-20261027.md": {
+  "main_wb148": 4,
+  "staged_wb148": 0,
+  "staged_wb150": 7,
+  "diff_changed_lines": 6,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/game-ready/gabu/gabu.manifest.locked.json": {
+  "main_wb148": 1,
+  "staged_wb148": 0,
+  "staged_wb150": 1,
+  "diff_changed_lines": 2,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/animation/expanded-scope/pivot-2d-20261026/pivot-2d-20261026-manifest.json": {
+  "main_wb148": 1,
+  "staged_wb148": 0,
+  "staged_wb150": 1,
+  "diff_changed_lines": 2,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/animation/expanded-scope/pivot-2d-20261026/REPLACEMENT-MAPPING-2026-10-26.md": {
+  "main_wb148": 8,
+  "staged_wb148": 0,
+  "staged_wb150": 8,
+  "diff_changed_lines": 16,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/animation/treatments/creatureCries.js": {
+  "main_wb148": 1,
+  "staged_wb148": 0,
+  "staged_wb150": 1,
+  "diff_changed_lines": 2,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/animation/treatments/STEP4-VFX-SOUND-HOOKUP.md": {
+  "main_wb148": 1,
+  "staged_wb148": 0,
+  "staged_wb150": 1,
+  "diff_changed_lines": 2,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/animation/idle/IDLE-TIMING-RECONCILIATION.md": {
+  "main_wb148": 5,
+  "staged_wb148": 0,
+  "staged_wb150": 5,
+  "diff_changed_lines": 10,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/animation/idle/gabu/gabu.idle.timing-20261026.json": {
+  "main_wb148": 1,
+  "staged_wb148": 0,
+  "staged_wb150": 1,
+  "diff_changed_lines": 2,
+  "nonlabel_changed_lines": 0,
+  "nonlabel_sample": []
+ },
+ "sprite-art/overworld/CHECKPOINT-STEP3-CONTINUATION.md": {
+  "main_wb148": 2,
+  "staged_wb148": 0,
+  "staged_wb150": 2,
+  "diff_changed_lines": 13,
+  "nonlabel_changed_lines": 9,
+  "nonlabel_sample": [
+   "-- [ ] SEGMENT E \u2014 Gate-checked PR batch (branch from LIVE-VERIFIED main head, 404-check new paths, 0 deletions, mergeable + clean gate, merge, re-verify main + every file).",
+   "+- [x] SEGMENT E \u2014 Gate-checked PR batch DONE: PR #93 merged (see Segment log).",
+   "+",
+   "+## SEGMENT E \u2014 RESULT (appended post-merge, local only; the on-main checkpoint copy ends at the in-flight note above)",
+   "+- PR: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/93, branch feature/step3cont-walk-verify-1 from live-verified main 313d74e1c4dd96596182001730da0a5038da65cc.",
+   "+- 404-check: all 120 paths 404 on main (0 skipped identical \u2014 none of these files were on main before). Uploads: 120/120. 0 deletions."
+  ]
+ },
+ "species_cands": [
+  "show/episodes/EP01/for-grok/style/show/production/species-data/RULED-DEVIATION-REGISTRY.json",
+  "show/production/mochichao-design/species-data-draft.json",
+  "show/production/species-data-system/egg-move-fragment.json",
+  "show/production/species-data-system/gap-audit.json",
+  "show/production/species-data-system/gap-fills/body-and-discovery-fills.json",
+  "show/production/species-data-system/gap-fills/dorowani-gabu-core-records.json",
+  "show/production/species-data-system/gap-fills/water-orb-move-draft.json",
+  "show/production/species-data-system/new-species-record-template.json",
+  "show/production/species-data-system/revival-fragment.json",
+  "show/production/species-data-system/roster-lock-fragment.json",
+  "show/production/species-data-system/source-manifest.json",
+  "show/production/species-data/RULED-DEVIATION-REGISTRY.json",
+  "show/production/species-data/behaviour-profile-fragment.json",
+  "show/production/species-data/compatibility-fragment.json",
+  "show/production/species-data/deviation-register-fragment.json",
+  "show/production/species-data/dialect-fragment.json",
+  "show/production/species-data/discovery-states-fragment.json",
+  "show/production/species-data/evolution-edges.wave1.json",
+  "show/production/species-data/fidelity-fragment.json",
+  "show/production/species-data/forme-change-fragment.json"
+ ]
+}

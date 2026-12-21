@@ -1,0 +1,180 @@
+{
+  "main_commits": [
+    {
+      "sha": "53b98cd399ae0cecdeb10b5e4356a990c34093b8",
+      "msg": "Trainer teams data (#297)",
+      "date": "2026-10-27T14:59:13Z"
+    },
+    {
+      "sha": "71584176af10ec3127054bd7ae937539c54a9589",
+      "msg": "Merge pull request #214 from mhvnsnt/feature/formula-symbols-v2-emblems",
+      "date": "2026-10-27T14:51:18Z"
+    },
+    {
+      "sha": "3060806459f2c78288a4e62f5862ab6b3f026f5c",
+      "msg": "Merge pull request #206 from mhvnsnt/feature/panel-text-exact-1",
+      "date": "2026-10-27T14:51:07Z"
+    },
+    {
+      "sha": "8c4b648b10007b89d233f1a8c882bf9baf23c273",
+      "msg": "Merge pull request #233 from mhvnsnt/feature/cloud-shape-fix-20261026",
+      "date": "2026-10-27T14:50:21Z"
+    },
+    {
+      "sha": "9f44c6ceaff3832a39afa0151e8fbf8a64f95094",
+      "msg": "Merge pull request #155 from mhvnsnt/feature/creator-phase2-export-asset-wiring",
+      "date": "2026-10-27T14:50:10Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": "1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a",
+    "msg": "Publish playable build (PR #285 press-any-key removal, main 383d8fb5) to GitHub Pages \u2014 Deletions: NONE",
+    "protected": false
+  },
+  "open_count": 11,
+  "open_prs": [
+    {
+      "n": 296,
+      "title": "[UNGATED \u2014 DO NOT MERGE YET] Docs: sprite lane disc-to-repo audit + Mars-word dossier 2026-10-27",
+      "head": "0b3916ef",
+      "updated": "2026-10-27T14:54:06Z"
+    },
+    {
+      "n": 282,
+      "title": "CI + test budgets: atlas, bundle gate, Vitest scaffolding, Playwright/Lighthouse skeletons",
+      "head": "3bae2630",
+      "updated": "2026-10-27T11:32:19Z"
+    },
+    {
+      "n": 261,
+      "title": "UI Art: cloud exact-target + emblem slow speed + field + logo hearts",
+      "head": "510bb3bc",
+      "updated": "2026-10-27T14:52:11Z"
+    },
+    {
+      "n": 260,
+      "title": "UI Art: Menu Editor \u2014 edit everything from inside the game (live preview, templates, pause + Mochioteka)",
+      "head": "63d3be8d",
+      "updated": "2026-10-27T04:47:31Z"
+    },
+    {
+      "n": 256,
+      "title": "Human dojo: Iwao Earth + Chrome, dual placement (iwao_dual) \u2014 DRAFT",
+      "head": "069c23cd",
+      "updated": "2026-10-27T04:17:38Z"
+    },
+    {
+      "n": 215,
+      "title": "Section O: logo orbit fix + side stars + stale comment (new dated logo asset, old asset untouched)",
+      "head": "c493e22a",
+      "updated": "2026-10-26T22:00:51Z"
+    },
+    {
+      "n": 212,
+      "title": "UI Art: day/night menu variants wiring (stacks on #153, DO NOT merge to main)",
+      "head": "123c3824",
+      "updated": "2026-10-27T14:52:24Z"
+    },
+    {
+      "n": 199,
+      "title": "UI Art: title-screen presets selectable \u2014 wiring only, stacks on #157",
+      "head": "9b8fad07",
+      "updated": "2026-10-27T14:52:17Z"
+    },
+    {
+      "n": 186,
+      "title": "[HELD] Batch 2: moves/learnsets/evolutions staged data \u2014 DO NOT MERGE (species-ID drift)",
+      "head": "48a3a9be",
+      "updated": "2026-10-26T19:13:42Z"
+    },
+    {
+      "n": 167,
+      "title": "UI Art: Persona-mode dialogue presentation, Tier 1 only (presentation only, opt-in)",
+      "head": "642ca8e5",
+      "updated": "2026-10-26T16:18:29Z"
+    },
+    {
+      "n": 92,
+      "title": "Pull-everything-then-swap rule (Mars standing rule, 2026-10-25)",
+      "head": "c770a83d",
+      "updated": "2026-10-26T04:57:22Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 297,
+      "title": "Trainer teams data: all 265 rows",
+      "merged": "2026-10-27T14:59:14Z",
+      "state": "closed"
+    },
+    {
+      "n": 214,
+      "title": "Formula symbols v2 + logo emblems (Mars: stop cheating, follow the formula)",
+      "merged": "2026-10-27T14:51:18Z",
+      "state": "closed"
+    },
+    {
+      "n": 206,
+      "title": "UI Art: panel text exact \u2014 left margins, measured sizes, derived spacing",
+      "merged": "2026-10-27T14:51:08Z",
+      "state": "closed"
+    },
+    {
+      "n": 233,
+      "title": "Cloud shape fix: calibrated frame lands original puffy cloud on locked box (transform only)",
+      "merged": "2026-10-27T14:50:22Z",
+      "state": "closed"
+    },
+    {
+      "n": 155,
+      "title": "Creator Phase 2: video export + open-source asset wiring for intro/start creators",
+      "merged": "2026-10-27T14:50:11Z",
+      "state": "closed"
+    },
+    {
+      "n": 249,
+      "title": "Phase 4: every other system + workspace mods (additions only, not merged)",
+      "merged": "2026-10-27T14:49:50Z",
+      "state": "closed"
+    },
+    {
+      "n": 96,
+      "title": "Add music system + 35-45-track soundtrack plan (plan section 5)",
+      "merged": "2026-10-27T14:49:39Z",
+      "state": "closed"
+    },
+    {
+      "n": 98,
+      "title": "Data-driven JSON core: species/moves/learnsets/evolutions/trainers/encounters + schemas (additions only)",
+      "merged": "2026-10-27T14:49:28Z",
+      "state": "closed"
+    },
+    {
+      "n": 157,
+      "title": "UI Art: interchangeable title-screen preset assembly (definitions only, 10 presets)",
+      "merged": "2026-10-27T14:49:17Z",
+      "state": "closed"
+    },
+    {
+      "n": 153,
+      "title": "UI Art: day/night menu spec + variants sketch (spec only, not wired)",
+      "merged": "2026-10-27T14:49:06Z",
+      "state": "closed"
+    }
+  ],
+  "gh_pages_index": {
+    "scripts": [
+      "./assets/index-hSqu3Sll.js"
+    ],
+    "css": [
+      "./assets/index-DWtZdpkS.css"
+    ],
+    "absolute_assets": 0
+  },
+  "boot_sounds": [
+    "boot-sound-option-a-two-note-chime.wav",
+    "boot-sound-option-b-rising-arpeggio.wav",
+    "boot-sound-option-c-melodic-logo.wav",
+    "index.html"
+  ]
+}
