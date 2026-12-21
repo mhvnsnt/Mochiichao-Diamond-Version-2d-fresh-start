@@ -1,0 +1,60 @@
+{
+  "main": "6014f7025af09aceeafb518fa4825e39df977fda",
+  "main_commit_date": "2026-11-03T23:02:26Z",
+  "main_message": "Merge pull request #245 from mhvnsnt/feature/gapfill-s14slice148-20261103\n\ngap-fill S14 slice 148: garden outing bundle + observed kinds for species",
+  "open_prs": [
+    [
+      223,
+      "Day/night per-menu variant table (additive only, no wiring, locked default exempt)"
+    ],
+    [
+      58,
+      "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+    ],
+    [
+      57,
+      "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+    ],
+    [
+      56,
+      "teardown-bw2 T-B4: Habitat List derivation core"
+    ],
+    [
+      55,
+      "teardown-fallout: companion affinity fragment (patterns only)"
+    ],
+    [
+      54,
+      "teardown-yakuza PR-Y3: civic help effects table"
+    ],
+    [
+      53,
+      "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+    ],
+    [
+      52,
+      "teardown-spore T1/T2: part grammar + derivation core"
+    ],
+    [
+      51,
+      "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+    ],
+    [
+      50,
+      "teardown-hgss T-H1: follower mood + findState on individual schema"
+    ],
+    [
+      49,
+      "records: battle-payoff lane records (audit, spec, in-game proof)"
+    ],
+    [
+      48,
+      "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+    ],
+    [
+      47,
+      "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+    ]
+  ],
+  "run": "2026-11-03 17:26 CST"
+}

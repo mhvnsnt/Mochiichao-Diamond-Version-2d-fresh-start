@@ -1,0 +1,2 @@
+[SA PROBE sa1706a] create line 1 — goal hidden_files create OK
+[SA PROBE sa1706a] append line 2 — goal hidden_files append OK

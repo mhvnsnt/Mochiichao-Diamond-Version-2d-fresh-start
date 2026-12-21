@@ -1,0 +1,113 @@
+{
+ "main": "ba3cfdec268cfd5e244498bb62c52727ca9fc6cf",
+ "main_commit_date": "2026-11-03T16:29:24Z",
+ "main_message": "Merge pull request #232 from mhvnsnt/feature/gapfill-s14slice135-20261103\n\ngap-fill S14 slice 135: garden outing bundle + arrivals list",
+ "recent_commits": [
+  [
+   "ba3cfdec268cfd5e244498bb62c52727ca9fc6cf",
+   "2026-11-03T16:29:24Z",
+   "Merge pull request #232 from mhvnsnt/feature/gapfill-s14slice135-20261103"
+  ],
+  [
+   "b9e3ac19960de739c08148fac4934598d9e4866e",
+   "2026-11-03T16:29:18Z",
+   "gap-fill S14 slice 135: gard-o-at-sp-cp-st-ar-lb-hn-r-pl-cl-zn-h-pl-sm-br-ra-sr-ih-eg-ht-sc-n-crt-rb-co-tk-pl-hv-pc-rv-rc-u-em-fr-bt-bp-bw-bh-ct-ca-dt-cr-ba-rh-gs-cc-gf-ds-tv-bb-al-cw-rc-mv-bv-dv-ag-gl-lf-c-cd-un-nw-y-ib-bf-fk-fp-kf-ck-o-a-m-b-t-az-ac-rz-ri-ur-rs-hr-arr.test.ts"
+  ],
+  [
+   "a134ba1258f95c40a3b1b4f003813059fc0321c8",
+   "2026-11-03T16:29:16Z",
+   "gap-fill S14 slice 135: gard-o-at-sp-cp-st-ar-lb-hn-r-pl-cl-zn-h-pl-sm-br-ra-sr-ih-eg-ht-sc-n-crt-rb-co-tk-pl-hv-pc-rv-rc-u-em-fr-bt-bp-bw-bh-ct-ca-dt-cr-ba-rh-gs-cc-gf-ds-tv-bb-al-cw-rc-mv-bv-dv-ag-gl-lf-c-cd-un-nw-y-ib-bf-fk-fp-kf-ck-o-a-m-b-t-az-ac-rz-ri-ur-rs-hr-arr.ts"
+  ],
+  [
+   "922d4f678175ff2942a9a2d5a61acaa0911189c9",
+   "2026-11-03T15:58:55Z",
+   "Merge pull request #231 from mhvnsnt/feature/gapfill-s14slice134-20261103"
+  ],
+  [
+   "dbb2e6c20a6b03bbb2b7a7f8a5d28bcf0a1a2fd2",
+   "2026-11-03T15:58:49Z",
+   "gap-fill S14 slice 134: gard-o-at-sp-cp-st-ar-lb-hn-r-pl-cl-zn-h-pl-sm-br-ra-sr-ih-eg-ht-sc-n-crt-rb-co-tk-pl-hv-pc-rv-rc-u-em-fr-bt-bp-bw-bh-ct-ca-dt-cr-ba-rh-gs-cc-gf-ds-tv-bb-al-cw-rc-mv-bv-dv-ag-gl-lf-c-cd-un-nw-y-ib-bf-bfk-bfp-kf-cfk-o-a-m-b-t-az-afc-rz-ri-ur-rs-hr.test.ts"
+  ]
+ ],
+ "open_prs": [
+  [
+   223,
+   "Day/night per-menu variant table (additive only, no wiring, locked default exempt)"
+  ],
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  ]
+ ],
+ "closed_recent": [
+  [
+   232,
+   "2026-11-03T16:29:25Z",
+   "gap-fill S14 slice 135: garden outing bundle + arrivals list"
+  ],
+  [
+   231,
+   "2026-11-03T15:58:55Z",
+   "gap-fill S14 slice 134: garden outing bundle + home recognised"
+  ],
+  [
+   230,
+   "2026-11-03T15:28:58Z",
+   "gap-fill S14 slice 133: garden outing bundle + register summary"
+  ],
+  [
+   229,
+   "2026-11-03T15:01:14Z",
+   "gap-fill S14 slice 132: garden outing bundle + unassigned residents"
+  ],
+  [
+   228,
+   "2026-11-03T14:29:14Z",
+   "gap-fill S14 slice 131: garden outing bundle + residents in habitat"
+  ]
+ ]
+}

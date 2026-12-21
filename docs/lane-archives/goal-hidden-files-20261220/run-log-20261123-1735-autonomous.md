@@ -1,0 +1,21 @@
+# Autonomous run log — 2026-11-23 17:35 CST
+
+- Scheduled: Mon 2026-11-23 17:35:40 CST. Ran ~17:35–17:38 CST / 23:35–23:38 UTC.
+- Main head (GitHub API, firsthand): 9d97e90949c6fe49ffa09e1d58f1147c7fac8399 — merge PR #430 (HANDOFF.md, 2026-11-22 15:53:40Z). Unchanged since the 17:30 run; no PR merged since.
+- Open PRs (per 17:30 run enumeration, head unchanged so still open): #428 (sourcing rule), #429 (pre-made parts first) — both pending Mars; plus older teardown PRs #312, #58–#47 and drafts #49, #48, #47.
+- Pages: text fetch HTTP 404 firsthand (browser.open upstream 404). Live-browser re-confirm NOT re-run this run: 15-min browser-task limit (last browser task opened 23:25 UTC; next allowed after 23:40 UTC). Last live-browser confirm 17:25 CST, 404 "Site not found". No app, no JS filename to compare.
+- Home writes: parent probes 5183a/b FULL-OK firsthand — hidden_files/parent-probe-5183a.txt 65 B md5 d6c1adfa9f5ddb9d9efc96f199f142ae (create + append rc=0, tail verified); /tmp/parent-probe-5183b.txt 69 B md5 1d095abc66aeb7aa9546f549f5b55e30; bulk parent-bulk-5183.txt 5,500 B md5 90ccf01d7a44584a408c529991f2e23e. Disk 76% used, 37G free. No collapse active. Boot btime 1795474919 (2026-11-23 23:01:59 UTC), same as the 2650–2655 land runs; no new reboot, no event number or reboot count claimed.
+- Workers at run start: none running (subagent.list active empty). Previous step verified done firsthand: 2655 GUARD land file 13,963 B, md5 5bb5a21616279fd2bae4eba7b498c465, mtime 2026-11-23 23:33:54 UTC — exact match to the worker's claim. Duplicate guard for 2656: no BATCH-2656 file anywhere (parent checked firsthand).
+- Dispatched: LAND worker for batch 2656 WALK (rotation DANCE → GUARD → WALK → RUN; agent 403bddc8). Brief: gate probes first, duplicate guard, fresh upstream fetch + md5 vs 2655 baseline, manifest verify, bun loader check, eye-check WALK preview, land summary in lane home with read-back verification, end probes, run log animation-wiring-batch-2656-run-20261123-1735.md. Guardrails: local staging only, no push, no work-clone git changes, no src/assets changes, CMU-origin clips only.
+- Reported: short status to Human Characters lane chat (0dbbe749) — submission receipt be843f48 (acceptance only, not delivery confirmation). Main-chat status is this run's final message (resolution delivery).
+- Next: 2656 WALK land result (arrives as handoff), then 2657 RUN. Frame discrepancy carried forward (parent MEMORY: owed 2566 AP, next dispatch 2571 AP-label; firsthand chain continues 2656 WALK) — parent to adjudicate, no slot re-labelled by this run.
+
+## Handoff — 2656 WALK worker result (~23:41 UTC)
+
+- Worker verdict: DUPLICATE — a parallel worker (series animw-2656walk-land-1000, dispatched ~23:37 UTC by a parallel 17:37 run) landed 2656 WALK ~2 s after my worker's guard check. My worker landed nothing and overwrote nothing.
+- Sibling's land file verified firsthand by this parent: BATCH-2656-WALK-LAND-SUMMARY.md, 12,278 B, md5 ea7f28f9ade56fb1f5a036d822975e21, mtime 2026-11-23 23:39:04 UTC — exact match to my worker's read-back.
+- My worker's run log verified firsthand: animation-wiring-batch-2656-run-20261123-1735.md, 6,617 B, md5 52fdc1114c86d1d1b59b95fe38834e2a. Sibling's run log also on disk: animation-wiring-batch-2656-run-20261123-1737.md, plus sibling probes animw-2656walk-land-1000a.txt / animw-bulk-2656walk-land-1000.txt.
+- My worker's firsthand cross-checks of the sibling's claims all agree: upstream md5 624099ff (62/62 entries, 0 changed); loader bun exit 0, walk → quat-walk | Walk_Loop | frames 0–32 | pendingReason null; manifest a0ae2efd unchanged; eye-check previews/walk.png PASS; end probes rc=0; boot 1795474919 unchanged; disk 76% / 37G.
+- Origin note: WALK resolves to quat-walk (Quaternius Universal Animation Library, CC0), NOT CMU — no CMU walk clip exists in the manifest. Clear open origin; nothing re-wired. Future dispatches must name quat-walk for WALK and quat-run for RUN (clip-name error #3 lesson) — do NOT call them cmu-walk / cmu-run.
+- Duplicate dispatch counted: #21 in this frame. No further dispatch from this handoff — ONE step per run; 2657 RUN belongs to the next run.
+- Lane update sent to Human Characters chat (receipt bcbea574). Goal entry goal_update_8938c6b7df4e (23:41:59Z).

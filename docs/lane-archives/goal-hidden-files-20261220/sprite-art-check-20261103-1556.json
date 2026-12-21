@@ -1,0 +1,74 @@
+{
+ "main": "7e79eb416967850d095e034847fbd998eaa13bd8",
+ "main_commit_date": "2026-11-03T21:37:21Z",
+ "main_message": "Merge pull request #242 from mhvnsnt/feature/gapfill-s14slice145-20261103\n\ngap-fill S14 slice 145: garden outing bundle + current home",
+ "recent": [
+  [
+   "7e79eb416967",
+   "Merge pull request #242 from mhvnsnt/feature/gapfill-s14slice145-20261103"
+  ],
+  [
+   "1560b5c62883",
+   "gap-fill S14 slice 145: g-o-at-sp-c-s-a-l-h-r-p-c-z-h-p-sm-b-ra-s-i-e-h-sc-n-rt-rb-co-tk-p-v-pc-rv-rc-u-em-fr-bt-bp-bw-bh-ct-ca-dt-cr-ba-rh-gs-cc-gf-ds-tv-bb-al-cw-rc-mv-bv-dv-ag-gl-lf-c-d-un-nw-y-ib-f-k-f-kf-ck-o-a-m-b-t-az-ac-rz-ri-ur-rs-hr-rr-r-s-t-a-e-ns-ed-ied-lm-ch.test.ts"
+  ],
+  [
+   "5b41d55a4c38",
+   "gap-fill S14 slice 145: g-o-at-sp-c-s-a-l-h-r-p-c-z-h-p-sm-b-ra-s-i-e-h-sc-n-rt-rb-co-tk-p-v-pc-rv-rc-u-em-fr-bt-bp-bw-bh-ct-ca-dt-cr-ba-rh-gs-cc-gf-ds-tv-bb-al-cw-rc-mv-bv-dv-ag-gl-lf-c-d-un-nw-y-ib-f-k-f-kf-ck-o-a-m-b-t-az-ac-rz-ri-ur-rs-hr-rr-r-s-t-a-e-ns-ed-ied-lm-ch.ts"
+  ]
+ ],
+ "open_prs": [
+  [
+   223,
+   "Day/night per-menu variant table (additive only, no wiring, locked default exempt)"
+  ],
+  [
+   58,
+   "teardown-top10: programme ledger (10 teardown repos + wiring index)"
+  ],
+  [
+   57,
+   "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves"
+  ],
+  [
+   56,
+   "teardown-bw2 T-B4: Habitat List derivation core"
+  ],
+  [
+   55,
+   "teardown-fallout: companion affinity fragment (patterns only)"
+  ],
+  [
+   54,
+   "teardown-yakuza PR-Y3: civic help effects table"
+  ],
+  [
+   53,
+   "teardown-persona5 PR-P1+P3: register types/data + schedules schema"
+  ],
+  [
+   52,
+   "teardown-spore T1/T2: part grammar + derivation core"
+  ],
+  [
+   51,
+   "teardown-shadow-of-war N1/N2: rivalry module + trait schema"
+  ],
+  [
+   50,
+   "teardown-hgss T-H1: follower mood + findState on individual schema"
+  ],
+  [
+   49,
+   "records: battle-payoff lane records (audit, spec, in-game proof)"
+  ],
+  [
+   48,
+   "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2"
+  ],
+  [
+   47,
+   "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2"
+  ]
+ ],
+ "run": "2026-11-03 15:56 CST"
+}

@@ -1,0 +1,15 @@
+# RUN LOG — 2026-11-19 ~12:05 CST (wiring-continue, scheduled 11:47)
+
+## Batch 2482 ATTACK-PUNCH PASS — HOME-LANDED, 426th / 455th consecutive
+- Landed: western-heart-anims/BATCH-2482-SUMMARY.md (5,090 B, md5 674096d944beb36ed55f3ae626a1ad5a, verified by read-back).
+- Firsthand verification this run (pre- and post-clearance): upstream 6 dirs 13/16/11/15/2/5 IDENTICAL, md5 81dbbd3c; manifest a0ae2efd / 127 clips / staging 58 files / 115,629,453 B / previews 205 / 0 missing / pending_not_wired 4 / batch4_not_wired 1; loader bun EXIT 0, vocab 83; eye-check attack-punch.png md5 538fcd1e (17th read), PASS; GitHub head 76adf22d, open PRs 12, Pages API 404; live fresh-start 404 1eb970ce, western-heart 200 3e632cda, Netlify 404 fc04c7c4.
+- Check outputs (pre-clearance, /tmp — destroyed by the reboot; re-runs to file were made but the files are gone with /tmp): wh_batch2482_check_out_1150.txt (1,333 B, rc=0), wh_batch2482_loader_out_1150.txt (7,085 B, rc=0), gh_check_2482_out_1150.txt (236 B, rc=0). Page captures freshstart-2482.html (1eb970ce), wh-pages-2482.html (3e632cda), netlify-2482.html (fc04c7c4) — also destroyed with /tmp; hashes recorded here.
+
+## Collapse event 36 — CLEARED via reboot #31
+- Onset (06:41, 06:49] CST (parent-adjudicated; scoped mochiichao-work create-block ~06:44, full block by ~06:59). Clearance ~12:02 CST: boot Nov 19 18:02 UTC (reboot #31). Duration ~5h13m–5h21m.
+- This run first found the block still active at 11:50–11:56 CST (probes 2482a/b/c/d/e FULL-FAIL, both paths, /tmp OK) — then /tmp/BATCH-2482-SUMMARY.md vanished mid-run; boot showed 18:02 UTC and /tmp empty (0 files). Gate re-probed post-reboot: hidden_files create+append (worker-probe-2482-1150x.txt) + anims-dir create+append (worker-probe-2482-1150y.txt) FULL-OK, 5,500 B bulk write rc=0. /home 37G free / 76%.
+- Correction to this run's early reading: the block was NOT new at 11:48 — the /tmp summary (destroyed now) showed 16 check-only passes of 2482 during event 36, 06:44–11:50, all PASS. The ui-art/parent-probe mtimes running ahead of content were failed opens bumping mtime (per addendum 16), not successful writes.
+- /tmp wipe destroys all check-only records 2482–2531. Re-land queue is re-run + land in order: next 2483 DANCE (scripts intact on home, landed 12:45 UTC), then 2484–2531 (49 batches total). 2504/2505 queue-end dispute stands (parent adjudicates).
+- **Correction ~12:08 CST (after the parent's 12:02–12:06 memory entry was read):** the re-land queue is 2482–2536 = 55 batches (45 verified + 10 gaps: 2506 SIT, 2517 ATTACK-PUNCH, 2523 RUN, 2524 ATTACK-PUNCH, 2525 DANCE, 2531 ATTACK-PUNCH, 2532 DANCE, 2533 GUARD, 2534 SIT, 2535 WALK), not 2482–2531. The landed BATCH-2482-SUMMARY.md was corrected accordingly (queue after this landing: 2483–2536, 54 batches). The parent's entry also labels the cleared block "event 35" (lane: event 36) and counts the frontier as 2536 IDLE (509th) — numbering disputes flagged for parent adjudication, not re-bracketed here.
+
+## No push, no PR, no merge. Pages rebuild still on hold.

@@ -1,0 +1,33 @@
+{
+  "main": "8f1c9fc4d121c43c01426767ba60aa6e1282f44e",
+  "main_commit_date": "2026-11-02T12:03:13Z",
+  "main_message": "Merge pull request #177 from mhvnsnt/feature/gapfill-s14slice81-20261102\n\ngap-fill S14 slice 81: garden outing bundle + cell removal",
+  "recent_commits": [
+    [
+      "8f1c9fc4",
+      "2026-11-02T12:03:13Z",
+      "Merge pull request #177 from mhvnsnt/feature/gapfill-s14slice81-20261102\n\ngap-fill S14 slice 81: garden outing bundle + "
+    ],
+    [
+      "1e96cbc0",
+      "2026-11-02T12:03:08Z",
+      "gap-fill S14 slice 81: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+    ],
+    [
+      "d781a830",
+      "2026-11-02T12:03:05Z",
+      "gap-fill S14 slice 81: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+    ],
+    [
+      "54c364a4",
+      "2026-11-02T11:31:12Z",
+      "Merge pull request #176 from mhvnsnt/feature/gapfill-s14slice80-20261102\n\ngap-fill S14 slice 80: garden outing bundle + "
+    ],
+    [
+      "be6ea230",
+      "2026-11-02T11:31:07Z",
+      "gap-fill S14 slice 80: garden-outing-attraction-spawn-composition-story-arcs-labour-honor-register-placements-cells-zone"
+    ]
+  ],
+  "run": "2026-11-02 06:06 CST"
+}

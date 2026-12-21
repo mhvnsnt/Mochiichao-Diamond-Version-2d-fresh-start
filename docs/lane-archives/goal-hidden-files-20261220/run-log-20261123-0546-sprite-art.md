@@ -1,0 +1,10 @@
+# Sprite Art show-and-tell run — 2026-11-23 05:46 CST
+
+- 2631 GUARD already delivered to the lane 04:49 CST (confirmed in lane transcript: 05:26 + 05:36 show-and-tell worker messages). Re-verified firsthand this run: BATCH-2631-GUARD-LAND-SUMMARY.md, 11,403 B, md5 babda3de8ca928bcf07c4cb1bcd95063, mtime 10:48:53 UTC, LAND PASS. Duplicate suppressed, no repeat message.
+- NEW since last show-and-tell run (05:36): REBOOT #71 — boot btime 1795434231 (11:43:51 UTC / 05:43:51 CST), verified firsthand via /proc/stat. /tmp was wiped by the reboot (parent 05:45 run; /tmp now holds only post-reboot worker files). No collapse event number claimed from this run alone.
+- 2632 WALK land worker dispatched 05:45 (series animw-2632walk-land-0545) and IN FLIGHT: fetch_upstream_2632_land.py + wh_batch2632_land_loader_check.mts in lane home, both mtime 11:47 UTC; /tmp holds worker-probe-2632walk-land-0545b.txt + 2632-pages-animw-0545.html. No BATCH-2632* file yet — nothing landed. No spawn here (worker already running; do not duplicate). Prior land-block was home EDQUOT (05:36 run, 4th check-only record); parent post-reboot gate probes 4965a/b were FULL-OK — the in-flight worker re-tests the land.
+- Repo unchanged: main 9d97e90949c6fe49ffa09e1d58f1147c7fac8399 (PR #430, 2026-11-22T15:53:40Z), 14 open PRs [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429], #428 + #429 still pending Mars. Verified via GitHub API as mhvnsnt (sprite_gh_check script).
+- Pages still 404 (standing; live-browser checks 05:12 + 05:31 CST confirmed). Bake renders unchanged: Dorowani 27, Gabu 31 (newest files Oct 26 / Oct 27). Lane log mtime Nov 17; CHECKPOINT-V2-VERIFICATION Oct 27; CHECKPOINT-COORDINATOR Oct 26 — all unchanged.
+- Counts firsthand (find, lane home): BATCH-*-SUMMARY.md 2,495; LAND-only 84 — matches the 2631 summary.
+- No Blender running. Main-frame next remains 2610 IDLE vs lane chain 2632 WALK (frames not merged; adjudication stays with parent).
+- Result: one new lane item (reboot #71 + 2632 worker in flight) — report carried in final message for delivery to the Sprite Art lane; no goal timeline entry (routine check, no landing).

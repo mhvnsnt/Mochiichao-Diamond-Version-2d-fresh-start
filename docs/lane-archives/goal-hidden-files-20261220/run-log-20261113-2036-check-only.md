@@ -1,0 +1,12 @@
+# Run log — 2026-11-13 ~20:35-20:36 CST (check-only)
+- Main head (GitHub API, verified this run): 76adf22da68cbbcc081406d88465a8e1ec7d85aa (PR #427 merge, 2026-11-13 16:43:40Z) — UNCHANGED
+- Open PRs: 12 — UNCHANGED (312, 58, 57, 56, 55, 54, 53, 52, 51, 49, 48, 47)
+- Pages: browser.open fetch returned HTTP 404 (upstream_status=404); live-browser read-only re-check delegated (browser-task:711598fb-2f33-52e9-a573-fa53c3ed5613), result pending handoff. Prior browser check ~20:17 CST also 404.
+- Quota probe 20261113-2036 (~20:36): CREATE_HF_OK + APPEND_HF_OK + APPEND_MEMORY_OK — small writes OK. Third consecutive full-OK small-write pair after 1219/2020 (~20:17-20:20) and 1230/2032 (~20:33).
+- Phase: small-writes-OK / bulk-writes-fail — NOT a clearance. Rebuild attempt 6 failed on git fetch ~20:16. No rebuild dispatched this run.
+- No worker in flight (subagent.list active empty). No heavy PR batch started (step 2: check-only run).
+- Home disk: 37G free (76% used) — quota is a per-user quota (EDQUOT), not disk-full.
+- Next step: Pages rebuild attempt 7 only when bulk writes are proven (successful git fetch in existing wiring-gate-clone); A1 cleanup still the durable unblocker.
+- Human lane + main chat status to follow after browser handoff.
+- Pages live-browser check (browser-task:711598fb, 20:36-20:37 CST): CONFIRMED 404 / "Site not found" — no app, no JS asset. Pages still down; rebuild blocked on quota bulk writes.
+- Run complete: check-only, no PR, no rebuild, no deploy. Next: rebuild attempt 7 only when bulk writes proven; A1 cleanup remains durable unblocker.

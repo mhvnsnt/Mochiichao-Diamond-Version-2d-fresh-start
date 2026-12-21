@@ -1,0 +1,3 @@
+run2731 gate create hidden
+run2731 gate append1 hidden
+run2731 gate append2 hidden

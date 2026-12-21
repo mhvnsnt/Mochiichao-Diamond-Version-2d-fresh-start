@@ -1,0 +1,24 @@
+{
+  "bake_counts": {
+    "dorowani_rigged_total_files": 90,
+    "gabu_rigged_total_files": 5553,
+    "v2_proof": 67,
+    "sprites_bake_png_total": 534
+  },
+  "lane_files_unchanged": true,
+  "lane_md5": {
+    "sprite-art-lane-log": "b43e6dfe4bb81b4e4933b1f64d169b2e",
+    "CHECKPOINT-V2-VERIFICATION": "420767fb8e0ee0ce84b6955276463ab0",
+    "CHECKPOINT-COORDINATOR": "205caa19de044c23ab7f5f1226c387d2"
+  },
+  "main": "0e414eb68ab70457c6395351784b955b688ec4cd",
+  "main_commit_date": "2026-11-04T01:02:53Z",
+  "main_message": "Merge pull request #249 from mhvnsnt/feature/gapfill-s14slice152-20261103\n\ngap-fill S14 slice 152: garden outing bundle + garden check-in",
+  "main_note": "PR #249 merged, non-lane gap-fill S14 slice 152, 2 files, 0 deletions, no sprite-art/sprites-bake/art paths",
+  "new_since_last_run": false,
+  "open_prs_unchanged": true,
+  "open_pr_count": 13,
+  "run": "2026-11-03 19:06 CST",
+  "running_workers": [],
+  "files_newer_than_1856_in_lane_dirs": 0
+}

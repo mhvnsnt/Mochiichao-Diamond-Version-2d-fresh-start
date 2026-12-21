@@ -1,0 +1,8 @@
+run 00:20:40 CST 2026-11-21 — check + dispatch
+disk 38G free (75%), reboot #49 clearance HOLDS (probes 2550a/b FULL-OK + 5,500 B bulk OK)
+main head 76adf22d (PR #427 merge) verified via API; PR #428/#429 pending Mars
+lane home 2,413 files; landed 2546-2549 verified (slots 71/89 = 80%); re-land queue 18 owed (2550-2567)
+dispatched 2550 IDLE land run (fresh re-run); Pages check via browser task eba2becf, result pending
+next: 2551 RUN
+Pages 00:24 CST: still 404 (browser task eba2becf).
+2550 IDLE LANDED 06:26 UTC, 11,825 B, md5 dc8a81c5, home 2414, slots 72/89 = 81%. Worker older-queue claim REJECTED (2523-2537 verified landed). Next: 2551 RUN.

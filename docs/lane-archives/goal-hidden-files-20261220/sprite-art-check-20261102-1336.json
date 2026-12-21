@@ -1,0 +1,13 @@
+{
+  "main": "be3a9f287e70e12628171bad163b72649d7e0015",
+  "main_commit_date": "2026-11-02T19:13:14Z",
+  "main_message": "Merge pull request #191 from mhvnsnt/feature/gapfill-s14slice95-20261102\n\ngap-fill S14 slice 95: garden outing bundle + phase-4 berry tick all",
+  "open_prs": [58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47],
+  "run": "2026-11-02 13:36 CST",
+  "lane_md5": {
+    "lane_log": "b43e6dfe4bb81b4e4933b1f64d169b2e",
+    "coordinator": "205caa19de044c23ab7f5f1226c387d2",
+    "v2_verification": "420767fb8e0ee0ce84b6955276463ab0"
+  },
+  "counts": {"2d_sheets": 385, "renders_v2": 44, "sheets_rigged_dorowani": "27/27", "sheets_rigged_gabu": "31/31", "v2_proof": 67}
+}

@@ -1,0 +1,17 @@
+{
+ "main": "98320244b776eb3b9be5fcea91986e271cdde8be",
+ "tree_entries": 21642,
+ "sprites": 177,
+ "open_prs_top": [58, 57, 56, 55, 54],
+ "closed_recent_top": [121, 120, 119],
+ "repo_private": false,
+ "repo_fork": false,
+ "lane_log_mtime": "2026-10-27 09:19 CDT",
+ "checkpoint_coordinator_mtime": "2026-10-26 03:37 CDT",
+ "checkpoint_v2_mtime": "2026-10-27 01:19 CDT",
+ "bake_renders": {"dorowani": 27, "gabu": 31, "v2_proof": 67},
+ "blender_running": false,
+ "subagents": [],
+ "changed_since_last_run": false,
+ "note": "Live head identical to prior 0126cst check (PR #121 merge 07:27 UTC). No new sprite-art PR, bake, proof, or lane-log change in this 10-min window."
+}

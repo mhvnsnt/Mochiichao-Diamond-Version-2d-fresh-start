@@ -1,0 +1,9 @@
+# Save-summary persistence fix — checkpoint
+- Main at branch time: 6868b913 (PR #129). Clean clone save-fix-clean, 0 dirty at start.
+- PR #132: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/132 — merged, merge commit f3febcf3, main now f3febcf3. Branch feature/save-summary-persistence-fix-1, head db46d923. Diff: 3 files modified, +45/-3, 0 file deletions.
+- Gates: tsc --noEmit PASS (0 errors), validate:reference PASS (warnings pre-existing), Vite build PASS (JS index-CWJ3XhiQ.js, CSS DyTfPnyV), manual secret check clean, mergeable True + clean after 90s settle. npm install fallback only (package-lock restored, not in PR).
+- Write-path inventory (mochii_saves_* only): WorldEngine 60s interval autosave, WorldEngine map-change autosave, WorldEngine F5 quicksave (manual), PauseMenu Save Game (manual), SaveMenu CREATE NEW SAVE (manual). No other writers in src.
+- Culprits: (1) hold only in WorldEngine effect guards; (2) map-change autosave fired on mount/dependency change, so load-then-world-entry rewrote a slot with identical content + fresh timestamp, matching both the timestamp-only advance and the manual-save revert pattern.
+- Fix: central hold gate in saveGame (auto refused while held, manual always passes), store sync (setter + loadState), map-change autosave only on real map change (prev-map ref, reset on slot change). Interval autosave unchanged.
+- Preserved: PR #128 pre-starter Hex prompt + Hex win flow untouched (no edits to interact/finishDialog/battle code).
+- Still owed (parent): Pages rebuild from main f3febcf3 + live re-playtest (START OVER hold: no content/timestamp change until manual save; manual-save summary persists across quit/reload/navigation; pre-starter Hex prompt; Hex win regression). Do NOT claim fixed/playable until that playtest passes.
