@@ -1,0 +1,68 @@
+batch2856-run0295-worker-runlog
+Run: 2026-12-05 03:25 CST autonomous-continue (worker series run0295, job mochiichao-autonomous-continue)
+Verdict: BLOCKED - duplicate land by parallel worker (no overwrite by this worker)
+
+Gate probes run0295 FULL-OK:
+- hidden_files/worker-probe-run0295-a.txt - 103 B, md5 cfb94edc2b1345fa279e8ccfd6fdc139, create rc=0, append rc=0, tail "worker-probe-run0295-a append line2"
+- lane worker-probe-run0295-b.txt - 103 B, md5 27d284239e02eba05066147c297f7848, create rc=0, append rc=0, tail "worker-probe-run0295-b append line2"
+- bulk hidden_files/worker-bulk-run0295.txt - 5500 B exact, md5 4d7369bf5176fd1ae39bb78d2f56c7e7, rc=0
+Gate: PASS (2/2 probes + bulk, no EDQUOT/ENOSPC).
+
+GitHub access firsthand: python3 github_api.py me -> login mhvnsnt, rc=0.
+
+Fresh upstream own script: hidden_files/fetch_upstream_2856_run0295_worker.py - 2710 B, md5 0a3f078b221949ab619b9f6ec0dd78fa, rc=0
+Output: hidden_files/wh_batch2856_run0295_worker_upstream.json - 9200 B, md5 624099ffcbf609e540dd7239aad7c87d
+6 dirs, 62 entries: AshLane 5, cape-jones mocap-cmu 15, mocap-sit 2, western-heart show 13, fighting 16, oss/community 11
+cmp vs wh_batch2856_run0325_parent_fresh_upstream.json (9200 B, md5 624099ffcbf609e540dd7239aad7c87d): IDENTICAL cmp rc=0
+Changed: 0/62 = 0.00 percent. No drift; nothing new pulled or wired.
+western-heart main 39c142e5add6e38fc4afa3833681181f5ea13155 2026-12-05T03:07:36Z Merge PR #1889
+fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed 2026-12-05T02:59:21Z Merge PR #432
+open PRs 14: 47,48,49,51,52,53,54,55,56,57,58,312,428,429
+gh-pages HTTP 404 Not Found
+Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ HTTP 404, 9115 B, title Site not found GitHub Pages, md5 1eb970ce5a18bec7165f016df8238566. Playable/deployable NOT claimed.
+
+Previous batch: BATCH-2855-DANCE-LAND-SUMMARY.md - 8228 B, 83 lines, md5 404c3575382bf6a243e6aaeb94588676 (read in full this session)
+
+Manifest/inventory/loader read-only unmodified:
+- wiring-manifest.json 158555 B md5 5fea771be977af36996052af5091355d
+- retarget-manifest.json 318263 B md5 1ed2f6bc64156d5afc676e660f85bd35
+- INVENTORY.md 64015 B md5 a34f1491b0711723af27593d4d720659
+- wiring-loader.ts 10850 B md5 e0f9940cc2ec8c0958dcc8f4378d37a9
+
+Loader check own mts bun rc=0:
+- Script hidden_files/wh_batch2856_run0295_worker_loader_check.mts 2457 B md5 0ab1748374652bed1cc10a10144cf527
+- Log hidden_files/wh_batch2856_run0295_worker_loader_check.log 2396 B md5 0beb38b109f22e30bd09221dc230b25d
+- clips_total 128; pending_not_wired 3 (intro, attack-kick (from 143_24), A_TPose)
+- retarget clips 125; wiring retarget_status pending 128
+- verification: 111 verified-direct-preview + 10 verified-joint-render + 5 partial-direct-preview + 2 verified-fk-stick-render = 128
+- human-player 88 actions 88 resolved; human-npc 88 actions 88 resolved
+- GUARD first-resolved both slots: cmu-guard-13-17, clip 13_17 (Boxing) TRIMMED guard hold, frames 3176-3296 TRIM (preview 3236), verified-direct-preview, preview previews/b2-guard-1317-3236.png, path staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh
+- strict guard clips 2: index 21 cmu-guard-13-17 frames 3176-3296 TRIM (preview 3236) verified-direct-preview previews/b2-guard-1317-3236.png chars human-player,human-npc source assets/free-pull-1/cmu-mocap/fighting/13_17.bvh staged staging/assets/free-pull-1/cmu-mocap/fighting/13_17.bvh; index 56 quat-guard-enter Punch_Enter frames 0-20 verified-direct-preview previews/b3-quat-Punch_Enter.png chars human-player,human-npc source assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf staged staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf
+- pending: intro reason len 1687 playClip null; attack-kick reason absent playClip null; A_TPose reason len 143 playClip null; attack-kick (from 143_24) reason len 1227 playClip null
+
+GUARD eye-check firsthand muse.read 2/2 PASS = 100.00 percent:
+- previews/b2-guard-1317-3236.png 343278 B md5 572dbcce1e9e95ced921fd38a9800822 - grey stick skeleton in fighting stance, both forearms raised with hands up in front of head/face height, elbows bent, feet planted staggered, torso upright. PASS unambiguous guard/fists-up.
+- previews/b3-quat-Punch_Enter.png 380967 B md5 6300c69db666290eca34df1d2aceaf60 - orange mannequin in boxing guard, both fists up covering face, elbows tucked, staggered stance mid-step. PASS unambiguous guard entry/fists-up.
+
+Counts (this worker, firsthand):
+- At open duplicate check: BATCH-2856 absent (ls No such file).
+- Before-land count (after my gate probes, before parallel land appeared): lane-home 4309, BATCH-*.md 2741, *-LAND-SUMMARY.md 309, recursive 5421 (includes my worker-probe-run0295-b.txt).
+- Final re-check 2026-12-05 09:28:14 UTC: BATCH-2856 still absent; counts lane-home 4310, BATCH-*.md 2741, *-LAND-SUMMARY.md 309, recursive 5422 (parallel probe worker-probe-2856-guard-0327-b.txt had appeared).
+- Immediately after, parallel land appeared: lane-home 4311, BATCH-*.md 2742, *-LAND-SUMMARY.md 310, recursive 5423.
+
+BLOCKER (exact):
+BATCH-2856-GUARD-LAND-SUMMARY.md was written by a parallel worker (job mochiichao-animation-wiring-continue, series 2856-guard-0327, Run line 2026-12-05 03:27 CST) at 2026-12-05 09:28:16 UTC, 7777 B, 81 lines, md5 4a972b54b059ec6ec5db34ee0bbeec77 (measured firsthand by me after it appeared; NOT written by me). My duplicate re-check at 09:28:14 UTC showed absent; the file was born 2 seconds later, before I could write. Per no-overwrite guardrail I STOPPED and did not write a land file. No overwrite, no deletion, no GitHub push, no PR, no repo writes, no git commits by this worker.
+
+Corroboration note: parallel land file values match my independent measurements (upstream md5 624099ffcbf609e540dd7239aad7c87d, loader log md5 0beb38b109f22e30bd09221dc230b25d, preview sizes/md5s, repo heads, PR list, Pages 404). That corroboration is reported as observed; the land itself is the parallel worker's, not mine.
+
+Owed (counts + percentages, from my loader check):
+- Actions wired 88/88 = 100.00 percent resolved per slot; 0 owed
+- Clips 128/128 = 100.00 percent with preview; retarget 0/128 = 0.00 percent retargeted, 128/128 = 100.00 percent pending owed in full
+- Pending not wired 3 deliberate 0/3 = 0.00 percent wired by design
+- Upstream drift 0/62 = 0.00 percent; 0 owed
+- Eye-check 2/2 = 100.00 percent PASS; 0 owed
+- Pages HTTP 404; playable/deployable owed not claimed
+- Open PRs 14; 0 merged by this worker
+- Next in chain 2857 WALK (per parallel land chain 2855 DANCE -> 2856 GUARD -> 2857 WALK)
+
+Guardrails held: local staging only. NO GitHub push, NO PR, NO repo writes, NO git commits, NO deletions, NO overwrites. Manifest/INVENTORY/loader read-only. CMU/open + Quaternius CC0 only. No Pokemon/Sonic proprietary files. No held items decided. Playable/deployable NOT claimed.

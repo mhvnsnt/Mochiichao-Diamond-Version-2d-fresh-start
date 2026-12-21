@@ -1,0 +1,37 @@
+MAIN: 76adf22da68cbbcc081406d88465a8e1ec7d85aa | Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113
+OPEN PRs: 12
+  #312 Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05) | head=orchestrator-tier2-preflight-20261105 | mergeable_state=None
+  #58 teardown-top10: programme ledger (10 teardown repos + wiring index) | head=teardown/top10-index-20261030 | mergeable_state=None
+  #57 teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves | head=teardown/skyrim-place-marquee-20261030 | mergeable_state=None
+  #56 teardown-bw2 T-B4: Habitat List derivation core | head=teardown/bw2-habitat-20261030 | mergeable_state=None
+  #55 teardown-fallout: companion affinity fragment (patterns only) | head=teardown/fallout-affinity-20261030 | mergeable_state=None
+  #54 teardown-yakuza PR-Y3: civic help effects table | head=teardown/yakuza-help-table-20261030 | mergeable_state=None
+  #53 teardown-persona5 PR-P1+P3: register types/data + schedules schema | head=teardown/persona-register-schedules-20261030 | mergeable_state=None
+  #52 teardown-spore T1/T2: part grammar + derivation core | head=teardown/spore-part-grammar-20261030 | mergeable_state=None
+  #51 teardown-shadow-of-war N1/N2: rivalry module + trait schema | head=teardown/sow-rivalry-20261030 | mergeable_state=None
+  #49 records: battle-payoff lane records (audit, spec, in-game proof) | head=stage/battle-payoff-records-20261030 | mergeable_state=None
+  #48 stage: 3D world full-tree snapshot — composition order 2 of 2 | head=stage/world-3d-20261030 | mergeable_state=None
+  #47 stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2 | head=stage/traversal-build-20261030 | mergeable_state=None
+HTTP 404 GET /repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches/gh-pages: {"message":"Branch not found","documentation_url":"https://docs.github.com/rest/branches/branches#get-a-branch","status":"404"}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/gh-check.py", line 33, in <module>
+    _, gh = call(f"/repos/{OWNER}/{REPO}/branches/gh-pages")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/gh-check.py", line 20, in call
+    with urllib.request.build_opener(NoRedirect()).open(req, timeout=180) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found

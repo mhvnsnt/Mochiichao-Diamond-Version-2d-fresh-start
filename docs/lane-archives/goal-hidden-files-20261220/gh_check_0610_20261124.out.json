@@ -1,0 +1,183 @@
+{
+  "main_commits": [
+    {
+      "sha": "9d97e90949c6fe49ffa09e1d58f1147c7fac8399",
+      "msg": "Merge pull request #430 from mhvnsnt/handoff-20261122",
+      "date": "2026-11-22T15:53:40Z"
+    },
+    {
+      "sha": "3644e05d88b8522391ed049013ecff0da2bd3268",
+      "msg": "HANDOFF.md: repo pickup doc \u2014 what we have done, where we are at, what we are working toward",
+      "date": "2026-11-22T15:53:03Z"
+    },
+    {
+      "sha": "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+      "msg": "Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113",
+      "date": "2026-11-13T16:43:40Z"
+    },
+    {
+      "sha": "8d827ceb4196ce04d0afed5162e75a2685ea147a",
+      "msg": "Checkpoint: R5-047 Mythar wired, 77/136",
+      "date": "2026-11-13T16:36:35Z"
+    },
+    {
+      "sha": "8431c6fd46914dfd32f88e2ab02ffbd30ac35285",
+      "msg": "Audit: Mythar R5-047 wired (77/136, parity 124/130)",
+      "date": "2026-11-13T16:36:03Z"
+    }
+  ],
+  "gh_pages": {
+    "sha": null,
+    "msg": null,
+    "protected": null
+  },
+  "open_count": 14,
+  "open_prs": [
+    {
+      "n": 429,
+      "title": "Docs: pre-made parts first rule (Mars, 2026-11-20)",
+      "head": "4b8cd7c0",
+      "updated": "2026-11-20T13:50:36Z"
+    },
+    {
+      "n": 428,
+      "title": "Docs: sourcing rule (Mars, 2026-11-19)",
+      "head": "b021f627",
+      "updated": "2026-11-19T20:12:21Z"
+    },
+    {
+      "n": 312,
+      "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+      "head": "708e1e8f",
+      "updated": "2026-11-05T09:08:24Z"
+    },
+    {
+      "n": 58,
+      "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+      "head": "3064b291",
+      "updated": "2026-10-30T19:38:12Z"
+    },
+    {
+      "n": 57,
+      "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+      "head": "ea12ce75",
+      "updated": "2026-10-30T19:36:57Z"
+    },
+    {
+      "n": 56,
+      "title": "teardown-bw2 T-B4: Habitat List derivation core",
+      "head": "0f518cf6",
+      "updated": "2026-10-30T19:35:48Z"
+    },
+    {
+      "n": 55,
+      "title": "teardown-fallout: companion affinity fragment (patterns only)",
+      "head": "6dfecf3d",
+      "updated": "2026-10-30T19:30:51Z"
+    },
+    {
+      "n": 54,
+      "title": "teardown-yakuza PR-Y3: civic help effects table",
+      "head": "3353b19f",
+      "updated": "2026-10-30T19:29:46Z"
+    },
+    {
+      "n": 53,
+      "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+      "head": "10802004",
+      "updated": "2026-10-30T19:28:38Z"
+    },
+    {
+      "n": 52,
+      "title": "teardown-spore T1/T2: part grammar + derivation core",
+      "head": "c0e0d1a0",
+      "updated": "2026-10-30T19:27:35Z"
+    },
+    {
+      "n": 51,
+      "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+      "head": "87d79d64",
+      "updated": "2026-10-30T19:26:31Z"
+    },
+    {
+      "n": 49,
+      "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+      "head": "a199b1d1",
+      "updated": "2026-10-30T19:18:49Z"
+    },
+    {
+      "n": 48,
+      "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+      "head": "3ac3cf87",
+      "updated": "2026-10-30T19:12:27Z"
+    },
+    {
+      "n": 47,
+      "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+      "head": "b9073460",
+      "updated": "2026-10-30T19:09:41Z"
+    }
+  ],
+  "recent_closed": [
+    {
+      "n": 430,
+      "title": "HANDOFF.md: repo pickup doc (owner order 2026-11-22)",
+      "merged": "2026-11-22T15:53:41Z",
+      "state": "closed"
+    },
+    {
+      "n": 427,
+      "title": "Wire Mythar R5-047 \u2014 Regions 3-5 NPC wiring (true final)",
+      "merged": "2026-11-13T16:43:40Z",
+      "state": "closed"
+    },
+    {
+      "n": 426,
+      "title": "Regions tests in CI + Plateau attendant name case",
+      "merged": "2026-11-13T15:34:32Z",
+      "state": "closed"
+    },
+    {
+      "n": 425,
+      "title": "Story-flag engine for WorldEngine exits (Regions 3-5 inter-region gates)",
+      "merged": "2026-11-13T14:33:34Z",
+      "state": "closed"
+    },
+    {
+      "n": 424,
+      "title": "Regions 3-5 maps: Region 3 + 4 + 5 skeletons (126 maps, 112 dialogue keys)",
+      "merged": "2026-11-13T13:00:39Z",
+      "state": "closed"
+    },
+    {
+      "n": 423,
+      "title": "Regions 2-5 maps: Region 2 skeleton (43 maps, 38/38 dialogue keys)",
+      "merged": "2026-11-13T11:52:38Z",
+      "state": "closed"
+    },
+    {
+      "n": 422,
+      "title": "trainer teams wiring audit: re-mark 5 stale-NEW rows KEEP + lock (R1-005/006/010/011/037)",
+      "merged": "2026-11-13T10:19:35Z",
+      "state": "closed"
+    },
+    {
+      "n": 421,
+      "title": "regions 2-5 ink dialogue: compiled stories + adapter + tests",
+      "merged": "2026-11-13T10:03:48Z",
+      "state": "closed"
+    },
+    {
+      "n": 420,
+      "title": "playwright gates (j): CI workflow + Region 1 slice coverage",
+      "merged": "2026-11-13T09:21:45Z",
+      "state": "closed"
+    },
+    {
+      "n": 419,
+      "title": "region1 (i): Route 1.0 rescue + exit gating + tech grants",
+      "merged": "2026-11-13T08:58:41Z",
+      "state": "closed"
+    }
+  ]
+}

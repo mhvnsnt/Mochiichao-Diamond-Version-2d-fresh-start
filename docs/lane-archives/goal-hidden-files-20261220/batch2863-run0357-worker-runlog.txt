@@ -1,0 +1,17 @@
+BATCH 2863 DANCE worker runlog — run0357, 2026-12-05 03:57 CST autonomous-continue
+Verdict: BLOCKED-duplicate (land file already present; not overwritten per duplicate guard)
+
+Land file found: ~/workspace/mochiichao-work/western-heart-anims/BATCH-2863-DANCE-LAND-SUMMARY.md — 8603 B, md5 bf59fff4de8957e1c5dc5989ea71c3ab, 83 lines, mtime 2026-12-05 09:58 (appeared during this run; absent at this worker's first check, counts then 4323/2748/316/5436). Read in full by this worker; claims corroborated firsthand (see below). No overwrite, no second land file written.
+
+Firsthand checks by this worker (all PASS):
+- Gate probes run0357: 4/4 create+append rc=0, 57 B each, md5s a6894644268886a64be8ceb0e3803db6 / 43d16a3391a65579511c07a33be9342a / e3037f7e2d43702290f5a040a4d74ffa / 50a32af21c01e9ef5ab35195516c67d3 (identical content to existing land file's probes); bulk 5500 B exact, md5 23350b3ee6f02028c2d68babc7aa78b9 (existing land file cites a different bulk md5 03b5d894df176586768f4c8e4986f1a3 — noted, both 5500 B).
+- GitHub prove: github_api.py me -> login mhvnsnt. Fetch script run rc=0; upstream 62 entries, md5 624099ffcbf609e540dd7239aad7c87d; cmp vs parent fresh wh_batch2863_run0355_parent_fresh_upstream.json IDENTICAL (rc=0); changed 0/62 = 0.00%. western-heart main 39c142e5add6e38fc4afa3833681181f5ea13155 (PR #1889); fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed (PR #432); open PRs 14 [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; gh-pages 404.
+- Pages: HTTP 404, 9115 B, title "Site not found · GitHub Pages", md5 1eb970ce5a18bec7165f016df8238566. Playable/deployable NOT claimed.
+- Manifests read-only: wiring-manifest.json 158555 B md5 5fea771be977af36996052af5091355d; retarget-manifest.json 318263 B md5 1ed2f6bc64156d5afc676e660f85bd35; INVENTORY.md 64015 B md5 a34f1491b0711723af27593d4d720659; wiring-loader.ts 10850 B md5 e0f9940cc2ec8c0958dcc8f4378d37a9.
+- Loader (bun rc=0, output identical to existing log md5 51ae1421bdcec4f02864165474111c62): clips_total=128; pending_not_wired=3 (intro, attack-kick (from 143_24), A_TPose); retarget clips=125, status {pending:128}; verification 111+10+5+2=128; human-player 88/88, human-npc 88/88; DANCE first-resolved both slots cmu-dance-lambada cmu_55_02_lambada_loop frames 1-72 (preview 36); strict dance 3 (idx 28/39/126); dance variants 0 (own scan: no other clip with dance in action/id/clip_name); pending checks match; missing previews=0, staged=0.
+- Eye-check (viewed firsthand): b2-dance-lambada-36.png PASS (stick skeleton dance pose, arm raised); b3-quat-Dance_Loop.png PASS (orange mannequin mid-step; 0.25/0.75 frames also viewed, stepping with arms swinging); b1073-dance-1504-12800.png PASS (FK stick front+side, dance window). 3/3 = 100.00%.
+- Inventory: CANDIDATE sources staged+wired 128/128 = 100.00%; pending 3 deliberate; RESTRICTED unpulled.
+- Counts (own ls/find): before land 4323/2748/316/5436 at first check; after (land present + probe-b) 4325/2749/317/5438.
+
+Owed: retarget 0/128 = 0.00% (128 pending); pending-not-wired 3 by design; Pages 404 (playable owed, not claimed); open PRs 14. Next in chain: 2864 GUARD.
+Guardrails held: local staging only, no push/PR/commits/deletions/overwrites; manifest/INVENTORY/loader read-only.

@@ -1,0 +1,8 @@
+human-player run => quat-run Sprint_Loop frames=0-16 staged=staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf matches=2
+  exists=true disk_bytes=2459987 manifest_bytes=2459987 verification=verified-direct-preview
+human-npc run => quat-run Sprint_Loop frames=0-16 staged=staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf matches=2
+  exists=true disk_bytes=2459987 manifest_bytes=2459987 verification=verified-direct-preview
+total clips=128
+run clips total=2
+RUN quat-run exists=true size=2459987
+RUN cj-run-02-03 exists=true size=135012

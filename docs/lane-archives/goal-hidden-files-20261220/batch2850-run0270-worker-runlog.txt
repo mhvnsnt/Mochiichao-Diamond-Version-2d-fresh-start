@@ -1,0 +1,11 @@
+Batch 2850 RUN land runlog — worker run0270 — 2026-12-05 03:05 CST autonomous-continue
+Verdict: LANDED (local staging only)
+Land file: ~/workspace/mochiichao-work/western-heart-anims/BATCH-2850-RUN-LAND-SUMMARY.md — 5034 B, md5 e3611c7b54de68c62ce68de228e050eb, 68 lines
+Gate: 4 probes FULL-OK (51 B each, md5 f83ea6c8bd70517dcbbabff76d5df315) + bulk 5500 B md5 aea4136523edd9484b1cd6bf5f95a022
+Upstream: script 2708 B md5 d6d4425c665b0ebeb2ec786b6616bd24; output 9200 B md5 624099ffcbf609e540dd7239aad7c87d; 62 entries; cmp identical vs parent run0305 and vs 2849 run0265; changed 0
+Loader: bun rc=0; clips 128; pending 3; retarget clips 125; wiring retarget {pending:128}; human-player 88/88, human-npc 88/88; RUN first-resolved quat-run Sprint_Loop both slots; strict run 2 clips
+Eye-check: 2/2 PASS (run.png 375270 B md5 448f38ba530accb837cbf80d920beece; b5-run-0203-88-side.png 332679 B md5 f181f997392b69949674b4c00ca00eec)
+Repos: western-heart main 39c142e5add6e38fc4afa3833681181f5ea13155; fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed; open PRs 14 (47,48,49,51,52,53,54,55,56,57,58,312,428,429); gh-pages 404; Pages HTTP 404 9115 B
+Counts before: BATCH 2735, LAND 303, total 4296. After: BATCH 2736, LAND 304, total 4298 (+1 land +1 lane probe-b)
+Chain: 2849 WALK -> 2850 RUN -> next 2851 DANCE
+Guardrails held: no push/PR/commits/deletions/overwrites; manifest read-only; playable NOT claimed.

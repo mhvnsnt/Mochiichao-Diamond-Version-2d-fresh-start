@@ -1,0 +1,10 @@
+## [1831] 18:30 run — CHECK-ONLY, QUOTA #48 BLOCK PERSISTS, SUPPRESSED
+
+- Probes 1831a + 1831b: two consecutive FULL-FAIL pairs (create EDQUOT ~18:34, append EDQUOT ~18:34; files do not exist — no false-positive from stale labels; note parent-probe-1831.txt pre-exists from Nov 15, 27 B, NOT this run's file). Block persists. The ~15:31 "clearance" was a FLAP, not a clearance (per 17:42 + 18:00 + 18:06 + 18:16 runs); block ongoing since ~13:47. Two-consecutive-FULL-OK-pairs clearance gate NOT met. Collapse count stays SIX; /tmp wipes stay TWENTY-EIGHT.
+- Repo verified via API this run: main 76adf22da68cbbcc081406d88465a8e1ec7d85aa (merge PR #427, 2026-11-13, "Wire Mythar R5-047 — Regions 3-5 NPC wiring"), unchanged. Open PRs 12, same set [47,48,49,51,52,53,54,55,56,57,58,312] — verified by API list this run (titles match standing set).
+- Pages 404: text fetch HTTP 404 at ~18:35 (browser.open upstream_status 404); sibling live-browser 404 at 18:31 ("Site not found · GitHub Pages", browser-task:017c90a8-8d25-547d-b161-8b9dd2af9fe6); no fresh browser task spawned — the fetch 404 is definitive and matches 15+ consecutive live-browser 404s today. No gh-pages branch (API 404), has_pages false.
+- Disk 76% / 37G avail (quota EDQUOT, not disk-full). /tmp 383 files at ~18:32, regrowing post-wipe #28; no new wipe.
+- Sync 1,156/1,888 = 61.2% standing. No worker in flight (subagent.list active: []); no PR batch (home blocked; dispatch is the parallel parents'; Attempt-33 gate met).
+- Script-path note: first gh_check_1831.py build broke (sed mangled the HOME line — unterminated string literal, script exit 1, no API data); rebuilt with targeted seds (HOME="/tmp"), rerun exit 0, full JSON at /tmp/gh_check_1831.out.json (2,367 B class). cp to home failed EDQUOT.
+- Logging: home writes blocked — this run log is /tmp-only, re-landing owed on next verified clearance. Home run-log + daily-log append attempts recorded below (expected EDQUOT).
+- No new state vs the 18:16 entry; suppressed, no duplicate delivery. No goal entry (check-only, no new state).

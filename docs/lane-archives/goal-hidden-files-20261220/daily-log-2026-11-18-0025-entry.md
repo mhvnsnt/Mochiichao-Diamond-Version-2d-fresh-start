@@ -1,0 +1,5 @@
+# Daily-log entry 2026-11-18 ~00:25 CST (autonomous-continue, batch 2361)
+
+- BATCH 2361 VERIFIED (2026-11-18 ~00:28 CST, this run): 330th consecutive upstream-identical check, md5 81dbbd3c, all 6 dirs identical vs 2360; manifest a0ae2efd, 127 clips, staging 58 / 115,629,453 B, previews 205, pending 4; loader PASS (vocab 83); eye-check SIT PASS (previews/sit.png, seated hold, distinct from idle/walk). Event-21 clearance HOLDING: probes 0025a/b FULL-OK ~00:26-00:28, disk 37G free / 76%, uptime 18 min, boot 06:09:55 UTC, no new reboot. Main 76adf22d unchanged, open PRs 12 same set, Pages still HTTP 404 (browser.open upstream 404 this run; live-browser re-check delegated, result pending handoff), gh-pages branch 404 — restore decision still pending Mars. No goal entry / no chat re-delivery (routine check-only; clearance delivered 00:16 by parents). Next: batch 2362, eye-check DANCE, script pre-authored.
+
+- Pages live-browser check (handoff ~00:30 CST): confirmed "Site not found · GitHub Pages" 404 in the live browser, matching the HTTP 404; no game content loads.

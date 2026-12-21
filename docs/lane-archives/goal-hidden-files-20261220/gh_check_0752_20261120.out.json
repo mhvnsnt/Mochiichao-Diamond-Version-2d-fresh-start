@@ -1,0 +1,86 @@
+{
+ "repo_pushed_at": "2026-11-20T13:50:34Z",
+ "repo_default_branch": "main",
+ "repo_has_pages": false,
+ "main_sha": "76adf22da68cbbcc081406d88465a8e1ec7d85aa",
+ "main_short": "76adf22d",
+ "main_date": "2026-11-13T16:43:40Z",
+ "main_message": "Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113\n\nWire Mythar R5-047 \u2014 Regions 3-5 NPC wiring",
+ "open_prs": [
+  {
+   "number": 47,
+   "title": "stage: traversal build (parts 1+2) full-tree snapshot \u2014 composition order 1 of 2",
+   "updated_at": "2026-10-30T19:09:41Z"
+  },
+  {
+   "number": 48,
+   "title": "stage: 3D world full-tree snapshot \u2014 composition order 2 of 2",
+   "updated_at": "2026-10-30T19:12:27Z"
+  },
+  {
+   "number": 49,
+   "title": "records: battle-payoff lane records (audit, spec, in-game proof)",
+   "updated_at": "2026-10-30T19:18:49Z"
+  },
+  {
+   "number": 51,
+   "title": "teardown-shadow-of-war N1/N2: rivalry module + trait schema",
+   "updated_at": "2026-10-30T19:26:31Z"
+  },
+  {
+   "number": 52,
+   "title": "teardown-spore T1/T2: part grammar + derivation core",
+   "updated_at": "2026-10-30T19:27:35Z"
+  },
+  {
+   "number": 53,
+   "title": "teardown-persona5 PR-P1+P3: register types/data + schedules schema",
+   "updated_at": "2026-10-30T19:28:38Z"
+  },
+  {
+   "number": 54,
+   "title": "teardown-yakuza PR-Y3: civic help effects table",
+   "updated_at": "2026-10-30T19:29:46Z"
+  },
+  {
+   "number": 55,
+   "title": "teardown-fallout: companion affinity fragment (patterns only)",
+   "updated_at": "2026-10-30T19:30:51Z"
+  },
+  {
+   "number": 56,
+   "title": "teardown-bw2 T-B4: Habitat List derivation core",
+   "updated_at": "2026-10-30T19:35:48Z"
+  },
+  {
+   "number": 57,
+   "title": "teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves",
+   "updated_at": "2026-10-30T19:36:57Z"
+  },
+  {
+   "number": 58,
+   "title": "teardown-top10: programme ledger (10 teardown repos + wiring index)",
+   "updated_at": "2026-10-30T19:38:12Z"
+  },
+  {
+   "number": 312,
+   "title": "Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)",
+   "updated_at": "2026-11-05T09:08:24Z"
+  },
+  {
+   "number": 428,
+   "title": "Docs: sourcing rule (Mars, 2026-11-19)",
+   "updated_at": "2026-11-19T20:12:21Z"
+  },
+  {
+   "number": 429,
+   "title": "Docs: pre-made parts first rule (Mars, 2026-11-20)",
+   "updated_at": "2026-11-20T13:50:36Z"
+  }
+ ],
+ "pages_status": 404,
+ "pages_body": {
+  "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}"
+ },
+ "gh_pages_branch_status": 404
+}

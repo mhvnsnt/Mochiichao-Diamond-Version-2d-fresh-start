@@ -1,0 +1,87 @@
+{
+ "branch_main": {
+  "status": 200,
+  "sha": "93114e0dd7729c7032dc0992b44cad6866d6d745",
+  "message": "Restore full FREE-STACK-PRODUCTION-NOTES.md including Vocaloid/Yamaha/Avanna and DSP method references",
+  "parents": [],
+  "raw": null
+ },
+ "open_prs_status": 200,
+ "open_prs": [
+  {
+   "number": 101,
+   "title": "Sequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable",
+   "state": "open",
+   "head": "feature/sequence-build-1",
+   "base": "main",
+   "merged": null
+  },
+  {
+   "number": 100,
+   "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+   "state": "open",
+   "head": "feature/fork-dorowani-frames-restore-20261028",
+   "base": "feature/restore-full-tree-from-orphan-20261028",
+   "merged": null
+  },
+  {
+   "number": 99,
+   "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+   "state": "open",
+   "head": "feature/restore-full-tree-from-orphan-20261028",
+   "base": "main",
+   "merged": null
+  },
+  {
+   "number": 12,
+   "title": "Outro Credit Gag Number One v4 \u2014 foot-orientation fix (owner-flagged on v3: left foot backwards, right segment slanting wrong)",
+   "state": "open",
+   "head": "feature/ed-gag-v4-1",
+   "base": "feature/ed-gag-v3-1",
+   "merged": null
+  },
+  {
+   "number": 11,
+   "title": "Outro Credit Gag Number One v3 \u2014 leg-phase fix (owner-flagged: her left leg cycled backwards in v2)",
+   "state": "open",
+   "head": "feature/ed-gag-v3-1",
+   "base": "feature/ed-gag-v2-1",
+   "merged": null
+  },
+  {
+   "number": 10,
+   "title": "Outro Credit Gag Number One \u2014 v2 animation upgrade registered (stacked on #456)",
+   "state": "open",
+   "head": "feature/ed-gag-v2-1",
+   "base": "feature/ed-gag-format-1",
+   "merged": null
+  }
+ ],
+ "pr99": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Restore full repo tree on top of current main + staged Vocaloid / music-wave stack",
+  "head_sha": "220850ee589fd8dee5f787369d477e735157d953"
+ },
+ "pr100": {
+  "status": 200,
+  "state": "open",
+  "merged": false,
+  "mergeable_state": "unstable",
+  "title": "Restore fork-only Dorowani runtime frames (walk + hurt) onto restore line",
+  "head_sha": "ba0e84e851dd191252026a0b2def98a7c42050ee"
+ },
+ "sprites_dir": {
+  "status": 404,
+  "count": null,
+  "raw": {
+   "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  }
+ },
+ "free_stack_doc": {
+  "status": 200,
+  "size": 23836
+ }
+}

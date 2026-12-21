@@ -1,0 +1,17 @@
+main: status=200 sha=76adf22da68cbbcc081406d88465a8e1ec7d85aa msg='Merge pull request #427 from mhvnsnt/feature/regions3-5-npc-wiring-20261113\n\nWir'
+repo: status=200 has_pages=False private=False fork=False default=main
+gh-pages branch: status=404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/git/refs#get-a-reference","status":"404"}'}
+pages api: status=404 {'error': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site","status":"404"}'}
+OPEN PRs: 12
+  #312 orchestrator-tier2-preflight-20261105 title='Orchestrator pre-flight close: Tier 2 prompt gap + quota re-check (2026-11-05)'
+  #58 teardown/top10-index-20261030 title='teardown-top10: programme ledger (10 teardown repos + wiring index)'
+  #57 teardown/skyrim-place-marquee-20261030 title='teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves'
+  #56 teardown/bw2-habitat-20261030 title='teardown-bw2 T-B4: Habitat List derivation core'
+  #55 teardown/fallout-affinity-20261030 title='teardown-fallout: companion affinity fragment (patterns only)'
+  #54 teardown/yakuza-help-table-20261030 title='teardown-yakuza PR-Y3: civic help effects table'
+  #53 teardown/persona-register-schedules-20261030 title='teardown-persona5 PR-P1+P3: register types/data + schedules schema'
+  #52 teardown/spore-part-grammar-20261030 title='teardown-spore T1/T2: part grammar + derivation core'
+  #51 teardown/sow-rivalry-20261030 title='teardown-shadow-of-war N1/N2: rivalry module + trait schema'
+  #49 stage/battle-payoff-records-20261030 title='records: battle-payoff lane records (audit, spec, in-game proof)'
+  #48 stage/world-3d-20261030 title='stage: 3D world full-tree snapshot — composition order 2 of 2'
+  #47 stage/traversal-build-20261030 title='stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2'

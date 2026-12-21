@@ -1,0 +1,5 @@
+run0300 2857 WALK worker runlog 2026-12-05 03:30 CST
+gate PASS 2/2 probes + 5500 bulk; duplicate absent at open and re-check; github me mhvnsnt
+upstream 62 entries md5 624099ff cmp IDENTICAL vs parent + prev worker; changed 0/62
+loader clips 128 pending 3 retarget pending 128 resolved 88/88 both slots; strict walk 3 (idx 1,114,115)
+eye-check 3/3 PASS firsthand; Pages 404 9115B; land file written; next 2858 RUN

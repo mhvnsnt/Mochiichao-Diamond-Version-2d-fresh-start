@@ -1,0 +1,11 @@
+batch2849 run0265 worker runlog
+step1 duplicate guard: ls BATCH-2849* absent - proceeded
+step2 gate probes: a/b/c/d rc_create=0 rc_append=0 size=56 each; bulk 5500B rc=0 - PASS
+step3 upstream: fetch rc=0, 62 entries, cmp identical vs parent run0300 and 2848 run0260, changed 0/62
+step4 prev batch 2848: 9059B 88 lines md5=761fb87b40c23f0fc7f8455d5f9d44de
+step5 manifests measured read-only
+step6 loader: bun rc=0, clips=128, pending=3, retarget pending 128/128, slots 88/88 resolved, walk first-resolved quat-walk both slots, strict walk 3
+step7 eye-check: 3/3 PASS viewed firsthand
+step8 repo: western-heart main 39c142e5, fresh-start main 4d43886e, open PRs 14, gh-pages 404, Pages HTTP 404 9115B
+step9 counts before land: total 4295 BATCH 2734 LAND 302; after +1
+step10 land file: BATCH-2849-WALK-LAND-SUMMARY.md LANDED local staging only
