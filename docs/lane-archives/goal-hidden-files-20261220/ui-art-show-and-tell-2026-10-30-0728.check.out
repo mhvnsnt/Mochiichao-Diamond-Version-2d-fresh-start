@@ -1,0 +1,56 @@
+  12 e60576ff True clean M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)
+  11 65ea12fa True clean docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao
+  10 d5d7bf9c True clean Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)
+  9 879462a7 True clean Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay
+  8 ff3ae1d3 True clean docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)
+  7 80b1bb95 True unstable CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)
+  6 842b5f67 None unknown M1: playable start (Mochiichao)
+  5 e60ca4a8 True clean docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29)
+  4 5b62a464 True clean docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan
+  3 1a9dd507 None unknown fix(world): cache static tile+label layer — kills the 300ms flicker rebuild
+  2 ffbf78bf True clean fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)
+  1 4120551a None unknown fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+OPEN_COUNT 12
+MERGED_PR 134 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 135 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 136 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 137 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 138 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 139 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 140 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 141 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 142 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+done
+MAIN_COMMITS [('b4354383', 'Merge pull request #29 from mhvnsnt/feature/dead-move-data-retirement-20261030', '2026-10-30T12:22:49Z'), ('f0368b1b', 'Retire dead move data (stub-kill S-4/S-5): delete src/data/core/moves.json + src/data/core/schemas/moves.schema.json.', '2026-10-30T12:22:42Z'), ('6303d565', 'Merge pull request #28 from mhvnsnt/feature/gapfill-s1-20261030', '2026-10-30T11:56:47Z'), ('234b44f5', 'Gap-fill S1 + tails (world clock + exterior-only tint + menus/Garden as worldClock readers), re-based onto main 8540e8c6', '2026-10-30T11:56:31Z'), ('8540e8c6', 'Merge pull request #27 from mhvnsnt/feature/gapfill-s0-20261030', '2026-10-30T11:27:46Z'), ('881dabd4', 'Gap-fill S0 (G-8 + G-15), re-seated onto main f6c121f5 (programme loop 2026-10-30):', '2026-10-30T11:27:38Z'), ('f6c121f5', 'Train PR 12 — Item-meaning addendum (S-IM1; hunks ported onto composed hosts, DRAFT owner slots as flagged)', '2026-10-30T09:55:22Z'), ('e38fc00e', 'Train PR 12 — Item-meaning addendum (S-IM1; hunks ported onto composed hosts, DRAFT owner slots as flagged)', '2026-10-30T09:55:17Z'), ('a6bac718', 'Train PR 11 — Ranger-defense', '2026-10-30T09:54:53Z'), ('94b603f8', 'Train PR 11 — Ranger-defense', '2026-10-30T09:54:48Z')]
+CLOSED_RECENT [(29, 'Retire dead move data (stub-kill S-4/S-5): delete moves.json + moves.schema.json', '2026-10-30T12:22:49Z'), (28, 'Gap-fill S1 + tails: world clock + exterior-only tint + menus/Garden as worldClock readers, re-based', '2026-10-30T11:56:47Z'), (27, 'Gap-fill S0: capture dex-key fix (G-8) + IndexedDB restore call (G-15), re-seated onto main f6c121f5', '2026-10-30T11:27:47Z'), (17, 'train: stub-kill foundation (honor, living world, drops, encounters, field techniques, greetings, sh', None), (26, 'Train PR 12 — Item-meaning addendum (S-IM1; hunks ported onto composed hosts, DRAFT owner slots as f', '2026-10-30T09:55:22Z'), (25, 'Train PR 11 — Ranger-defense', '2026-10-30T09:54:53Z'), (24, 'Train PR 10 — Creature mode (PMD)', '2026-10-30T09:54:31Z'), (23, 'Train PR 9 — Gen-style switcher (profiles registry + settings)', '2026-10-30T09:54:10Z'), (22, 'Train PR 8 — Cheats (registry, presentation, expansion) + gameStore composed state', '2026-10-30T09:53:48Z'), (21, 'Train PR 7 — Sound stack', '2026-10-30T09:53:01Z'), (20, 'Train PR 6 — Battle payoff + WorldEngine/BattleView hosts (composed state)', '2026-10-30T09:51:47Z'), (19, 'Train PR 5 — Battle maps', '2026-10-30T09:51:26Z'), (18, 'Train PR 4 — World presentation: BW2 Phase A + env master (PR4 reconciliation applied)', '2026-10-30T09:50:43Z'), (16, 'Train PR 3 — Back-sprites + the gate (back-choice correction state)', '2026-10-30T09:49:52Z'), (15, 'Train PR 2 — Move train (registry, bridge, full pool, resolver)', '2026-10-30T09:49:15Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11164 3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1 fonts.ts
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f yellow-intro-structure-mochiichao-translation.md
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c diamond-deep-title-logic.md
+KEYFILE docs/research/color-neurochemistry-design.md 48172 b0259362d287fe0ce28dbb53835578f03b99ca05 color-neurochemistry-design.md
+PR137 None None None None
+PR151 None None None
+REPO False public main
+TREE total 21418 blobs 19425
+TREE_PREFIX src/assets/sprites-2d/ 233
+TREE_PREFIX src/lib/ 366
+TREE_PREFIX docs/research/ 4
+TREE_PAT day-night 4 ['docs/ui-art/day-night-activation-overlay-plan-20261027.md', 'docs/ui-art/day-night-activation-overlay-spec-20261027.md', 'docs/ui-art/day-night-menu-spec.md', 'docs/ui-art/day-night-menu-variants.json']
+TREE_PAT day_night 1 ['docs/decomp_black2_system_day_night_time_seasons_reference.json']
+TREE_PAT preset 21 ['docs/title-creatures/logs/gates-preset-shadow.log', 'docs/title-creatures/logs/gates-preset-shadow2.log', 'docs/title-lane-archive/repro/phone-repro/phone-lantern-preset.png', 'docs/title-lane-archive/repro/phone-repro/phone-snow-preset.png', 'docs/title-lane-archive/repro/phone-repro/reduced-snow-preset.png', 'docs/title-lane-archive/scripts/publish_preset_pages.py', 'docs/title-lane-archive/scripts/push_title_preset_wiring_pr.py', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow2.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/pr-preset-shadow-body.md', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow.py', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow_fixup.py', 'docs/ui-art-options/phone-repro/phone-lantern-preset.png', 'docs/ui-art-options/phone-repro/phone-snow-preset.png', 'docs/ui-art-options/phone-repro/reduced-snow-preset.png', 'docs/ui-art/title-screen-presets-seam.md', 'src/components/game/PresetTitleErrorBoundary.tsx', 'src/lib/startScreenPreset.ts', 'src/lib/titleScreenPresetSelection.ts', 'src/lib/titleScreenPresets.json']
+TREE_PAT title-screen 8 ['docs/title-lane-archive/docs-lane/title-screen-animated-demo.gif', 'docs/title-lane-archive/docs-lane/title-screen-pull-100pct.md', 'docs/title-lane-archive/docs-lane/title-screen-spec.md', 'docs/ui-art-options/title-screen-animated-demo.gif', 'docs/ui-art-options/title-screen-heavensent-logo.png', 'docs/ui-art-options/title-screen-pull-100pct.md', 'docs/ui-art-options/title-screen-spec.md', 'docs/ui-art/title-screen-presets-seam.md']
+TREE_PAT title_screen 0 []
+TREE_PAT creator 19 ['docs/sound-music-creators.md', 'docs/start-screen-creator-batch-e.md', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-base-359dbe1d-20261027.tsx', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-blink-60-30-30-20261026.tsx', 'docs/ui-art-options/intro-video-start-screen-creator-spec.md', 'docs/ui-art-options/settings-menu-creator-mock.png', 'docs/ui-art-options/settings-menu-creator-pokemon-style.png', 'docs/ui-art-options/settings-menu-creator-spec.md', 'docs/ui-art-options/ui-creator-pokemon-style.png', 'src/components/game/IntroVideoCreatorScreen.tsx', 'src/components/game/MusicCreatorScreen.tsx', 'src/components/game/SoundCreatorScreen.tsx', 'src/components/game/StartScreenCreator.tsx', 'src/lib/creator', 'src/lib/creator/index.ts', 'src/lib/creator/soundCreator.ts', 'src/lib/introVideoCreator.ts', 'src/lib/introVideoCreatorLockedDefault.json', 'tests/sound-creator.test.ts']
+TREE_PAT skin 23 ['docs/RHUBARB-AND-ONION-SKIN-RESEARCH.md', 'docs/ui-art-options/skins-wiring-20261027-report.md', 'docs/ui-art/menu-skins', 'docs/ui-art/menu-skins/README.md', 'docs/ui-art/menu-skins/bag.y2k-skins.json', 'docs/ui-art/menu-skins/battle.y2k-skins.json', 'docs/ui-art/menu-skins/dialogue.y2k-skins.json', 'docs/ui-art/menu-skins/main-menu.y2k-skins.json', 'docs/ui-art/menu-skins/menu-skins.css', 'docs/ui-art/menu-skins/party.y2k-skins.json', 'docs/ui-art/menu-skins/pause.y2k-skins.json', 'docs/ui-art/menu-skins/pc.y2k-skins.json', 'docs/ui-art/menu-skins/save-slots.y2k-skins.json', 'docs/ui-art/menu-skins/settings.y2k-skins.json', 'docs/ui-art/menu-skins/shop.y2k-skins.json', 'docs/ui-art/menu-skins/skins.json', 'docs/ui-art/skins-wiring-20261027-report.md', 'src/assets/sprites-2d/wispkin-variant-skinny-armed', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-lighting.webp', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-top-diagonal.webp']
+TREE_PAT painted 1 ['docs/menu-custom-painted-backgrounds-20261027.md']
+TREE_PAT menu-background 3 ['docs/ui-art-options/menu-background-animation-spec.md', 'docs/ui-art-options/menu-background-flow-actual-menu.gif', 'docs/ui-art-options/menu-background-flow-demo.gif']
+TREE_HAS src/lib/lockedV32Menu.ts True
+TREE_HAS src/lib/fonts.ts True
+TREE_HAS src/lib/menuSkins.ts True
+TREE_HAS src/lib/dayNight.ts False
+TREE_HAS docs/ui/day-night-menu-spec.md False
+TREE_HAS docs/research/yellow-intro-structure-mochiichao-translation.md True
+TREE_HAS docs/research/diamond-deep-title-logic.md True
+TREE_HAS docs/research/color-neurochemistry-design.md True
+GH_PAGES_BRANCH None 404

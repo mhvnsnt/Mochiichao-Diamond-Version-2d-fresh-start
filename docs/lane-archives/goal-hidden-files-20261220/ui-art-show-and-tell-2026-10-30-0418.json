@@ -1,0 +1,105 @@
+{
+ "open_details": {},
+ "merged_prs": {
+  "134": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "135": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "136": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "137": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "138": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "139": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "140": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "141": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "142": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  },
+  "151": {
+   "title": null,
+   "state": null,
+   "merged": null,
+   "merge_commit_sha": "",
+   "files": {
+    "_error": 404,
+    "body": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files\",\"status\":\"404\"}"
+   }
+  }
+ }
+}

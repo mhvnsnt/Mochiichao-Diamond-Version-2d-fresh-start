@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-show-and-tell-2026-10-30-1938.check.py", line 19, in <module>
+    d = get(f"/repos/{R}/pulls/{p['number']}")
+                                ~^^^^^^^^^^
+TypeError: string indices must be integers, not 'str'

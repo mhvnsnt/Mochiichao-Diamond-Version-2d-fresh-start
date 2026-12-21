@@ -1,0 +1,13 @@
+MAIN 053b505c74f599c026692c240f6b1e85e723cde1 Board: close the Goddgachuu design-brief claim (done in PR #87) (#88) 2026-10-28T22:32:26Z
+GH-PAGES 1d4e5b78f9a82a5a8f2b18e43e6977e082a0cd2a 2026-10-27T12:53:38Z
+RECENT_COMMITS 4
+  053b505c 2026-10-28T22:32:26Z Board: close the Goddgachuu design-brief claim (done in PR #87) (#88)
+  575af42e 2026-10-28T22:31:47Z Goddgachuu design brief: storm-god dragon (concept 1 + pass-2 CURRENT) (#87)
+  ff6862dd 2026-10-28T22:30:36Z Data core tidy: species count 49 -> 50 + README coverage to current truth (#86)
+  318f5a5b 2026-10-28T22:26:32Z Stage owner-graded Dorowani-with-Manual key image (EP01 V3-005) — PASS, 80% likeness (#85)
+OPEN_PRS 27
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/mochiichao-fresh-start-repo/hidden_files/ui-art-show-and-tell-2026-10-28-1738.check.py", line 38, in <module>
+    print(" ", p["number"], p["head"]["sha"][:8], p["mergeable"], p["mergeable_state"], p["title"][:120])
+                                                  ~^^^^^^^^^^^^^
+KeyError: 'mergeable'

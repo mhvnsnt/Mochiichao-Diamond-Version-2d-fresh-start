@@ -1,0 +1,38 @@
+  143 4e158eee True unstable fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix
+  141 883772e4 True unstable fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)
+  140 42c4e242 True unstable fix(world): cache static tile+label layer — kills the 300ms flicker rebuild
+  130 e34c8fa8 False dirty docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan
+  129 652408e1 True unstable M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)
+  128 4843e559 False dirty docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-29)
+  127 b4eb9d3f True unstable Show pipeline spec + V3-072 multi-cut camera/acting layer test
+  126 bd0fdc8a False dirty M1: playable start (Mochiichao)
+  125 b07454f6 False dirty CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)
+  124 4adac978 True unstable docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)
+  123 d83623c8 True unstable Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay
+  122 c6e74a65 False dirty Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)
+  121 a3df5d9e True unstable docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao
+  108 1ea822c8 True unstable clipgen accel: Colab T4 notebook for the V3-072 A/B
+  102 2db7153c True unstable clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)
+OPEN_COUNT 15
+MERGED_PR 134 Fix 2: in-battle BAG and PARTY submenus with working BACK (no turn consumed) True ['src/world/WorldEngine.tsx']
+MERGED_PR 135 Fix 3: wire the confirmed boy atlas (player_boy was a silhouette); land the full variant set True ['src/assets/human-characters/in-game-sheets/player-boy-atlas-v2-tablet-walk-2026-10-29.png', 'src/assets/human-characters/in-game-sheets/player-boy-atlas-v3-2026-10-29.png', 'src/assets/human-characters/in-game-sheets/player-boy-atlas-v4-fullbody-standing-2026-10-29.png', 'src/assets/human-characters/in-game-sheets/player-boy-atlas-v4-halfbody-standing-2026-10-29.png', 'src/assets/human-characters/in-game-sheets/player-boy-atlas-v5-2026-10-29.png', 'src/lib/humanSheets.ts']
+MERGED_PR 136 Fix 4: wire the dead half of the Binary Dojo front door (15,8) True ['src/world/FullWorldMaps.ts']
+MERGED_PR 137 Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls True ['src/world/FullWorldMaps.ts']
+MERGED_PR 138 Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges) True ['src/world/FullWorldMaps.ts', 'src/world/WorldEngine.tsx']
+MERGED_PR 139 Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen True ['src/App.tsx', 'src/components/game/GameShell.tsx']
+MERGED_PR 140 fix(world): cache static tile+label layer — kills the 300ms flicker rebuild False ['src/components/game/PixiWorldCanvas.tsx']
+MERGED_PR 141 fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix) False ['src/components/game/pixiSheet.ts']
+MERGED_PR 142 Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall True ['src/world/FullWorldMaps.ts']
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+GH_PAGES_INDEX_JS ['assets/index-hSqu3Sll.js']
+done
+MAIN_COMMITS [('7769803b', 'Merge PR #145: donor rig-and-sheet extraction — spec + provenance + open-movie kit', '2026-10-30T05:06:30Z'), ('04fd18b1', 'docs(show): donor rig-and-sheet extraction — measured spec, provenance, CC-BY constraint scripts', '2026-10-30T05:03:53Z'), ('0c6a36d2', 'Merge pull request #144 from mhvnsnt/sweep/horsepower-report-s7-fix-20261029', '2026-10-30T01:52:16Z'), ('595ed203', 'Fix HORSEPOWER-REPORT §7 stale wording (follow-through sweep 2026-10-29):', '2026-10-30T01:50:30Z'), ('f72b9b3e', 'Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall', '2026-10-30T01:01:28Z'), ('2dbd3bc3', 'Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall', '2026-10-30T01:01:20Z'), ('3e359bf3', 'Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen', '2026-10-30T00:55:48Z'), ('2f615b93', 'Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen', '2026-10-30T00:55:40Z'), ('7bd39fcc', 'Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)', '2026-10-30T00:38:22Z'), ('bd022fa2', 'Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)', '2026-10-30T00:38:15Z')]
+CLOSED_RECENT [(145, 'docs(show): donor rig-and-sheet extraction — measured spec + provenance + CC-BY kit', '2026-10-30T05:06:31Z'), (144, 'Fix HORSEPOWER-REPORT §7 stale Lightning/OAuth wording (follow-through sweep)', '2026-10-30T01:52:16Z'), (142, 'Gap fix D: Dojo 2 exit lands in front of its door, not inside its wall', '2026-10-30T01:01:29Z'), (139, 'Gap fix C: WorldHud stacks on phones instead of pushing Menu off screen', '2026-10-30T00:55:49Z'), (138, 'Gap fix B: conditioned exits are gated like doors (Victory Route no longer open at 0 badges)', '2026-10-30T00:38:22Z'), (137, 'Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls', '2026-10-30T00:33:41Z'), (136, 'Fix 4: wire the dead half of the Binary Dojo front door (15,8)', '2026-10-30T00:27:37Z'), (135, 'Fix 3: wire the confirmed boy atlas (player_boy was a silhouette); land the full variant set', '2026-10-30T00:20:49Z'), (134, 'Fix 2: in-battle BAG and PARTY submenus with working BACK (no turn consumed)', '2026-10-30T00:15:40Z'), (133, 'Fix 1: battle command box stays on screen at phone size', '2026-10-30T00:00:01Z'), (132, 'Multiplier record fix: RIFE defaults fp16/no-ensemble + runner_defaults measured statuses (post-PR #', '2026-10-29T23:02:51Z'), (131, 'Horsepower §6: measure-kernel numbers landed (49f/37f timeouts, 25f measured, RIFE never ran)', '2026-10-29T22:58:27Z'), (12, 'Outro Credit Gag Number One v4 — foot-orientation fix (owner-flagged on v3: left foot backwards, rig', None), (11, 'Outro Credit Gag Number One v3 — leg-phase fix (owner-flagged: her left leg cycled backwards in v2)', None), (10, 'Outro Credit Gag Number One — v2 animation upgrade registered (stacked on #456)', None)]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11164 3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1 fonts.ts
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f yellow-intro-structure-mochiichao-translation.md
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c diamond-deep-title-logic.md
+KEYFILE docs/research/color-neurochemistry-design.md 48172 b0259362d287fe0ce28dbb53835578f03b99ca05 color-neurochemistry-design.md
+PR137 137 Gap fix A: Route 1 return crossings land on the gate corridor, not inside walls closed 2026-10-30T00:33:41Z
+PR151 None None None
+REPO True private main

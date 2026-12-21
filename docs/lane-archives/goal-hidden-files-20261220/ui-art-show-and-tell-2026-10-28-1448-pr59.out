@@ -1,0 +1,42 @@
+{
+ "number": 59,
+ "title": "Menu confirmation Step 1: PR #5 confirmed look landed as defaults (mirrored pink heart + white/black-outline labels), hearts unified to one source of truth",
+ "merged_at": "2026-10-28T19:42:14Z",
+ "additions": 71,
+ "deletions": 34,
+ "changed_files": 5,
+ "head": "cbfcf2bc2ac157197bc87ef98e75adfa98ed517b",
+ "base": "210b28528a04796a925878a2ac16198e9f01a12a",
+ "files": [
+  {
+   "filename": "show/production/agent-commons/CLAIMS.md",
+   "additions": 1,
+   "deletions": 0,
+   "status": "modified"
+  },
+  {
+   "filename": "show/production/agent-commons/TAG-TEAM.md",
+   "additions": 1,
+   "deletions": 0,
+   "status": "modified"
+  },
+  {
+   "filename": "src/components/IntroSequence.tsx",
+   "additions": 28,
+   "deletions": 22,
+   "status": "modified"
+  },
+  {
+   "filename": "src/lib/lockedV32Menu.ts",
+   "additions": 27,
+   "deletions": 4,
+   "status": "modified"
+  },
+  {
+   "filename": "src/lib/menuEditor.ts",
+   "additions": 14,
+   "deletions": 8,
+   "status": "modified"
+  }
+ ]
+}

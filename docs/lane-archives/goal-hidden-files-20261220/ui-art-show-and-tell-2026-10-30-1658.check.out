@@ -1,0 +1,60 @@
+  64 936c2c45 True clean Re-baseline bundle budgets to fit the real game (owner decision 2026-10-30)
+  63 c4c509c4 True unstable perf(pixi): cache static tile layer — port of PR #3 (supersedes #3)
+  58 3064b291 True unstable teardown-top10: programme ledger (10 teardown repos + wiring index)
+  57 ea12ce75 True unstable teardown-skyrim-se T-K8+T-K10: place record + marquee roster data halves
+  56 0f518cf6 True unstable teardown-bw2 T-B4: Habitat List derivation core
+  55 6dfecf3d True unstable teardown-fallout: companion affinity fragment (patterns only)
+  54 3353b19f True unstable teardown-yakuza PR-Y3: civic help effects table
+  53 10802004 True unstable teardown-persona5 PR-P1+P3: register types/data + schedules schema
+  52 c0e0d1a0 True unstable teardown-spore T1/T2: part grammar + derivation core
+  51 87d79d64 True unstable teardown-shadow-of-war N1/N2: rivalry module + trait schema
+  50 a0dabe92 True unstable teardown-hgss T-H1: follower mood + findState on individual schema
+  49 a199b1d1 True unstable records: battle-payoff lane records (audit, spec, in-game proof)
+  48 3ac3cf87 False dirty stage: 3D world full-tree snapshot — composition order 2 of 2
+  47 b9073460 False dirty stage: traversal build (parts 1+2) full-tree snapshot — composition order 1 of 2
+  6 1a3b06fd False dirty M1: playable start (Mochiichao)
+  3 1a9dd507 False dirty fix(world): cache static tile+label layer — kills the 300ms flicker rebuild
+OPEN_COUNT 16
+MERGED_PR 134 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 135 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 136 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 137 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 138 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 139 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 140 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 141 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 142 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+MERGED_PR 151 None None {'_error': 404, 'body': '{"message":"Not Found","documentation_url":"https://docs.github.com/rest/pulls/pulls#list-pull-requests-files","status":"404"}'}
+done
+MAIN_COMMITS [('21825f74', 'Merge pull request #62 from mhvnsnt/feature/gapfill-s6step8-20261030', '2026-10-30T21:23:25Z'), ('da942f5d', 'Gap-fill S6 step 8: mid-battle evolution deferral (queue + drain at victory)', '2026-10-30T21:23:20Z'), ('36572d7a', 'Gap-fill S6 step 8: mid-battle evolution deferral (queue + drain at victory)', '2026-10-30T21:23:17Z'), ('834bef89', 'Gap-fill S6 step 8: mid-battle evolution deferral (queue + drain at victory)', '2026-10-30T21:23:14Z'), ('55183334', 'Fix cries.test.ts reading pilot-six data from outside the repo (#61)', '2026-10-30T20:53:48Z'), ('f3f29077', 'Item 62: retire stale guard test deadMoveData.test.ts — owner decision 2026-10-30 (keep the move files) (#60)', '2026-10-30T20:26:40Z'), ('4bc40b2e', 'Merge pull request #59 from mhvnsnt/feature/gapfill-s6step7-20261030', '2026-10-30T19:45:47Z'), ('85c9481d', 'Gap-fill S6, step 7 of battle convergence (live-path evolution hook on the victory path), onto main f5db5e0f (programme ', '2026-10-30T19:45:35Z'), ('f5db5e0f', 'Merge pull request #1 from mhvnsnt/fix/battle-stage-frame-bleed-20261029', '2026-10-30T18:38:50Z'), ('6671f82b', 'Merge main into fix/battle-stage-frame-bleed-20261029 - staging-audit mechanical resolution (PR #1): WorldEngine.tsx thr', '2026-10-30T18:38:30Z')]
+CLOSED_RECENT [(62, 'Gap-fill S6 step 8: mid-battle evolution deferral', '2026-10-30T21:23:25Z'), (61, 'Fix cries.test.ts reading pilot-six data from outside the repo (ci-budgets red on every PR)', '2026-10-30T20:53:48Z'), (60, 'Item 62: retire stale guard test deadMoveData.test.ts (owner decision — keep the move files)', '2026-10-30T20:26:41Z'), (59, 'Gap-fill S6 step 7: battle convergence — live-path evolution hook on the victory path', '2026-10-30T19:45:48Z'), (1, 'fix(battle): battle root fills the 100dvh shell — stage-frame bleed (black bars) fix', '2026-10-30T18:38:50Z'), (4, 'docs(show): real anime movement — V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo ', '2026-10-30T18:25:01Z'), (5, "docs(show): Pokémon anime production research — the show standard's source base (owner law 2026-10-2", '2026-10-30T18:23:04Z'), (10, 'Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)', '2026-10-30T18:20:50Z'), (46, 'Land local-only piles: core moves data, editor backups, EP01 script + Tier-2 templates', '2026-10-30T17:58:23Z'), (12, 'M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)', '2026-10-30T17:54:13Z'), (11, 'docs(canon): UNIVERSE-CONVERGENCE — owner universes into Mochiichao', '2026-10-30T17:53:04Z'), (9, 'Board thread 11: owner decisions direct — budgets raised, Iwao #122 pre-authorized, no owner relay', '2026-10-30T17:52:37Z'), (8, 'docs: PROGRESSION-PLAN — build in player order (Milestone 1 first)', '2026-10-30T17:52:23Z'), (7, 'CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)', '2026-10-30T17:51:44Z'), (2, 'fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)', '2026-10-30T17:51:27Z')]
+KEYFILE src/lib/lockedV32Menu.ts 18575 052f18592fbd5eb026a986f29e35b558c1d876ed lockedV32Menu.ts
+KEYFILE src/lib/fonts.ts 11164 3ced72fe2aa0d6b8c88ba6ecfb0471e0f3021cc1 fonts.ts
+KEYFILE docs/research/yellow-intro-structure-mochiichao-translation.md 10775 76663f2f00efe977b25715d4c025f31713ca581f yellow-intro-structure-mochiichao-translation.md
+KEYFILE docs/research/diamond-deep-title-logic.md 8573 71660bef33e93e6b3a0c470ca48c71dd3e954a2c diamond-deep-title-logic.md
+KEYFILE docs/research/color-neurochemistry-design.md 48172 b0259362d287fe0ce28dbb53835578f03b99ca05 color-neurochemistry-design.md
+PR137 None None None None
+PR151 None None None
+REPO False public main
+TREE total 21552 blobs 19547
+TREE_PREFIX src/assets/sprites-2d/ 233
+TREE_PREFIX src/lib/ 374
+TREE_PREFIX docs/research/ 4
+TREE_PAT day-night 4 ['docs/ui-art/day-night-activation-overlay-plan-20261027.md', 'docs/ui-art/day-night-activation-overlay-spec-20261027.md', 'docs/ui-art/day-night-menu-spec.md', 'docs/ui-art/day-night-menu-variants.json']
+TREE_PAT day_night 1 ['docs/decomp_black2_system_day_night_time_seasons_reference.json']
+TREE_PAT preset 21 ['docs/title-creatures/logs/gates-preset-shadow.log', 'docs/title-creatures/logs/gates-preset-shadow2.log', 'docs/title-lane-archive/repro/phone-repro/phone-lantern-preset.png', 'docs/title-lane-archive/repro/phone-repro/phone-snow-preset.png', 'docs/title-lane-archive/repro/phone-repro/reduced-snow-preset.png', 'docs/title-lane-archive/scripts/publish_preset_pages.py', 'docs/title-lane-archive/scripts/push_title_preset_wiring_pr.py', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/gates-preset-shadow2.log', 'docs/title-lane-archive/scripts/title-creatures-9-work/pr-preset-shadow-body.md', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow.py', 'docs/title-lane-archive/scripts/title-creatures-9/push_preset_shadow_fixup.py', 'docs/ui-art-options/phone-repro/phone-lantern-preset.png', 'docs/ui-art-options/phone-repro/phone-snow-preset.png', 'docs/ui-art-options/phone-repro/reduced-snow-preset.png', 'docs/ui-art/title-screen-presets-seam.md', 'src/components/game/PresetTitleErrorBoundary.tsx', 'src/lib/startScreenPreset.ts', 'src/lib/titleScreenPresetSelection.ts', 'src/lib/titleScreenPresets.json']
+TREE_PAT title-screen 8 ['docs/title-lane-archive/docs-lane/title-screen-animated-demo.gif', 'docs/title-lane-archive/docs-lane/title-screen-pull-100pct.md', 'docs/title-lane-archive/docs-lane/title-screen-spec.md', 'docs/ui-art-options/title-screen-animated-demo.gif', 'docs/ui-art-options/title-screen-heavensent-logo.png', 'docs/ui-art-options/title-screen-pull-100pct.md', 'docs/ui-art-options/title-screen-spec.md', 'docs/ui-art/title-screen-presets-seam.md']
+TREE_PAT title_screen 0 []
+TREE_PAT creator 19 ['docs/sound-music-creators.md', 'docs/start-screen-creator-batch-e.md', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-base-359dbe1d-20261027.tsx', 'docs/title-lane-archive/scripts/title-creatures-9-work/StartScreenCreator-blink-60-30-30-20261026.tsx', 'docs/ui-art-options/intro-video-start-screen-creator-spec.md', 'docs/ui-art-options/settings-menu-creator-mock.png', 'docs/ui-art-options/settings-menu-creator-pokemon-style.png', 'docs/ui-art-options/settings-menu-creator-spec.md', 'docs/ui-art-options/ui-creator-pokemon-style.png', 'src/components/game/IntroVideoCreatorScreen.tsx', 'src/components/game/MusicCreatorScreen.tsx', 'src/components/game/SoundCreatorScreen.tsx', 'src/components/game/StartScreenCreator.tsx', 'src/lib/creator', 'src/lib/creator/index.ts', 'src/lib/creator/soundCreator.ts', 'src/lib/introVideoCreator.ts', 'src/lib/introVideoCreatorLockedDefault.json', 'tests/sound-creator.test.ts']
+TREE_PAT skin 23 ['docs/RHUBARB-AND-ONION-SKIN-RESEARCH.md', 'docs/ui-art-options/skins-wiring-20261027-report.md', 'docs/ui-art/menu-skins', 'docs/ui-art/menu-skins/README.md', 'docs/ui-art/menu-skins/bag.y2k-skins.json', 'docs/ui-art/menu-skins/battle.y2k-skins.json', 'docs/ui-art/menu-skins/dialogue.y2k-skins.json', 'docs/ui-art/menu-skins/main-menu.y2k-skins.json', 'docs/ui-art/menu-skins/menu-skins.css', 'docs/ui-art/menu-skins/party.y2k-skins.json', 'docs/ui-art/menu-skins/pause.y2k-skins.json', 'docs/ui-art/menu-skins/pc.y2k-skins.json', 'docs/ui-art/menu-skins/save-slots.y2k-skins.json', 'docs/ui-art/menu-skins/settings.y2k-skins.json', 'docs/ui-art/menu-skins/shop.y2k-skins.json', 'docs/ui-art/menu-skins/skins.json', 'docs/ui-art/skins-wiring-20261027-report.md', 'src/assets/sprites-2d/wispkin-variant-skinny-armed', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-lighting.webp', 'src/assets/sprites-2d/wispkin-variant-skinny-armed/angles-top-diagonal.webp']
+TREE_PAT painted 1 ['docs/menu-custom-painted-backgrounds-20261027.md']
+TREE_PAT menu-background 3 ['docs/ui-art-options/menu-background-animation-spec.md', 'docs/ui-art-options/menu-background-flow-actual-menu.gif', 'docs/ui-art-options/menu-background-flow-demo.gif']
+TREE_HAS src/lib/lockedV32Menu.ts True
+TREE_HAS src/lib/fonts.ts True
+TREE_HAS src/lib/menuSkins.ts True
+TREE_HAS src/lib/dayNight.ts False
+TREE_HAS docs/ui/day-night-menu-spec.md False
+TREE_HAS docs/research/yellow-intro-structure-mochiichao-translation.md True
+TREE_HAS docs/research/diamond-deep-title-logic.md True
+TREE_HAS docs/research/color-neurochemistry-design.md True
+GH_PAGES_BRANCH None 404

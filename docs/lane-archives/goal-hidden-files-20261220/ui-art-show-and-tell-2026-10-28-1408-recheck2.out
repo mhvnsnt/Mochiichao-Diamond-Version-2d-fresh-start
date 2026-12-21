@@ -1,0 +1,10 @@
+PR #21: state=closed merged=True merged_at=2026-10-28T19:09:06Z merge_commit=8304723a files=13 +5692/-0 title=World Builder docs migration (13 docs, additions only)
+PR #22: state=closed merged=True merged_at=2026-10-28T19:09:14Z merge_commit=95faccf2 files=12 +992/-0 title=Docs: Black 2 migration gap — menu/wallpaper specs, start-screens plan, filled decisions, decision visuals (12
+PR #52: state=open merged=False merged_at=None merge_commit=6825ae18 files=8 +1081/-2 title=Grok kit: xAI teardown, capability map, and the xai-grok brain seat wired into Wielder
+main head: 95faccf2 2026-10-28T19:09:13Z | Docs: Black 2 migration gap — menu/wallpaper specs, start-screens plan, filled decisions, decision visuals (12 files, ad
+commit: 95faccf2 2026-10-28T19:09:13Z | Docs: Black 2 migration gap — menu/wallpaper specs, start-screens plan, filled decisions, decision visuals (12 files, ad
+commit: 8304723a 2026-10-28T19:09:06Z | World Builder docs migration (13 docs, additions only)
+commit: 4f34bd49 2026-10-28T19:08:53Z | Disc-to-repo batch 1: icons (megalochrome, shellguard) + megalochrome ripple VFX
+commit: d88d13f4 2026-10-28T19:08:46Z | Lint fix: import PINNED_SUBTITLE_FONT in IntroSequence.tsx (1 line)
+commit: ad8eebdd 2026-10-28T19:08:33Z | Lint fix: binary-woods placeName apostrophe in places.ts (1 line)
+commit: 3e391279 2026-10-28T19:07:57Z | Wielder expansion 3/5: durable jobs — checkpoint + step-journal resume, no step repeated or lost (#51)
