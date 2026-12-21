@@ -1,0 +1,2680 @@
+RENDER 47 entries
+00:22:59 | INFO: Data are loaded, start creating Blender stuff
+00:22:59 | INFO: glTF import finished in 0.03s
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Saved: 'retargeted/previews/gabu-v1-hit-quat-hit-front.png'
+Time: 00:05.92 (Saving: 00:00.85)
+
+RENDERED retargeted/previews/gabu-v1-hit-quat-hit-front.png frame 4
+Saved: 'retargeted/previews/gabu-v1-hit-quat-hit-side.png'
+Time: 00:03.01 (Saving: 00:00.23)
+
+RENDERED retargeted/previews/gabu-v1-hit-quat-hit-side.png frame 4
+00:23:13 | INFO: Data are loaded, start creating Blender stuff
+00:23:13 | INFO: Blender create Mesh node boxBody
+00:23:13 | INFO: Blender create Mesh node sphere
+00:23:13 | INFO: Blender create Mesh node boxTorso
+00:23:13 | INFO: glTF import finished in 0.16s
+Saved: 'retargeted/previews/human-canonical22-faint-quat-faint-front.png'
+Time: 00:03.97 (Saving: 00:01.02)
+
+RENDERED retargeted/previews/human-canonical22-faint-quat-faint-front.png frame 29
+00:23:18 | INFO: Data are loaded, start creating Blender stuff
+00:23:18 | INFO: glTF import finished in 0.17s
+Saved: 'retargeted/previews/dorowani-v1-faint-quat-faint-front.png'
+Time: 00:03.71 (Saving: 00:00.30)
+
+RENDERED retargeted/previews/dorowani-v1-faint-quat-faint-front.png frame 29
+Saved: 'retargeted/previews/dorowani-v1-faint-quat-faint-side.png'
+Time: 00:03.58 (Saving: 00:00.48)
+
+RENDERED retargeted/previews/dorowani-v1-faint-quat-faint-side.png frame 29
+00:23:30 | INFO: Data are loaded, start creating Blender stuff
+00:23:30 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/gabu-v1-faint-quat-faint-front.png'
+Time: 00:02.30 (Saving: 00:00.52)
+
+RENDERED retargeted/previews/gabu-v1-faint-quat-faint-front.png frame 29
+Saved: 'retargeted/previews/gabu-v1-faint-quat-faint-side.png'
+Time: 00:02.05 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/gabu-v1-faint-quat-faint-side.png frame 29
+00:23:38 | INFO: Data are loaded, start creating Blender stuff
+00:23:38 | INFO: Blender create Mesh node boxBody
+00:23:38 | INFO: Blender create Mesh node sphere
+00:23:38 | INFO: Blender create Mesh node boxTorso
+00:23:38 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-front.png'
+Time: 00:01.66 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-front.png frame 10
+Saved: 'retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-side.png'
+Time: 00:02.84 (Saving: 00:00.74)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-side.png frame 10
+00:23:43 | INFO: Data are loaded, start creating Blender stuff
+00:23:43 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-front.png'
+Time: 00:03.59 (Saving: 00:00.66)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-front.png frame 10
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-side.png'
+Time: 00:03.78 (Saving: 00:00.87)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-side.png frame 10
+00:23:57 | INFO: Data are loaded, start creating Blender stuff
+00:23:57 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-front.png'
+Time: 00:02.58 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-front.png frame 10
+Saved: 'retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-side.png'
+Time: 00:02.66 (Saving: 00:00.73)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-side.png frame 10
+00:24:07 | INFO: Data are loaded, start creating Blender stuff
+00:24:07 | INFO: Blender create Mesh node boxBody
+00:24:07 | INFO: Blender create Mesh node sphere
+00:24:07 | INFO: Blender create Mesh node boxTorso
+00:24:09 | INFO: glTF import finished in 1.35s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-14-01-front.png'
+Time: 00:03.24 (Saving: 00:00.85)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-14-01-front.png frame 559
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-14-01-side.png'
+Time: 00:03.67 (Saving: 00:00.69)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-14-01-side.png frame 559
+00:24:16 | INFO: Data are loaded, start creating Blender stuff
+00:24:17 | INFO: glTF import finished in 1.02s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-14-01-front.png'
+Time: 00:02.75 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-14-01-front.png frame 559
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-14-01-side.png'
+Time: 00:03.17 (Saving: 00:00.85)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-14-01-side.png frame 559
+00:24:28 | INFO: Data are loaded, start creating Blender stuff
+00:24:30 | INFO: glTF import finished in 1.47s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-14-01-front.png'
+Time: 00:03.35 (Saving: 00:00.80)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-14-01-front.png frame 559
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-14-01-side.png'
+Time: 00:03.78 (Saving: 00:00.80)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-14-01-side.png frame 559
+00:24:42 | INFO: Data are loaded, start creating Blender stuff
+00:24:42 | INFO: Blender create Mesh node boxBody
+00:24:42 | INFO: Blender create Mesh node sphere
+00:24:42 | INFO: Blender create Mesh node boxTorso
+00:24:42 | INFO: glTF import finished in 0.57s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-20-front.png'
+Time: 00:01.72 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-20-front.png frame 227
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-20-side.png'
+Time: 00:01.71 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-20-side.png frame 227
+00:24:46 | INFO: Data are loaded, start creating Blender stuff
+00:24:46 | INFO: glTF import finished in 0.32s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-20-front.png'
+Time: 00:03.64 (Saving: 00:00.52)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-20-front.png frame 227
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-20-side.png'
+Time: 00:02.21 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-20-side.png frame 227
+00:24:59 | INFO: Data are loaded, start creating Blender stuff
+00:24:59 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-20-front.png'
+Time: 00:02.65 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-20-front.png frame 227
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-20-side.png'
+Time: 00:03.68 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-20-side.png frame 227
+00:25:10 | INFO: Data are loaded, start creating Blender stuff
+00:25:10 | INFO: Blender create Mesh node boxBody
+00:25:10 | INFO: Blender create Mesh node sphere
+00:25:10 | INFO: Blender create Mesh node boxTorso
+00:25:10 | INFO: glTF import finished in 0.24s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-13-front.png'
+Time: 00:02.57 (Saving: 00:00.35)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-13-front.png frame 194
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-13-side.png'
+Time: 00:01.64 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-144-13-side.png frame 194
+00:25:14 | INFO: Data are loaded, start creating Blender stuff
+00:25:15 | INFO: glTF import finished in 0.72s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-13-front.png'
+Time: 00:02.36 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-13-front.png frame 194
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-13-side.png'
+Time: 00:02.73 (Saving: 00:00.64)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-144-13-side.png frame 194
+00:25:28 | INFO: Data are loaded, start creating Blender stuff
+00:25:28 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-13-front.png'
+Time: 00:02.72 (Saving: 00:00.59)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-13-front.png frame 194
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-13-side.png'
+Time: 00:02.26 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-144-13-side.png frame 194
+00:25:37 | INFO: Data are loaded, start creating Blender stuff
+00:25:37 | INFO: Blender create Mesh node boxBody
+00:25:38 | INFO: Blender create Mesh node sphere
+00:25:38 | INFO: Blender create Mesh node boxTorso
+00:25:38 | INFO: glTF import finished in 0.90s
+Saved: 'retargeted/previews/human-canonical22-attack-karate-kick-cmu-attack-karate-kick-135-11-front.png'
+Time: 00:02.63 (Saving: 00:00.42)
+
+RENDERED retargeted/previews/human-canonical22-attack-karate-kick-cmu-attack-karate-kick-135-11-front.png frame 245
+Saved: 'retargeted/previews/human-canonical22-attack-karate-kick-cmu-attack-karate-kick-135-11-side.png'
+Time: 00:02.41 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/human-canonical22-attack-karate-kick-cmu-attack-karate-kick-135-11-side.png frame 245
+00:25:44 | INFO: Data are loaded, start creating Blender stuff
+00:25:44 | INFO: glTF import finished in 0.37s
+Saved: 'retargeted/previews/dorowani-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-front.png'
+Time: 00:01.85 (Saving: 00:00.22)
+
+RENDERED retargeted/previews/dorowani-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-front.png frame 245
+Saved: 'retargeted/previews/dorowani-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-side.png'
+Time: 00:02.31 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/dorowani-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-side.png frame 245
+00:25:54 | INFO: Data are loaded, start creating Blender stuff
+00:25:55 | INFO: glTF import finished in 0.57s
+Saved: 'retargeted/previews/gabu-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-front.png'
+Time: 00:02.85 (Saving: 00:00.59)
+
+RENDERED retargeted/previews/gabu-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-front.png frame 245
+Saved: 'retargeted/previews/gabu-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-side.png'
+Time: 00:02.29 (Saving: 00:00.24)
+
+RENDERED retargeted/previews/gabu-v1-attack-karate-kick-cmu-attack-karate-kick-135-11-side.png frame 245
+00:26:04 | INFO: Data are loaded, start creating Blender stuff
+00:26:04 | INFO: Blender create Mesh node boxBody
+00:26:04 | INFO: Blender create Mesh node sphere
+00:26:04 | INFO: Blender create Mesh node boxTorso
+00:26:04 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-26-front.png'
+Time: 00:02.05 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-26-front.png frame 334
+Saved: 'retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-26-side.png'
+Time: 00:02.22 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-26-side.png frame 334
+00:26:08 | INFO: Data are loaded, start creating Blender stuff
+00:26:09 | INFO: glTF import finished in 0.32s
+Saved: 'retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-26-front.png'
+Time: 00:02.92 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-26-front.png frame 334
+Saved: 'retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-26-side.png'
+Time: 00:03.06 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-26-side.png frame 334
+00:26:20 | INFO: Data are loaded, start creating Blender stuff
+00:26:21 | INFO: glTF import finished in 0.33s
+Saved: 'retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-26-front.png'
+Time: 00:02.87 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-26-front.png frame 334
+Saved: 'retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-26-side.png'
+Time: 00:02.79 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-26-side.png frame 334
+00:26:32 | INFO: Data are loaded, start creating Blender stuff
+00:26:32 | INFO: Blender create Mesh node boxBody
+00:26:32 | INFO: Blender create Mesh node sphere
+00:26:32 | INFO: Blender create Mesh node boxTorso
+00:26:32 | INFO: glTF import finished in 0.62s
+Saved: 'retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-07-front.png'
+Time: 00:02.40 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-07-front.png frame 245
+Saved: 'retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-07-side.png'
+Time: 00:01.72 (Saving: 00:00.25)
+
+RENDERED retargeted/previews/human-canonical22-attack-block-cmu-attack-block-144-07-side.png frame 245
+00:26:37 | INFO: Data are loaded, start creating Blender stuff
+00:26:37 | INFO: glTF import finished in 0.31s
+Saved: 'retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-07-front.png'
+Time: 00:03.42 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-07-front.png frame 245
+Saved: 'retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-07-side.png'
+Time: 00:02.88 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/dorowani-v1-attack-block-cmu-attack-block-144-07-side.png frame 245
+00:26:53 | INFO: Data are loaded, start creating Blender stuff
+00:26:53 | INFO: glTF import finished in 0.51s
+Saved: 'retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-07-front.png'
+Time: 00:02.49 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-07-front.png frame 245
+Saved: 'retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-07-side.png'
+Time: 00:02.60 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/gabu-v1-attack-block-cmu-attack-block-144-07-side.png frame 245
+00:27:03 | INFO: Data are loaded, start creating Blender stuff
+00:27:03 | INFO: Blender create Mesh node boxBody
+00:27:03 | INFO: Blender create Mesh node sphere
+00:27:03 | INFO: Blender create Mesh node boxTorso
+00:27:05 | INFO: glTF import finished in 1.65s
+Saved: 'retargeted/previews/human-canonical22-attack-mixed-cmu-attack-mixed-86-06-front.png'
+Time: 00:01.57 (Saving: 00:00.28)
+
+RENDERED retargeted/previews/human-canonical22-attack-mixed-cmu-attack-mixed-86-06-front.png frame 994
+Saved: 'retargeted/previews/human-canonical22-attack-mixed-cmu-attack-mixed-86-06-side.png'
+Time: 00:01.88 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/human-canonical22-attack-mixed-cmu-attack-mixed-86-06-side.png frame 994
+00:27:09 | INFO: Data are loaded, start creating Blender stuff
+00:27:10 | INFO: glTF import finished in 1.49s
+Saved: 'retargeted/previews/dorowani-v1-attack-mixed-cmu-attack-mixed-86-06-front.png'
+Time: 00:03.37 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/dorowani-v1-attack-mixed-cmu-attack-mixed-86-06-front.png frame 994
+Saved: 'retargeted/previews/dorowani-v1-attack-mixed-cmu-attack-mixed-86-06-side.png'
+Time: 00:01.58 (Saving: 00:00.20)
+
+RENDERED retargeted/previews/dorowani-v1-attack-mixed-cmu-attack-mixed-86-06-side.png frame 994
+00:27:21 | INFO: Data are loaded, start creating Blender stuff
+00:27:22 | INFO: glTF import finished in 0.84s
+Saved: 'retargeted/previews/gabu-v1-attack-mixed-cmu-attack-mixed-86-06-front.png'
+Time: 00:02.26 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/gabu-v1-attack-mixed-cmu-attack-mixed-86-06-front.png frame 994
+Saved: 'retargeted/previews/gabu-v1-attack-mixed-cmu-attack-mixed-86-06-side.png'
+Time: 00:02.44 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/gabu-v1-attack-mixed-cmu-attack-mixed-86-06-side.png frame 994
+00:27:30 | INFO: Data are loaded, start creating Blender stuff
+00:27:30 | INFO: Blender create Mesh node boxBody
+00:27:30 | INFO: Blender create Mesh node sphere
+00:27:30 | INFO: Blender create Mesh node boxTorso
+00:27:30 | INFO: glTF import finished in 0.45s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-20-front.png'
+Time: 00:03.17 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-20-front.png frame 227
+Saved: 'retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-20-side.png'
+Time: 00:02.15 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-20-side.png frame 227
+00:27:36 | INFO: Data are loaded, start creating Blender stuff
+00:27:36 | INFO: glTF import finished in 0.22s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-20-front.png'
+Time: 00:03.18 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-20-front.png frame 227
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-20-side.png'
+Time: 00:02.59 (Saving: 00:00.45)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-20-side.png frame 227
+00:27:49 | INFO: Data are loaded, start creating Blender stuff
+00:27:50 | INFO: glTF import finished in 0.74s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-20-front.png'
+Time: 00:03.53 (Saving: 00:00.69)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-20-front.png frame 227
+Saved: 'retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-20-side.png'
+Time: 00:03.55 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-20-side.png frame 227
+00:28:04 | INFO: Data are loaded, start creating Blender stuff
+00:28:04 | INFO: Blender create Mesh node boxBody
+00:28:04 | INFO: Blender create Mesh node sphere
+00:28:04 | INFO: Blender create Mesh node boxTorso
+00:28:04 | INFO: glTF import finished in 0.32s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-13-front.png'
+Time: 00:02.47 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-13-front.png frame 194
+Saved: 'retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-13-side.png'
+Time: 00:02.31 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-fbx-attack-punch-144-13-side.png frame 194
+00:28:09 | INFO: Data are loaded, start creating Blender stuff
+00:28:10 | INFO: glTF import finished in 0.58s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-13-front.png'
+Time: 00:02.70 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-13-front.png frame 194
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-13-side.png'
+Time: 00:01.83 (Saving: 00:00.41)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-fbx-attack-punch-144-13-side.png frame 194
+00:28:20 | INFO: Data are loaded, start creating Blender stuff
+00:28:21 | INFO: glTF import finished in 0.37s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-13-front.png'
+Time: 00:02.20 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-13-front.png frame 194
+Saved: 'retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-13-side.png'
+Time: 00:01.65 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-fbx-attack-punch-144-13-side.png frame 194
+00:28:30 | INFO: Data are loaded, start creating Blender stuff
+00:28:30 | INFO: Blender create Mesh node boxBody
+00:28:30 | INFO: Blender create Mesh node sphere
+00:28:30 | INFO: Blender create Mesh node boxTorso
+00:28:32 | INFO: glTF import finished in 1.42s
+Saved: 'retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-01-front.png'
+Time: 00:02.24 (Saving: 00:00.38)
+
+RENDERED retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-01-front.png frame 458
+Saved: 'retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-01-side.png'
+Time: 00:01.88 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-01-side.png frame 458
+00:28:36 | INFO: Data are loaded, start creating Blender stuff
+00:28:37 | INFO: glTF import finished in 0.85s
+Saved: 'retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-01-front.png'
+Time: 00:02.92 (Saving: 00:00.32)
+
+RENDERED retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-01-front.png frame 458
+Saved: 'retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-01-side.png'
+Time: 00:02.05 (Saving: 00:00.42)
+
+RENDERED retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-01-side.png frame 458
+00:28:47 | INFO: Data are loaded, start creating Blender stuff
+00:28:47 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-01-front.png'
+Time: 00:03.33 (Saving: 00:00.81)
+
+RENDERED retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-01-front.png frame 458
+Saved: 'retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-01-side.png'
+Time: 00:03.26 (Saving: 00:00.79)
+
+RENDERED retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-01-side.png frame 458
+00:29:00 | INFO: Data are loaded, start creating Blender stuff
+00:29:00 | INFO: Blender create Mesh node boxBody
+00:29:00 | INFO: Blender create Mesh node sphere
+00:29:00 | INFO: Blender create Mesh node boxTorso
+00:29:01 | INFO: glTF import finished in 1.45s
+Saved: 'retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-06-front.png'
+Time: 00:02.53 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-06-front.png frame 994
+Saved: 'retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-06-side.png'
+Time: 00:02.98 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/human-canonical22-attack-mixed-fbx-attack-mixed-86-06-side.png frame 994
+00:29:07 | INFO: Data are loaded, start creating Blender stuff
+00:29:09 | INFO: glTF import finished in 1.78s
+Saved: 'retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-06-front.png'
+Time: 00:03.45 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-06-front.png frame 994
+Saved: 'retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-06-side.png'
+Time: 00:02.44 (Saving: 00:00.25)
+
+RENDERED retargeted/previews/dorowani-v1-attack-mixed-fbx-attack-mixed-86-06-side.png frame 994
+00:29:19 | INFO: Data are loaded, start creating Blender stuff
+00:29:20 | INFO: glTF import finished in 1.21s
+Saved: 'retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-06-front.png'
+Time: 00:03.04 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-06-front.png frame 994
+Saved: 'retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-06-side.png'
+Time: 00:03.23 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/gabu-v1-attack-mixed-fbx-attack-mixed-86-06-side.png frame 994
+00:29:32 | INFO: Data are loaded, start creating Blender stuff
+00:29:32 | INFO: Blender create Mesh node boxBody
+00:29:32 | INFO: Blender create Mesh node sphere
+00:29:32 | INFO: Blender create Mesh node boxTorso
+00:29:33 | INFO: glTF import finished in 0.66s
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-05-front.png'
+Time: 00:02.88 (Saving: 00:00.71)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-05-front.png frame 160
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-05-side.png'
+Time: 00:01.96 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-05-side.png frame 160
+00:29:38 | INFO: Data are loaded, start creating Blender stuff
+00:29:39 | INFO: glTF import finished in 0.67s
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-05-front.png'
+Time: 00:03.68 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-05-front.png frame 160
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-05-side.png'
+Time: 00:02.66 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-05-side.png frame 160
+00:29:53 | INFO: Data are loaded, start creating Blender stuff
+00:29:53 | INFO: glTF import finished in 0.31s
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-05-front.png'
+Time: 00:04.34 (Saving: 00:01.37)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-05-front.png frame 160
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-05-side.png'
+Time: 00:03.09 (Saving: 00:00.29)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-05-side.png frame 160
+00:30:05 | INFO: Data are loaded, start creating Blender stuff
+00:30:05 | INFO: Blender create Mesh node boxBody
+00:30:05 | INFO: Blender create Mesh node sphere
+00:30:05 | INFO: Blender create Mesh node boxTorso
+00:30:05 | INFO: glTF import finished in 0.36s
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-09-front.png'
+Time: 00:02.60 (Saving: 00:00.59)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-09-front.png frame 391
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-09-side.png'
+Time: 00:02.54 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-144-09-side.png frame 391
+00:30:11 | INFO: Data are loaded, start creating Blender stuff
+00:30:11 | INFO: glTF import finished in 0.65s
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-09-front.png'
+Time: 00:02.82 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-09-front.png frame 391
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-09-side.png'
+Time: 00:03.20 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-144-09-side.png frame 391
+00:30:23 | INFO: Data are loaded, start creating Blender stuff
+00:30:24 | INFO: glTF import finished in 0.46s
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-09-front.png'
+Time: 00:02.52 (Saving: 00:00.35)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-09-front.png frame 391
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-09-side.png'
+Time: 00:02.71 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-144-09-side.png frame 391
+00:30:35 | INFO: Data are loaded, start creating Blender stuff
+00:30:35 | INFO: Blender create Mesh node boxBody
+00:30:35 | INFO: Blender create Mesh node sphere
+00:30:35 | INFO: Blender create Mesh node boxTorso
+00:30:35 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/human-canonical22-guard-cmu-guard-13-17-front.png'
+Time: 00:03.17 (Saving: 00:00.83)
+
+RENDERED retargeted/previews/human-canonical22-guard-cmu-guard-13-17-front.png frame 12
+Saved: 'retargeted/previews/human-canonical22-guard-cmu-guard-13-17-side.png'
+Time: 00:02.22 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/human-canonical22-guard-cmu-guard-13-17-side.png frame 12
+RENDER DONE
+
+Blender quit
+CHUNK 13-60 exit 0
+RENDER 50 entries
+00:30:49 | INFO: Data are loaded, start creating Blender stuff
+00:30:50 | INFO: glTF import finished in 0.17s
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Saved: 'retargeted/previews/dorowani-v1-guard-cmu-guard-13-17-front.png'
+Time: 00:06.12 (Saving: 00:01.32)
+
+RENDERED retargeted/previews/dorowani-v1-guard-cmu-guard-13-17-front.png frame 12
+Saved: 'retargeted/previews/dorowani-v1-guard-cmu-guard-13-17-side.png'
+Time: 00:03.03 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/dorowani-v1-guard-cmu-guard-13-17-side.png frame 12
+00:31:05 | INFO: Data are loaded, start creating Blender stuff
+00:31:05 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/gabu-v1-guard-cmu-guard-13-17-front.png'
+Time: 00:03.35 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/gabu-v1-guard-cmu-guard-13-17-front.png frame 12
+Saved: 'retargeted/previews/gabu-v1-guard-cmu-guard-13-17-side.png'
+Time: 00:03.47 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/gabu-v1-guard-cmu-guard-13-17-side.png frame 12
+00:31:18 | INFO: Data are loaded, start creating Blender stuff
+00:31:18 | INFO: Blender create Mesh node boxBody
+00:31:18 | INFO: Blender create Mesh node sphere
+00:31:18 | INFO: Blender create Mesh node boxTorso
+00:31:19 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-135-04-front.png'
+Time: 00:01.65 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-135-04-front.png frame 116
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-135-04-side.png'
+Time: 00:03.14 (Saving: 00:00.85)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-cmu-attack-front-kick-135-04-side.png frame 116
+00:31:24 | INFO: Data are loaded, start creating Blender stuff
+00:31:24 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-135-04-front.png'
+Time: 00:03.46 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-135-04-front.png frame 116
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-135-04-side.png'
+Time: 00:04.96 (Saving: 00:00.76)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-cmu-attack-front-kick-135-04-side.png frame 116
+00:31:40 | INFO: Data are loaded, start creating Blender stuff
+00:31:41 | INFO: glTF import finished in 0.41s
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-135-04-front.png'
+Time: 00:03.07 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-135-04-front.png frame 116
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-135-04-side.png'
+Time: 00:03.88 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-cmu-attack-front-kick-135-04-side.png frame 116
+00:31:51 | INFO: Data are loaded, start creating Blender stuff
+00:31:51 | INFO: Blender create Mesh node boxBody
+00:31:51 | INFO: Blender create Mesh node sphere
+00:31:51 | INFO: Blender create Mesh node boxTorso
+00:31:52 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/human-canonical22-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-front.png'
+Time: 00:03.04 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/human-canonical22-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-front.png frame 88
+Saved: 'retargeted/previews/human-canonical22-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-side.png'
+Time: 00:03.23 (Saving: 00:00.80)
+
+RENDERED retargeted/previews/human-canonical22-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-side.png frame 88
+00:31:58 | INFO: Data are loaded, start creating Blender stuff
+00:31:59 | INFO: glTF import finished in 1.10s
+Saved: 'retargeted/previews/dorowani-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-front.png'
+Time: 00:03.34 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/dorowani-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-front.png frame 88
+Saved: 'retargeted/previews/dorowani-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-side.png'
+Time: 00:03.62 (Saving: 00:00.81)
+
+RENDERED retargeted/previews/dorowani-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-side.png frame 88
+00:32:14 | INFO: Data are loaded, start creating Blender stuff
+00:32:14 | INFO: glTF import finished in 0.26s
+Saved: 'retargeted/previews/gabu-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-front.png'
+Time: 00:03.09 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/gabu-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-front.png frame 88
+Saved: 'retargeted/previews/gabu-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-side.png'
+Time: 00:03.85 (Saving: 00:00.96)
+
+RENDERED retargeted/previews/gabu-v1-attack-roundhouse-kick-cmu-attack-roundhouse-kick-135-07-side.png frame 88
+00:32:26 | INFO: Data are loaded, start creating Blender stuff
+00:32:26 | INFO: Blender create Mesh node boxBody
+00:32:26 | INFO: Blender create Mesh node sphere
+00:32:26 | INFO: Blender create Mesh node boxTorso
+00:32:26 | INFO: glTF import finished in 0.64s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-17-10-front.png'
+Time: 00:03.41 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-17-10-front.png frame 431
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-17-10-side.png'
+Time: 00:02.13 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-17-10-side.png frame 431
+00:32:32 | INFO: Data are loaded, start creating Blender stuff
+00:32:33 | INFO: glTF import finished in 1.09s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-17-10-front.png'
+Time: 00:03.07 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-17-10-front.png frame 431
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-17-10-side.png'
+Time: 00:02.49 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-17-10-side.png frame 431
+00:32:45 | INFO: Data are loaded, start creating Blender stuff
+00:32:46 | INFO: glTF import finished in 0.52s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-17-10-front.png'
+Time: 00:02.64 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-17-10-front.png frame 431
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-17-10-side.png'
+Time: 00:03.22 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-17-10-side.png frame 431
+00:32:58 | INFO: Data are loaded, start creating Blender stuff
+00:32:58 | INFO: Blender create Mesh node boxBody
+00:32:58 | INFO: Blender create Mesh node sphere
+00:32:58 | INFO: Blender create Mesh node boxTorso
+00:32:58 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-143-23-front.png'
+Time: 00:02.97 (Saving: 00:00.87)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-143-23-front.png frame 45
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-143-23-side.png'
+Time: 00:02.63 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-143-23-side.png frame 45
+00:33:04 | INFO: Data are loaded, start creating Blender stuff
+00:33:04 | INFO: glTF import finished in 0.24s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-143-23-front.png'
+Time: 00:03.21 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-143-23-front.png frame 45
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-143-23-side.png'
+Time: 00:02.68 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-143-23-side.png frame 45
+00:33:16 | INFO: Data are loaded, start creating Blender stuff
+00:33:16 | INFO: glTF import finished in 0.21s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-143-23-front.png'
+Time: 00:03.98 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-143-23-front.png frame 45
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-143-23-side.png'
+Time: 00:04.05 (Saving: 00:01.18)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-143-23-side.png frame 45
+00:33:30 | INFO: Data are loaded, start creating Blender stuff
+00:33:30 | INFO: Blender create Mesh node boxBody
+00:33:30 | INFO: Blender create Mesh node sphere
+00:33:30 | INFO: Blender create Mesh node boxTorso
+00:33:30 | INFO: glTF import finished in 0.42s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-135-09-front.png'
+Time: 00:01.98 (Saving: 00:00.92)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-135-09-front.png frame 196
+Saved: 'retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-135-09-side.png'
+Time: 00:02.33 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-cmu-attack-punch-135-09-side.png frame 196
+00:33:35 | INFO: Data are loaded, start creating Blender stuff
+00:33:36 | INFO: glTF import finished in 0.64s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-135-09-front.png'
+Time: 00:02.65 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-135-09-front.png frame 196
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-135-09-side.png'
+Time: 00:04.19 (Saving: 00:00.80)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-cmu-attack-punch-135-09-side.png frame 196
+00:33:51 | INFO: Data are loaded, start creating Blender stuff
+00:33:51 | INFO: glTF import finished in 0.84s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-135-09-front.png'
+Time: 00:04.13 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-135-09-front.png frame 196
+Saved: 'retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-135-09-side.png'
+Time: 00:04.62 (Saving: 00:01.00)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-cmu-attack-punch-135-09-side.png frame 196
+00:34:08 | INFO: Data are loaded, start creating Blender stuff
+00:34:08 | INFO: Blender create Mesh node boxBody
+00:34:08 | INFO: Blender create Mesh node sphere
+00:34:08 | INFO: Blender create Mesh node boxTorso
+00:34:08 | INFO: glTF import finished in 0.13s
+Saved: 'retargeted/previews/human-canonical22-attack-knee-cmu-attack-knee-143-24-front.png'
+Time: 00:02.21 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/human-canonical22-attack-knee-cmu-attack-knee-143-24-front.png frame 58
+Saved: 'retargeted/previews/human-canonical22-attack-knee-cmu-attack-knee-143-24-side.png'
+Time: 00:01.72 (Saving: 00:00.80)
+
+RENDERED retargeted/previews/human-canonical22-attack-knee-cmu-attack-knee-143-24-side.png frame 58
+00:34:12 | INFO: Data are loaded, start creating Blender stuff
+00:34:13 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/dorowani-v1-attack-knee-cmu-attack-knee-143-24-front.png'
+Time: 00:03.01 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/dorowani-v1-attack-knee-cmu-attack-knee-143-24-front.png frame 58
+Saved: 'retargeted/previews/dorowani-v1-attack-knee-cmu-attack-knee-143-24-side.png'
+Time: 00:06.10 (Saving: 00:02.75)
+
+RENDERED retargeted/previews/dorowani-v1-attack-knee-cmu-attack-knee-143-24-side.png frame 58
+00:34:29 | INFO: Data are loaded, start creating Blender stuff
+00:34:30 | INFO: glTF import finished in 0.20s
+Saved: 'retargeted/previews/gabu-v1-attack-knee-cmu-attack-knee-143-24-front.png'
+Time: 00:04.77 (Saving: 00:01.13)
+
+RENDERED retargeted/previews/gabu-v1-attack-knee-cmu-attack-knee-143-24-front.png frame 58
+Saved: 'retargeted/previews/gabu-v1-attack-knee-cmu-attack-knee-143-24-side.png'
+Time: 00:03.70 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/gabu-v1-attack-knee-cmu-attack-knee-143-24-side.png frame 58
+00:34:46 | INFO: Data are loaded, start creating Blender stuff
+00:34:46 | INFO: Blender create Mesh node boxBody
+00:34:46 | INFO: Blender create Mesh node sphere
+00:34:46 | INFO: Blender create Mesh node boxTorso
+00:34:46 | INFO: glTF import finished in 0.34s
+Saved: 'retargeted/previews/human-canonical22-dance-cmu-dance-lambada-front.png'
+Time: 00:03.22 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/human-canonical22-dance-cmu-dance-lambada-front.png frame 35
+00:34:50 | INFO: Data are loaded, start creating Blender stuff
+00:34:50 | INFO: Blender create Mesh node boxBody
+00:34:50 | INFO: Blender create Mesh node sphere
+00:34:50 | INFO: Blender create Mesh node boxTorso
+00:34:50 | INFO: glTF import finished in 0.52s
+Saved: 'retargeted/previews/human-canonical22-wave-cj-wave-13-26-front.png'
+Time: 00:02.67 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/human-canonical22-wave-cj-wave-13-26-front.png frame 270
+00:34:53 | INFO: Data are loaded, start creating Blender stuff
+00:34:53 | INFO: Blender create Mesh node boxBody
+00:34:53 | INFO: Blender create Mesh node sphere
+00:34:53 | INFO: Blender create Mesh node boxTorso
+00:34:54 | INFO: glTF import finished in 0.41s
+Saved: 'retargeted/previews/human-canonical22-reaction-anger-cj-reaction-anger-18-10-front.png'
+Time: 00:02.47 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-reaction-anger-cj-reaction-anger-18-10-front.png frame 304
+00:34:56 | INFO: Data are loaded, start creating Blender stuff
+00:34:56 | INFO: Blender create Mesh node boxBody
+00:34:56 | INFO: Blender create Mesh node sphere
+00:34:56 | INFO: Blender create Mesh node boxTorso
+00:34:57 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/human-canonical22-reaction-laugh-cj-reaction-laugh-13-14-front.png'
+Time: 00:03.57 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/human-canonical22-reaction-laugh-cj-reaction-laugh-13-14-front.png frame 233
+00:35:00 | INFO: Data are loaded, start creating Blender stuff
+00:35:00 | INFO: Blender create Mesh node boxBody
+00:35:00 | INFO: Blender create Mesh node sphere
+00:35:01 | INFO: Blender create Mesh node boxTorso
+00:35:01 | INFO: glTF import finished in 0.90s
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-05-front.png'
+Time: 00:03.32 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-05-front.png frame 116
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-05-side.png'
+Time: 00:02.63 (Saving: 00:00.71)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-05-side.png frame 116
+00:35:08 | INFO: Data are loaded, start creating Blender stuff
+00:35:09 | INFO: glTF import finished in 0.99s
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-05-front.png'
+Time: 00:01.96 (Saving: 00:00.31)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-05-front.png frame 116
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-05-side.png'
+Time: 00:02.79 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-05-side.png frame 116
+00:35:21 | INFO: Data are loaded, start creating Blender stuff
+00:35:22 | INFO: glTF import finished in 0.88s
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-05-front.png'
+Time: 00:03.99 (Saving: 00:00.83)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-05-front.png frame 116
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-05-side.png'
+Time: 00:02.89 (Saving: 00:00.32)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-05-side.png frame 116
+00:35:34 | INFO: Data are loaded, start creating Blender stuff
+00:35:34 | INFO: Blender create Mesh node boxBody
+00:35:34 | INFO: Blender create Mesh node sphere
+00:35:34 | INFO: Blender create Mesh node boxTorso
+00:35:34 | INFO: glTF import finished in 0.47s
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-09-front.png'
+Time: 00:01.84 (Saving: 00:00.30)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-09-front.png frame 392
+Saved: 'retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-09-side.png'
+Time: 00:01.68 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/human-canonical22-attack-front-kick-fbx-attack-front-kick-144-09-side.png frame 392
+00:35:38 | INFO: Data are loaded, start creating Blender stuff
+00:35:39 | INFO: glTF import finished in 0.77s
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-09-front.png'
+Time: 00:03.12 (Saving: 00:00.81)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-09-front.png frame 392
+Saved: 'retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-09-side.png'
+Time: 00:02.31 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/dorowani-v1-attack-front-kick-fbx-attack-front-kick-144-09-side.png frame 392
+00:35:50 | INFO: Data are loaded, start creating Blender stuff
+00:35:51 | INFO: glTF import finished in 0.61s
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-09-front.png'
+Time: 00:02.55 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-09-front.png frame 392
+Saved: 'retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-09-side.png'
+Time: 00:01.95 (Saving: 00:00.22)
+
+RENDERED retargeted/previews/gabu-v1-attack-front-kick-fbx-attack-front-kick-144-09-side.png frame 392
+00:36:00 | INFO: Data are loaded, start creating Blender stuff
+00:36:00 | INFO: Blender create Mesh node boxBody
+00:36:00 | INFO: Blender create Mesh node sphere
+00:36:00 | INFO: Blender create Mesh node boxTorso
+00:36:00 | INFO: glTF import finished in 0.65s
+Saved: 'retargeted/previews/human-canonical22-attack-spin-fbx-attack-spin-144-28-front.png'
+Time: 00:02.14 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/human-canonical22-attack-spin-fbx-attack-spin-144-28-front.png frame 72
+Saved: 'retargeted/previews/human-canonical22-attack-spin-fbx-attack-spin-144-28-side.png'
+Time: 00:01.94 (Saving: 00:00.40)
+
+RENDERED retargeted/previews/human-canonical22-attack-spin-fbx-attack-spin-144-28-side.png frame 72
+00:36:05 | INFO: Data are loaded, start creating Blender stuff
+00:36:05 | INFO: glTF import finished in 0.34s
+Saved: 'retargeted/previews/dorowani-v1-attack-spin-fbx-attack-spin-144-28-front.png'
+Time: 00:02.77 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/dorowani-v1-attack-spin-fbx-attack-spin-144-28-front.png frame 72
+Saved: 'retargeted/previews/dorowani-v1-attack-spin-fbx-attack-spin-144-28-side.png'
+Time: 00:03.32 (Saving: 00:00.95)
+
+RENDERED retargeted/previews/dorowani-v1-attack-spin-fbx-attack-spin-144-28-side.png frame 72
+00:36:18 | INFO: Data are loaded, start creating Blender stuff
+00:36:18 | INFO: glTF import finished in 0.37s
+Saved: 'retargeted/previews/gabu-v1-attack-spin-fbx-attack-spin-144-28-front.png'
+Time: 00:02.63 (Saving: 00:00.27)
+
+RENDERED retargeted/previews/gabu-v1-attack-spin-fbx-attack-spin-144-28-front.png frame 72
+Saved: 'retargeted/previews/gabu-v1-attack-spin-fbx-attack-spin-144-28-side.png'
+Time: 00:02.99 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/gabu-v1-attack-spin-fbx-attack-spin-144-28-side.png frame 72
+00:36:28 | INFO: Data are loaded, start creating Blender stuff
+00:36:28 | INFO: Blender create Mesh node boxBody
+00:36:28 | INFO: Blender create Mesh node sphere
+00:36:28 | INFO: Blender create Mesh node boxTorso
+00:36:28 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/human-canonical22-attack-spin-kick-fbx-attack-spin-kick-88-06-front.png'
+Time: 00:01.49 (Saving: 00:00.21)
+
+RENDERED retargeted/previews/human-canonical22-attack-spin-kick-fbx-attack-spin-kick-88-06-front.png frame 16
+Saved: 'retargeted/previews/human-canonical22-attack-spin-kick-fbx-attack-spin-kick-88-06-side.png'
+Time: 00:02.12 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/human-canonical22-attack-spin-kick-fbx-attack-spin-kick-88-06-side.png frame 16
+00:36:32 | INFO: Data are loaded, start creating Blender stuff
+00:36:32 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/dorowani-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-front.png'
+Time: 00:02.99 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/dorowani-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-front.png frame 16
+Saved: 'retargeted/previews/dorowani-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-side.png'
+Time: 00:04.02 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/dorowani-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-side.png frame 16
+00:36:44 | INFO: Data are loaded, start creating Blender stuff
+00:36:44 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/gabu-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-front.png'
+Time: 00:02.42 (Saving: 00:00.34)
+
+RENDERED retargeted/previews/gabu-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-front.png frame 16
+Saved: 'retargeted/previews/gabu-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-side.png'
+Time: 00:02.71 (Saving: 00:00.48)
+
+RENDERED retargeted/previews/gabu-v1-attack-spin-kick-fbx-attack-spin-kick-88-06-side.png frame 16
+00:36:54 | INFO: Data are loaded, start creating Blender stuff
+00:36:54 | INFO: Blender create Mesh node boxBody
+00:36:54 | INFO: Blender create Mesh node sphere
+00:36:54 | INFO: Blender create Mesh node boxTorso
+00:36:54 | INFO: glTF import finished in 0.17s
+Saved: 'retargeted/previews/human-canonical22-attack-jump-kick-fbx-attack-jump-kick-90-05-front.png'
+Time: 00:04.50 (Saving: 00:01.12)
+
+RENDERED retargeted/previews/human-canonical22-attack-jump-kick-fbx-attack-jump-kick-90-05-front.png frame 56
+Saved: 'retargeted/previews/human-canonical22-attack-jump-kick-fbx-attack-jump-kick-90-05-side.png'
+Time: 00:03.69 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/human-canonical22-attack-jump-kick-fbx-attack-jump-kick-90-05-side.png frame 56
+00:37:03 | INFO: Data are loaded, start creating Blender stuff
+00:37:03 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/dorowani-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-front.png'
+Time: 00:03.80 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/dorowani-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-front.png frame 56
+Saved: 'retargeted/previews/dorowani-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-side.png'
+Time: 00:03.76 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/dorowani-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-side.png frame 56
+00:37:18 | INFO: Data are loaded, start creating Blender stuff
+00:37:19 | INFO: glTF import finished in 0.35s
+Saved: 'retargeted/previews/gabu-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-front.png'
+Time: 00:03.60 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/gabu-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-front.png frame 56
+Saved: 'retargeted/previews/gabu-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-side.png'
+Time: 00:03.42 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/gabu-v1-attack-jump-kick-fbx-attack-jump-kick-90-05-side.png frame 56
+00:37:31 | INFO: Data are loaded, start creating Blender stuff
+00:37:31 | INFO: Blender create Mesh node boxBody
+00:37:31 | INFO: Blender create Mesh node sphere
+00:37:31 | INFO: Blender create Mesh node boxTorso
+00:37:32 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/human-canonical22-crouch-walk-quat-crouch-walk-front.png'
+Time: 00:02.33 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/human-canonical22-crouch-walk-quat-crouch-walk-front.png frame 24
+00:37:35 | INFO: Data are loaded, start creating Blender stuff
+00:37:35 | INFO: glTF import finished in 0.25s
+Saved: 'retargeted/previews/dorowani-v1-crouch-walk-quat-crouch-walk-front.png'
+Time: 00:03.13 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/dorowani-v1-crouch-walk-quat-crouch-walk-front.png frame 24
+Saved: 'retargeted/previews/dorowani-v1-crouch-walk-quat-crouch-walk-side.png'
+Time: 00:02.28 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/dorowani-v1-crouch-walk-quat-crouch-walk-side.png frame 24
+00:37:48 | INFO: Data are loaded, start creating Blender stuff
+00:37:48 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/gabu-v1-crouch-walk-quat-crouch-walk-front.png'
+Time: 00:03.58 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/gabu-v1-crouch-walk-quat-crouch-walk-front.png frame 24
+Saved: 'retargeted/previews/gabu-v1-crouch-walk-quat-crouch-walk-side.png'
+Time: 00:02.86 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/gabu-v1-crouch-walk-quat-crouch-walk-side.png frame 24
+00:37:58 | INFO: Data are loaded, start creating Blender stuff
+00:37:58 | INFO: Blender create Mesh node boxBody
+00:37:58 | INFO: Blender create Mesh node sphere
+00:37:58 | INFO: Blender create Mesh node boxTorso
+00:37:58 | INFO: glTF import finished in 0.17s
+Saved: 'retargeted/previews/human-canonical22-crouch-quat-crouch-front.png'
+Time: 00:01.77 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/human-canonical22-crouch-quat-crouch-front.png frame 35
+00:38:00 | INFO: Data are loaded, start creating Blender stuff
+00:38:00 | INFO: glTF import finished in 0.05s
+Saved: 'retargeted/previews/dorowani-v1-crouch-quat-crouch-front.png'
+Time: 00:02.34 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/dorowani-v1-crouch-quat-crouch-front.png frame 35
+Saved: 'retargeted/previews/dorowani-v1-crouch-quat-crouch-side.png'
+Time: 00:02.42 (Saving: 00:00.38)
+
+RENDERED retargeted/previews/dorowani-v1-crouch-quat-crouch-side.png frame 35
+00:38:09 | INFO: Data are loaded, start creating Blender stuff
+00:38:09 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/gabu-v1-crouch-quat-crouch-front.png'
+Time: 00:02.36 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/gabu-v1-crouch-quat-crouch-front.png frame 35
+Saved: 'retargeted/previews/gabu-v1-crouch-quat-crouch-side.png'
+Time: 00:03.15 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/gabu-v1-crouch-quat-crouch-side.png frame 35
+00:38:18 | INFO: Data are loaded, start creating Blender stuff
+00:38:18 | INFO: Blender create Mesh node boxBody
+00:38:18 | INFO: Blender create Mesh node sphere
+00:38:18 | INFO: Blender create Mesh node boxTorso
+00:38:19 | INFO: glTF import finished in 0.12s
+Saved: 'retargeted/previews/human-canonical22-dance-quat-dance-front.png'
+Time: 00:01.68 (Saving: 00:00.23)
+
+RENDERED retargeted/previews/human-canonical22-dance-quat-dance-front.png frame 12
+00:38:21 | INFO: Data are loaded, start creating Blender stuff
+00:38:21 | INFO: Blender create Mesh node boxBody
+00:38:21 | INFO: Blender create Mesh node sphere
+00:38:21 | INFO: Blender create Mesh node boxTorso
+00:38:21 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/human-canonical22-drive-quat-drive-front.png'
+Time: 00:02.24 (Saving: 00:00.42)
+
+RENDERED retargeted/previews/human-canonical22-drive-quat-drive-front.png frame 20
+00:38:23 | INFO: Data are loaded, start creating Blender stuff
+00:38:23 | INFO: Blender create Mesh node boxBody
+00:38:24 | INFO: Blender create Mesh node sphere
+00:38:24 | INFO: Blender create Mesh node boxTorso
+00:38:24 | INFO: glTF import finished in 0.26s
+Saved: 'retargeted/previews/human-canonical22-kneel-quat-kneel-front.png'
+Time: 00:03.74 (Saving: 00:01.04)
+
+RENDERED retargeted/previews/human-canonical22-kneel-quat-kneel-front.png frame 62
+00:38:28 | INFO: Data are loaded, start creating Blender stuff
+00:38:28 | INFO: Blender create Mesh node boxBody
+00:38:28 | INFO: Blender create Mesh node sphere
+00:38:28 | INFO: Blender create Mesh node boxTorso
+00:38:29 | INFO: glTF import finished in 0.32s
+Saved: 'retargeted/previews/human-canonical22-hit-quat-hit-head-front.png'
+Time: 00:04.07 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-hit-quat-hit-head-front.png frame 5
+00:38:33 | INFO: Data are loaded, start creating Blender stuff
+00:38:33 | INFO: glTF import finished in 0.04s
+Saved: 'retargeted/previews/dorowani-v1-hit-quat-hit-head-front.png'
+Time: 00:02.32 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/dorowani-v1-hit-quat-hit-head-front.png frame 5
+Saved: 'retargeted/previews/dorowani-v1-hit-quat-hit-head-side.png'
+Time: 00:02.84 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/dorowani-v1-hit-quat-hit-head-side.png frame 5
+RENDER DONE
+
+Blender quit
+CHUNK 60-110 exit 0
+RENDER 50 entries
+00:38:51 | INFO: Data are loaded, start creating Blender stuff
+00:38:51 | INFO: glTF import finished in 0.06s
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Saved: 'retargeted/previews/gabu-v1-hit-quat-hit-head-front.png'
+Time: 00:07.92 (Saving: 00:01.67)
+
+RENDERED retargeted/previews/gabu-v1-hit-quat-hit-head-front.png frame 5
+Saved: 'retargeted/previews/gabu-v1-hit-quat-hit-head-side.png'
+Time: 00:02.29 (Saving: 00:00.40)
+
+RENDERED retargeted/previews/gabu-v1-hit-quat-hit-head-side.png frame 5
+00:39:06 | INFO: Data are loaded, start creating Blender stuff
+00:39:06 | INFO: Blender create Mesh node boxBody
+00:39:06 | INFO: Blender create Mesh node sphere
+00:39:06 | INFO: Blender create Mesh node boxTorso
+00:39:06 | INFO: glTF import finished in 0.05s
+Saved: 'retargeted/previews/human-canonical22-idle-hold-quat-idle-hold-front.png'
+Time: 00:02.15 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/human-canonical22-idle-hold-quat-idle-hold-front.png frame 15
+00:39:08 | INFO: Data are loaded, start creating Blender stuff
+00:39:08 | INFO: Blender create Mesh node boxBody
+00:39:08 | INFO: Blender create Mesh node sphere
+00:39:08 | INFO: Blender create Mesh node boxTorso
+00:39:09 | INFO: glTF import finished in 0.16s
+Saved: 'retargeted/previews/human-canonical22-interact-quat-interact-front.png'
+Time: 00:01.69 (Saving: 00:00.42)
+
+RENDERED retargeted/previews/human-canonical22-interact-quat-interact-front.png frame 24
+00:39:11 | INFO: Data are loaded, start creating Blender stuff
+00:39:11 | INFO: Blender create Mesh node boxBody
+00:39:11 | INFO: Blender create Mesh node sphere
+00:39:11 | INFO: Blender create Mesh node boxTorso
+00:39:11 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/human-canonical22-jog-quat-jog-front.png'
+Time: 00:01.86 (Saving: 00:00.45)
+
+RENDERED retargeted/previews/human-canonical22-jog-quat-jog-front.png frame 11
+00:39:13 | INFO: Data are loaded, start creating Blender stuff
+00:39:13 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/dorowani-v1-jog-quat-jog-front.png'
+Time: 00:02.52 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/dorowani-v1-jog-quat-jog-front.png frame 11
+Saved: 'retargeted/previews/dorowani-v1-jog-quat-jog-side.png'
+Time: 00:04.11 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/dorowani-v1-jog-quat-jog-side.png frame 11
+00:39:24 | INFO: Data are loaded, start creating Blender stuff
+00:39:24 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/gabu-v1-jog-quat-jog-front.png'
+Time: 00:02.08 (Saving: 00:00.20)
+
+RENDERED retargeted/previews/gabu-v1-jog-quat-jog-front.png frame 11
+Saved: 'retargeted/previews/gabu-v1-jog-quat-jog-side.png'
+Time: 00:02.08 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/gabu-v1-jog-quat-jog-side.png frame 11
+00:39:31 | INFO: Data are loaded, start creating Blender stuff
+00:39:31 | INFO: Blender create Mesh node boxBody
+00:39:31 | INFO: Blender create Mesh node sphere
+00:39:31 | INFO: Blender create Mesh node boxTorso
+00:39:31 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/human-canonical22-jump-land-quat-jump-land-front.png'
+Time: 00:02.40 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/human-canonical22-jump-land-quat-jump-land-front.png frame 15
+00:39:34 | INFO: Data are loaded, start creating Blender stuff
+00:39:34 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/dorowani-v1-jump-land-quat-jump-land-front.png'
+Time: 00:03.15 (Saving: 00:00.79)
+
+RENDERED retargeted/previews/dorowani-v1-jump-land-quat-jump-land-front.png frame 15
+Saved: 'retargeted/previews/dorowani-v1-jump-land-quat-jump-land-side.png'
+Time: 00:02.48 (Saving: 00:00.42)
+
+RENDERED retargeted/previews/dorowani-v1-jump-land-quat-jump-land-side.png frame 15
+00:39:44 | INFO: Data are loaded, start creating Blender stuff
+00:39:44 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/gabu-v1-jump-land-quat-jump-land-front.png'
+Time: 00:02.90 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/gabu-v1-jump-land-quat-jump-land-front.png frame 15
+Saved: 'retargeted/previews/gabu-v1-jump-land-quat-jump-land-side.png'
+Time: 00:02.50 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/gabu-v1-jump-land-quat-jump-land-side.png frame 15
+00:39:56 | INFO: Data are loaded, start creating Blender stuff
+00:39:56 | INFO: Blender create Mesh node boxBody
+00:39:56 | INFO: Blender create Mesh node sphere
+00:39:56 | INFO: Blender create Mesh node boxTorso
+00:39:56 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/human-canonical22-jump-quat-jump-front.png'
+Time: 00:01.83 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/human-canonical22-jump-quat-jump-front.png frame 30
+00:39:58 | INFO: Data are loaded, start creating Blender stuff
+00:39:58 | INFO: glTF import finished in 0.12s
+Saved: 'retargeted/previews/dorowani-v1-jump-quat-jump-front.png'
+Time: 00:02.64 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/dorowani-v1-jump-quat-jump-front.png frame 30
+Saved: 'retargeted/previews/dorowani-v1-jump-quat-jump-side.png'
+Time: 00:02.68 (Saving: 00:00.66)
+
+RENDERED retargeted/previews/dorowani-v1-jump-quat-jump-side.png frame 30
+00:40:09 | INFO: Data are loaded, start creating Blender stuff
+00:40:09 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/gabu-v1-jump-quat-jump-front.png'
+Time: 00:03.02 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/gabu-v1-jump-quat-jump-front.png frame 30
+Saved: 'retargeted/previews/gabu-v1-jump-quat-jump-side.png'
+Time: 00:03.70 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/gabu-v1-jump-quat-jump-side.png frame 30
+00:40:24 | INFO: Data are loaded, start creating Blender stuff
+00:40:24 | INFO: Blender create Mesh node boxBody
+00:40:24 | INFO: Blender create Mesh node sphere
+00:40:24 | INFO: Blender create Mesh node boxTorso
+00:40:25 | INFO: glTF import finished in 0.21s
+Saved: 'retargeted/previews/human-canonical22-jump-start-quat-jump-start-front.png'
+Time: 00:03.49 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/human-canonical22-jump-start-quat-jump-start-front.png frame 16
+00:40:28 | INFO: Data are loaded, start creating Blender stuff
+00:40:28 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/dorowani-v1-jump-start-quat-jump-start-front.png'
+Time: 00:03.42 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/dorowani-v1-jump-start-quat-jump-start-front.png frame 16
+Saved: 'retargeted/previews/dorowani-v1-jump-start-quat-jump-start-side.png'
+Time: 00:02.92 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/dorowani-v1-jump-start-quat-jump-start-side.png frame 16
+00:40:43 | INFO: Data are loaded, start creating Blender stuff
+00:40:43 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/gabu-v1-jump-start-quat-jump-start-front.png'
+Time: 00:03.36 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/gabu-v1-jump-start-quat-jump-start-front.png frame 16
+Saved: 'retargeted/previews/gabu-v1-jump-start-quat-jump-start-side.png'
+Time: 00:03.06 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/gabu-v1-jump-start-quat-jump-start-side.png frame 16
+00:40:55 | INFO: Data are loaded, start creating Blender stuff
+00:40:55 | INFO: Blender create Mesh node boxBody
+00:40:55 | INFO: Blender create Mesh node sphere
+00:40:55 | INFO: Blender create Mesh node boxTorso
+00:40:55 | INFO: glTF import finished in 0.27s
+Saved: 'retargeted/previews/human-canonical22-pickup-quat-pickup-front.png'
+Time: 00:03.04 (Saving: 00:00.69)
+
+RENDERED retargeted/previews/human-canonical22-pickup-quat-pickup-front.png frame 10
+00:40:58 | INFO: Data are loaded, start creating Blender stuff
+00:40:58 | INFO: Blender create Mesh node boxBody
+00:40:58 | INFO: Blender create Mesh node sphere
+00:40:58 | INFO: Blender create Mesh node boxTorso
+00:40:58 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-down-front.png'
+Time: 00:02.73 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-down-front.png frame 4
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-down-side.png'
+Time: 00:02.30 (Saving: 00:00.27)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-down-side.png frame 4
+00:41:04 | INFO: Data are loaded, start creating Blender stuff
+00:41:04 | INFO: Blender create Mesh node boxBody
+00:41:04 | INFO: Blender create Mesh node sphere
+00:41:04 | INFO: Blender create Mesh node boxTorso
+00:41:04 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-neutral-front.png'
+Time: 00:02.45 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-neutral-front.png frame 4
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-neutral-side.png'
+Time: 00:02.40 (Saving: 00:00.38)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-neutral-side.png frame 4
+00:41:09 | INFO: Data are loaded, start creating Blender stuff
+00:41:09 | INFO: Blender create Mesh node boxBody
+00:41:09 | INFO: Blender create Mesh node sphere
+00:41:09 | INFO: Blender create Mesh node boxTorso
+00:41:09 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-up-front.png'
+Time: 00:01.65 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-up-front.png frame 4
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-up-side.png'
+Time: 00:02.54 (Saving: 00:00.95)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-aim-quat-attack-pistol-aim-up-side.png frame 4
+00:41:13 | INFO: Data are loaded, start creating Blender stuff
+00:41:13 | INFO: Blender create Mesh node boxBody
+00:41:13 | INFO: Blender create Mesh node sphere
+00:41:13 | INFO: Blender create Mesh node boxTorso
+00:41:13 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-idle-quat-attack-pistol-idle-front.png'
+Time: 00:03.10 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-idle-quat-attack-pistol-idle-front.png frame 20
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-idle-quat-attack-pistol-idle-side.png'
+Time: 00:03.44 (Saving: 00:00.87)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-idle-quat-attack-pistol-idle-side.png frame 20
+00:41:20 | INFO: Data are loaded, start creating Blender stuff
+00:41:20 | INFO: Blender create Mesh node boxBody
+00:41:20 | INFO: Blender create Mesh node sphere
+00:41:20 | INFO: Blender create Mesh node boxTorso
+00:41:20 | INFO: glTF import finished in 0.06s
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-reload-quat-attack-pistol-reload-front.png'
+Time: 00:01.57 (Saving: 00:00.27)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-reload-quat-attack-pistol-reload-front.png frame 20
+Saved: 'retargeted/previews/human-canonical22-attack-pistol-reload-quat-attack-pistol-reload-side.png'
+Time: 00:01.90 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/human-canonical22-attack-pistol-reload-quat-attack-pistol-reload-side.png frame 20
+00:41:24 | INFO: Data are loaded, start creating Blender stuff
+00:41:24 | INFO: Blender create Mesh node boxBody
+00:41:24 | INFO: Blender create Mesh node sphere
+00:41:24 | INFO: Blender create Mesh node boxTorso
+00:41:24 | INFO: glTF import finished in 0.17s
+Saved: 'retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-cross-front.png'
+Time: 00:02.18 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-cross-front.png frame 12
+Saved: 'retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-cross-side.png'
+Time: 00:02.06 (Saving: 00:00.37)
+
+RENDERED retargeted/previews/human-canonical22-attack-punch-quat-attack-punch-cross-side.png frame 12
+00:41:28 | INFO: Data are loaded, start creating Blender stuff
+00:41:29 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-cross-front.png'
+Time: 00:02.70 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-cross-front.png frame 12
+Saved: 'retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-cross-side.png'
+Time: 00:04.20 (Saving: 00:00.99)
+
+RENDERED retargeted/previews/dorowani-v1-attack-punch-quat-attack-punch-cross-side.png frame 12
+00:41:41 | INFO: Data are loaded, start creating Blender stuff
+00:41:41 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-cross-front.png'
+Time: 00:02.97 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-cross-front.png frame 12
+Saved: 'retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-cross-side.png'
+Time: 00:03.64 (Saving: 00:01.61)
+
+RENDERED retargeted/previews/gabu-v1-attack-punch-quat-attack-punch-cross-side.png frame 12
+00:41:53 | INFO: Data are loaded, start creating Blender stuff
+00:41:53 | INFO: Blender create Mesh node boxBody
+00:41:53 | INFO: Blender create Mesh node sphere
+00:41:53 | INFO: Blender create Mesh node boxTorso
+00:41:53 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/human-canonical22-guard-quat-guard-enter-front.png'
+Time: 00:02.75 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/human-canonical22-guard-quat-guard-enter-front.png frame 10
+Saved: 'retargeted/previews/human-canonical22-guard-quat-guard-enter-side.png'
+Time: 00:02.45 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/human-canonical22-guard-quat-guard-enter-side.png frame 10
+00:41:58 | INFO: Data are loaded, start creating Blender stuff
+00:41:58 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/dorowani-v1-guard-quat-guard-enter-front.png'
+Time: 00:03.62 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/dorowani-v1-guard-quat-guard-enter-front.png frame 10
+Saved: 'retargeted/previews/dorowani-v1-guard-quat-guard-enter-side.png'
+Time: 00:02.46 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/dorowani-v1-guard-quat-guard-enter-side.png frame 10
+00:42:12 | INFO: Data are loaded, start creating Blender stuff
+00:42:12 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/gabu-v1-guard-quat-guard-enter-front.png'
+Time: 00:02.75 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/gabu-v1-guard-quat-guard-enter-front.png frame 10
+Saved: 'retargeted/previews/gabu-v1-guard-quat-guard-enter-side.png'
+Time: 00:03.26 (Saving: 00:00.35)
+
+RENDERED retargeted/previews/gabu-v1-guard-quat-guard-enter-side.png frame 10
+00:42:24 | INFO: Data are loaded, start creating Blender stuff
+00:42:24 | INFO: Blender create Mesh node boxBody
+00:42:24 | INFO: Blender create Mesh node sphere
+00:42:24 | INFO: Blender create Mesh node boxTorso
+00:42:24 | INFO: glTF import finished in 0.20s
+Saved: 'retargeted/previews/human-canonical22-push-quat-push-front.png'
+Time: 00:01.93 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/human-canonical22-push-quat-push-front.png frame 32
+00:42:26 | INFO: Data are loaded, start creating Blender stuff
+00:42:26 | INFO: Blender create Mesh node boxBody
+00:42:26 | INFO: Blender create Mesh node sphere
+00:42:26 | INFO: Blender create Mesh node boxTorso
+00:42:26 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/human-canonical22-roll-quat-roll-front.png'
+Time: 00:02.45 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/human-canonical22-roll-quat-roll-front.png frame 18
+00:42:29 | INFO: Data are loaded, start creating Blender stuff
+00:42:29 | INFO: glTF import finished in 0.12s
+Saved: 'retargeted/previews/dorowani-v1-roll-quat-roll-front.png'
+Time: 00:04.12 (Saving: 00:01.57)
+
+RENDERED retargeted/previews/dorowani-v1-roll-quat-roll-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-roll-quat-roll-side.png'
+Time: 00:03.87 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/dorowani-v1-roll-quat-roll-side.png frame 18
+00:42:42 | INFO: Data are loaded, start creating Blender stuff
+00:42:42 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/gabu-v1-roll-quat-roll-front.png'
+Time: 00:02.89 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/gabu-v1-roll-quat-roll-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-roll-quat-roll-side.png'
+Time: 00:02.45 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/gabu-v1-roll-quat-roll-side.png frame 18
+00:42:53 | INFO: Data are loaded, start creating Blender stuff
+00:42:53 | INFO: Blender create Mesh node boxBody
+00:42:53 | INFO: Blender create Mesh node sphere
+00:42:53 | INFO: Blender create Mesh node boxTorso
+00:42:53 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/human-canonical22-roll-quat-roll-rm-front.png'
+Time: 00:02.26 (Saving: 00:00.45)
+
+RENDERED retargeted/previews/human-canonical22-roll-quat-roll-rm-front.png frame 18
+00:42:56 | INFO: Data are loaded, start creating Blender stuff
+00:42:56 | INFO: Blender create Mesh node boxBody
+00:42:56 | INFO: Blender create Mesh node sphere
+00:42:56 | INFO: Blender create Mesh node boxTorso
+00:42:56 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/human-canonical22-roll-quat-roll-rm-rm-front.png'
+Time: 00:02.72 (Saving: 00:00.38)
+
+RENDERED retargeted/previews/human-canonical22-roll-quat-roll-rm-rm-front.png frame 18
+00:42:59 | INFO: Data are loaded, start creating Blender stuff
+00:42:59 | INFO: glTF import finished in 0.35s
+Saved: 'retargeted/previews/dorowani-v1-roll-quat-roll-rm-front.png'
+Time: 00:03.00 (Saving: 00:00.67)
+
+RENDERED retargeted/previews/dorowani-v1-roll-quat-roll-rm-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-roll-quat-roll-rm-side.png'
+Time: 00:02.29 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/dorowani-v1-roll-quat-roll-rm-side.png frame 18
+00:43:10 | INFO: Data are loaded, start creating Blender stuff
+00:43:10 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/dorowani-v1-roll-quat-roll-rm-rm-front.png'
+Time: 00:03.05 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/dorowani-v1-roll-quat-roll-rm-rm-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-roll-quat-roll-rm-rm-side.png'
+Time: 00:03.75 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/dorowani-v1-roll-quat-roll-rm-rm-side.png frame 18
+00:43:24 | INFO: Data are loaded, start creating Blender stuff
+00:43:24 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/gabu-v1-roll-quat-roll-rm-front.png'
+Time: 00:03.14 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/gabu-v1-roll-quat-roll-rm-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-roll-quat-roll-rm-side.png'
+Time: 00:02.50 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/gabu-v1-roll-quat-roll-rm-side.png frame 18
+00:43:34 | INFO: Data are loaded, start creating Blender stuff
+00:43:34 | INFO: glTF import finished in 0.13s
+Saved: 'retargeted/previews/gabu-v1-roll-quat-roll-rm-rm-front.png'
+Time: 00:03.12 (Saving: 00:00.64)
+
+RENDERED retargeted/previews/gabu-v1-roll-quat-roll-rm-rm-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-roll-quat-roll-rm-rm-side.png'
+Time: 00:03.30 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/gabu-v1-roll-quat-roll-rm-rm-side.png frame 18
+00:43:45 | INFO: Data are loaded, start creating Blender stuff
+00:43:45 | INFO: Blender create Mesh node boxBody
+00:43:45 | INFO: Blender create Mesh node sphere
+00:43:45 | INFO: Blender create Mesh node boxTorso
+00:43:45 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/human-canonical22-sit-enter-quat-sit-enter-front.png'
+Time: 00:03.04 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/human-canonical22-sit-enter-quat-sit-enter-front.png frame 16
+00:43:48 | INFO: Data are loaded, start creating Blender stuff
+00:43:48 | INFO: Blender create Mesh node boxBody
+00:43:48 | INFO: Blender create Mesh node sphere
+00:43:48 | INFO: Blender create Mesh node boxTorso
+00:43:49 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/human-canonical22-sit-exit-quat-sit-exit-front.png'
+Time: 00:02.23 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/human-canonical22-sit-exit-quat-sit-exit-front.png frame 12
+00:43:51 | INFO: Data are loaded, start creating Blender stuff
+00:43:51 | INFO: Blender create Mesh node boxBody
+00:43:51 | INFO: Blender create Mesh node sphere
+00:43:51 | INFO: Blender create Mesh node boxTorso
+00:43:51 | INFO: glTF import finished in 0.20s
+Saved: 'retargeted/previews/human-canonical22-talk-quat-talk-seated-front.png'
+Time: 00:02.32 (Saving: 00:00.39)
+
+RENDERED retargeted/previews/human-canonical22-talk-quat-talk-seated-front.png frame 35
+00:43:54 | INFO: Data are loaded, start creating Blender stuff
+00:43:54 | INFO: Blender create Mesh node boxBody
+00:43:54 | INFO: Blender create Mesh node sphere
+00:43:54 | INFO: Blender create Mesh node boxTorso
+00:43:54 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/human-canonical22-attack-spell-enter-quat-attack-spell-enter-front.png'
+Time: 00:02.26 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-enter-quat-attack-spell-enter-front.png frame 6
+Saved: 'retargeted/previews/human-canonical22-attack-spell-enter-quat-attack-spell-enter-side.png'
+Time: 00:03.22 (Saving: 00:00.85)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-enter-quat-attack-spell-enter-side.png frame 6
+00:44:00 | INFO: Data are loaded, start creating Blender stuff
+00:44:00 | INFO: Blender create Mesh node boxBody
+00:44:00 | INFO: Blender create Mesh node sphere
+00:44:00 | INFO: Blender create Mesh node boxTorso
+00:44:00 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/human-canonical22-attack-spell-exit-quat-attack-spell-exit-front.png'
+Time: 00:04.18 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-exit-quat-attack-spell-exit-front.png frame 5
+Saved: 'retargeted/previews/human-canonical22-attack-spell-exit-quat-attack-spell-exit-side.png'
+Time: 00:03.26 (Saving: 00:01.13)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-exit-quat-attack-spell-exit-side.png frame 5
+00:44:08 | INFO: Data are loaded, start creating Blender stuff
+00:44:08 | INFO: Blender create Mesh node boxBody
+00:44:08 | INFO: Blender create Mesh node sphere
+00:44:08 | INFO: Blender create Mesh node boxTorso
+00:44:09 | INFO: glTF import finished in 0.38s
+Saved: 'retargeted/previews/human-canonical22-attack-spell-idle-quat-attack-spell-idle-front.png'
+Time: 00:03.57 (Saving: 00:01.41)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-idle-quat-attack-spell-idle-front.png frame 25
+Saved: 'retargeted/previews/human-canonical22-attack-spell-idle-quat-attack-spell-idle-side.png'
+Time: 00:02.09 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-idle-quat-attack-spell-idle-side.png frame 25
+00:44:15 | INFO: Data are loaded, start creating Blender stuff
+00:44:15 | INFO: Blender create Mesh node boxBody
+00:44:15 | INFO: Blender create Mesh node sphere
+00:44:15 | INFO: Blender create Mesh node boxTorso
+00:44:15 | INFO: glTF import finished in 0.30s
+Saved: 'retargeted/previews/human-canonical22-attack-spell-shoot-quat-attack-spell-shoot-front.png'
+Time: 00:01.93 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-shoot-quat-attack-spell-shoot-front.png frame 6
+Saved: 'retargeted/previews/human-canonical22-attack-spell-shoot-quat-attack-spell-shoot-side.png'
+Time: 00:01.85 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/human-canonical22-attack-spell-shoot-quat-attack-spell-shoot-side.png frame 6
+00:44:19 | INFO: Data are loaded, start creating Blender stuff
+00:44:19 | INFO: Blender create Mesh node boxBody
+00:44:19 | INFO: Blender create Mesh node sphere
+00:44:19 | INFO: Blender create Mesh node boxTorso
+00:44:19 | INFO: glTF import finished in 0.20s
+Saved: 'retargeted/previews/human-canonical22-swim-quat-swim-front.png'
+Time: 00:01.74 (Saving: 00:00.38)
+
+RENDERED retargeted/previews/human-canonical22-swim-quat-swim-front.png frame 16
+00:44:21 | INFO: Data are loaded, start creating Blender stuff
+00:44:21 | INFO: Blender create Mesh node boxBody
+00:44:21 | INFO: Blender create Mesh node sphere
+00:44:21 | INFO: Blender create Mesh node boxTorso
+00:44:21 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/human-canonical22-swim-idle-quat-swim-idle-front.png'
+Time: 00:02.27 (Saving: 00:00.58)
+
+RENDERED retargeted/previews/human-canonical22-swim-idle-quat-swim-idle-front.png frame 40
+00:44:24 | INFO: Data are loaded, start creating Blender stuff
+00:44:24 | INFO: Blender create Mesh node boxBody
+00:44:24 | INFO: Blender create Mesh node sphere
+00:44:24 | INFO: Blender create Mesh node boxTorso
+00:44:24 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-front.png'
+Time: 00:01.69 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-front.png frame 18
+Saved: 'retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-side.png'
+Time: 00:02.57 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-side.png frame 18
+00:44:29 | INFO: Data are loaded, start creating Blender stuff
+00:44:29 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-front.png'
+Time: 00:03.13 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-side.png'
+Time: 00:04.49 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-side.png frame 18
+00:44:44 | INFO: Data are loaded, start creating Blender stuff
+00:44:44 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-front.png'
+Time: 00:04.01 (Saving: 00:00.96)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-side.png'
+Time: 00:03.56 (Saving: 00:00.89)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-side.png frame 18
+00:44:58 | INFO: Data are loaded, start creating Blender stuff
+00:44:58 | INFO: Blender create Mesh node boxBody
+00:44:58 | INFO: Blender create Mesh node sphere
+00:44:58 | INFO: Blender create Mesh node boxTorso
+00:44:58 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-front.png'
+Time: 00:02.14 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-front.png frame 18
+Saved: 'retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-side.png'
+Time: 00:03.27 (Saving: 00:00.74)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-side.png frame 18
+RENDER DONE
+
+Blender quit
+CHUNK 110-160 exit 0
+RENDER 50 entries
+00:45:21 | INFO: Data are loaded, start creating Blender stuff
+00:45:21 | INFO: Blender create Mesh node boxBody
+00:45:21 | INFO: Blender create Mesh node sphere
+00:45:21 | INFO: Blender create Mesh node boxTorso
+00:45:21 | INFO: glTF import finished in 0.21s
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Saved: 'retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-rm-front.png'
+Time: 00:12.26 (Saving: 00:02.17)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-rm-front.png frame 18
+Saved: 'retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-rm-side.png'
+Time: 00:03.10 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-quat-attack-sword-rm-rm-side.png frame 18
+00:45:37 | INFO: Data are loaded, start creating Blender stuff
+00:45:37 | INFO: glTF import finished in 0.19s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-front.png'
+Time: 00:05.07 (Saving: 00:00.97)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-side.png'
+Time: 00:04.19 (Saving: 00:01.01)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-side.png frame 18
+00:45:55 | INFO: Data are loaded, start creating Blender stuff
+00:45:55 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-rm-front.png'
+Time: 00:03.82 (Saving: 00:00.79)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-rm-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-rm-side.png'
+Time: 00:02.92 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-quat-attack-sword-rm-rm-side.png frame 18
+00:46:09 | INFO: Data are loaded, start creating Blender stuff
+00:46:09 | INFO: glTF import finished in 0.06s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-front.png'
+Time: 00:03.05 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-side.png'
+Time: 00:03.17 (Saving: 00:00.21)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-side.png frame 18
+00:46:20 | INFO: Data are loaded, start creating Blender stuff
+00:46:20 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-rm-front.png'
+Time: 00:04.08 (Saving: 00:00.48)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-rm-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-rm-side.png'
+Time: 00:03.49 (Saving: 00:00.89)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-quat-attack-sword-rm-rm-side.png frame 18
+00:46:33 | INFO: Data are loaded, start creating Blender stuff
+00:46:33 | INFO: Blender create Mesh node boxBody
+00:46:33 | INFO: Blender create Mesh node sphere
+00:46:33 | INFO: Blender create Mesh node boxTorso
+00:46:33 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-idle-quat-attack-sword-idle-front.png'
+Time: 00:02.07 (Saving: 00:00.37)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-idle-quat-attack-sword-idle-front.png frame 20
+Saved: 'retargeted/previews/human-canonical22-attack-sword-idle-quat-attack-sword-idle-side.png'
+Time: 00:02.76 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-idle-quat-attack-sword-idle-side.png frame 20
+00:46:38 | INFO: Data are loaded, start creating Blender stuff
+00:46:38 | INFO: Blender create Mesh node boxBody
+00:46:38 | INFO: Blender create Mesh node sphere
+00:46:38 | INFO: Blender create Mesh node boxTorso
+00:46:38 | INFO: glTF import finished in 0.20s
+Saved: 'retargeted/previews/human-canonical22-walk-formal-quat-walk-formal-front.png'
+Time: 00:02.54 (Saving: 00:00.74)
+
+RENDERED retargeted/previews/human-canonical22-walk-formal-quat-walk-formal-front.png frame 16
+00:46:41 | INFO: Data are loaded, start creating Blender stuff
+00:46:41 | INFO: Blender create Mesh node boxBody
+00:46:41 | INFO: Blender create Mesh node sphere
+00:46:41 | INFO: Blender create Mesh node boxTorso
+00:46:42 | INFO: glTF import finished in 0.32s
+Saved: 'retargeted/previews/human-canonical22-interact-chest-ual2-chest-open-front.png'
+Time: 00:03.10 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/human-canonical22-interact-chest-ual2-chest-open-front.png frame 17
+00:46:45 | INFO: Data are loaded, start creating Blender stuff
+00:46:45 | INFO: Blender create Mesh node boxBody
+00:46:45 | INFO: Blender create Mesh node sphere
+00:46:45 | INFO: Blender create Mesh node boxTorso
+00:46:45 | INFO: glTF import finished in 0.25s
+Saved: 'retargeted/previews/human-canonical22-climb-ual2-climb-front.png'
+Time: 00:04.54 (Saving: 00:01.09)
+
+RENDERED retargeted/previews/human-canonical22-climb-ual2-climb-front.png frame 8
+00:46:50 | INFO: Data are loaded, start creating Blender stuff
+00:46:50 | INFO: Blender create Mesh node boxBody
+00:46:50 | INFO: Blender create Mesh node sphere
+00:46:50 | INFO: Blender create Mesh node boxTorso
+00:46:50 | INFO: glTF import finished in 0.21s
+Saved: 'retargeted/previews/human-canonical22-consume-ual2-consume-front.png'
+Time: 00:02.73 (Saving: 00:00.22)
+
+RENDERED retargeted/previews/human-canonical22-consume-ual2-consume-front.png frame 16
+00:46:53 | INFO: Data are loaded, start creating Blender stuff
+00:46:53 | INFO: Blender create Mesh node boxBody
+00:46:53 | INFO: Blender create Mesh node sphere
+00:46:53 | INFO: Blender create Mesh node boxTorso
+00:46:54 | INFO: glTF import finished in 0.19s
+Saved: 'retargeted/previews/human-canonical22-farm-harvest-ual2-farm-harvest-front.png'
+Time: 00:02.52 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/human-canonical22-farm-harvest-ual2-farm-harvest-front.png frame 30
+00:46:56 | INFO: Data are loaded, start creating Blender stuff
+00:46:56 | INFO: Blender create Mesh node boxBody
+00:46:56 | INFO: Blender create Mesh node sphere
+00:46:56 | INFO: Blender create Mesh node boxTorso
+00:46:56 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/human-canonical22-farm-plant-ual2-farm-plant-front.png'
+Time: 00:03.10 (Saving: 00:00.81)
+
+RENDERED retargeted/previews/human-canonical22-farm-plant-ual2-farm-plant-front.png frame 34
+00:47:00 | INFO: Data are loaded, start creating Blender stuff
+00:47:00 | INFO: Blender create Mesh node boxBody
+00:47:00 | INFO: Blender create Mesh node sphere
+00:47:00 | INFO: Blender create Mesh node boxTorso
+00:47:00 | INFO: glTF import finished in 0.28s
+Saved: 'retargeted/previews/human-canonical22-farm-water-ual2-farm-water-front.png'
+Time: 00:03.49 (Saving: 00:00.55)
+
+RENDERED retargeted/previews/human-canonical22-farm-water-ual2-farm-water-front.png frame 46
+00:47:04 | INFO: Data are loaded, start creating Blender stuff
+00:47:04 | INFO: Blender create Mesh node boxBody
+00:47:04 | INFO: Blender create Mesh node sphere
+00:47:04 | INFO: Blender create Mesh node boxTorso
+00:47:04 | INFO: glTF import finished in 0.20s
+Saved: 'retargeted/previews/human-canonical22-hit-knockback-ual2-hit-knockback-front.png'
+Time: 00:02.61 (Saving: 00:00.71)
+
+RENDERED retargeted/previews/human-canonical22-hit-knockback-ual2-hit-knockback-front.png frame 10
+00:47:07 | INFO: Data are loaded, start creating Blender stuff
+00:47:08 | INFO: glTF import finished in 0.41s
+Saved: 'retargeted/previews/dorowani-v1-hit-knockback-ual2-hit-knockback-front.png'
+Time: 00:03.38 (Saving: 00:00.82)
+
+RENDERED retargeted/previews/dorowani-v1-hit-knockback-ual2-hit-knockback-front.png frame 10
+Saved: 'retargeted/previews/dorowani-v1-hit-knockback-ual2-hit-knockback-side.png'
+Time: 00:03.10 (Saving: 00:00.74)
+
+RENDERED retargeted/previews/dorowani-v1-hit-knockback-ual2-hit-knockback-side.png frame 10
+00:47:26 | INFO: Data are loaded, start creating Blender stuff
+00:47:26 | INFO: glTF import finished in 0.05s
+Saved: 'retargeted/previews/gabu-v1-hit-knockback-ual2-hit-knockback-front.png'
+Time: 00:02.99 (Saving: 00:00.35)
+
+RENDERED retargeted/previews/gabu-v1-hit-knockback-ual2-hit-knockback-front.png frame 10
+Saved: 'retargeted/previews/gabu-v1-hit-knockback-ual2-hit-knockback-side.png'
+Time: 00:03.43 (Saving: 00:00.55)
+
+RENDERED retargeted/previews/gabu-v1-hit-knockback-ual2-hit-knockback-side.png frame 10
+00:47:39 | INFO: Data are loaded, start creating Blender stuff
+00:47:39 | INFO: Blender create Mesh node boxBody
+00:47:39 | INFO: Blender create Mesh node sphere
+00:47:39 | INFO: Blender create Mesh node boxTorso
+00:47:39 | INFO: glTF import finished in 0.26s
+Saved: 'retargeted/previews/human-canonical22-idle-foldarms-ual2-idle-foldarms-front.png'
+Time: 00:04.20 (Saving: 00:01.11)
+
+RENDERED retargeted/previews/human-canonical22-idle-foldarms-ual2-idle-foldarms-front.png frame 30
+00:47:44 | INFO: Data are loaded, start creating Blender stuff
+00:47:44 | INFO: Blender create Mesh node boxBody
+00:47:44 | INFO: Blender create Mesh node sphere
+00:47:44 | INFO: Blender create Mesh node boxTorso
+00:47:44 | INFO: glTF import finished in 0.42s
+Saved: 'retargeted/previews/human-canonical22-idle-lantern-ual2-idle-lantern-front.png'
+Time: 00:03.70 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-idle-lantern-ual2-idle-lantern-front.png frame 30
+00:47:48 | INFO: Data are loaded, start creating Blender stuff
+00:47:48 | INFO: Blender create Mesh node boxBody
+00:47:48 | INFO: Blender create Mesh node sphere
+00:47:48 | INFO: Blender create Mesh node boxTorso
+00:47:49 | INFO: glTF import finished in 0.37s
+Saved: 'retargeted/previews/human-canonical22-call-ual2-call-front.png'
+Time: 00:03.01 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/human-canonical22-call-ual2-call-front.png frame 30
+00:47:52 | INFO: Data are loaded, start creating Blender stuff
+00:47:52 | INFO: Blender create Mesh node boxBody
+00:47:52 | INFO: Blender create Mesh node sphere
+00:47:52 | INFO: Blender create Mesh node boxTorso
+00:47:53 | INFO: glTF import finished in 0.25s
+Saved: 'retargeted/previews/human-canonical22-idle-lean-ual2-idle-lean-front.png'
+Time: 00:02.63 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/human-canonical22-idle-lean-ual2-idle-lean-front.png frame 30
+00:47:55 | INFO: Data are loaded, start creating Blender stuff
+00:47:55 | INFO: Blender create Mesh node boxBody
+00:47:55 | INFO: Blender create Mesh node sphere
+00:47:55 | INFO: Blender create Mesh node boxTorso
+00:47:56 | INFO: glTF import finished in 0.32s
+Saved: 'retargeted/previews/human-canonical22-shield-break-ual2-shield-break-front.png'
+Time: 00:02.76 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/human-canonical22-shield-break-ual2-shield-break-front.png frame 13
+Saved: 'retargeted/previews/human-canonical22-shield-break-ual2-shield-break-side.png'
+Time: 00:04.07 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/human-canonical22-shield-break-ual2-shield-break-side.png frame 13
+00:48:03 | INFO: Data are loaded, start creating Blender stuff
+00:48:03 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/dorowani-v1-shield-break-ual2-shield-break-front.png'
+Time: 00:03.10 (Saving: 00:00.45)
+
+RENDERED retargeted/previews/dorowani-v1-shield-break-ual2-shield-break-front.png frame 13
+Saved: 'retargeted/previews/dorowani-v1-shield-break-ual2-shield-break-side.png'
+Time: 00:02.14 (Saving: 00:00.48)
+
+RENDERED retargeted/previews/dorowani-v1-shield-break-ual2-shield-break-side.png frame 13
+00:48:16 | INFO: Data are loaded, start creating Blender stuff
+00:48:16 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/gabu-v1-shield-break-ual2-shield-break-front.png'
+Time: 00:03.20 (Saving: 00:00.42)
+
+RENDERED retargeted/previews/gabu-v1-shield-break-ual2-shield-break-front.png frame 13
+Saved: 'retargeted/previews/gabu-v1-shield-break-ual2-shield-break-side.png'
+Time: 00:03.54 (Saving: 00:01.03)
+
+RENDERED retargeted/previews/gabu-v1-shield-break-ual2-shield-break-side.png frame 13
+00:48:28 | INFO: Data are loaded, start creating Blender stuff
+00:48:28 | INFO: Blender create Mesh node boxBody
+00:48:28 | INFO: Blender create Mesh node sphere
+00:48:28 | INFO: Blender create Mesh node boxTorso
+00:48:28 | INFO: glTF import finished in 0.21s
+Saved: 'retargeted/previews/human-canonical22-idle-shield-ual2-idle-shield-front.png'
+Time: 00:02.44 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/human-canonical22-idle-shield-ual2-idle-shield-front.png frame 30
+00:48:31 | INFO: Data are loaded, start creating Blender stuff
+00:48:31 | INFO: Blender create Mesh node boxBody
+00:48:31 | INFO: Blender create Mesh node sphere
+00:48:31 | INFO: Blender create Mesh node boxTorso
+00:48:31 | INFO: glTF import finished in 0.41s
+Saved: 'retargeted/previews/human-canonical22-talk-phone-ual2-talk-phone-front.png'
+Time: 00:02.60 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/human-canonical22-talk-phone-ual2-talk-phone-front.png frame 35
+00:48:34 | INFO: Data are loaded, start creating Blender stuff
+00:48:34 | INFO: Blender create Mesh node boxBody
+00:48:34 | INFO: Blender create Mesh node sphere
+00:48:34 | INFO: Blender create Mesh node boxTorso
+00:48:34 | INFO: glTF import finished in 0.04s
+Saved: 'retargeted/previews/human-canonical22-rise-ual2-rise-front.png'
+Time: 00:02.01 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/human-canonical22-rise-ual2-rise-front.png frame 18
+00:48:36 | INFO: Data are loaded, start creating Blender stuff
+00:48:36 | INFO: glTF import finished in 0.04s
+Saved: 'retargeted/previews/dorowani-v1-rise-ual2-rise-front.png'
+Time: 00:02.93 (Saving: 00:00.40)
+
+RENDERED retargeted/previews/dorowani-v1-rise-ual2-rise-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-rise-ual2-rise-side.png'
+Time: 00:04.04 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/dorowani-v1-rise-ual2-rise-side.png frame 18
+00:48:50 | INFO: Data are loaded, start creating Blender stuff
+00:48:50 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/gabu-v1-rise-ual2-rise-front.png'
+Time: 00:02.19 (Saving: 00:00.45)
+
+RENDERED retargeted/previews/gabu-v1-rise-ual2-rise-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-rise-ual2-rise-side.png'
+Time: 00:02.78 (Saving: 00:00.41)
+
+RENDERED retargeted/previews/gabu-v1-rise-ual2-rise-side.png frame 18
+00:48:59 | INFO: Data are loaded, start creating Blender stuff
+00:48:59 | INFO: Blender create Mesh node boxBody
+00:48:59 | INFO: Blender create Mesh node sphere
+00:48:59 | INFO: Blender create Mesh node boxTorso
+00:48:59 | INFO: glTF import finished in 0.12s
+Saved: 'retargeted/previews/human-canonical22-attack-hook-ual2-attack-hook-front.png'
+Time: 00:02.39 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/human-canonical22-attack-hook-ual2-attack-hook-front.png frame 6
+Saved: 'retargeted/previews/human-canonical22-attack-hook-ual2-attack-hook-side.png'
+Time: 00:03.85 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/human-canonical22-attack-hook-ual2-attack-hook-side.png frame 6
+00:49:05 | INFO: Data are loaded, start creating Blender stuff
+00:49:05 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/dorowani-v1-attack-hook-ual2-attack-hook-front.png'
+Time: 00:03.91 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/dorowani-v1-attack-hook-ual2-attack-hook-front.png frame 6
+Saved: 'retargeted/previews/dorowani-v1-attack-hook-ual2-attack-hook-side.png'
+Time: 00:04.06 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/dorowani-v1-attack-hook-ual2-attack-hook-side.png frame 6
+00:49:20 | INFO: Data are loaded, start creating Blender stuff
+00:49:20 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/gabu-v1-attack-hook-ual2-attack-hook-front.png'
+Time: 00:04.39 (Saving: 00:00.83)
+
+RENDERED retargeted/previews/gabu-v1-attack-hook-ual2-attack-hook-front.png frame 6
+Saved: 'retargeted/previews/gabu-v1-attack-hook-ual2-attack-hook-side.png'
+Time: 00:03.44 (Saving: 00:00.36)
+
+RENDERED retargeted/previews/gabu-v1-attack-hook-ual2-attack-hook-side.png frame 6
+00:49:34 | INFO: Data are loaded, start creating Blender stuff
+00:49:34 | INFO: Blender create Mesh node boxBody
+00:49:35 | INFO: Blender create Mesh node sphere
+00:49:35 | INFO: Blender create Mesh node boxTorso
+00:49:35 | INFO: glTF import finished in 0.12s
+Saved: 'retargeted/previews/human-canonical22-attack-hook-recover-ual2-attack-hook-recover-front.png'
+Time: 00:03.04 (Saving: 00:00.69)
+
+RENDERED retargeted/previews/human-canonical22-attack-hook-recover-ual2-attack-hook-recover-front.png frame 7
+Saved: 'retargeted/previews/human-canonical22-attack-hook-recover-ual2-attack-hook-recover-side.png'
+Time: 00:02.67 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/human-canonical22-attack-hook-recover-ual2-attack-hook-recover-side.png frame 7
+00:49:41 | INFO: Data are loaded, start creating Blender stuff
+00:49:41 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/dorowani-v1-attack-hook-recover-ual2-attack-hook-recover-front.png'
+Time: 00:07.88 (Saving: 00:00.46)
+
+RENDERED retargeted/previews/dorowani-v1-attack-hook-recover-ual2-attack-hook-recover-front.png frame 7
+Saved: 'retargeted/previews/dorowani-v1-attack-hook-recover-ual2-attack-hook-recover-side.png'
+Time: 00:04.33 (Saving: 00:00.90)
+
+RENDERED retargeted/previews/dorowani-v1-attack-hook-recover-ual2-attack-hook-recover-side.png frame 7
+00:50:04 | INFO: Data are loaded, start creating Blender stuff
+00:50:04 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/gabu-v1-attack-hook-recover-ual2-attack-hook-recover-front.png'
+Time: 00:04.62 (Saving: 00:00.84)
+
+RENDERED retargeted/previews/gabu-v1-attack-hook-recover-ual2-attack-hook-recover-front.png frame 7
+Saved: 'retargeted/previews/gabu-v1-attack-hook-recover-ual2-attack-hook-recover-side.png'
+Time: 00:04.41 (Saving: 00:01.09)
+
+RENDERED retargeted/previews/gabu-v1-attack-hook-recover-ual2-attack-hook-recover-side.png frame 7
+00:50:21 | INFO: Data are loaded, start creating Blender stuff
+00:50:21 | INFO: Blender create Mesh node boxBody
+00:50:21 | INFO: Blender create Mesh node sphere
+00:50:21 | INFO: Blender create Mesh node boxTorso
+00:50:21 | INFO: glTF import finished in 0.24s
+Saved: 'retargeted/previews/human-canonical22-idle-ninja-ual2-idle-ninja-front.png'
+Time: 00:04.43 (Saving: 00:01.22)
+
+RENDERED retargeted/previews/human-canonical22-idle-ninja-ual2-idle-ninja-front.png frame 24
+00:50:26 | INFO: Data are loaded, start creating Blender stuff
+00:50:26 | INFO: Blender create Mesh node boxBody
+00:50:27 | INFO: Blender create Mesh node sphere
+00:50:27 | INFO: Blender create Mesh node boxTorso
+00:50:27 | INFO: glTF import finished in 0.26s
+Saved: 'retargeted/previews/human-canonical22-jump-land-ual2-jump-land-ninja-front.png'
+Time: 00:05.42 (Saving: 00:01.12)
+
+RENDERED retargeted/previews/human-canonical22-jump-land-ual2-jump-land-ninja-front.png frame 15
+00:50:33 | INFO: Data are loaded, start creating Blender stuff
+00:50:33 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/dorowani-v1-jump-land-ual2-jump-land-ninja-front.png'
+Time: 00:03.37 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/dorowani-v1-jump-land-ual2-jump-land-ninja-front.png frame 15
+Saved: 'retargeted/previews/dorowani-v1-jump-land-ual2-jump-land-ninja-side.png'
+Time: 00:03.92 (Saving: 00:00.87)
+
+RENDERED retargeted/previews/dorowani-v1-jump-land-ual2-jump-land-ninja-side.png frame 15
+00:50:51 | INFO: Data are loaded, start creating Blender stuff
+00:50:51 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/gabu-v1-jump-land-ual2-jump-land-ninja-front.png'
+Time: 00:03.65 (Saving: 00:00.89)
+
+RENDERED retargeted/previews/gabu-v1-jump-land-ual2-jump-land-ninja-front.png frame 15
+Saved: 'retargeted/previews/gabu-v1-jump-land-ual2-jump-land-ninja-side.png'
+Time: 00:02.79 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/gabu-v1-jump-land-ual2-jump-land-ninja-side.png frame 15
+00:51:05 | INFO: Data are loaded, start creating Blender stuff
+00:51:05 | INFO: Blender create Mesh node boxBody
+00:51:05 | INFO: Blender create Mesh node sphere
+00:51:05 | INFO: Blender create Mesh node boxTorso
+00:51:05 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/human-canonical22-jump-start-ual2-jump-start-ninja-front.png'
+Time: 00:03.80 (Saving: 00:00.89)
+
+RENDERED retargeted/previews/human-canonical22-jump-start-ual2-jump-start-ninja-front.png frame 12
+00:51:09 | INFO: Data are loaded, start creating Blender stuff
+00:51:10 | INFO: glTF import finished in 0.40s
+Saved: 'retargeted/previews/dorowani-v1-jump-start-ual2-jump-start-ninja-front.png'
+Time: 00:03.71 (Saving: 00:00.52)
+
+RENDERED retargeted/previews/dorowani-v1-jump-start-ual2-jump-start-ninja-front.png frame 12
+Saved: 'retargeted/previews/dorowani-v1-jump-start-ual2-jump-start-ninja-side.png'
+Time: 00:03.62 (Saving: 00:00.99)
+
+RENDERED retargeted/previews/dorowani-v1-jump-start-ual2-jump-start-ninja-side.png frame 12
+00:51:23 | INFO: Data are loaded, start creating Blender stuff
+00:51:23 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/gabu-v1-jump-start-ual2-jump-start-ninja-front.png'
+Time: 00:02.96 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/gabu-v1-jump-start-ual2-jump-start-ninja-front.png frame 12
+Saved: 'retargeted/previews/gabu-v1-jump-start-ual2-jump-start-ninja-side.png'
+Time: 00:03.07 (Saving: 00:00.45)
+
+RENDERED retargeted/previews/gabu-v1-jump-start-ual2-jump-start-ninja-side.png frame 12
+00:51:33 | INFO: Data are loaded, start creating Blender stuff
+00:51:33 | INFO: Blender create Mesh node boxBody
+00:51:33 | INFO: Blender create Mesh node sphere
+00:51:33 | INFO: Blender create Mesh node boxTorso
+00:51:33 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/human-canonical22-throw-ual2-throw-front.png'
+Time: 00:01.96 (Saving: 00:00.40)
+
+RENDERED retargeted/previews/human-canonical22-throw-ual2-throw-front.png frame 16
+00:51:36 | INFO: Data are loaded, start creating Blender stuff
+00:51:36 | INFO: Blender create Mesh node boxBody
+00:51:36 | INFO: Blender create Mesh node sphere
+00:51:36 | INFO: Blender create Mesh node boxTorso
+00:51:36 | INFO: glTF import finished in 0.16s
+Saved: 'retargeted/previews/human-canonical22-shield-dash-ual2-shield-dash-front.png'
+Time: 00:02.21 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/human-canonical22-shield-dash-ual2-shield-dash-front.png frame 14
+Saved: 'retargeted/previews/human-canonical22-shield-dash-ual2-shield-dash-side.png'
+Time: 00:01.68 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/human-canonical22-shield-dash-ual2-shield-dash-side.png frame 14
+00:51:40 | INFO: Data are loaded, start creating Blender stuff
+00:51:40 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/dorowani-v1-shield-dash-ual2-shield-dash-front.png'
+Time: 00:02.65 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/dorowani-v1-shield-dash-ual2-shield-dash-front.png frame 14
+Saved: 'retargeted/previews/dorowani-v1-shield-dash-ual2-shield-dash-side.png'
+Time: 00:03.24 (Saving: 00:00.44)
+
+RENDERED retargeted/previews/dorowani-v1-shield-dash-ual2-shield-dash-side.png frame 14
+00:51:52 | INFO: Data are loaded, start creating Blender stuff
+00:51:52 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/gabu-v1-shield-dash-ual2-shield-dash-front.png'
+Time: 00:03.32 (Saving: 00:00.69)
+
+RENDERED retargeted/previews/gabu-v1-shield-dash-ual2-shield-dash-front.png frame 14
+Saved: 'retargeted/previews/gabu-v1-shield-dash-ual2-shield-dash-side.png'
+Time: 00:03.20 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/gabu-v1-shield-dash-ual2-shield-dash-side.png frame 14
+00:52:04 | INFO: Data are loaded, start creating Blender stuff
+00:52:04 | INFO: Blender create Mesh node boxBody
+00:52:04 | INFO: Blender create Mesh node sphere
+00:52:04 | INFO: Blender create Mesh node boxTorso
+00:52:04 | INFO: glTF import finished in 0.17s
+Saved: 'retargeted/previews/human-canonical22-attack-shield-bash-ual2-attack-shield-bash-front.png'
+Time: 00:03.00 (Saving: 00:00.78)
+
+RENDERED retargeted/previews/human-canonical22-attack-shield-bash-ual2-attack-shield-bash-front.png frame 10
+Saved: 'retargeted/previews/human-canonical22-attack-shield-bash-ual2-attack-shield-bash-side.png'
+Time: 00:03.13 (Saving: 00:00.73)
+
+RENDERED retargeted/previews/human-canonical22-attack-shield-bash-ual2-attack-shield-bash-side.png frame 10
+00:52:11 | INFO: Data are loaded, start creating Blender stuff
+00:52:11 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/dorowani-v1-attack-shield-bash-ual2-attack-shield-bash-front.png'
+Time: 00:03.55 (Saving: 00:01.00)
+
+RENDERED retargeted/previews/dorowani-v1-attack-shield-bash-ual2-attack-shield-bash-front.png frame 10
+Saved: 'retargeted/previews/dorowani-v1-attack-shield-bash-ual2-attack-shield-bash-side.png'
+Time: 00:04.67 (Saving: 00:01.11)
+
+RENDERED retargeted/previews/dorowani-v1-attack-shield-bash-ual2-attack-shield-bash-side.png frame 10
+00:52:30 | INFO: Data are loaded, start creating Blender stuff
+00:52:30 | INFO: glTF import finished in 0.01s
+Saved: 'retargeted/previews/gabu-v1-attack-shield-bash-ual2-attack-shield-bash-front.png'
+Time: 00:08.44 (Saving: 00:01.02)
+
+RENDERED retargeted/previews/gabu-v1-attack-shield-bash-ual2-attack-shield-bash-front.png frame 10
+Saved: 'retargeted/previews/gabu-v1-attack-shield-bash-ual2-attack-shield-bash-side.png'
+Time: 00:03.63 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/gabu-v1-attack-shield-bash-ual2-attack-shield-bash-side.png frame 10
+00:52:50 | INFO: Data are loaded, start creating Blender stuff
+00:52:50 | INFO: Blender create Mesh node boxBody
+00:52:50 | INFO: Blender create Mesh node sphere
+00:52:50 | INFO: Blender create Mesh node boxTorso
+00:52:50 | INFO: glTF import finished in 0.06s
+Saved: 'retargeted/previews/human-canonical22-slide-exit-ual2-slide-exit-front.png'
+Time: 00:04.11 (Saving: 00:01.85)
+
+RENDERED retargeted/previews/human-canonical22-slide-exit-ual2-slide-exit-front.png frame 6
+00:52:55 | INFO: Data are loaded, start creating Blender stuff
+00:52:55 | INFO: Blender create Mesh node boxBody
+00:52:56 | INFO: Blender create Mesh node sphere
+00:52:56 | INFO: Blender create Mesh node boxTorso
+00:52:56 | INFO: glTF import finished in 0.28s
+Saved: 'retargeted/previews/human-canonical22-slide-ual2-slide-front.png'
+Time: 00:04.69 (Saving: 00:01.46)
+
+RENDERED retargeted/previews/human-canonical22-slide-ual2-slide-front.png frame 24
+RENDER DONE
+
+Blender quit
+CHUNK 160-210 exit 0
+RENDER 57 entries
+00:53:12 | INFO: Data are loaded, start creating Blender stuff
+00:53:12 | INFO: Blender create Mesh node boxBody
+00:53:12 | INFO: Blender create Mesh node sphere
+00:53:12 | INFO: Blender create Mesh node boxTorso
+00:53:13 | INFO: glTF import finished in 0.17s
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Saved: 'retargeted/previews/human-canonical22-slide-start-ual2-slide-start-front.png'
+Time: 00:11.14 (Saving: 00:01.66)
+
+RENDERED retargeted/previews/human-canonical22-slide-start-ual2-slide-start-front.png frame 10
+00:53:24 | INFO: Data are loaded, start creating Blender stuff
+00:53:24 | INFO: Blender create Mesh node boxBody
+00:53:24 | INFO: Blender create Mesh node sphere
+00:53:24 | INFO: Blender create Mesh node boxTorso
+00:53:24 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/human-canonical22-guard-sword-ual2-guard-sword-front.png'
+Time: 00:03.56 (Saving: 00:01.42)
+
+RENDERED retargeted/previews/human-canonical22-guard-sword-ual2-guard-sword-front.png frame 15
+Saved: 'retargeted/previews/human-canonical22-guard-sword-ual2-guard-sword-side.png'
+Time: 00:04.55 (Saving: 00:01.50)
+
+RENDERED retargeted/previews/human-canonical22-guard-sword-ual2-guard-sword-side.png frame 15
+00:53:33 | INFO: Data are loaded, start creating Blender stuff
+00:53:33 | INFO: glTF import finished in 0.33s
+Saved: 'retargeted/previews/dorowani-v1-guard-sword-ual2-guard-sword-front.png'
+Time: 00:04.36 (Saving: 00:00.35)
+
+RENDERED retargeted/previews/dorowani-v1-guard-sword-ual2-guard-sword-front.png frame 15
+Saved: 'retargeted/previews/dorowani-v1-guard-sword-ual2-guard-sword-side.png'
+Time: 00:02.81 (Saving: 00:00.52)
+
+RENDERED retargeted/previews/dorowani-v1-guard-sword-ual2-guard-sword-side.png frame 15
+00:53:48 | INFO: Data are loaded, start creating Blender stuff
+00:53:48 | INFO: glTF import finished in 0.06s
+Saved: 'retargeted/previews/gabu-v1-guard-sword-ual2-guard-sword-front.png'
+Time: 00:02.31 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/gabu-v1-guard-sword-ual2-guard-sword-front.png frame 15
+Saved: 'retargeted/previews/gabu-v1-guard-sword-ual2-guard-sword-side.png'
+Time: 00:03.86 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/gabu-v1-guard-sword-ual2-guard-sword-side.png frame 15
+00:54:01 | INFO: Data are loaded, start creating Blender stuff
+00:54:01 | INFO: Blender create Mesh node boxBody
+00:54:01 | INFO: Blender create Mesh node sphere
+00:54:01 | INFO: Blender create Mesh node boxTorso
+00:54:01 | INFO: glTF import finished in 0.31s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-dash-ual2-attack-sword-dash-front.png'
+Time: 00:02.70 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-dash-ual2-attack-sword-dash-front.png frame 19
+Saved: 'retargeted/previews/human-canonical22-attack-sword-dash-ual2-attack-sword-dash-side.png'
+Time: 00:03.85 (Saving: 00:01.43)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-dash-ual2-attack-sword-dash-side.png frame 19
+00:54:08 | INFO: Data are loaded, start creating Blender stuff
+00:54:08 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-dash-ual2-attack-sword-dash-front.png'
+Time: 00:03.03 (Saving: 00:00.55)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-dash-ual2-attack-sword-dash-front.png frame 19
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-dash-ual2-attack-sword-dash-side.png'
+Time: 00:02.60 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-dash-ual2-attack-sword-dash-side.png frame 19
+00:54:24 | INFO: Data are loaded, start creating Blender stuff
+00:54:24 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-dash-ual2-attack-sword-dash-front.png'
+Time: 00:05.84 (Saving: 00:01.63)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-dash-ual2-attack-sword-dash-front.png frame 19
+Saved: 'retargeted/previews/gabu-v1-attack-sword-dash-ual2-attack-sword-dash-side.png'
+Time: 00:05.43 (Saving: 00:01.18)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-dash-ual2-attack-sword-dash-side.png frame 19
+00:54:44 | INFO: Data are loaded, start creating Blender stuff
+00:54:44 | INFO: Blender create Mesh node boxBody
+00:54:44 | INFO: Blender create Mesh node sphere
+00:54:44 | INFO: Blender create Mesh node boxTorso
+00:54:45 | INFO: glTF import finished in 0.35s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-heavy-ual2-attack-sword-heavy-front.png'
+Time: 00:04.04 (Saving: 00:01.21)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-heavy-ual2-attack-sword-heavy-front.png frame 52
+Saved: 'retargeted/previews/human-canonical22-attack-sword-heavy-ual2-attack-sword-heavy-side.png'
+Time: 00:05.37 (Saving: 00:01.38)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-heavy-ual2-attack-sword-heavy-side.png frame 52
+00:54:55 | INFO: Data are loaded, start creating Blender stuff
+00:54:55 | INFO: glTF import finished in 0.43s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-heavy-ual2-attack-sword-heavy-front.png'
+Time: 00:04.21 (Saving: 00:01.19)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-heavy-ual2-attack-sword-heavy-front.png frame 52
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-heavy-ual2-attack-sword-heavy-side.png'
+Time: 00:03.81 (Saving: 00:00.81)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-heavy-ual2-attack-sword-heavy-side.png frame 52
+00:55:12 | INFO: Data are loaded, start creating Blender stuff
+00:55:12 | INFO: glTF import finished in 0.33s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-heavy-ual2-attack-sword-heavy-front.png'
+Time: 00:05.73 (Saving: 00:01.57)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-heavy-ual2-attack-sword-heavy-front.png frame 52
+Saved: 'retargeted/previews/gabu-v1-attack-sword-heavy-ual2-attack-sword-heavy-side.png'
+Time: 00:03.47 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-heavy-ual2-attack-sword-heavy-side.png frame 52
+00:55:27 | INFO: Data are loaded, start creating Blender stuff
+00:55:27 | INFO: Blender create Mesh node boxBody
+00:55:27 | INFO: Blender create Mesh node sphere
+00:55:27 | INFO: Blender create Mesh node boxTorso
+00:55:27 | INFO: glTF import finished in 0.25s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-a-front.png'
+Time: 00:03.76 (Saving: 00:01.19)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-a-front.png frame 6
+Saved: 'retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-a-side.png'
+Time: 00:02.78 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-a-side.png frame 6
+00:55:34 | INFO: Data are loaded, start creating Blender stuff
+00:55:34 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-a-front.png'
+Time: 00:04.06 (Saving: 00:00.48)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-a-front.png frame 6
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-a-side.png'
+Time: 00:03.16 (Saving: 00:00.27)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-a-side.png frame 6
+00:55:51 | INFO: Data are loaded, start creating Blender stuff
+00:55:51 | INFO: glTF import finished in 0.11s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-a-front.png'
+Time: 00:04.97 (Saving: 00:00.84)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-a-front.png frame 6
+Saved: 'retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-a-side.png'
+Time: 00:04.93 (Saving: 00:01.30)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-a-side.png frame 6
+00:56:05 | INFO: Data are loaded, start creating Blender stuff
+00:56:05 | INFO: Blender create Mesh node boxBody
+00:56:05 | INFO: Blender create Mesh node sphere
+00:56:05 | INFO: Blender create Mesh node boxTorso
+00:56:05 | INFO: glTF import finished in 0.13s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-a-recover-front.png'
+Time: 00:02.52 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-a-recover-front.png frame 12
+Saved: 'retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-a-recover-side.png'
+Time: 00:02.96 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-a-recover-side.png frame 12
+00:56:11 | INFO: Data are loaded, start creating Blender stuff
+00:56:11 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-a-recover-front.png'
+Time: 00:02.97 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-a-recover-front.png frame 12
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-a-recover-side.png'
+Time: 00:03.33 (Saving: 00:00.51)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-a-recover-side.png frame 12
+00:56:24 | INFO: Data are loaded, start creating Blender stuff
+00:56:24 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-a-recover-front.png'
+Time: 00:03.38 (Saving: 00:00.40)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-a-recover-front.png frame 12
+Saved: 'retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-a-recover-side.png'
+Time: 00:01.45 (Saving: 00:00.13)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-a-recover-side.png frame 12
+00:56:35 | INFO: Data are loaded, start creating Blender stuff
+00:56:35 | INFO: Blender create Mesh node boxBody
+00:56:35 | INFO: Blender create Mesh node sphere
+00:56:35 | INFO: Blender create Mesh node boxTorso
+00:56:35 | INFO: glTF import finished in 0.02s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-b-front.png'
+Time: 00:02.50 (Saving: 00:00.98)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-b-front.png frame 6
+Saved: 'retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-b-side.png'
+Time: 00:02.78 (Saving: 00:00.73)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-b-side.png frame 6
+00:56:40 | INFO: Data are loaded, start creating Blender stuff
+00:56:40 | INFO: glTF import finished in 0.12s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-b-front.png'
+Time: 00:04.15 (Saving: 00:00.59)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-b-front.png frame 6
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-b-side.png'
+Time: 00:03.67 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-b-side.png frame 6
+00:56:55 | INFO: Data are loaded, start creating Blender stuff
+00:56:55 | INFO: glTF import finished in 0.04s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-b-front.png'
+Time: 00:04.16 (Saving: 00:00.91)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-b-front.png frame 6
+Saved: 'retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-b-side.png'
+Time: 00:04.17 (Saving: 00:00.60)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-b-side.png frame 6
+00:57:09 | INFO: Data are loaded, start creating Blender stuff
+00:57:09 | INFO: Blender create Mesh node boxBody
+00:57:09 | INFO: Blender create Mesh node sphere
+00:57:09 | INFO: Blender create Mesh node boxTorso
+00:57:09 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-b-recover-front.png'
+Time: 00:02.44 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-b-recover-front.png frame 13
+Saved: 'retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-b-recover-side.png'
+Time: 00:02.79 (Saving: 00:00.50)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-recover-ual2-attack-sword-b-recover-side.png frame 13
+00:57:15 | INFO: Data are loaded, start creating Blender stuff
+00:57:15 | INFO: glTF import finished in 0.06s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-b-recover-front.png'
+Time: 00:03.15 (Saving: 00:00.64)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-b-recover-front.png frame 13
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-b-recover-side.png'
+Time: 00:03.52 (Saving: 00:00.68)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-recover-ual2-attack-sword-b-recover-side.png frame 13
+00:57:30 | INFO: Data are loaded, start creating Blender stuff
+00:57:30 | INFO: glTF import finished in 0.19s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-b-recover-front.png'
+Time: 00:03.25 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-b-recover-front.png frame 13
+Saved: 'retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-b-recover-side.png'
+Time: 00:02.70 (Saving: 00:00.17)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-recover-ual2-attack-sword-b-recover-side.png frame 13
+00:57:41 | INFO: Data are loaded, start creating Blender stuff
+00:57:41 | INFO: Blender create Mesh node boxBody
+00:57:41 | INFO: Blender create Mesh node sphere
+00:57:41 | INFO: Blender create Mesh node boxTorso
+00:57:41 | INFO: glTF import finished in 0.19s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-c-front.png'
+Time: 00:02.50 (Saving: 00:00.56)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-c-front.png frame 24
+Saved: 'retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-c-side.png'
+Time: 00:02.53 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-ual2-attack-sword-c-side.png frame 24
+00:57:47 | INFO: Data are loaded, start creating Blender stuff
+00:57:47 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-c-front.png'
+Time: 00:03.40 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-c-front.png frame 24
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-c-side.png'
+Time: 00:05.01 (Saving: 00:00.79)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-ual2-attack-sword-c-side.png frame 24
+00:58:05 | INFO: Data are loaded, start creating Blender stuff
+00:58:05 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-c-front.png'
+Time: 00:03.64 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-c-front.png frame 24
+Saved: 'retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-c-side.png'
+Time: 00:03.44 (Saving: 00:00.33)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-ual2-attack-sword-c-side.png frame 24
+00:58:16 | INFO: Data are loaded, start creating Blender stuff
+00:58:16 | INFO: Blender create Mesh node boxBody
+00:58:16 | INFO: Blender create Mesh node sphere
+00:58:16 | INFO: Blender create Mesh node boxTorso
+00:58:16 | INFO: glTF import finished in 0.03s
+Saved: 'retargeted/previews/human-canonical22-attack-sword-combo-ual2-attack-sword-combo-front.png'
+Time: 00:03.62 (Saving: 00:00.91)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-combo-ual2-attack-sword-combo-front.png frame 36
+Saved: 'retargeted/previews/human-canonical22-attack-sword-combo-ual2-attack-sword-combo-side.png'
+Time: 00:02.72 (Saving: 00:00.71)
+
+RENDERED retargeted/previews/human-canonical22-attack-sword-combo-ual2-attack-sword-combo-side.png frame 36
+00:58:23 | INFO: Data are loaded, start creating Blender stuff
+00:58:23 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-combo-ual2-attack-sword-combo-front.png'
+Time: 00:02.20 (Saving: 00:00.17)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-combo-ual2-attack-sword-combo-front.png frame 36
+Saved: 'retargeted/previews/dorowani-v1-attack-sword-combo-ual2-attack-sword-combo-side.png'
+Time: 00:02.16 (Saving: 00:00.23)
+
+RENDERED retargeted/previews/dorowani-v1-attack-sword-combo-ual2-attack-sword-combo-side.png frame 36
+00:58:36 | INFO: Data are loaded, start creating Blender stuff
+00:58:36 | INFO: glTF import finished in 0.09s
+Saved: 'retargeted/previews/gabu-v1-attack-sword-combo-ual2-attack-sword-combo-front.png'
+Time: 00:03.91 (Saving: 00:00.80)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-combo-ual2-attack-sword-combo-front.png frame 36
+Saved: 'retargeted/previews/gabu-v1-attack-sword-combo-ual2-attack-sword-combo-side.png'
+Time: 00:03.62 (Saving: 00:00.76)
+
+RENDERED retargeted/previews/gabu-v1-attack-sword-combo-ual2-attack-sword-combo-side.png frame 36
+00:58:49 | INFO: Data are loaded, start creating Blender stuff
+00:58:49 | INFO: Blender create Mesh node boxBody
+00:58:49 | INFO: Blender create Mesh node sphere
+00:58:49 | INFO: Blender create Mesh node boxTorso
+00:58:49 | INFO: glTF import finished in 0.07s
+Saved: 'retargeted/previews/human-canonical22-farm-chop-ual2-farm-chop-front.png'
+Time: 00:03.01 (Saving: 00:00.63)
+
+RENDERED retargeted/previews/human-canonical22-farm-chop-ual2-farm-chop-front.png frame 12
+00:58:53 | INFO: Data are loaded, start creating Blender stuff
+00:58:53 | INFO: Blender create Mesh node boxBody
+00:58:53 | INFO: Blender create Mesh node sphere
+00:58:53 | INFO: Blender create Mesh node boxTorso
+00:58:53 | INFO: glTF import finished in 0.21s
+Saved: 'retargeted/previews/human-canonical22-walk-carry-ual2-walk-carry-front.png'
+Time: 00:02.35 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/human-canonical22-walk-carry-ual2-walk-carry-front.png frame 24
+00:58:55 | INFO: Data are loaded, start creating Blender stuff
+00:58:55 | INFO: Blender create Mesh node boxBody
+00:58:55 | INFO: Blender create Mesh node sphere
+00:58:55 | INFO: Blender create Mesh node boxTorso
+00:58:56 | INFO: glTF import finished in 0.24s
+Saved: 'retargeted/previews/human-canonical22-reaction-yes-ual2-reaction-yes-front.png'
+Time: 00:03.44 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-reaction-yes-ual2-reaction-yes-front.png frame 30
+00:59:00 | INFO: Data are loaded, start creating Blender stuff
+00:59:00 | INFO: Blender create Mesh node boxBody
+00:59:00 | INFO: Blender create Mesh node sphere
+00:59:00 | INFO: Blender create Mesh node boxTorso
+00:59:00 | INFO: glTF import finished in 0.38s
+Saved: 'retargeted/previews/human-canonical22-idle-zombie-ual2-idle-zombie-front.png'
+Time: 00:03.96 (Saving: 00:00.71)
+
+RENDERED retargeted/previews/human-canonical22-idle-zombie-ual2-idle-zombie-front.png frame 16
+00:59:05 | INFO: Data are loaded, start creating Blender stuff
+00:59:05 | INFO: Blender create Mesh node boxBody
+00:59:05 | INFO: Blender create Mesh node sphere
+00:59:05 | INFO: Blender create Mesh node boxTorso
+00:59:05 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/human-canonical22-attack-zombie-scratch-ual2-attack-zombie-scratch-front.png'
+Time: 00:02.91 (Saving: 00:00.70)
+
+RENDERED retargeted/previews/human-canonical22-attack-zombie-scratch-ual2-attack-zombie-scratch-front.png frame 22
+Saved: 'retargeted/previews/human-canonical22-attack-zombie-scratch-ual2-attack-zombie-scratch-side.png'
+Time: 00:02.94 (Saving: 00:00.59)
+
+RENDERED retargeted/previews/human-canonical22-attack-zombie-scratch-ual2-attack-zombie-scratch-side.png frame 22
+00:59:11 | INFO: Data are loaded, start creating Blender stuff
+00:59:12 | INFO: glTF import finished in 0.34s
+Saved: 'retargeted/previews/dorowani-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-front.png'
+Time: 00:04.14 (Saving: 00:00.88)
+
+RENDERED retargeted/previews/dorowani-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-front.png frame 22
+Saved: 'retargeted/previews/dorowani-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-side.png'
+Time: 00:03.97 (Saving: 00:01.20)
+
+RENDERED retargeted/previews/dorowani-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-side.png frame 22
+00:59:28 | INFO: Data are loaded, start creating Blender stuff
+00:59:28 | INFO: glTF import finished in 0.18s
+Saved: 'retargeted/previews/gabu-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-front.png'
+Time: 00:02.95 (Saving: 00:00.91)
+
+RENDERED retargeted/previews/gabu-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-front.png frame 22
+Saved: 'retargeted/previews/gabu-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-side.png'
+Time: 00:04.54 (Saving: 00:00.79)
+
+RENDERED retargeted/previews/gabu-v1-attack-zombie-scratch-ual2-attack-zombie-scratch-side.png frame 22
+00:59:45 | INFO: Data are loaded, start creating Blender stuff
+00:59:45 | INFO: Blender create Mesh node boxBody
+00:59:45 | INFO: Blender create Mesh node sphere
+00:59:45 | INFO: Blender create Mesh node boxTorso
+00:59:45 | INFO: glTF import finished in 0.23s
+Saved: 'retargeted/previews/human-canonical22-walk-zombie-ual2-walk-zombie-front.png'
+Time: 00:02.53 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/human-canonical22-walk-zombie-ual2-walk-zombie-front.png frame 16
+00:59:48 | INFO: Data are loaded, start creating Blender stuff
+00:59:48 | INFO: Blender create Mesh node boxBody
+00:59:48 | INFO: Blender create Mesh node sphere
+00:59:48 | INFO: Blender create Mesh node boxTorso
+00:59:48 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/human-canonical22-walk-cj-walk-02-01-front.png'
+Time: 00:02.27 (Saving: 00:00.49)
+
+RENDERED retargeted/previews/human-canonical22-walk-cj-walk-02-01-front.png frame 34
+00:59:51 | INFO: Data are loaded, start creating Blender stuff
+00:59:51 | INFO: glTF import finished in 0.17s
+Saved: 'retargeted/previews/dorowani-v1-walk-cj-walk-02-01-front.png'
+Time: 00:04.90 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/dorowani-v1-walk-cj-walk-02-01-front.png frame 34
+Saved: 'retargeted/previews/dorowani-v1-walk-cj-walk-02-01-side.png'
+Time: 00:05.21 (Saving: 00:00.77)
+
+RENDERED retargeted/previews/dorowani-v1-walk-cj-walk-02-01-side.png frame 34
+01:00:11 | INFO: Data are loaded, start creating Blender stuff
+01:00:11 | INFO: glTF import finished in 0.15s
+Saved: 'retargeted/previews/gabu-v1-walk-cj-walk-02-01-front.png'
+Time: 00:04.43 (Saving: 00:00.93)
+
+RENDERED retargeted/previews/gabu-v1-walk-cj-walk-02-01-front.png frame 34
+Saved: 'retargeted/previews/gabu-v1-walk-cj-walk-02-01-side.png'
+Time: 00:03.87 (Saving: 00:01.06)
+
+RENDERED retargeted/previews/gabu-v1-walk-cj-walk-02-01-side.png frame 34
+01:00:28 | INFO: Data are loaded, start creating Blender stuff
+01:00:28 | INFO: Blender create Mesh node boxBody
+01:00:28 | INFO: Blender create Mesh node sphere
+01:00:28 | INFO: Blender create Mesh node boxTorso
+01:00:28 | INFO: glTF import finished in 0.13s
+Saved: 'retargeted/previews/human-canonical22-walk-cj-walk-07-01-front.png'
+Time: 00:02.93 (Saving: 00:00.78)
+
+RENDERED retargeted/previews/human-canonical22-walk-cj-walk-07-01-front.png frame 32
+01:00:31 | INFO: Data are loaded, start creating Blender stuff
+01:00:31 | INFO: glTF import finished in 0.16s
+Saved: 'retargeted/previews/dorowani-v1-walk-cj-walk-07-01-front.png'
+Time: 00:04.44 (Saving: 00:00.97)
+
+RENDERED retargeted/previews/dorowani-v1-walk-cj-walk-07-01-front.png frame 32
+Saved: 'retargeted/previews/dorowani-v1-walk-cj-walk-07-01-side.png'
+Time: 00:04.84 (Saving: 00:00.65)
+
+RENDERED retargeted/previews/dorowani-v1-walk-cj-walk-07-01-side.png frame 32
+01:00:52 | INFO: Data are loaded, start creating Blender stuff
+01:00:52 | INFO: glTF import finished in 0.10s
+Saved: 'retargeted/previews/gabu-v1-walk-cj-walk-07-01-front.png'
+Time: 00:03.62 (Saving: 00:00.61)
+
+RENDERED retargeted/previews/gabu-v1-walk-cj-walk-07-01-front.png frame 32
+Saved: 'retargeted/previews/gabu-v1-walk-cj-walk-07-01-side.png'
+Time: 00:03.46 (Saving: 00:00.43)
+
+RENDERED retargeted/previews/gabu-v1-walk-cj-walk-07-01-side.png frame 32
+01:01:03 | INFO: Data are loaded, start creating Blender stuff
+01:01:03 | INFO: Blender create Mesh node boxBody
+01:01:03 | INFO: Blender create Mesh node sphere
+01:01:03 | INFO: Blender create Mesh node boxTorso
+01:01:03 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/human-canonical22-run-cj-run-02-03-front.png'
+Time: 00:02.28 (Saving: 00:00.38)
+
+RENDERED retargeted/previews/human-canonical22-run-cj-run-02-03-front.png frame 18
+01:01:06 | INFO: Data are loaded, start creating Blender stuff
+01:01:06 | INFO: glTF import finished in 0.14s
+Saved: 'retargeted/previews/dorowani-v1-run-cj-run-02-03-front.png'
+Time: 00:02.75 (Saving: 00:00.41)
+
+RENDERED retargeted/previews/dorowani-v1-run-cj-run-02-03-front.png frame 18
+Saved: 'retargeted/previews/dorowani-v1-run-cj-run-02-03-side.png'
+Time: 00:02.45 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/dorowani-v1-run-cj-run-02-03-side.png frame 18
+01:01:19 | INFO: Data are loaded, start creating Blender stuff
+01:01:19 | INFO: glTF import finished in 0.08s
+Saved: 'retargeted/previews/gabu-v1-run-cj-run-02-03-front.png'
+Time: 00:02.41 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/gabu-v1-run-cj-run-02-03-front.png frame 18
+Saved: 'retargeted/previews/gabu-v1-run-cj-run-02-03-side.png'
+Time: 00:03.19 (Saving: 00:00.57)
+
+RENDERED retargeted/previews/gabu-v1-run-cj-run-02-03-side.png frame 18
+01:01:29 | INFO: Data are loaded, start creating Blender stuff
+01:01:29 | INFO: Blender create Mesh node boxBody
+01:01:29 | INFO: Blender create Mesh node sphere
+01:01:29 | INFO: Blender create Mesh node boxTorso
+01:01:30 | INFO: glTF import finished in 1.04s
+Saved: 'retargeted/previews/human-canonical22-idle-cj-idle-140-06-front.png'
+Time: 00:02.80 (Saving: 00:00.75)
+
+RENDERED retargeted/previews/human-canonical22-idle-cj-idle-140-06-front.png frame 356
+01:01:33 | INFO: Data are loaded, start creating Blender stuff
+01:01:34 | INFO: glTF import finished in 0.88s
+Saved: 'retargeted/previews/dorowani-v1-idle-cj-idle-140-06-front.png'
+Time: 00:02.70 (Saving: 00:00.27)
+
+RENDERED retargeted/previews/dorowani-v1-idle-cj-idle-140-06-front.png frame 356
+Saved: 'retargeted/previews/dorowani-v1-idle-cj-idle-140-06-side.png'
+Time: 00:02.95 (Saving: 00:00.53)
+
+RENDERED retargeted/previews/dorowani-v1-idle-cj-idle-140-06-side.png frame 356
+01:01:49 | INFO: Data are loaded, start creating Blender stuff
+01:01:50 | INFO: glTF import finished in 0.48s
+Saved: 'retargeted/previews/gabu-v1-idle-cj-idle-140-06-front.png'
+Time: 00:02.06 (Saving: 00:00.47)
+
+RENDERED retargeted/previews/gabu-v1-idle-cj-idle-140-06-front.png frame 356
+Saved: 'retargeted/previews/gabu-v1-idle-cj-idle-140-06-side.png'
+Time: 00:03.58 (Saving: 00:00.66)
+
+RENDERED retargeted/previews/gabu-v1-idle-cj-idle-140-06-side.png frame 356
+01:01:59 | INFO: Data are loaded, start creating Blender stuff
+01:01:59 | INFO: Blender create Mesh node boxBody
+01:01:59 | INFO: Blender create Mesh node sphere
+01:01:59 | INFO: Blender create Mesh node boxTorso
+01:02:00 | INFO: glTF import finished in 0.52s
+Saved: 'retargeted/previews/human-canonical22-idle-cj-idle-140-07-front.png'
+Time: 00:03.20 (Saving: 00:00.62)
+
+RENDERED retargeted/previews/human-canonical22-idle-cj-idle-140-07-front.png frame 123
+01:02:03 | INFO: Data are loaded, start creating Blender stuff
+01:02:04 | INFO: glTF import finished in 0.53s
+Saved: 'retargeted/previews/dorowani-v1-idle-cj-idle-140-07-front.png'
+Time: 00:02.89 (Saving: 00:00.54)
+
+RENDERED retargeted/previews/dorowani-v1-idle-cj-idle-140-07-front.png frame 123
+Saved: 'retargeted/previews/dorowani-v1-idle-cj-idle-140-07-side.png'
+Time: 00:02.82 (Saving: 00:00.52)
+
+RENDERED retargeted/previews/dorowani-v1-idle-cj-idle-140-07-side.png frame 123
+01:02:17 | INFO: Data are loaded, start creating Blender stuff
+01:02:18 | INFO: glTF import finished in 0.58s
+Saved: 'retargeted/previews/gabu-v1-idle-cj-idle-140-07-front.png'
+Time: 00:04.91 (Saving: 00:01.26)
+
+RENDERED retargeted/previews/gabu-v1-idle-cj-idle-140-07-front.png frame 123
+Saved: 'retargeted/previews/gabu-v1-idle-cj-idle-140-07-side.png'
+Time: 00:03.42 (Saving: 00:00.72)
+
+RENDERED retargeted/previews/gabu-v1-idle-cj-idle-140-07-side.png frame 123
+01:02:33 | INFO: Data are loaded, start creating Blender stuff
+01:02:33 | INFO: Blender create Mesh node boxBody
+01:02:33 | INFO: Blender create Mesh node sphere
+01:02:33 | INFO: Blender create Mesh node boxTorso
+01:02:34 | INFO: glTF import finished in 1.12s
+Saved: 'retargeted/previews/human-canonical22-sit-cj-sit-13-05-front.png'
+Time: 00:03.84 (Saving: 00:01.04)
+
+RENDERED retargeted/previews/human-canonical22-sit-cj-sit-13-05-front.png frame 440
+01:02:39 | INFO: Data are loaded, start creating Blender stuff
+01:02:39 | INFO: Blender create Mesh node boxBody
+01:02:39 | INFO: Blender create Mesh node sphere
+01:02:39 | INFO: Blender create Mesh node boxTorso
+01:02:39 | INFO: glTF import finished in 0.66s
+Saved: 'retargeted/previews/human-canonical22-sit-exit-cj-sit-stand-13-01-front.png'
+Time: 00:03.46 (Saving: 00:01.15)
+
+RENDERED retargeted/previews/human-canonical22-sit-exit-cj-sit-stand-13-01-front.png frame 231
+01:02:43 | INFO: Data are loaded, start creating Blender stuff
+01:02:43 | INFO: Blender create Mesh node boxBody
+01:02:43 | INFO: Blender create Mesh node sphere
+01:02:43 | INFO: Blender create Mesh node boxTorso
+01:02:44 | INFO: glTF import finished in 1.46s
+Saved: 'retargeted/previews/human-canonical22-sit-cj-sit-stand-13-29-front.png'
+Time: 00:03.42 (Saving: 00:00.71)
+
+RENDERED retargeted/previews/human-canonical22-sit-cj-sit-stand-13-29-front.png frame 459
+01:02:48 | INFO: Data are loaded, start creating Blender stuff
+01:02:48 | INFO: Blender create Mesh node boxBody
+01:02:48 | INFO: Blender create Mesh node sphere
+01:02:48 | INFO: Blender create Mesh node boxTorso
+01:02:49 | INFO: glTF import finished in 0.78s
+Saved: 'retargeted/previews/human-canonical22-talk-cj-talk-18-08-front.png'
+Time: 00:02.50 (Saving: 00:00.86)
+
+RENDERED retargeted/previews/human-canonical22-talk-cj-talk-18-08-front.png frame 209
+01:02:52 | INFO: Data are loaded, start creating Blender stuff
+01:02:52 | INFO: Blender create Mesh node boxBody
+01:02:52 | INFO: Blender create Mesh node sphere
+01:02:52 | INFO: Blender create Mesh node boxTorso
+01:02:53 | INFO: glTF import finished in 0.44s
+Saved: 'retargeted/previews/human-canonical22-drink-cj-drink-13-09-front.png'
+Time: 00:02.95 (Saving: 00:00.79)
+
+RENDERED retargeted/previews/human-canonical22-drink-cj-drink-13-09-front.png frame 110
+01:02:56 | INFO: Data are loaded, start creating Blender stuff
+01:02:56 | INFO: Blender create Mesh node boxBody
+01:02:56 | INFO: Blender create Mesh node sphere
+01:02:56 | INFO: Blender create Mesh node boxTorso
+01:02:57 | INFO: glTF import finished in 0.27s
+Saved: 'retargeted/previews/human-canonical22-sit-couch-cj-sit-couch-113-15-front.png'
+Time: 00:03.05 (Saving: 00:01.19)
+
+RENDERED retargeted/previews/human-canonical22-sit-couch-cj-sit-couch-113-15-front.png frame 84
+RENDER DONE
+
+Blender quit
+CHUNK 210-267 exit 0
+ALL CHUNKS DONE
+463
