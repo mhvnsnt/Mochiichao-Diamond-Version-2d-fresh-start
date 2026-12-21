@@ -1,0 +1,3 @@
+animw-2619attack-land-0342a gate probe create
+animw-2619attack-land-0342a gate probe append
+animw-2619attack-land-0342a gate probe end append

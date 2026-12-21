@@ -1,0 +1,2 @@
+[WORKER PROBE animw-2595attack-1310a] 2595 ATTACK-PUNCH check-only gate probe lane-home create 2026-11-22 13:11 CST
+[WORKER PROBE animw-2595attack-1310a] append line 2 — lane-home append OK

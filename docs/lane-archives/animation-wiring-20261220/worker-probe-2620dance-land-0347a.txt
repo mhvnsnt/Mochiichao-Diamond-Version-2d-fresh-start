@@ -1,0 +1,3 @@
+[WORKER PROBE animw-2620dance-land-0347] create line 1 — lane-home create OK
+[WORKER PROBE animw-2620dance-land-0347] append line 2 — lane-home append OK
+[WORKER PROBE animw-2620dance-land-0347] end line 3 — lane-home end append OK

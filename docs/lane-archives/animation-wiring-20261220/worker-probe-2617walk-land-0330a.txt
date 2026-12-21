@@ -1,0 +1,3 @@
+[WORKER PROBE animw-2617walk-land-0330] create line 1 — lane-home create OK
+append line 2 — lane-home append OK
+end line 3 — lane-home end append OK

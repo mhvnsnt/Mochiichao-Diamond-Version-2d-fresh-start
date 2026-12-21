@@ -1,0 +1,2 @@
+[1150y] anims-dir probe 12:04 CST post-reboot31
+[1150y] append ok
