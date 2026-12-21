@@ -1,0 +1,761 @@
+{
+ "paths": [
+  "src/assets/sprite-atlases/chromejaww/chromejaww.manifest.locked.json",
+  "src/assets/sprite-atlases/cragarm/cragarm.manifest.locked.json",
+  "src/assets/sprite-atlases/dorowani/dorowani.manifest.locked.json",
+  "src/assets/sprite-atlases/duskfiend/duskfiend.manifest.locked.json",
+  "src/assets/sprite-atlases/finblade/finblade.manifest.locked.json",
+  "src/assets/sprite-atlases/gabu/gabu.manifest.locked.json",
+  "src/assets/sprite-atlases/gearkid/gearkid.manifest.locked.json",
+  "src/assets/sprite-atlases/mechapion/mechapion.manifest.locked.json",
+  "src/assets/sprite-atlases/quakehound/quakehound.manifest.locked.json",
+  "src/assets/sprite-atlases/razorgater/razorgater.manifest.locked.json",
+  "src/assets/sprite-atlases/reaperdile/reaperdile.manifest.locked.json",
+  "src/assets/sprite-atlases/shellguard/shellguard.manifest.locked.json",
+  "src/assets/sprite-atlases/sproutle/sproutle.manifest.locked.json",
+  "src/assets/sprite-atlases/stormtalon/stormtalon.manifest.locked.json",
+  "src/assets/sprite-atlases/wispkin/wispkin.manifest.locked.json",
+  "src/assets/sprites/gearkid/gearkid-back-cut.png",
+  "src/assets/sprites/gearkid/gearkid.manifest.json",
+  "src/assets/sprites/mechapion/mechapion-back-cut.png",
+  "src/assets/sprites/mechapion/mechapion.manifest.json",
+  "src/assets/sprites/dorowani/dorowani.manifest.json",
+  "src/assets/sprites/gabu/gabu.manifest.json",
+  "src/lib/spriteSheets.ts",
+  "src/lib/spriteSheets.test.ts",
+  "src/lib/backSpriteGate.test.ts"
+ ],
+ "refs": {
+  "crystal:main": "cff56b2b97676bbcaa3a694ba7b8333e189d6958",
+  "crystal:feat/m1-playable-start": "bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840",
+  "crystal:feat/m1-dojo1-playthrough": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+  "crystal:feat/m1-cover": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+  "fresh:main": "03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9"
+ },
+ "prs": {
+  "126": {
+   "state": "open",
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "head_sha": "bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840",
+   "base": "main",
+   "mergeable": null,
+   "mergeable_state": "unknown",
+   "merged": false,
+   "merged_at": null,
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Crystal-Version-2d/pull/126"
+  },
+  "129": {
+   "state": "open",
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "head_sha": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+   "base": "feat/m1-playable-start",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "merged": false,
+   "merged_at": null,
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Crystal-Version-2d/pull/129"
+  },
+  "141": {
+   "state": "open",
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "head_sha": "883772e472bad3883578b7e761d7e82cc46492af",
+   "base": "main",
+   "mergeable": true,
+   "mergeable_state": "unstable",
+   "merged": false,
+   "merged_at": null,
+   "html_url": "https://github.com/mhvnsnt/Mochiichao-Crystal-Version-2d/pull/141"
+  }
+ },
+ "trees": {
+  "crystal:main": {
+   "head": "cff56b2b97676bbcaa3a694ba7b8333e189d6958",
+   "entries": 26906,
+   "blobs": 23898,
+   "truncated": false
+  },
+  "crystal:feat/m1-playable-start": {
+   "head": "bd0fdc8aa30074b7b5c8374ae6c3a5b25e91b840",
+   "entries": 26548,
+   "blobs": 23565,
+   "truncated": false
+  },
+  "crystal:feat/m1-dojo1-playthrough": {
+   "head": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+   "entries": 26559,
+   "blobs": 23575,
+   "truncated": false
+  },
+  "crystal:feat/m1-cover": {
+   "head": "652408e11d6f9cf82e2da9cc6be26ba05f31c699",
+   "entries": 26559,
+   "blobs": 23575,
+   "truncated": false
+  },
+  "fresh:main": {
+   "head": "03f8e1d221bb26e9bdc6448cf9a66e8ee57954a9",
+   "entries": 21593,
+   "blobs": 19586,
+   "truncated": false
+  }
+ },
+ "gap": {
+  "crystal:main": {
+   "missing": [],
+   "mismatch": [],
+   "match": [
+    "src/assets/sprite-atlases/chromejaww/chromejaww.manifest.locked.json",
+    "src/assets/sprite-atlases/cragarm/cragarm.manifest.locked.json",
+    "src/assets/sprite-atlases/dorowani/dorowani.manifest.locked.json",
+    "src/assets/sprite-atlases/duskfiend/duskfiend.manifest.locked.json",
+    "src/assets/sprite-atlases/finblade/finblade.manifest.locked.json",
+    "src/assets/sprite-atlases/gabu/gabu.manifest.locked.json",
+    "src/assets/sprite-atlases/gearkid/gearkid.manifest.locked.json",
+    "src/assets/sprite-atlases/mechapion/mechapion.manifest.locked.json",
+    "src/assets/sprite-atlases/quakehound/quakehound.manifest.locked.json",
+    "src/assets/sprite-atlases/razorgater/razorgater.manifest.locked.json",
+    "src/assets/sprite-atlases/reaperdile/reaperdile.manifest.locked.json",
+    "src/assets/sprite-atlases/shellguard/shellguard.manifest.locked.json",
+    "src/assets/sprite-atlases/sproutle/sproutle.manifest.locked.json",
+    "src/assets/sprite-atlases/stormtalon/stormtalon.manifest.locked.json",
+    "src/assets/sprite-atlases/wispkin/wispkin.manifest.locked.json",
+    "src/assets/sprites/gearkid/gearkid-back-cut.png",
+    "src/assets/sprites/gearkid/gearkid.manifest.json",
+    "src/assets/sprites/mechapion/mechapion-back-cut.png",
+    "src/assets/sprites/mechapion/mechapion.manifest.json",
+    "src/assets/sprites/dorowani/dorowani.manifest.json",
+    "src/assets/sprites/gabu/gabu.manifest.json",
+    "src/lib/spriteSheets.ts",
+    "src/lib/spriteSheets.test.ts",
+    "src/lib/backSpriteGate.test.ts"
+   ]
+  },
+  "crystal:feat/m1-playable-start": {
+   "missing": [
+    {
+     "path": "src/assets/sprites/gearkid/gearkid-back-cut.png",
+     "fresh_sha": "cdfe0f1f03a03713ec804f95455e58192932990a",
+     "fresh_size": 78763
+    },
+    {
+     "path": "src/assets/sprites/gearkid/gearkid.manifest.json",
+     "fresh_sha": "58cf93ed3e94a0ef4738ada0f9a915f514fcdb90",
+     "fresh_size": 679
+    },
+    {
+     "path": "src/assets/sprites/mechapion/mechapion-back-cut.png",
+     "fresh_sha": "59e7e2754edbc696c366342043e21de03db3191d",
+     "fresh_size": 155124
+    },
+    {
+     "path": "src/assets/sprites/mechapion/mechapion.manifest.json",
+     "fresh_sha": "0520f9c01e13db4faf5afa46fa4ad8f574c75541",
+     "fresh_size": 676
+    },
+    {
+     "path": "src/lib/spriteSheets.test.ts",
+     "fresh_sha": "5cb82ffa74503d27e3ea4a955c1456384d73d6d8",
+     "fresh_size": 4422
+    },
+    {
+     "path": "src/lib/backSpriteGate.test.ts",
+     "fresh_sha": "b0ceb555875a8b90c7082c24c2259a6c6a5a8188",
+     "fresh_size": 20774
+    }
+   ],
+   "mismatch": [
+    {
+     "path": "src/assets/sprite-atlases/chromejaww/chromejaww.manifest.locked.json",
+     "fresh_sha": "cecaa6a042c9c7f9bf44822ede064d40d120a959",
+     "fresh_size": 6634,
+     "target_sha": "ee3a89918afc18f0ac1cd9230b46698b8c257786",
+     "target_size": 6200
+    },
+    {
+     "path": "src/assets/sprite-atlases/cragarm/cragarm.manifest.locked.json",
+     "fresh_sha": "9c6086efb1fb08bbe51e62c115cf73d55e9ca85f",
+     "fresh_size": 6404,
+     "target_sha": "454807440a423f4f4ca3d48bb3376df21b9dd6e1",
+     "target_size": 5903
+    },
+    {
+     "path": "src/assets/sprite-atlases/dorowani/dorowani.manifest.locked.json",
+     "fresh_sha": "3459df546d9e988695ee587fb27d4f4895d19448",
+     "fresh_size": 4997,
+     "target_sha": "092581e5d44cff50b62e26391273cb7a9e45ac69",
+     "target_size": 4361
+    },
+    {
+     "path": "src/assets/sprite-atlases/duskfiend/duskfiend.manifest.locked.json",
+     "fresh_sha": "88dccafdc54e7a96af18fa07bad2718f428eba2d",
+     "fresh_size": 7020,
+     "target_sha": "dc1655f738472485ad50ab9d488cdac9a9a3e54a",
+     "target_size": 6648
+    },
+    {
+     "path": "src/assets/sprite-atlases/finblade/finblade.manifest.locked.json",
+     "fresh_sha": "c559653a047cb6f7a589f53c2879cfbee8e2ccdc",
+     "fresh_size": 4958,
+     "target_sha": "bb49b72faeb639006f947f5173006c7b39573d10",
+     "target_size": 3720
+    },
+    {
+     "path": "src/assets/sprite-atlases/gabu/gabu.manifest.locked.json",
+     "fresh_sha": "fbf2f28f5f0be004e96e9796163de76c973455ba",
+     "fresh_size": 6871,
+     "target_sha": "5233491f4a0d7cec14305c9c74f972782afea905",
+     "target_size": 6177
+    },
+    {
+     "path": "src/assets/sprite-atlases/gearkid/gearkid.manifest.locked.json",
+     "fresh_sha": "d50b7bd9c30a8cee0621e6d6cd933ad122e84b12",
+     "fresh_size": 7274,
+     "target_sha": "ce4ca885a76cedc93b67c0cb3cf70e058a00d9cc",
+     "target_size": 6818
+    },
+    {
+     "path": "src/assets/sprite-atlases/mechapion/mechapion.manifest.locked.json",
+     "fresh_sha": "aa008dda2d0f852dff42fbfc308f63ecdb38495e",
+     "fresh_size": 6765,
+     "target_sha": "8f84fb6cf232c2e80c6cffd2b052a1262fa26a24",
+     "target_size": 6267
+    },
+    {
+     "path": "src/assets/sprite-atlases/quakehound/quakehound.manifest.locked.json",
+     "fresh_sha": "3074539bebeb7bbef06cd95f97bd52a3a998f68a",
+     "fresh_size": 6037,
+     "target_sha": "8c20768d1c0fa6f12aeafe623910948c9c5812c3",
+     "target_size": 5605
+    },
+    {
+     "path": "src/assets/sprite-atlases/razorgater/razorgater.manifest.locked.json",
+     "fresh_sha": "17ce4a18fabda2b65365bc34a4e9a212cbb4e7ff",
+     "fresh_size": 6609,
+     "target_sha": "931f70fabf7a922c64c9efb416f1a0b5371a7467",
+     "target_size": 6191
+    },
+    {
+     "path": "src/assets/sprite-atlases/reaperdile/reaperdile.manifest.locked.json",
+     "fresh_sha": "9438ffad8fecc65898b26b90288f16e0bfe9d7a6",
+     "fresh_size": 4308,
+     "target_sha": "5296427eae36049911c771bdd8dafb7a62dd1fe8",
+     "target_size": 3819
+    },
+    {
+     "path": "src/assets/sprite-atlases/shellguard/shellguard.manifest.locked.json",
+     "fresh_sha": "94b8070f49c5e7c20f74158fd5408574fcee3283",
+     "fresh_size": 5235,
+     "target_sha": "10d74ef64b2026f190d5141e63a45180127a7f11",
+     "target_size": 4880
+    },
+    {
+     "path": "src/assets/sprite-atlases/sproutle/sproutle.manifest.locked.json",
+     "fresh_sha": "d976ba781ed7d67198a6a3424513edb970106433",
+     "fresh_size": 9400,
+     "target_sha": "bc4bfc3811b0c0658477a7e90beb244d152a3fc6",
+     "target_size": 8961
+    },
+    {
+     "path": "src/assets/sprite-atlases/stormtalon/stormtalon.manifest.locked.json",
+     "fresh_sha": "42624ca938af770be5d463d818f20ebf48de18ff",
+     "fresh_size": 4173,
+     "target_sha": "eb317d11c6e0cabea36101a6a7e2e9c45bff7cda",
+     "target_size": 3760
+    },
+    {
+     "path": "src/assets/sprite-atlases/wispkin/wispkin.manifest.locked.json",
+     "fresh_sha": "7f6eb36f0c847a69d10f6863c8845ca864429e4b",
+     "fresh_size": 3946,
+     "target_sha": "351616da73a63b021b9be1e20a8efd92e8dbe7c7",
+     "target_size": 3573
+    },
+    {
+     "path": "src/assets/sprites/dorowani/dorowani.manifest.json",
+     "fresh_sha": "eee838626bc20d5080287b794639892b50de7b98",
+     "fresh_size": 2440,
+     "target_sha": "17984090b59243051792577ab3a763a3dec70aef",
+     "target_size": 1932
+    },
+    {
+     "path": "src/assets/sprites/gabu/gabu.manifest.json",
+     "fresh_sha": "b8f4f0d7ce23c34c781bb9944bc1e99957d9470f",
+     "fresh_size": 2370,
+     "target_sha": "fa2aabd07b9e736fc8120cd1ff7808ec91023087",
+     "target_size": 1884
+    },
+    {
+     "path": "src/lib/spriteSheets.ts",
+     "fresh_sha": "90a1c77fccbb92b933d9fb423196ce10d2367343",
+     "fresh_size": 32495,
+     "target_sha": "7c32b745083045b1c1a0472f7769b564281a7c5c",
+     "target_size": 28180
+    }
+   ],
+   "match": []
+  },
+  "crystal:feat/m1-dojo1-playthrough": {
+   "missing": [
+    {
+     "path": "src/assets/sprites/gearkid/gearkid-back-cut.png",
+     "fresh_sha": "cdfe0f1f03a03713ec804f95455e58192932990a",
+     "fresh_size": 78763
+    },
+    {
+     "path": "src/assets/sprites/gearkid/gearkid.manifest.json",
+     "fresh_sha": "58cf93ed3e94a0ef4738ada0f9a915f514fcdb90",
+     "fresh_size": 679
+    },
+    {
+     "path": "src/assets/sprites/mechapion/mechapion-back-cut.png",
+     "fresh_sha": "59e7e2754edbc696c366342043e21de03db3191d",
+     "fresh_size": 155124
+    },
+    {
+     "path": "src/assets/sprites/mechapion/mechapion.manifest.json",
+     "fresh_sha": "0520f9c01e13db4faf5afa46fa4ad8f574c75541",
+     "fresh_size": 676
+    },
+    {
+     "path": "src/lib/spriteSheets.test.ts",
+     "fresh_sha": "5cb82ffa74503d27e3ea4a955c1456384d73d6d8",
+     "fresh_size": 4422
+    },
+    {
+     "path": "src/lib/backSpriteGate.test.ts",
+     "fresh_sha": "b0ceb555875a8b90c7082c24c2259a6c6a5a8188",
+     "fresh_size": 20774
+    }
+   ],
+   "mismatch": [
+    {
+     "path": "src/assets/sprite-atlases/chromejaww/chromejaww.manifest.locked.json",
+     "fresh_sha": "cecaa6a042c9c7f9bf44822ede064d40d120a959",
+     "fresh_size": 6634,
+     "target_sha": "ee3a89918afc18f0ac1cd9230b46698b8c257786",
+     "target_size": 6200
+    },
+    {
+     "path": "src/assets/sprite-atlases/cragarm/cragarm.manifest.locked.json",
+     "fresh_sha": "9c6086efb1fb08bbe51e62c115cf73d55e9ca85f",
+     "fresh_size": 6404,
+     "target_sha": "454807440a423f4f4ca3d48bb3376df21b9dd6e1",
+     "target_size": 5903
+    },
+    {
+     "path": "src/assets/sprite-atlases/dorowani/dorowani.manifest.locked.json",
+     "fresh_sha": "3459df546d9e988695ee587fb27d4f4895d19448",
+     "fresh_size": 4997,
+     "target_sha": "092581e5d44cff50b62e26391273cb7a9e45ac69",
+     "target_size": 4361
+    },
+    {
+     "path": "src/assets/sprite-atlases/duskfiend/duskfiend.manifest.locked.json",
+     "fresh_sha": "88dccafdc54e7a96af18fa07bad2718f428eba2d",
+     "fresh_size": 7020,
+     "target_sha": "dc1655f738472485ad50ab9d488cdac9a9a3e54a",
+     "target_size": 6648
+    },
+    {
+     "path": "src/assets/sprite-atlases/finblade/finblade.manifest.locked.json",
+     "fresh_sha": "c559653a047cb6f7a589f53c2879cfbee8e2ccdc",
+     "fresh_size": 4958,
+     "target_sha": "bb49b72faeb639006f947f5173006c7b39573d10",
+     "target_size": 3720
+    },
+    {
+     "path": "src/assets/sprite-atlases/gabu/gabu.manifest.locked.json",
+     "fresh_sha": "fbf2f28f5f0be004e96e9796163de76c973455ba",
+     "fresh_size": 6871,
+     "target_sha": "5233491f4a0d7cec14305c9c74f972782afea905",
+     "target_size": 6177
+    },
+    {
+     "path": "src/assets/sprite-atlases/gearkid/gearkid.manifest.locked.json",
+     "fresh_sha": "d50b7bd9c30a8cee0621e6d6cd933ad122e84b12",
+     "fresh_size": 7274,
+     "target_sha": "ce4ca885a76cedc93b67c0cb3cf70e058a00d9cc",
+     "target_size": 6818
+    },
+    {
+     "path": "src/assets/sprite-atlases/mechapion/mechapion.manifest.locked.json",
+     "fresh_sha": "aa008dda2d0f852dff42fbfc308f63ecdb38495e",
+     "fresh_size": 6765,
+     "target_sha": "8f84fb6cf232c2e80c6cffd2b052a1262fa26a24",
+     "target_size": 6267
+    },
+    {
+     "path": "src/assets/sprite-atlases/quakehound/quakehound.manifest.locked.json",
+     "fresh_sha": "3074539bebeb7bbef06cd95f97bd52a3a998f68a",
+     "fresh_size": 6037,
+     "target_sha": "8c20768d1c0fa6f12aeafe623910948c9c5812c3",
+     "target_size": 5605
+    },
+    {
+     "path": "src/assets/sprite-atlases/razorgater/razorgater.manifest.locked.json",
+     "fresh_sha": "17ce4a18fabda2b65365bc34a4e9a212cbb4e7ff",
+     "fresh_size": 6609,
+     "target_sha": "931f70fabf7a922c64c9efb416f1a0b5371a7467",
+     "target_size": 6191
+    },
+    {
+     "path": "src/assets/sprite-atlases/reaperdile/reaperdile.manifest.locked.json",
+     "fresh_sha": "9438ffad8fecc65898b26b90288f16e0bfe9d7a6",
+     "fresh_size": 4308,
+     "target_sha": "5296427eae36049911c771bdd8dafb7a62dd1fe8",
+     "target_size": 3819
+    },
+    {
+     "path": "src/assets/sprite-atlases/shellguard/shellguard.manifest.locked.json",
+     "fresh_sha": "94b8070f49c5e7c20f74158fd5408574fcee3283",
+     "fresh_size": 5235,
+     "target_sha": "10d74ef64b2026f190d5141e63a45180127a7f11",
+     "target_size": 4880
+    },
+    {
+     "path": "src/assets/sprite-atlases/sproutle/sproutle.manifest.locked.json",
+     "fresh_sha": "d976ba781ed7d67198a6a3424513edb970106433",
+     "fresh_size": 9400,
+     "target_sha": "bc4bfc3811b0c0658477a7e90beb244d152a3fc6",
+     "target_size": 8961
+    },
+    {
+     "path": "src/assets/sprite-atlases/stormtalon/stormtalon.manifest.locked.json",
+     "fresh_sha": "42624ca938af770be5d463d818f20ebf48de18ff",
+     "fresh_size": 4173,
+     "target_sha": "eb317d11c6e0cabea36101a6a7e2e9c45bff7cda",
+     "target_size": 3760
+    },
+    {
+     "path": "src/assets/sprite-atlases/wispkin/wispkin.manifest.locked.json",
+     "fresh_sha": "7f6eb36f0c847a69d10f6863c8845ca864429e4b",
+     "fresh_size": 3946,
+     "target_sha": "351616da73a63b021b9be1e20a8efd92e8dbe7c7",
+     "target_size": 3573
+    },
+    {
+     "path": "src/assets/sprites/dorowani/dorowani.manifest.json",
+     "fresh_sha": "eee838626bc20d5080287b794639892b50de7b98",
+     "fresh_size": 2440,
+     "target_sha": "17984090b59243051792577ab3a763a3dec70aef",
+     "target_size": 1932
+    },
+    {
+     "path": "src/assets/sprites/gabu/gabu.manifest.json",
+     "fresh_sha": "b8f4f0d7ce23c34c781bb9944bc1e99957d9470f",
+     "fresh_size": 2370,
+     "target_sha": "fa2aabd07b9e736fc8120cd1ff7808ec91023087",
+     "target_size": 1884
+    },
+    {
+     "path": "src/lib/spriteSheets.ts",
+     "fresh_sha": "90a1c77fccbb92b933d9fb423196ce10d2367343",
+     "fresh_size": 32495,
+     "target_sha": "7c32b745083045b1c1a0472f7769b564281a7c5c",
+     "target_size": 28180
+    }
+   ],
+   "match": []
+  },
+  "crystal:feat/m1-cover": {
+   "missing": [
+    {
+     "path": "src/assets/sprites/gearkid/gearkid-back-cut.png",
+     "fresh_sha": "cdfe0f1f03a03713ec804f95455e58192932990a",
+     "fresh_size": 78763
+    },
+    {
+     "path": "src/assets/sprites/gearkid/gearkid.manifest.json",
+     "fresh_sha": "58cf93ed3e94a0ef4738ada0f9a915f514fcdb90",
+     "fresh_size": 679
+    },
+    {
+     "path": "src/assets/sprites/mechapion/mechapion-back-cut.png",
+     "fresh_sha": "59e7e2754edbc696c366342043e21de03db3191d",
+     "fresh_size": 155124
+    },
+    {
+     "path": "src/assets/sprites/mechapion/mechapion.manifest.json",
+     "fresh_sha": "0520f9c01e13db4faf5afa46fa4ad8f574c75541",
+     "fresh_size": 676
+    },
+    {
+     "path": "src/lib/spriteSheets.test.ts",
+     "fresh_sha": "5cb82ffa74503d27e3ea4a955c1456384d73d6d8",
+     "fresh_size": 4422
+    },
+    {
+     "path": "src/lib/backSpriteGate.test.ts",
+     "fresh_sha": "b0ceb555875a8b90c7082c24c2259a6c6a5a8188",
+     "fresh_size": 20774
+    }
+   ],
+   "mismatch": [
+    {
+     "path": "src/assets/sprite-atlases/chromejaww/chromejaww.manifest.locked.json",
+     "fresh_sha": "cecaa6a042c9c7f9bf44822ede064d40d120a959",
+     "fresh_size": 6634,
+     "target_sha": "ee3a89918afc18f0ac1cd9230b46698b8c257786",
+     "target_size": 6200
+    },
+    {
+     "path": "src/assets/sprite-atlases/cragarm/cragarm.manifest.locked.json",
+     "fresh_sha": "9c6086efb1fb08bbe51e62c115cf73d55e9ca85f",
+     "fresh_size": 6404,
+     "target_sha": "454807440a423f4f4ca3d48bb3376df21b9dd6e1",
+     "target_size": 5903
+    },
+    {
+     "path": "src/assets/sprite-atlases/dorowani/dorowani.manifest.locked.json",
+     "fresh_sha": "3459df546d9e988695ee587fb27d4f4895d19448",
+     "fresh_size": 4997,
+     "target_sha": "092581e5d44cff50b62e26391273cb7a9e45ac69",
+     "target_size": 4361
+    },
+    {
+     "path": "src/assets/sprite-atlases/duskfiend/duskfiend.manifest.locked.json",
+     "fresh_sha": "88dccafdc54e7a96af18fa07bad2718f428eba2d",
+     "fresh_size": 7020,
+     "target_sha": "dc1655f738472485ad50ab9d488cdac9a9a3e54a",
+     "target_size": 6648
+    },
+    {
+     "path": "src/assets/sprite-atlases/finblade/finblade.manifest.locked.json",
+     "fresh_sha": "c559653a047cb6f7a589f53c2879cfbee8e2ccdc",
+     "fresh_size": 4958,
+     "target_sha": "bb49b72faeb639006f947f5173006c7b39573d10",
+     "target_size": 3720
+    },
+    {
+     "path": "src/assets/sprite-atlases/gabu/gabu.manifest.locked.json",
+     "fresh_sha": "fbf2f28f5f0be004e96e9796163de76c973455ba",
+     "fresh_size": 6871,
+     "target_sha": "5233491f4a0d7cec14305c9c74f972782afea905",
+     "target_size": 6177
+    },
+    {
+     "path": "src/assets/sprite-atlases/gearkid/gearkid.manifest.locked.json",
+     "fresh_sha": "d50b7bd9c30a8cee0621e6d6cd933ad122e84b12",
+     "fresh_size": 7274,
+     "target_sha": "ce4ca885a76cedc93b67c0cb3cf70e058a00d9cc",
+     "target_size": 6818
+    },
+    {
+     "path": "src/assets/sprite-atlases/mechapion/mechapion.manifest.locked.json",
+     "fresh_sha": "aa008dda2d0f852dff42fbfc308f63ecdb38495e",
+     "fresh_size": 6765,
+     "target_sha": "8f84fb6cf232c2e80c6cffd2b052a1262fa26a24",
+     "target_size": 6267
+    },
+    {
+     "path": "src/assets/sprite-atlases/quakehound/quakehound.manifest.locked.json",
+     "fresh_sha": "3074539bebeb7bbef06cd95f97bd52a3a998f68a",
+     "fresh_size": 6037,
+     "target_sha": "8c20768d1c0fa6f12aeafe623910948c9c5812c3",
+     "target_size": 5605
+    },
+    {
+     "path": "src/assets/sprite-atlases/razorgater/razorgater.manifest.locked.json",
+     "fresh_sha": "17ce4a18fabda2b65365bc34a4e9a212cbb4e7ff",
+     "fresh_size": 6609,
+     "target_sha": "931f70fabf7a922c64c9efb416f1a0b5371a7467",
+     "target_size": 6191
+    },
+    {
+     "path": "src/assets/sprite-atlases/reaperdile/reaperdile.manifest.locked.json",
+     "fresh_sha": "9438ffad8fecc65898b26b90288f16e0bfe9d7a6",
+     "fresh_size": 4308,
+     "target_sha": "5296427eae36049911c771bdd8dafb7a62dd1fe8",
+     "target_size": 3819
+    },
+    {
+     "path": "src/assets/sprite-atlases/shellguard/shellguard.manifest.locked.json",
+     "fresh_sha": "94b8070f49c5e7c20f74158fd5408574fcee3283",
+     "fresh_size": 5235,
+     "target_sha": "10d74ef64b2026f190d5141e63a45180127a7f11",
+     "target_size": 4880
+    },
+    {
+     "path": "src/assets/sprite-atlases/sproutle/sproutle.manifest.locked.json",
+     "fresh_sha": "d976ba781ed7d67198a6a3424513edb970106433",
+     "fresh_size": 9400,
+     "target_sha": "bc4bfc3811b0c0658477a7e90beb244d152a3fc6",
+     "target_size": 8961
+    },
+    {
+     "path": "src/assets/sprite-atlases/stormtalon/stormtalon.manifest.locked.json",
+     "fresh_sha": "42624ca938af770be5d463d818f20ebf48de18ff",
+     "fresh_size": 4173,
+     "target_sha": "eb317d11c6e0cabea36101a6a7e2e9c45bff7cda",
+     "target_size": 3760
+    },
+    {
+     "path": "src/assets/sprite-atlases/wispkin/wispkin.manifest.locked.json",
+     "fresh_sha": "7f6eb36f0c847a69d10f6863c8845ca864429e4b",
+     "fresh_size": 3946,
+     "target_sha": "351616da73a63b021b9be1e20a8efd92e8dbe7c7",
+     "target_size": 3573
+    },
+    {
+     "path": "src/assets/sprites/dorowani/dorowani.manifest.json",
+     "fresh_sha": "eee838626bc20d5080287b794639892b50de7b98",
+     "fresh_size": 2440,
+     "target_sha": "17984090b59243051792577ab3a763a3dec70aef",
+     "target_size": 1932
+    },
+    {
+     "path": "src/assets/sprites/gabu/gabu.manifest.json",
+     "fresh_sha": "b8f4f0d7ce23c34c781bb9944bc1e99957d9470f",
+     "fresh_size": 2370,
+     "target_sha": "fa2aabd07b9e736fc8120cd1ff7808ec91023087",
+     "target_size": 1884
+    },
+    {
+     "path": "src/lib/spriteSheets.ts",
+     "fresh_sha": "90a1c77fccbb92b933d9fb423196ce10d2367343",
+     "fresh_size": 32495,
+     "target_sha": "7c32b745083045b1c1a0472f7769b564281a7c5c",
+     "target_size": 28180
+    }
+   ],
+   "match": []
+  }
+ },
+ "open_prs": [
+  {
+   "number": 170,
+   "title": "Q3: Fix 2 party panel behind M1 MOCHII slot (in-battle switching)",
+   "head": "feat/m1-cover-q3",
+   "base": "feat/m1-cover",
+   "state": "open"
+  },
+  {
+   "number": 160,
+   "title": "Title Creatures: port goddgachuu base cry (feat/m1-cover)",
+   "head": "title-creatures-port/goddgachuu-m1-cover-20261030",
+   "base": "feat/m1-cover",
+   "state": "open"
+  },
+  {
+   "number": 159,
+   "title": "Title Creatures: port goddgachuu base cry (feat/m1-dojo1-playthrough)",
+   "head": "title-creatures-port/goddgachuu-m1-dojo1-playthrough-20261030",
+   "base": "feat/m1-dojo1-playthrough",
+   "state": "open"
+  },
+  {
+   "number": 158,
+   "title": "Title Creatures: port goddgachuu base cry (feat/m1-playable-start)",
+   "head": "title-creatures-port/goddgachuu-m1-playable-start-20261030",
+   "base": "feat/m1-playable-start",
+   "state": "open"
+  },
+  {
+   "number": 143,
+   "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+   "head": "fix/battle-stage-frame-bleed-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 141,
+   "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+   "head": "fix/whitebox-sprite-keying-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 140,
+   "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+   "head": "fix/pixi-static-layer-flicker-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 130,
+   "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+   "head": "research/real-anime-movement-2026-10-29",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 129,
+   "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+   "head": "feat/m1-dojo1-playthrough",
+   "base": "feat/m1-playable-start",
+   "state": "open"
+  },
+  {
+   "number": 128,
+   "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+   "head": "feature/pokemon-anime-production-research-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 127,
+   "title": "Show pipeline spec + V3-072 multi-cut camera/acting layer test",
+   "head": "grok/show-pipeline-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "state": "open"
+  },
+  {
+   "number": 126,
+   "title": "M1: playable start (Mochiichao)",
+   "head": "feat/m1-playable-start",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 125,
+   "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+   "head": "feature/ci-budgets-raised-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 124,
+   "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+   "head": "docs/progression-plan-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 123,
+   "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+   "head": "feature/board-note-owner-decisions-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 122,
+   "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+   "head": "feature/iwao-earth-chrome-ruling-20261029",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 121,
+   "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+   "head": "grok/universe-convergence-2026-10-29",
+   "base": "main",
+   "state": "open"
+  },
+  {
+   "number": 108,
+   "title": "clipgen accel: Colab T4 notebook for the V3-072 A/B",
+   "head": "grok/foundry-accel-colab-20261029",
+   "base": "grok/foundry-accel-2026-10-29",
+   "state": "open"
+  },
+  {
+   "number": 102,
+   "title": "clipgen accel A/B kernel (TAE decode, DMD 4-step LoRA, colour match)",
+   "head": "grok/foundry-accel-2026-10-29",
+   "base": "grok/clipgen-2026-10-28",
+   "state": "open"
+  }
+ ]
+}

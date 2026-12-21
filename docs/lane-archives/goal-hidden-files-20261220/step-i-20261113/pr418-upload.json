@@ -1,0 +1,37 @@
+{
+  "src/lib/inkStory.ts": {
+    "status": 201,
+    "sha": "1cd5c051b8297ff75059ae0ed6cd28512f24bc44",
+    "size": 7904
+  },
+  "src/components/game/InkDialogueBox.tsx": {
+    "status": 201,
+    "sha": "7490c45db1f95b25db8026df4f9a4c605109092d",
+    "size": 3109
+  },
+  "src/lib/inkStory.test.ts": {
+    "status": 201,
+    "sha": "a3a045c289017da58a51eda5e4b73d3eb35f7c53",
+    "size": 4346
+  },
+  "docs/region1-ink-dialogue-20261113.md": {
+    "status": 201,
+    "sha": "e986bd3204e97c85fd08f577c6b0638b4c59ba6c",
+    "size": 5384
+  },
+  "src/components/game/DialogueBox.tsx": {
+    "status": 200,
+    "sha": "6143d57551d3813a4f6db2fdaf429a3cbf9dc0e3",
+    "size": 19659
+  },
+  "src/world/WorldEngine.tsx": {
+    "status": 200,
+    "sha": "4ddc435171911543c3a80bdce33a9d21fe037d2c",
+    "size": 212648
+  },
+  "src/world/FullWorldMaps.ts": {
+    "status": 200,
+    "sha": "66897c97cb2353627fc064e8d8059524ba500943",
+    "size": 89870
+  }
+}

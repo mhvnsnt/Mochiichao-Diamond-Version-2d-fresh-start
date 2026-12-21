@@ -1,0 +1,1 @@
+ui-art-check invocation note: argv[1] is a previous-JSON path for diffing; this run passed a bare run tag, so the script exited 1 after printing JSON to stdout. JSON recovered intact into ui-art-check-20261109-0048.json; diff vs 0038 = identical.
