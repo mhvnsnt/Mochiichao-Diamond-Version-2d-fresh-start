@@ -1,0 +1,5 @@
+=== Pages rebuild segment 1 (0740 restart) started 2026-10-28T12:42:28Z ===
+TARGET=/home/hatch/workspace/mochiichao-work/pages-build/main-clone
+EXPECTED_MAIN_HEAD_AT_START=1eb548a90194ba770f9dd28464f0cf1cd5202a7e
+Cloning into '/home/hatch/workspace/mochiichao-work/pages-build/main-clone'...
+fetch-pack: unexpected disconnect while reading sideband packet

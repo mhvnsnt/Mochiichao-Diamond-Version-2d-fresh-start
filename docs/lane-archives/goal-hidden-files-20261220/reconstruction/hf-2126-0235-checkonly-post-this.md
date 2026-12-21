@@ -1,0 +1,2 @@
+[2126] ~02:35 CHECK-ONLY STATUS "POST THIS" (main parent, 2026-11-20 ~02:36 CST; RECONSTRUCTED — staged in /tmp during event 43, destroyed at reboot #39; rebuilt from the compaction summary; partial: the status text itself was not preserved in the summary)
+[2126] - The ~02:35 check-only status delivered ~02:36 as a "post this" message: its substance was delivered by the parent ~02:34, one minute earlier (HF [2125]). SUPPRESSED as a duplicate. No main post this turn.

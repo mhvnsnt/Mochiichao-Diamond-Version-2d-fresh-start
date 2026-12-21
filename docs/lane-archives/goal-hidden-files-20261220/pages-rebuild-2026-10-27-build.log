@@ -1,0 +1,42 @@
+=== Pages rebuild segment 1 started 2026-10-28T00:49:13Z ===
+TARGET=/home/hatch/workspace/mochiichao-work/pages-build/main-clone
+Cloning into '/home/hatch/workspace/mochiichao-work/pages-build/main-clone'...
+Updating files:   3% (523/15859)Updating files:   3% (575/15859)Updating files:   4% (635/15859)Updating files:   4% (729/15859)Updating files:   5% (793/15859)Updating files:   5% (890/15859)Updating files:   6% (952/15859)Updating files:   6% (969/15859)Updating files:   6% (1088/15859)Updating files:   7% (1111/15859)Updating files:   8% (1269/15859)Updating files:   8% (1321/15859)Updating files:   8% (1334/15859)Updating files:   8% (1346/15859)Updating files:   8% (1363/15859)Updating files:   8% (1398/15859)Updating files:   9% (1428/15859)Updating files:  10% (1586/15859)Updating files:  10% (1599/15859)Updating files:  11% (1745/15859)Updating files:  11% (1791/15859)Updating files:  12% (1904/15859)Updating files:  13% (2062/15859)Updating files:  14% (2221/15859)Updating files:  15% (2379/15859)Updating files:  16% (2538/15859)Updating files:  17% (2697/15859)Updating files:  18% (2855/15859)Updating files:  19% (3014/15859)Updating files:  20% (3172/15859)Updating files:  21% (3331/15859)Updating files:  21% (3376/15859)Updating files:  22% (3489/15859)Updating files:  23% (3648/15859)Updating files:  24% (3807/15859)Updating files:  25% (3965/15859)Updating files:  26% (4124/15859)Updating files:  27% (4282/15859)Updating files:  28% (4441/15859)Updating files:  29% (4600/15859)Updating files:  30% (4758/15859)Updating files:  31% (4917/15859)Updating files:  32% (5075/15859)Updating files:  33% (5234/15859)Updating files:  34% (5393/15859)Updating files:  34% (5454/15859)Updating files:  35% (5551/15859)Updating files:  35% (5671/15859)Updating files:  36% (5710/15859)Updating files:  37% (5868/15859)Updating files:  38% (6027/15859)Updating files:  39% (6186/15859)Updating files:  39% (6226/15859)Updating files:  40% (6344/15859)Updating files:  41% (6503/15859)Updating files:  42% (6661/15859)Updating files:  43% (6820/15859)Updating files:  44% (6978/15859)Updating files:  45% (7137/15859)Updating files:  46% (7296/15859)Updating files:  46% (7434/15859)Updating files:  47% (7454/15859)Updating files:  48% (7613/15859)Updating files:  48% (7663/15859)Updating files:  49% (7771/15859)Updating files:  50% (7930/15859)Updating files:  51% (8089/15859)Updating files:  52% (8247/15859)Updating files:  53% (8406/15859)Updating files:  54% (8564/15859)Updating files:  55% (8723/15859)Updating files:  56% (8882/15859)Updating files:  57% (9040/15859)Updating files:  58% (9199/15859)Updating files:  58% (9311/15859)Updating files:  59% (9357/15859)Updating files:  60% (9516/15859)Updating files:  61% (9674/15859)Updating files:  62% (9833/15859)Updating files:  63% (9992/15859)Updating files:  64% (10150/15859)Updating files:  65% (10309/15859)Updating files:  66% (10467/15859)Updating files:  67% (10626/15859)Updating files:  68% (10785/15859)Updating files:  68% (10789/15859)Updating files:  69% (10943/15859)Updating files:  70% (11102/15859)Updating files:  71% (11260/15859)Updating files:  72% (11419/15859)Updating files:  73% (11578/15859)Updating files:  74% (11736/15859)Updating files:  75% (11895/15859)Updating files:  76% (12053/15859)Updating files:  76% (12195/15859)Updating files:  77% (12212/15859)Updating files:  78% (12371/15859)Updating files:  79% (12529/15859)Updating files:  79% (12644/15859)Updating files:  80% (12688/15859)Updating files:  81% (12846/15859)Updating files:  82% (13005/15859)Updating files:  83% (13163/15859)Updating files:  84% (13322/15859)Updating files:  84% (13441/15859)Updating files:  85% (13481/15859)Updating files:  86% (13639/15859)Updating files:  87% (13798/15859)Updating files:  87% (13825/15859)Updating files:  88% (13956/15859)Updating files:  89% (14115/15859)Updating files:  89% (14268/15859)Updating files:  90% (14274/15859)Updating files:  90% (14374/15859)Updating files:  91% (14432/15859)Updating files:  91% (14435/15859)Updating files:  91% (14476/15859)Updating files:  91% (14521/15859)Updating files:  91% (14531/15859)Updating files:  91% (14545/15859)Updating files:  92% (14591/15859)Updating files:  93% (14749/15859)Updating files:  94% (14908/15859)Updating files:  94% (14940/15859)Updating files:  95% (15067/15859)Updating files:  96% (15225/15859)Updating files:  97% (15384/15859)Updating files:  98% (15542/15859)Updating files:  98% (15682/15859)Updating files:  99% (15701/15859)Updating files: 100% (15859/15859)Updating files: 100% (15859/15859), done.
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+BUILT_FROM_HEAD=4b80fb474b5d4d83ca42267c7a3bb3062589e75b
+4b80fb474b5d4d83ca42267c7a3bb3062589e75b 2026-10-27 19:48:47 -0500 Merge PR #382: Big-weights staging table — byte-exact homes for all production weights
+npm error code EUSAGE
+npm error
+npm error `npm ci` can only install packages when your package.json and package-lock.json or npm-shrinkwrap.json are in sync. Please update your lock file with `npm install` before continuing.
+npm error
+npm error Missing: @playwright/test@1.64.1 from lock file
+npm error Missing: axe-core@4.14.0 from lock file
+npm error Missing: idb@8.0.4 from lock file
+npm error Missing: inkjs@2.4.0 from lock file
+npm error Missing: tone@15.1.22 from lock file
+npm error Missing: playwright@1.64.1 from lock file
+npm error Missing: playwright-core@1.64.1 from lock file
+npm error Missing: standardized-audio-context@25.3.77 from lock file
+npm error Missing: @babel/runtime@7.29.10 from lock file
+npm error Missing: automation-events@7.1.19 from lock file
+npm error
+npm error Clean install a project
+npm error
+npm error Usage:
+npm error npm ci
+npm error
+npm error Options:
+npm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]
+npm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]
+npm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]
+npm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]
+npm error [--no-bin-links] [--no-fund] [--dry-run]
+npm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]
+npm error [-ws|--workspaces] [--include-workspace-root] [--install-links]
+npm error
+npm error aliases: clean-install, ic, install-clean, isntall-clean
+npm error
+npm error Run "npm help ci" for more info
+npm error A complete log of this run can be found in: /home/hatch/.npm/_logs/2026-10-28T01_18_13_350Z-debug-0.log
+NPM CI FAILED

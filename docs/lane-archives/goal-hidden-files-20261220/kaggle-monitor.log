@@ -1,0 +1,2 @@
+2026-12-19 20:44 CST check: files/kaggle-run.md absent, no training run defined, no Kaggle check made, silent per instructions.
+2026-12-20 08:44 CST kaggle-monitor: checked files/kaggle-run.md - not present, no training run defined. No browser/Kaggle check, no notebook created. Silent per task.

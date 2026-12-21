@@ -1,0 +1,15 @@
+# Interim checkpoint run1410w / batch 3007 DANCE (pre-browser-handoff)
+Scheduled: Sat 2026-12-05 14:10:40 CST. Executed firsthand by parent 20:14 UTC onward.
+Chain: 3006 RUN -> 3007 DANCE (this batch) -> next 3008 GUARD.
+Duplicate guard: BATCH-3007* absent, BATCH-3008* absent at start. Counts before probes: lane entries 4729, BATCH-*.md 2906, LAND 460.
+Gate probes run1410w 3/3 PASS: hidden parent-probe-1410w-a.txt 56 B md5 44ddd71f33f695dd3834664cda734707; lane parent-probe-1410w-b.txt 56 B md5 774216fc4ef83eaf5516c02683c99fc7; bulk 5500 B md5 23350b3ee6f02028c2d68babc7aa78b9. Disk 76%, btime 1796500526 unchanged.
+Connector me rc=0 mhvnsnt id 197314870.
+Prev verified: BATCH-3006 15497 B md5 11100d17308b1516693f708fe932160c; BATCH-3003 14813 B md5 85a8750576d01f0bae65af81585f3cd6 (read in full).
+Goal files: audit 15285 md5 039e919a; canon-fill 38128 md5 0aaea250; five-region 25549 md5 3bfa986b; unpulled 10075 md5 417067a2 — all match prior.
+Fetch: hidden_files/fetch_upstream_3007_run1410w.py 3375 B md5 eff10dac4a6d5f2eeb9a0fde4b8ce890 (sed from 3006, 3 lines). Output wh_batch3007_dance_run1410w_upstream.json 9200 B md5 624099ffcbf609e540dd7239aad7c87d. cmp vs 3006 rc=0, vs 3003 rc=0. Changed 0/62 = 0%. western-heart main 0495720f68be0bd37c497e93eb649e40d970df5d 2026-12-05T16:57:56Z PR #1886. fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed 2026-12-05T02:59:21Z PR #432. Open PRs 14 [47,48,49,51,52,53,54,55,56,57,58,312,428,429]. gh-pages 404, Pages API 404. Title: titleCardEffects.ts 13998 sha e7ff877d; layer-map 13164 sha 43686825.
+Loader: check_loader_3007_run1410w.mts 2394 B md5 e6d452b94002b53524e9ec30dfd976d9 (verbatim copy of 3003, diff rc=0). bun rc=0. /tmp/loader3007_run1410w.txt 2723 B md5 a971c61059cb8ebecc3f46ed19b8f10d — byte-identical to 3003 baseline. 128 clips, 88/88 both slots. DANCE first cmu-dance-lambada 1-72 preview 36. Strict 3 indices 28,39,126. Family 3 same. RUN corroboration quat-run 0-16. Pending 3 lens 1687/1227/143. Retarget pending 128/128.
+Eye-checks 4/4 PASS firsthand muse.read: b2-dance-lambada-36.png 337824 md5 8605a798; b3-quat-Dance_Loop.png 382405 md5 f1500b40; b1073-dance-1504-12800.png 58265 md5 07a02d3d; run.png 375270 md5 448f38ba. None T-pose.
+Manifest 4/4: wiring-manifest 158555 md5 5fea771b; INVENTORY 64015 md5 a34f1491; wiring-loader 10850 md5 e0f9940c; retarget 318263 md5 1ed2f6bc. Staging 58/115629453 exact (41/69784272 + 2/7914424 + 15/37930757). Previews 209. pages-build/main-clone absent.
+Pages: curl 404 9115 B md5 1eb970ce title Site not found. browser.open HTTP 404 upstream_status 404. Delegated browser check PENDING (this handoff).
+Other lanes: ANIMW-0033 SHIELD latest (9658 B, 20:09 UTC). Sprite-art 14:06 / UI-art 14:08 latest. Human chat 0dbbe749 running_work false, latest delivery 3006.
+Next on resume: verify duplicate guard again, counts immediately before write, manifest after-check, write BATCH-3007-DANCE-LAND-SUMMARY.md, hidden autonomous-continue-run-20261205-1410.md, daily log append, tracking entry, final message. No push/PR/repo writes.

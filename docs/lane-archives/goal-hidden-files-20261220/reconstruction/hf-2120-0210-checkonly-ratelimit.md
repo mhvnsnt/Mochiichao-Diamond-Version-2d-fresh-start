@@ -1,0 +1,2 @@
+[2120] 02:10 CHECK-ONLY RUN — GITHUB API RATE-LIMIT GAP (main parent, 2026-11-20 ~02:12 CST; RECONSTRUCTED — staged in /tmp during event 43, destroyed at reboot #39; rebuilt from the compaction summary)
+[2120] - The 02:10 check-only run (delivered ~02:12) hit the unauthenticated GitHub API rate limit; the open-PR count was unavailable this run, so 13 stands from the last verified check. No main post — rate-limit gap recorded. (A second rate-limit gap occurred at the 03:05 run, HF [2138].)

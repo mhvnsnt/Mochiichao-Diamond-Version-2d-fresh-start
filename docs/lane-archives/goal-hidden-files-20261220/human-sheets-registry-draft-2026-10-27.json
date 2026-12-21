@@ -1,0 +1,286 @@
+{
+  "human_sheets_registry_draft_2026_10_27": [
+    {
+      "asset": "human-player-b-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-player-c-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-player-d-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-hex-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-aeon-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-mochiko-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-mom-black-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-mom-east-asian-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-mom-latina-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-mom-white-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-dojo-student-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-garden-keeper-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-tech-tinkerer-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-shopkeeper-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-krix-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-syndicate-grunt-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-liberation-front-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-lark-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-announcer-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-castagnoli-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-champion-mythar-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-cowboy-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-flame-tee-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-garden-race-official-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-hacker-grunt-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-hoshino-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-junkyard-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-lab-assistant-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-lin-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-logo-tee-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-pc-clerk-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-racing-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-terra-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-ferry-captain-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-tetsu-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-kenji-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-phantom-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-shizuku-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-homura-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-umi-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-gin-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-hono-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-yoru-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-voss-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-ferren-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-marlow-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-tamsen-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-corvin-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-ilsa-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-aldous-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-mireille-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-cassian-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-soren-atlas",
+      "status": "CURRENT",
+      "source": "PR #234/#238/#286 atlases on main; wired via PR #265/#288 humanSheets.ts"
+    },
+    {
+      "asset": "human-tamsin-atlas",
+      "status": "SUPERSEDED_DO_NOT_USE",
+      "source": "Old Tamsin look rejected 2026-10-26; replaced by admin-tamsen-redesign (PR #238)"
+    },
+    {
+      "asset": "human-player-a-portrait-v1",
+      "status": "SUPERSEDED_DO_NOT_USE",
+      "source": "Eye drift teal/blue; portrait cell withheld in humanSheets.ts until a corrected portrait is approved"
+    },
+    {
+      "asset": "human-player-boy",
+      "status": "OWED",
+      "source": "player_boy slot is null silhouette in humanSheets.ts; no boy art on main"
+    }
+  ],
+  "count": 56,
+  "note": "Draft only, not on main. docs/locked-versions.json on main currently contains only razorgater-attacks among human-adjacent entries."
+}

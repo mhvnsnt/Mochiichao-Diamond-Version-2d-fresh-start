@@ -1,0 +1,11 @@
+# Interim checkpoint — 3016 GUARD run1500w (2026-12-05 15:00 CST)
+- Status at checkpoint: land file NOT yet written; Pages browser task to be delegated next (browser.open 404 already confirmed).
+- Gate probes 3/3 = 100% passed: parent-probe-1500w-a.txt 56 B md5 01a7686dc488e3186cea62fd391b34f4; lane-home parent-probe-1500w-b.txt 56 B md5 ab92c1cf5d4ac9013f4e1a5891a6338a; parent-bulk-1500w.txt 5,500 B md5 23350b3ee6f02028c2d68babc7aa78b9. Disk 76% used, btime 1796500526 unchanged.
+- Connector: mhvnsnt id 197314870 rc=0.
+- Upstream fetch run1500w: 6 dirs / 62 entries, 0/62 = 0% changed (9,200 B md5 624099ffcbf609e540dd7239aad7c87d, cmp rc=0 vs 3015 and vs 3012). fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed (PR #432); western-heart fetch main 0495720f68be0bd37c497e93eb649e40d970df5d (PR #1886); parent-log 39c142e5 (PR #1889) discrepancy flagged, not resolved. 14 open PRs [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; #428/#429 merged 0/2 = 0%. gh-pages + Pages API 404. Title files unchanged.
+- Loader: 128 clips, 88/88 = 100% resolved both slots; GUARD first-resolved cmu-guard-13-17 frames 3176-3296 TRIM (preview 3236); strict guard 2 (indices 21, 56), family guard 3 (21, 56, 99); dance corroboration held; pending 3 (1687/1227/143); retarget 0/128 = 0%. Output 2,403 B md5 4f7c740787204da01f92b3aef5e9ad92, byte-identical to 3012 GUARD baseline.
+- Eye-checks firsthand: strict guard 2/2 = 100% PASS, family guard 3/3 = 100% PASS, incl. DANCE corroboration 4/4 = 100% PASS.
+- Manifest 4/4 = 100% match before and after (wiring-manifest.json 158,555 B md5 5fea771b...). Staging 58 files / 115,629,453 B; previews 209.
+- Pages: browser.open 404 Page not found; delegated live browser check pending. Pages live 0/1 = 0% expected. No playable/deployable claim.
+- Counts before land: lane-home entries 4,758; BATCH-*.md 2,920; BATCH-*-LAND-SUMMARY.md 469; BATCH-3016 absent; BATCH-3017 absent.
+- Next after Pages confirmation: write BATCH-3016-GUARD-LAND-SUMMARY.md, then autonomous-continue-run-20261205-1500.md, goal entry, memory log. Next batch after 3016: 3017 WALK.

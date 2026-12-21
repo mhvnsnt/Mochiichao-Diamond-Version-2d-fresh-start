@@ -1,0 +1,2 @@
+[2123] ~02:26 CHECK-ONLY STATUS (main parent, 2026-11-20 ~02:28 CST; RECONSTRUCTED — staged in /tmp during event 43, destroyed at reboot #39; rebuilt from the compaction summary; partial: the status text itself was not preserved in the summary)
+[2123] - The ~02:26 check-only status (delivered ~02:28) was adjudicated here; its substance duplicates HF [2122] (2527 SIT re-verification already posted). No new check. No main post this turn.

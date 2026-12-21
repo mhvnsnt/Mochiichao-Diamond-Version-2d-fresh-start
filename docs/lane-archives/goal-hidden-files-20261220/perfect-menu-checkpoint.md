@@ -1,0 +1,16 @@
+# Perfect menu rebuild — checkpoint (2026-10-26)
+- Trace written: hidden_files/perfect-menu-trace-2026-10-26.md (300 symbols, perfect speed 157.14 px/s, flat fills, upright labels, cloud fill, no gold/shadow).
+- Symbol field: mainMenuSymbols.ts now 300 (94 extracted verbatim + 206 generated, golden-ratio placement, picture palette).
+- lockedV32Menu.ts: flat fills, panelLabel picture style, animationSpeeds {perfect, slow-rise} with animationSpeed='perfect'.
+- MainMenuBackground.tsx: perfect + slow-rise branches, fade kept, reduced-motion freeze kept.
+- IntroSequence.tsx MAIN_MENU only: flat fills, 3px black border, no shadow/gold, picture label font + strokes, cloud objectFit fill.
+- Next: tsc + vite build + 390x844 render (fresh profile + with-save note) + frame diff + side-by-side vs v32 picture/GIF frame, then PR + publish.
+- 11:05 CDT checkpoint rule (Mars, standing): checkpoint system for EVERYTHING — save/log every version/phase/step, never overwrite a shown version, append never rewrite. This rebuild complies: trace file (append-only additions below), checkpoint file (appended), new proof files under NEW dated names (never overwriting menu-layer-fix-390x844-20261026.png).
+- Mars's 11:05 pasted history CONFIRMS the trace exactly: v12-v32, matched animation perfect = 300 symbols, 80 frames x 70ms, rise 5.5px/frame half-scale, sway 3, bob 2, fade gone 620 / golden line 729 / full 905, layer rainbow < logo < cloud < panels. No trace correction needed.
+- Verification 2026-10-26: tsc 0; bundle index-C-Xx7Abt.js slow-rise 3x / 157.14 1x / ff96c8 1x / Trebuchet 19x / v32-background 0x.
+- Render v2 (perfect-menu3): 300 symbols, spec coords exact, cloud full 700 box, SETTINGS black+halo after stroke->shadow fix, hint line removed, SETTINGS tap opens Settings, frame diff 31275px, panel interiors 0px.
+- Side-by-side proof: ui-art/perfect-menu-side-by-side-20261026.png + ui-art/perfect-menu-render-20261026.png (new names; PR#163 proof untouched).
+- Next: PR (5 files, 0 deletions) from CURRENT main (cc73214b) with MAIN_MENU-only IntroSequence re-applied, then Pages publish + curl verify, then report.
+- PR #170 MERGED 2026-10-26: https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/170, merge ffa0a47425372ca477bfbc6b4380d950aeab56a1, gate clean on first check, 5 files modified, +457/-50 lines, 0 files deleted. Branch created from 98289c57; all 5 files verified byte-identical between cc73214b and 98289c57 (same blob shas), so no intermediate change was clobbered.
+- PUBLISHED to gh-pages e16a110f: 23 uploaded, 47 unchanged, 22 stale deleted, extras preserved (boot-sounds/ 4 files + quickest-2026-ways/index.html). Live verified: index -> index-CMYqO-Ii.js 200 byte-identical (1,280,693 bytes), old JS + old CSS 404, boot-sounds 200, boot B wav 200, quickest 200. Live Pages lagged the branch by several minutes (old index served, then transient empty greps) before flipping to the new build — branch content was correct throughout.
+- NOTE: main has since advanced past ffa0a474 (22d0020d at final check, another lane's merge). Live build = PR #170 menu build, NOT latest main; a future publish will carry the newer main changes.

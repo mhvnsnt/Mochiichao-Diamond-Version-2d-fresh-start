@@ -1,0 +1,112 @@
+{
+  "docs/ui-art/UI-TEMPLATE-KIT-2026-10-30.md": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "show/production/PRODUCTION-LOG-2026-10-27.md": {
+    "status": 200,
+    "sha": "801b7a380758c85b4f2f15a831264272779d0edd",
+    "size": 231429
+  },
+  "show/production/agent-commons/CLAIMS.md": {
+    "status": 200,
+    "sha": "0e3e7f4444cdaf356efff63d6f752fc8dee81e9d",
+    "size": 21591
+  },
+  "src/App.tsx": {
+    "status": 200,
+    "sha": "da6b2475155790a8e812536d913e9f79b99c78fc",
+    "size": 3576
+  },
+  "src/components/game/DialogueBox.tsx": {
+    "status": 200,
+    "sha": "46940387dd3fb0e6069e1b87b284ac8de22dbef0",
+    "size": 16370
+  },
+  "src/components/game/GameShell.tsx": {
+    "status": 200,
+    "sha": "584f104415ab00e42ebe4c87c6b8a7179f1c86d1",
+    "size": 10163
+  },
+  "src/components/game/UiChoiceMenu.tsx": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/components/game/UiListMenu.tsx": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/components/game/UiNotice.tsx": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/components/game/UiWindow.tsx": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/components/views/BagView.tsx": {
+    "status": 200,
+    "sha": "642a61d7da9243206911be4f87c978bbdcd48524",
+    "size": 19731
+  },
+  "src/components/views/ShopView.tsx": {
+    "status": 200,
+    "sha": "fbb2797671e90f53128a3d5d4f03925f90a242fe",
+    "size": 16391
+  },
+  "src/lib/buttonMode.ts": {
+    "status": 200,
+    "sha": "d3a6991c14b5e86c0528cd5948236a733e8e3ee8",
+    "size": 3780
+  },
+  "src/lib/menuSkins.ts": {
+    "status": 200,
+    "sha": "cf1e555355668174d09b988050a05632a1c1f07e",
+    "size": 14741
+  },
+  "src/lib/uiKit.css": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/lib/uiMenuNav.test.ts": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/lib/uiMenuNav.ts": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/lib/uiNotice.ts": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/lib/uiTokens.ts": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/lib/useMenuNavigation.ts": {
+    "status": 404,
+    "sha": null,
+    "size": null
+  },
+  "src/world/WorldEngine.tsx": {
+    "status": 200,
+    "sha": "cbc929a4ad5716561d6f186548aed917b96e01ae",
+    "size": 190709
+  },
+  "src/lib/lockedV32Menu.ts": {
+    "status": 200,
+    "sha": "052f18592fbd5eb026a986f29e35b558c1d876ed",
+    "size": 18575
+  }
+}

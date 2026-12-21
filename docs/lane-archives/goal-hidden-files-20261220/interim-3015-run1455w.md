@@ -1,0 +1,11 @@
+# Interim checkpoint — 3015 DANCE run1455w (2026-12-05 14:55 CST)
+- Status at checkpoint: land file NOT yet written; Pages browser task COMPLETED (2:57 PM CST, browser-task:225b2244-535b-5ad9-9bb7-d094732f69f0, 404 Site not found).
+- Gate probes 3/3 = 100% passed: parent-probe-1455w-a.txt 56 B md5 b4e8a2e4aaffdced69f38c1c6cb9d126; lane-home parent-probe-1455w-b.txt 56 B md5 98ae781e3103eb085b9baef4302e35d9; parent-bulk-1455w.txt 5,500 B md5 23350b3ee6f02028c2d68babc7aa78b9. Disk 76% used, btime 1796500526 unchanged.
+- Connector: mhvnsnt id 197314870 rc=0.
+- Upstream fetch run1455w: 6 dirs / 62 entries, 0/62 = 0% changed (9,200 B md5 624099ffcbf609e540dd7239aad7c87d, cmp rc=0 vs 3014 and vs 3011). fresh-start main 4d43886e6b0122c8160409a41c6a2b096ec63fed (PR #432); western-heart fetch main 0495720f68be0bd37c497e93eb649e40d970df5d (PR #1886); parent-log 39c142e5 (PR #1889) discrepancy flagged, not resolved. 14 open PRs [47,48,49,51,52,53,54,55,56,57,58,312,428,429]; #428/#429 merged 0/2 = 0%. gh-pages + Pages API 404. Title files unchanged.
+- Loader: 128 clips, 88/88 = 100% resolved both slots; DANCE first-resolved cmu-dance-lambada frames 1-72 (preview 36); strict dance 3 (indices 28, 39, 126), family dance 3 (28, 39, 126); run corroboration held; pending 3 (1687/1227/143); retarget 0/128 = 0%. Output 2,723 B md5 a971c61059cb8ebecc3f46ed19b8f10d, byte-identical to 3011 DANCE baseline.
+- Eye-checks firsthand: strict dance 3/3 = 100% PASS, family dance 3/3 = 100% PASS, incl. RUN corroboration 4/4 = 100% PASS.
+- Manifest 4/4 = 100% match before and after (wiring-manifest.json 158,555 B md5 5fea771b...). Staging 58 files / 115,629,453 B; previews 209.
+- Pages: delegated live browser check confirms 404 Site not found; Pages live 0/1 = 0%. No playable/deployable claim.
+- Counts before land: lane-home entries 4,754; BATCH-*.md 2,918; BATCH-*-LAND-SUMMARY.md 468; BATCH-3015 absent; BATCH-3016 absent.
+- Next after Pages confirmation: write BATCH-3015-DANCE-LAND-SUMMARY.md, then autonomous-continue-run-20261205-1455.md, goal entry, memory log. Next batch after 3015: 3016 GUARD.

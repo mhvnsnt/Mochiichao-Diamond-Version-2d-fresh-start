@@ -1,0 +1,2 @@
+[2104] 00:30 RUN HANDOFF ADJUDICATED (main parent, 2026-11-20 ~00:47 CST; RECONSTRUCTED — staged in /tmp during event 42, destroyed at reboot #38; rebuilt from the compaction summary; partial: the handoff's run_id and full text were not preserved in the summary)
+[2104] - The 00:30 run handoff (delivered ~00:47) was adjudicated here; its substance duplicates HF [2103] (2530 RUN already posted). No new check. No main post this turn.

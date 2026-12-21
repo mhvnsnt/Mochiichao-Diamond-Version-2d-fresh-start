@@ -1,0 +1,4 @@
+=== Pages rebuild segment 1 started 2026-10-28T11:17:25Z ===
+TARGET=/home/hatch/workspace/mochiichao-work/pages-build/main-clone
+Cloning into '/home/hatch/workspace/mochiichao-work/pages-build/main-clone'...
+fetch-pack: unexpected disconnect while reading sideband packet

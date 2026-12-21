@@ -1,0 +1,2 @@
+[2097] LANE 00:34 VERBATIM REQUEST SUPPRESSED (main parent, 2026-11-20 ~00:34 CST; RECONSTRUCTED — staged in /tmp during event 42, destroyed at reboot #38; rebuilt from the compaction summary; partial: the verbatim text itself was not preserved in the summary)
+[2097] - The lane's 00:34 Nov 20 verbatim request (event-43 onset text) was SUPPRESSED: duplicate of the parent's ~00:33 post. Block re-verified firsthand by the parent's probes 2393a/b FULL-FAIL ~00:34. The lane's "event 43" is the re-trip of event 42, not a new onset. No main post this turn.

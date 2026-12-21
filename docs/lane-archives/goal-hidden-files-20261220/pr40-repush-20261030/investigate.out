@@ -1,0 +1,878 @@
+{
+  "pr_status": 200,
+  "pr": {
+    "number": 40,
+    "title": "UI template kit + menu flesh-out (owner order 2026-10-30)",
+    "state": "closed",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "merged_at": null,
+    "closed_at": "2026-10-30T16:33:46Z",
+    "created_at": "2026-10-30T14:52:15Z",
+    "updated_at": "2026-10-30T16:33:46Z",
+    "head": {
+      "label": "mhvnsnt:feature/ui-template-kit-20261030",
+      "ref": "feature/ui-template-kit-20261030",
+      "repo": {
+        "id": 1439205756,
+        "node_id": "R_kgDOVciJfA",
+        "name": "Mochiichao-Diamond-Version-2d-fresh-start",
+        "full_name": "mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+        "owner": {
+          "login": "mhvnsnt",
+          "id": 197314870,
+          "node_id": "U_kgDOC8LJNg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/mhvnsnt",
+          "html_url": "https://github.com/mhvnsnt",
+          "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+          "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+          "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+          "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+          "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+          "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "description": "Cleaned-history copy of Mochiichao-Diamond-Version-2d-fresh-start (dialogue-kit removed) \u2014 Stage B build 2026-10-29, pre-swap.",
+        "homepage": null,
+        "language": "Python",
+        "visibility": "public",
+        "is_template": false,
+        "topics": [],
+        "forks_count": 0,
+        "forks": 0,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "watchers": 0,
+        "open_issues_count": 12,
+        "open_issues": 12,
+        "size": 957769,
+        "default_branch": "main",
+        "has_issues": true,
+        "has_projects": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_downloads": false,
+        "has_discussions": false,
+        "has_pull_requests": true,
+        "pushed_at": "2026-10-30T16:39:16Z",
+        "created_at": "2026-10-30T02:56:19Z",
+        "updated_at": "2026-10-30T16:39:22Z",
+        "allow_forking": true,
+        "web_commit_signoff_required": false,
+        "pull_request_creation_policy": "all",
+        "license": null,
+        "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+        "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+        "archive_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/{archive_format}{/ref}",
+        "assignees_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches{/branch}",
+        "collaborators_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/comments{/number}",
+        "commits_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contributors",
+        "deployments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/deployments",
+        "downloads_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/downloads",
+        "events_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/events",
+        "forks_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/forks",
+        "git_commits_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/tags{/sha}",
+        "git_url": "git://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start.git",
+        "issue_comment_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/issues{/number}",
+        "keys_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/labels{/name}",
+        "languages_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/languages",
+        "merges_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/merges",
+        "milestones_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/notifications{?since,all,participating}",
+        "pulls_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pulls{/number}",
+        "releases_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/releases{/id}",
+        "ssh_url": "git@github.com:mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start.git",
+        "stargazers_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/stargazers",
+        "statuses_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/subscribers",
+        "subscription_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/subscription",
+        "tags_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/tags",
+        "teams_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/teams",
+        "trees_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees{/sha}",
+        "clone_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start.git",
+        "mirror_url": null,
+        "hooks_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/hooks",
+        "svn_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start"
+      },
+      "sha": "190613908983200f2f13ce06c9a2930e6ca366b2",
+      "user": {
+        "login": "mhvnsnt",
+        "id": 197314870,
+        "node_id": "U_kgDOC8LJNg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mhvnsnt",
+        "html_url": "https://github.com/mhvnsnt",
+        "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+        "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+        "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+        "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+        "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "base": {
+      "label": "mhvnsnt:main",
+      "ref": "main",
+      "repo": {
+        "id": 1439205756,
+        "node_id": "R_kgDOVciJfA",
+        "name": "Mochiichao-Diamond-Version-2d-fresh-start",
+        "full_name": "mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+        "owner": {
+          "login": "mhvnsnt",
+          "id": 197314870,
+          "node_id": "U_kgDOC8LJNg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/mhvnsnt",
+          "html_url": "https://github.com/mhvnsnt",
+          "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+          "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+          "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+          "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+          "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+          "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "description": "Cleaned-history copy of Mochiichao-Diamond-Version-2d-fresh-start (dialogue-kit removed) \u2014 Stage B build 2026-10-29, pre-swap.",
+        "homepage": null,
+        "language": "Python",
+        "visibility": "public",
+        "is_template": false,
+        "topics": [],
+        "forks_count": 0,
+        "forks": 0,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "watchers": 0,
+        "open_issues_count": 12,
+        "open_issues": 12,
+        "size": 957769,
+        "default_branch": "main",
+        "has_issues": true,
+        "has_projects": true,
+        "has_wiki": false,
+        "has_pages": false,
+        "has_downloads": false,
+        "has_discussions": false,
+        "has_pull_requests": true,
+        "pushed_at": "2026-10-30T16:39:16Z",
+        "created_at": "2026-10-30T02:56:19Z",
+        "updated_at": "2026-10-30T16:39:22Z",
+        "allow_forking": true,
+        "web_commit_signoff_required": false,
+        "pull_request_creation_policy": "all",
+        "license": null,
+        "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+        "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+        "archive_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/{archive_format}{/ref}",
+        "assignees_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches{/branch}",
+        "collaborators_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/comments{/number}",
+        "commits_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/contributors",
+        "deployments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/deployments",
+        "downloads_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/downloads",
+        "events_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/events",
+        "forks_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/forks",
+        "git_commits_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/tags{/sha}",
+        "git_url": "git://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start.git",
+        "issue_comment_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/issues{/number}",
+        "keys_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/labels{/name}",
+        "languages_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/languages",
+        "merges_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/merges",
+        "milestones_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/notifications{?since,all,participating}",
+        "pulls_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pulls{/number}",
+        "releases_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/releases{/id}",
+        "ssh_url": "git@github.com:mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start.git",
+        "stargazers_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/stargazers",
+        "statuses_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/subscribers",
+        "subscription_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/subscription",
+        "tags_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/tags",
+        "teams_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/teams",
+        "trees_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees{/sha}",
+        "clone_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start.git",
+        "mirror_url": null,
+        "hooks_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/hooks",
+        "svn_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start"
+      },
+      "sha": "a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+      "user": {
+        "login": "mhvnsnt",
+        "id": 197314870,
+        "node_id": "U_kgDOC8LJNg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mhvnsnt",
+        "html_url": "https://github.com/mhvnsnt",
+        "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+        "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+        "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+        "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+        "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "additions": 1306,
+    "deletions": 46,
+    "changed_files": 21,
+    "commits": 1,
+    "comments": 1,
+    "review_comments": 0,
+    "user": {
+      "login": "mhvnsnt",
+      "id": 197314870,
+      "node_id": "U_kgDOC8LJNg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/mhvnsnt",
+      "html_url": "https://github.com/mhvnsnt",
+      "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+      "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+      "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+      "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+      "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "closed_by": null,
+    "draft": false,
+    "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/pull/40",
+    "body": "Owner order 2026-10-30: flesh out the game with templates and clean, user-friendly, industry-standard menus/windows/UI, using all the cn-gigaleak repos and the reverse-engineering repos.\n\n**Search record (per surface)** \u2014 cn-gigaleak + show repos: trees (61,122 paths / 55 repos), code search (10 queries; \"dialogue box\" 0 hits), release assets (2026-10-30 hunt sweep re-mined: 148 repos / 490 releases / 6,403 assets); local disk: the 34-clone Pokemon decomp corpus (pokeheartgold in depth), menu-parity audit, dialogue lanes. Honest headline: the CN fleet holds NO game-menu/dialogue-box templates (DVD-menu artwork only, ARR study-grade); the game's UI grammar was ported from the decomp family that holds it. BW2 contributes no UI code (no public BW2 decomp exists).\n\n**The kit** \u2014 `src/lib/uiTokens.ts` + `uiKit.css` (one token set, values measured from the shipped screens); `src/lib/uiMenuNav.ts` (pure port of HGSS `list_menu.c ListMenu_ProcessInput` + scroll rules; 10 tests) bound via `src/lib/useMenuNavigation.ts` to the game's existing buttonMode translation; `UiWindow` / `UiListMenu` / `UiChoiceMenu` / `UiNotice` components (UiNotice labelled ORIGINAL \u2014 no toast system exists in the corpus).\n\n**Applied** \u2014 pause menu keyboard model (the NEED buttonMode.ts had recorded) + WorldEngine guard so overworld keys/held movement stop under the open pause menu; dialogue YES/NO on UiChoiceMenu (same `choose()` choke point, Escape = NO); Bag + Shop join the skin table (**parity-audit gap G8 closed**, values verbatim from `docs/ui-art/menu-skins/bag|shop.y2k-skins.json`); Bag Mend-Picker + Toss confirm and Shop menu cursor / list keys / transaction confirm rebuilt on the kit (all were mouse-only / Escape-dead before). Locked v32 title/main menu untouched \u2014 the kit builds under and around it.\n\n**Proof** \u2014 tsc clean; vitest 551/551 (44 files); `npm run build` passes; 20 screenshots of the real app driven end-to-end (title -> settings (Bag/Shop skin rows present) -> save slots -> world -> pause cursor -> bag picker/heal/toss -> shop buy-by-keyboard) in the lane record. Production log append-only: 231,429 -> 234,151 bytes, prefix preserved, zero deletions in that file. **No files deleted in this PR.** Gaps (quantity stepper not yet ported; party stays its own state machine; documents-archive release unverified) are stated in `docs/ui-art/UI-TEMPLATE-KIT-2026-10-30.md`.\n\nLeft unmerged for Doro's verify + merge. (Branch rebased onto main a3588dcb after PR #39 landed mid-lane; the WorldEngine guard edits were re-applied onto PR #39's version \u2014 delta vs new main is exactly the guard set, +8/-3.)"
+  },
+  "files_status": 200,
+  "files": [
+    {
+      "filename": "docs/ui-art/UI-TEMPLATE-KIT-2026-10-30.md",
+      "status": "added",
+      "additions": 155,
+      "deletions": 0,
+      "sha": "c4e1c62552d567057cc543fb8dac632faffbc2d8"
+    },
+    {
+      "filename": "show/production/PRODUCTION-LOG-2026-10-27.md",
+      "status": "modified",
+      "additions": 50,
+      "deletions": 0,
+      "sha": "49457dae5feed9d25c24fdcc7595cb094cf6adba"
+    },
+    {
+      "filename": "show/production/agent-commons/CLAIMS.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "sha": "81ef1e0107cec167e7c4792b5be094ad6ffb3a4d"
+    },
+    {
+      "filename": "src/App.tsx",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "sha": "0f15bf5f94daa14ac1016a73cae7cdaa886fe885"
+    },
+    {
+      "filename": "src/components/game/DialogueBox.tsx",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 3,
+      "sha": "2efa18fb09e38ec182bc9a767b6f9eb0cca71654"
+    },
+    {
+      "filename": "src/components/game/GameShell.tsx",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 0,
+      "sha": "a26c57a95eef6b1920edbcae5edad12612aa7e00"
+    },
+    {
+      "filename": "src/components/game/UiChoiceMenu.tsx",
+      "status": "added",
+      "additions": 79,
+      "deletions": 0,
+      "sha": "0ba4809717d99f1b144bc21d162a9eed845ec2dc"
+    },
+    {
+      "filename": "src/components/game/UiListMenu.tsx",
+      "status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "sha": "167509070ccee5351b5227956946f3f1ae21856b"
+    },
+    {
+      "filename": "src/components/game/UiNotice.tsx",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "sha": "dcec740ec3a78164a77e2d1a37775de4f6685f88"
+    },
+    {
+      "filename": "src/components/game/UiWindow.tsx",
+      "status": "added",
+      "additions": 56,
+      "deletions": 0,
+      "sha": "d5182923a8df680cd6f2939b0f744fe475148a1d"
+    },
+    {
+      "filename": "src/components/views/BagView.tsx",
+      "status": "modified",
+      "additions": 90,
+      "deletions": 25,
+      "sha": "fe376e95c37d4aeaeef39b22a49acc4d36de3f97"
+    },
+    {
+      "filename": "src/components/views/ShopView.tsx",
+      "status": "modified",
+      "additions": 104,
+      "deletions": 10,
+      "sha": "f49f26c71cab62aab9ce98587dcb489a9785789c"
+    },
+    {
+      "filename": "src/lib/buttonMode.ts",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3,
+      "sha": "51d8e2f2fb657004b2ca58d00098adb5f057f315"
+    },
+    {
+      "filename": "src/lib/menuSkins.ts",
+      "status": "modified",
+      "additions": 28,
+      "deletions": 2,
+      "sha": "22787f0c98e9cc5b8a3c44419ff9fedcd9dda48d"
+    },
+    {
+      "filename": "src/lib/uiKit.css",
+      "status": "added",
+      "additions": 89,
+      "deletions": 0,
+      "sha": "c9cb549090ac2955a81a015580ae1b17e72cfccd"
+    },
+    {
+      "filename": "src/lib/uiMenuNav.test.ts",
+      "status": "added",
+      "additions": 80,
+      "deletions": 0,
+      "sha": "268dd09cb5982b25e238bb0d4c2d6e02d1407a99"
+    },
+    {
+      "filename": "src/lib/uiMenuNav.ts",
+      "status": "added",
+      "additions": 124,
+      "deletions": 0,
+      "sha": "bbe2ea83cc7360bc5d27855a3e78251c65409619"
+    },
+    {
+      "filename": "src/lib/uiNotice.ts",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0,
+      "sha": "0765ba5bf819d41a4c335fa0d9921b0e4ecf74d3"
+    },
+    {
+      "filename": "src/lib/uiTokens.ts",
+      "status": "added",
+      "additions": 97,
+      "deletions": 0,
+      "sha": "3365ddd9abee1810c86414dd47b83df9f0c6c537"
+    },
+    {
+      "filename": "src/lib/useMenuNavigation.ts",
+      "status": "added",
+      "additions": 100,
+      "deletions": 0,
+      "sha": "45b1c5318734697055cc037df7944c67c0e43b65"
+    },
+    {
+      "filename": "src/world/WorldEngine.tsx",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 3,
+      "sha": "501baf401ee8cb1d77cd8a028a53a8efaad78204"
+    }
+  ],
+  "issue_comments_status": 200,
+  "issue_comments": [
+    {
+      "user": "mhvnsnt",
+      "created_at": "2026-10-30T16:33:45Z",
+      "body": "Closing on the owner's ruling (2026-10-30): this UI template kit was meant for the BlairWitch project, not as the game's main design. It may be used where appropriate \u2014 in BlairWitch, and in the game or show only as an optional layout/theme choice, never as the main design. The branch stays reachable from this PR if an optional theme is ever built from it."
+    }
+  ],
+  "reviews_status": 200,
+  "reviews": [],
+  "timeline_status": 200,
+  "timeline": [
+    {
+      "event": "committed",
+      "actor": null,
+      "created_at": null,
+      "commit_id": null,
+      "label": null
+    },
+    {
+      "event": "cross-referenced",
+      "actor": "mhvnsnt",
+      "created_at": "2026-10-30T15:02:05Z",
+      "commit_id": null,
+      "label": null
+    },
+    {
+      "event": "cross-referenced",
+      "actor": "mhvnsnt",
+      "created_at": "2026-10-30T15:38:19Z",
+      "commit_id": null,
+      "label": null
+    },
+    {
+      "event": "cross-referenced",
+      "actor": "mhvnsnt",
+      "created_at": "2026-10-30T16:07:48Z",
+      "commit_id": null,
+      "label": null
+    },
+    {
+      "event": "commented",
+      "actor": "mhvnsnt",
+      "created_at": "2026-10-30T16:33:45Z",
+      "commit_id": null,
+      "label": null
+    },
+    {
+      "event": "closed",
+      "actor": "mhvnsnt",
+      "created_at": "2026-10-30T16:33:46Z",
+      "commit_id": null,
+      "label": null
+    },
+    {
+      "event": "cross-referenced",
+      "actor": "mhvnsnt",
+      "created_at": "2026-10-30T16:39:14Z",
+      "commit_id": null,
+      "label": null
+    }
+  ],
+  "main_ref": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOVciJfK9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/refs/heads/main",
+    "object": {
+      "sha": "1dc29e3432a058502452ce003a9a4ce2be942095",
+      "type": "commit",
+      "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/1dc29e3432a058502452ce003a9a4ce2be942095"
+    }
+  },
+  "branch_status": 200,
+  "branch": {
+    "name": "feature/ui-template-kit-20261030",
+    "commit": {
+      "sha": "190613908983200f2f13ce06c9a2930e6ca366b2",
+      "node_id": "C_kwDOVciJfNoAKDE5MDYxMzkwODk4MzIwMGYyZjEzY2UwNmM5YTI5MzBlNmNhMzY2YjI",
+      "commit": {
+        "author": {
+          "name": "mhvnsnt",
+          "email": "fmmg.mars@gmail.com",
+          "date": "2026-10-30T14:52:12Z"
+        },
+        "committer": {
+          "name": "mhvnsnt",
+          "email": "fmmg.mars@gmail.com",
+          "date": "2026-10-30T14:52:12Z"
+        },
+        "message": "UI template kit + menu flesh-out (owner order 2026-10-30)\n\nOne token set + window/list/choice/notice templates ported from\nthe HGSS/Emerald list-menu family (provenance per system in\ndocs/ui-art/UI-TEMPLATE-KIT-2026-10-30.md), keyboard model wired\ninto the pause menu, dialogue YES/NO, bag and shop; bag/shop join\nthe menu-skin table (parity-audit gap G8). WorldEngine: overworld\nkeys guarded off while the pause menu is open (shared root).\nProduction log append-only (231,429 -> 234,151 bytes, prefix\npreserved). No files deleted.",
+        "tree": {
+          "sha": "c74657eb9450e4f430e20206ac649d7e7b916f51",
+          "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/c74657eb9450e4f430e20206ac649d7e7b916f51"
+        },
+        "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/190613908983200f2f13ce06c9a2930e6ca366b2",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/190613908983200f2f13ce06c9a2930e6ca366b2",
+      "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/190613908983200f2f13ce06c9a2930e6ca366b2",
+      "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/190613908983200f2f13ce06c9a2930e6ca366b2/comments",
+      "author": {
+        "login": "mhvnsnt",
+        "id": 197314870,
+        "node_id": "U_kgDOC8LJNg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mhvnsnt",
+        "html_url": "https://github.com/mhvnsnt",
+        "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+        "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+        "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+        "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+        "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "mhvnsnt",
+        "id": 197314870,
+        "node_id": "U_kgDOC8LJNg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mhvnsnt",
+        "html_url": "https://github.com/mhvnsnt",
+        "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+        "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+        "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+        "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+        "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+          "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+          "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513"
+        }
+      ]
+    }
+  },
+  "compare_status": 200,
+  "compare": {
+    "status": "diverged",
+    "ahead_by": 1,
+    "behind_by": 8,
+    "total_commits": 1,
+    "merge_base_commit": {
+      "sha": "a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+      "node_id": "C_kwDOVciJfNoAKGEzNTg4ZGNiN2M5Mjg2ZWQwN2Y4ZDAzZmQzOGJhN2IyZTUyZTc1MTM",
+      "commit": {
+        "author": {
+          "name": "mhvnsnt",
+          "email": "fmmg.mars@gmail.com",
+          "date": "2026-10-30T14:32:44Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-10-30T14:32:44Z"
+        },
+        "message": "Merge pull request #39 from mhvnsnt/feature/gapfill-s6-20261030\n\nGap-fill S6 step 1: battle convergence \u2014 damage core inside the WorldEngine host",
+        "tree": {
+          "sha": "072e17c0a2aa77654ac226f06abca5d4bcb1e08f",
+          "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/072e17c0a2aa77654ac226f06abca5d4bcb1e08f"
+        },
+        "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq5KqMCRC1aQ7uu5UhlAAAWyQQABVm2cdVri3TUKH42M2/Ulq3\nyqcXnWlTA0W6chSw2pfWKztBWf5rHW0wSHIsAlfQtkYeREQMbaBIt6YFx9+/FdLn\nWHCEgaT1dTHOI2mSNp6/hZkTfM47EvzFj+DYYDrnoG4nZXNnWz+6xf0QmZJQwC/+\nMxVr8GFEDfEUrKXeJU8/MkVw3+//sMOi57PJZEXIMHEviGUX+bd1nG1wPmyLifw7\n0xEDkbCEpRHXhVo8KJPLxytU+k9eLeBvdEqVXpTjXr/wvDWp/M2CRSNaBPYPNVn4\nUm81db6nJBgfhPWDhULoauIF9FIngkPFsIZV20s6co52gyixDfphg17YYq0uhr/3\nnzgei3+w4sQZstnclXhYn7Ic367Vjjoeba3QZcd2AGd9TctTCcLmj4Zix2U7EE10\nufsFHlvLYhpGTyFLEViqsLCDE8ySzexSopKhl9Fe4h3GMJ7F6DJbkI6MDFueylq3\nVKPYDiJJiYR74BDElHggeWoprdX1dCO3QbJoXuXZTWAZr24D0g/bSaXwr05RE+Hc\nmFJ4nvWJjDeHEOQtzg8B0VXfKglWkjlFRrWL99sWfP/N5do1VmmRGTdTRLt6QA+u\nbmbyV39Gi+sWp1p16ZQmowOZPB+3UdNIKRmu9uCn25pfkpUyIj9SFnkcGIFR3xej\n6bJzo7L8kbqxfvrgWkw/\n=sdNh\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 072e17c0a2aa77654ac226f06abca5d4bcb1e08f\nparent 991a123c742d11ca00ad700b6ff6264a54758f61\nparent a499df7ba8a0a3fdd4a1bbed960d9759964c1d4a\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793370764 -0500\ncommitter GitHub <noreply@github.com> 1793370764 -0500\n\nMerge pull request #39 from mhvnsnt/feature/gapfill-s6-20261030\n\nGap-fill S6 step 1: battle convergence \u2014 damage core inside the WorldEngine host",
+          "verified_at": "2026-10-30T14:32:44Z"
+        }
+      },
+      "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+      "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513",
+      "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/a3588dcb7c9286ed07f8d03fd38ba7b2e52e7513/comments",
+      "author": {
+        "login": "mhvnsnt",
+        "id": 197314870,
+        "node_id": "U_kgDOC8LJNg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/mhvnsnt",
+        "html_url": "https://github.com/mhvnsnt",
+        "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+        "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+        "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+        "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+        "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "991a123c742d11ca00ad700b6ff6264a54758f61",
+          "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/991a123c742d11ca00ad700b6ff6264a54758f61",
+          "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/991a123c742d11ca00ad700b6ff6264a54758f61"
+        },
+        {
+          "sha": "a499df7ba8a0a3fdd4a1bbed960d9759964c1d4a",
+          "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/a499df7ba8a0a3fdd4a1bbed960d9759964c1d4a",
+          "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/a499df7ba8a0a3fdd4a1bbed960d9759964c1d4a"
+        }
+      ]
+    }
+  },
+  "compare_files": [
+    {
+      "filename": "docs/ui-art/UI-TEMPLATE-KIT-2026-10-30.md",
+      "status": "added"
+    },
+    {
+      "filename": "show/production/PRODUCTION-LOG-2026-10-27.md",
+      "status": "modified"
+    },
+    {
+      "filename": "show/production/agent-commons/CLAIMS.md",
+      "status": "modified"
+    },
+    {
+      "filename": "src/App.tsx",
+      "status": "modified"
+    },
+    {
+      "filename": "src/components/game/DialogueBox.tsx",
+      "status": "modified"
+    },
+    {
+      "filename": "src/components/game/GameShell.tsx",
+      "status": "modified"
+    },
+    {
+      "filename": "src/components/game/UiChoiceMenu.tsx",
+      "status": "added"
+    },
+    {
+      "filename": "src/components/game/UiListMenu.tsx",
+      "status": "added"
+    },
+    {
+      "filename": "src/components/game/UiNotice.tsx",
+      "status": "added"
+    },
+    {
+      "filename": "src/components/game/UiWindow.tsx",
+      "status": "added"
+    },
+    {
+      "filename": "src/components/views/BagView.tsx",
+      "status": "modified"
+    },
+    {
+      "filename": "src/components/views/ShopView.tsx",
+      "status": "modified"
+    },
+    {
+      "filename": "src/lib/buttonMode.ts",
+      "status": "modified"
+    },
+    {
+      "filename": "src/lib/menuSkins.ts",
+      "status": "modified"
+    },
+    {
+      "filename": "src/lib/uiKit.css",
+      "status": "added"
+    },
+    {
+      "filename": "src/lib/uiMenuNav.test.ts",
+      "status": "added"
+    },
+    {
+      "filename": "src/lib/uiMenuNav.ts",
+      "status": "added"
+    },
+    {
+      "filename": "src/lib/uiNotice.ts",
+      "status": "added"
+    },
+    {
+      "filename": "src/lib/uiTokens.ts",
+      "status": "added"
+    },
+    {
+      "filename": "src/lib/useMenuNavigation.ts",
+      "status": "added"
+    },
+    {
+      "filename": "src/world/WorldEngine.tsx",
+      "status": "modified"
+    }
+  ],
+  "open_prs": [
+    {
+      "number": 12,
+      "title": "M1: Gen-3 battle scene, Player D boy sprite, keyboard YES/NO (toward Dojo 1 playthrough)",
+      "head_ref": "feat/m1-dojo1-playthrough",
+      "head_sha": "e60576ffb3bd20e53932cdb9282623025bd23a6d",
+      "base_ref": "feat/m1-playable-start"
+    },
+    {
+      "number": 11,
+      "title": "docs(canon): UNIVERSE-CONVERGENCE \u2014 owner universes into Mochiichao",
+      "head_ref": "grok/universe-convergence-2026-10-29",
+      "head_sha": "65ea12fad2d3668865ba0eaefdc6a67ad68cd778",
+      "base_ref": "main"
+    },
+    {
+      "number": 10,
+      "title": "Iwao ruling: Earth + Chrome, Earth first / Chrome later (Mars 2026-10-29)",
+      "head_ref": "feature/iwao-earth-chrome-ruling-20261029",
+      "head_sha": "d5d7bf9cf7c1c2d35caee582e01a4c33f3e41383",
+      "base_ref": "main"
+    },
+    {
+      "number": 9,
+      "title": "Board thread 11: owner decisions direct \u2014 budgets raised, Iwao #122 pre-authorized, no owner relay",
+      "head_ref": "feature/board-note-owner-decisions-20261029",
+      "head_sha": "879462a7a1c76cb5642a57d9df3b5c0d8b4dd540",
+      "base_ref": "main"
+    },
+    {
+      "number": 8,
+      "title": "docs: PROGRESSION-PLAN \u2014 build in player order (Milestone 1 first)",
+      "head_ref": "docs/progression-plan-20261029",
+      "head_sha": "ff3ae1d3cb8aadf1c05840fbb295f5c83906ec42",
+      "base_ref": "main"
+    },
+    {
+      "number": 7,
+      "title": "CI + test budgets rebuilt with RAISED budgets (Mars decision 2026-10-29)",
+      "head_ref": "feature/ci-budgets-raised-20261029",
+      "head_sha": "80b1bb95b1ded1be99f2c29b1d78196f89299c30",
+      "base_ref": "main"
+    },
+    {
+      "number": 6,
+      "title": "M1: playable start (Mochiichao)",
+      "head_ref": "feat/m1-playable-start",
+      "head_sha": "842b5f67f808da2ca0aa47c537ea18f9372ba175",
+      "base_ref": "main"
+    },
+    {
+      "number": 5,
+      "title": "docs(show): Pok\u00e9mon anime production research \u2014 the show standard's source base (owner law 2026-10-29)",
+      "head_ref": "feature/pokemon-anime-production-research-20261029",
+      "head_sha": "e60ca4a87160075312af79c20fba3b6ae2616252",
+      "base_ref": "main"
+    },
+    {
+      "number": 4,
+      "title": "docs(show): real anime movement \u2014 V3-072 cutout diagnosis, research, tool audit + shot-by-shot redo plan",
+      "head_ref": "research/real-anime-movement-2026-10-29",
+      "head_sha": "5b62a46412afef587bb7c5171ccf7dd0b0ca8018",
+      "base_ref": "main"
+    },
+    {
+      "number": 3,
+      "title": "fix(world): cache static tile+label layer \u2014 kills the 300ms flicker rebuild",
+      "head_ref": "fix/pixi-static-layer-flicker-20261029",
+      "head_sha": "1a9dd5077ff9b14640680989e432a98d27d0ec12",
+      "base_ref": "main"
+    },
+    {
+      "number": 2,
+      "title": "fix(sprites): corner-guarded edge flood-fill keying for baked atlas backgrounds (white-box fix)",
+      "head_ref": "fix/whitebox-sprite-keying-20261029",
+      "head_sha": "ffbf78bf3b16eee0f5d9d14b071ba671711abc8a",
+      "base_ref": "main"
+    },
+    {
+      "number": 1,
+      "title": "fix(battle): battle root fills the 100dvh shell \u2014 stage-frame bleed (black bars) fix",
+      "head_ref": "fix/battle-stage-frame-bleed-20261029",
+      "head_sha": "4120551a066812835c78ee89afbdb2d04a8a699b",
+      "base_ref": "main"
+    }
+  ]
+}
