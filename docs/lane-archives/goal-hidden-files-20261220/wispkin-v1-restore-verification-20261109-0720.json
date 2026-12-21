@@ -1,0 +1,60 @@
+{
+ "run": "2026-11-09 ~07:20 CST",
+ "item": "Wispkin #042 V1 repo restore (checkpointed continuation re-dispatch)",
+ "outcome": "ALREADY COMPLETE on live main \u2014 no branch, no push, no PR opened (task stop condition: on-main blobs do not match local V2)",
+ "main_head": "cce252c3206926b2e8202c35a6dcce063b837ea7",
+ "main_head_moved": false,
+ "eye_verified_v1": [
+  "media-generation-wispkin-sheet-0-dcd0a9f6-dfc2-40e0-9227-17de628c3671.webp",
+  "media-generation-wispkin-angles-0-a89ead23-6914-4d3f-a0eb-439e1d3657bd.webp",
+  "media-generation-wispkin-lighting-0-8aca6e2a-90a4-4182-9e7a-c9e34c8d748d.webp"
+ ],
+ "on_main_v1_sha_size": {
+  "src/assets/sprites-2d/wispkin/main.webp": [
+   "8c9f066670d7621447a5cb02f2198baffb78b1d6",
+   150490
+  ],
+  "src/assets/sprites-2d/wispkin/angles-top-diagonal.webp": [
+   "e1f9c8b6e625bd51e0c789c8af8e3e09d25b6d13",
+   189552
+  ],
+  "src/assets/sprites-2d/wispkin/angles-lighting.webp": [
+   "3e18e8608b0aa8ea91387ced31752e5dca544bb9",
+   163366
+  ]
+ },
+ "v2_preserved_as": "src/assets/sprites-2d/wispkin-variant-skinny-armed/",
+ "v2_sha_size": {
+  "main.webp": [
+   "49a55c704b7630f5e1763c12bf1e145f175b01b7",
+   130650
+  ],
+  "angles-top-diagonal.webp": [
+   "99069eb6f5a90dba6a9f98e603e7daf7f0eda212",
+   143680
+  ],
+  "angles-lighting.webp": [
+   "b18d86d773d53cbedeb7a5eec5def07f6956db31",
+   169090
+  ]
+ },
+ "v3_preserved_as": "src/assets/sprites-2d/wispkin-trait-animation/",
+ "v3_sha_size": {
+  "main.webp": [
+   "ef8aa709d16d9264e83cca526619280966dc8ba0",
+   190332
+  ],
+  "angles-top-diagonal.webp": [
+   "6849a747085f11aace48eddd80e3bc9d11cc8f8a",
+   179898
+  ],
+  "angles-lighting.webp": [
+   "3a8bf62e9c22fa0ad5809dca8d5a15bcc85bfde0",
+   236770
+  ]
+ },
+ "canon_doc": "docs/wispkin-canon-correction.md sha 817623f61e19c6e856b4805edbdeca1a49d09f49 938 bytes",
+ "provenance": "old-numbering PR #31 (branch feature/wispkin-correction-v1-default, merge 7b9701c3); current-repo PR #31 is unrelated (numbering restarted 2026-10-28 swap); merge commit 7b9701c3 returns 422 in current repo; restore present via 2026-10-30 cleaned-tree snapshot root commit 856a9fb",
+ "open_prs": 12,
+ "note": "v2-stuck-mask-state/ folder NOT created \u2014 would duplicate wispkin-variant-skinny-armed/"
+}

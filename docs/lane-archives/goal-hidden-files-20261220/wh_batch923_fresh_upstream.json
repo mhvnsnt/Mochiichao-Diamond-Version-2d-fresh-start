@@ -1,0 +1,319 @@
+{
+ "mhvnsnt/AshLane-prototype/public/motion/ual": [
+  {
+   "name": "AnimationLibrary_Godot_Standard.bin",
+   "size": 1587224,
+   "type": "file"
+  },
+  {
+   "name": "AnimationLibrary_Godot_Standard.gltf",
+   "size": 2459987,
+   "type": "file"
+  },
+  {
+   "name": "LICENSE.txt",
+   "size": 124,
+   "type": "file"
+  },
+  {
+   "name": "UAL1_Standard.glb",
+   "size": 7441024,
+   "type": "file"
+  },
+  {
+   "name": "UAL2_Standard.glb",
+   "size": 7914300,
+   "type": "file"
+  }
+ ],
+ "mhvnsnt/cape-jones/3d-assets/animation/mocap-cmu": [
+  {
+   "name": "02_01.bvh",
+   "size": 260091,
+   "type": "file"
+  },
+  {
+   "name": "02_03.bvh",
+   "size": 135012,
+   "type": "file"
+  },
+  {
+   "name": "07_01.bvh",
+   "size": 241649,
+   "type": "file"
+  },
+  {
+   "name": "13_01.bvh",
+   "size": 1747390,
+   "type": "file"
+  },
+  {
+   "name": "13_05.bvh",
+   "size": 3335785,
+   "type": "file"
+  },
+  {
+   "name": "13_09.bvh",
+   "size": 822966,
+   "type": "file"
+  },
+  {
+   "name": "13_14.bvh",
+   "size": 1824950,
+   "type": "file"
+  },
+  {
+   "name": "13_26.bvh",
+   "size": 2288964,
+   "type": "file"
+  },
+  {
+   "name": "13_29.bvh",
+   "size": 3450144,
+   "type": "file"
+  },
+  {
+   "name": "140_06.bvh",
+   "size": 2692800,
+   "type": "file"
+  },
+  {
+   "name": "140_07.bvh",
+   "size": 933574,
+   "type": "file"
+  },
+  {
+   "name": "18_08.bvh",
+   "size": 1567012,
+   "type": "file"
+  },
+  {
+   "name": "18_10.bvh",
+   "size": 1371839,
+   "type": "file"
+  },
+  {
+   "name": "MANIFEST.md",
+   "size": 2990,
+   "type": "file"
+  }
+ ],
+ "mhvnsnt/cape-jones/3d-assets/animation/mocap-sit": [
+  {
+   "name": "113_15.fbx",
+   "size": 190492,
+   "type": "file"
+  },
+  {
+   "name": "README.md",
+   "size": 2208,
+   "type": "file"
+  }
+ ],
+ "mhvnsnt/western-heart/anims/show/cape-jones": [
+  {
+   "name": "SOURCES.md",
+   "size": 767,
+   "type": "file"
+  },
+  {
+   "name": "drink.glb",
+   "size": 201892,
+   "type": "file"
+  },
+  {
+   "name": "guard_stance.glb",
+   "size": 211388,
+   "type": "file"
+  },
+  {
+   "name": "idle.glb",
+   "size": 211380,
+   "type": "file"
+  },
+  {
+   "name": "prefight_intro.glb",
+   "size": 211388,
+   "type": "file"
+  },
+  {
+   "name": "react_anger.glb",
+   "size": 211384,
+   "type": "file"
+  },
+  {
+   "name": "react_laugh.glb",
+   "size": 211384,
+   "type": "file"
+  },
+  {
+   "name": "run.glb",
+   "size": 177432,
+   "type": "file"
+  },
+  {
+   "name": "sit_idle.glb",
+   "size": 211384,
+   "type": "file"
+  },
+  {
+   "name": "sit_stand.glb",
+   "size": 213168,
+   "type": "file"
+  },
+  {
+   "name": "talk_gesture.glb",
+   "size": 211388,
+   "type": "file"
+  },
+  {
+   "name": "walk.glb",
+   "size": 191628,
+   "type": "file"
+  },
+  {
+   "name": "wave.glb",
+   "size": 211380,
+   "type": "file"
+  }
+ ],
+ "mhvnsnt/western-heart/assets/free-pull-1/cmu-mocap/fighting": [
+  {
+   "name": "135_04.bvh",
+   "size": 994158,
+   "type": "file"
+  },
+  {
+   "name": "135_07.bvh",
+   "size": 1119538,
+   "type": "file"
+  },
+  {
+   "name": "135_09.bvh",
+   "size": 1629354,
+   "type": "file"
+  },
+  {
+   "name": "135_11.bvh",
+   "size": 1874229,
+   "type": "file"
+  },
+  {
+   "name": "13_17.bvh",
+   "size": 3675245,
+   "type": "file"
+  },
+  {
+   "name": "143_23.bvh",
+   "size": 621290,
+   "type": "file"
+  },
+  {
+   "name": "143_24.bvh",
+   "size": 761432,
+   "type": "file"
+  },
+  {
+   "name": "144_05.bvh",
+   "size": 2115639,
+   "type": "file"
+  },
+  {
+   "name": "144_07.bvh",
+   "size": 1850576,
+   "type": "file"
+  },
+  {
+   "name": "144_09.bvh",
+   "size": 2572011,
+   "type": "file"
+  },
+  {
+   "name": "144_13.bvh",
+   "size": 1480910,
+   "type": "file"
+  },
+  {
+   "name": "144_20.bvh",
+   "size": 1717048,
+   "type": "file"
+  },
+  {
+   "name": "144_26.bvh",
+   "size": 2512737,
+   "type": "file"
+  },
+  {
+   "name": "14_01.bvh",
+   "size": 4227101,
+   "type": "file"
+  },
+  {
+   "name": "17_10.bvh",
+   "size": 2106429,
+   "type": "file"
+  },
+  {
+   "name": "86_06.bvh",
+   "size": 7537985,
+   "type": "file"
+  }
+ ],
+ "mhvnsnt/western-heart/game/assets/anim/oss/community": [
+  {
+   "name": "144_05.fbx",
+   "size": 400012,
+   "type": "file"
+  },
+  {
+   "name": "144_09.fbx",
+   "size": 454956,
+   "type": "file"
+  },
+  {
+   "name": "144_13.fbx",
+   "size": 308732,
+   "type": "file"
+  },
+  {
+   "name": "144_20.fbx",
+   "size": 348540,
+   "type": "file"
+  },
+  {
+   "name": "144_28.fbx",
+   "size": 345324,
+   "type": "file"
+  },
+  {
+   "name": "86_01.fbx",
+   "size": 604732,
+   "type": "file"
+  },
+  {
+   "name": "86_06.fbx",
+   "size": 1177836,
+   "type": "file"
+  },
+  {
+   "name": "88_06.fbx",
+   "size": 111612,
+   "type": "file"
+  },
+  {
+   "name": "90_05.fbx",
+   "size": 144508,
+   "type": "file"
+  },
+  {
+   "name": "README.md",
+   "size": 2559,
+   "type": "file"
+  },
+  {
+   "name": "wired-clips.json",
+   "size": 44836,
+   "type": "file"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "name": "main",
+ "commit": {
+  "sha": "e3fd10159988c02ff296e859266f54addb73b303",
+  "node_id": "C_kwDOVauLddoAKGUzZmQxMDE1OTk4OGMwMmZmMjk2ZTg1OTI2NmY1NGFkZGI3M2IzMDM",
+  "commit": {
+   "author": {
+    "name": "mhvnsnt",
+    "email": "fmmg.mars@gmail.com",
+    "date": "2026-10-29T16:05:30Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-10-29T16:05:30Z"
+   },
+   "message": "Merge pull request #103 from mhvnsnt/feature/sequence-build-1-resolved\n\nSequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable (resolved onto restored main)",
+   "tree": {
+    "sha": "352bb472cefdccb39c95bf2a283182f7b7c870b6",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/trees/352bb472cefdccb39c95bf2a283182f7b7c870b6"
+   },
+   "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/git/commits/e3fd10159988c02ff296e859266f54addb73b303",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq427KCRC1aQ7uu5UhlAAA3F4QACvWmjslU7108RRs/4DIRMpC\ng3qOXnA4GJo/KaNs5Mcf3ay/+kK6s/QUmRdQiETe0J2aPdGYEoerEmcPyCQIR0hR\nTv+XddF0/5H1GnPKrlUTWPz90KQiNr9E8RTo7KSmW3dQ7VxP/iEK/dP9E/rJAmwo\n5aVf5DNf/QXdDbiPWvE8lrEdSbnr9O0CYlwjrar9zRQaFI+UIgSVcdxFLHrptSWl\nEWhrDge7y2Di+akLgXqoiG6yO3UGZ4DII6lxQlI6qayO0+albkfGEDDSGhZwkNfW\nlbf5aJERUkmqGMglJoNvzvJ2fd4dP17u+jIWAWiJX4RFJq/ByoPfIgT75b3rq3xF\nvBn+YB7qLOsFnEJgX0ZOo001y8zBLAg6rNaNG5W/ifnr8jNtCv2N323QtnUfWbOu\nPsJYBFzAfXnnwa7WbsIigckp/2KsBVTGM+ldrOlZZJkkmuH3vRkmEIPL+osYKVJQ\nnG/hGb6cWVy3R3V74dMNDukD15ZLwGLwB56aFp44/o1hk+ucyeRGpcripn/7ttud\nU/e8PUlgdejjDzbDTfM+ICd1v2exDm72DdIy5CQ8AUAYDUpq3P/K6fb77NEWlaG4\nmSS7QxG7WK2cDlUpyT8dknw+Iz+sPUxWSOa8lbwTVNmcSuM0ECSc2MizkGIM2y1J\nYFCjBO1q4TNwfmoKNSxH\n=4eM0\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 352bb472cefdccb39c95bf2a283182f7b7c870b6\nparent 25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf\nparent 0c4ec3bdfd98b26e51a699daa0aed050190fcefe\nauthor mhvnsnt <fmmg.mars@gmail.com> 1793289930 -0500\ncommitter GitHub <noreply@github.com> 1793289930 -0500\n\nMerge pull request #103 from mhvnsnt/feature/sequence-build-1-resolved\n\nSequence build 1 \u2014 SEQUENCE-PLAN + Sequences 1\u20132 playable (resolved onto restored main)",
+    "verified_at": "2026-10-29T16:05:30Z"
+   }
+  },
+  "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/e3fd10159988c02ff296e859266f54addb73b303",
+  "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/e3fd10159988c02ff296e859266f54addb73b303",
+  "comments_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/e3fd10159988c02ff296e859266f54addb73b303/comments",
+  "author": {
+   "login": "mhvnsnt",
+   "id": 197314870,
+   "node_id": "U_kgDOC8LJNg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/197314870?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mhvnsnt",
+   "html_url": "https://github.com/mhvnsnt",
+   "followers_url": "https://api.github.com/users/mhvnsnt/followers",
+   "following_url": "https://api.github.com/users/mhvnsnt/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mhvnsnt/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mhvnsnt/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mhvnsnt/subscriptions",
+   "organizations_url": "https://api.github.com/users/mhvnsnt/orgs",
+   "repos_url": "https://api.github.com/users/mhvnsnt/repos",
+   "events_url": "https://api.github.com/users/mhvnsnt/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mhvnsnt/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf",
+    "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/25fdeec8a6cdd1bd68b98a74efd4ed55dd6a38cf"
+   },
+   {
+    "sha": "0c4ec3bdfd98b26e51a699daa0aed050190fcefe",
+    "url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commits/0c4ec3bdfd98b26e51a699daa0aed050190fcefe",
+    "html_url": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/commit/0c4ec3bdfd98b26e51a699daa0aed050190fcefe"
+   }
+  ]
+ },
+ "_links": {
+  "self": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches/main",
+  "html": "https://github.com/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/tree/main"
+ },
+ "protected": false,
+ "protection": {
+  "enabled": false,
+  "required_status_checks": {
+   "enforcement_level": "off",
+   "contexts": [],
+   "checks": []
+  }
+ },
+ "protection_url": "https://api.github.com/repos/mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start/branches/main/protection"
+}
