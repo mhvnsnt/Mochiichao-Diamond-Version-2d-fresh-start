@@ -1,0 +1,23 @@
+# BATCH 2498 — GUARD — PASS (re-run + land, collapse event 37 clearance)
+
+- **Batch:** 2498 GUARD — **442nd home-landed / 471st consecutive**
+- **Run:** 2026-11-19 ~14:22–14:24 CST (20:22–20:24 UTC), LAND run (home writes working). Full re-run from upstream: batch 2498 was already run once as CHECK-ONLY ~13:30–13:35 CST during event 37 (summary /tmp only, 4,880 B, md5 6b9a22f5bd0492d426fe10b9f75cbe8e); that /tmp record was destroyed by the reboot #32 /tmp wipe, so it was re-run fully and landed on home. Rotation: 2497 DANCE -> 2498 GUARD. Check scripts adapted on home from the 2497 scripts (`wh_batch2498_check_run.py`, `wh_batch2498_loader_check.mts`, `gh_check_2498.py` copied + adapted). DIRS line verified by hand before running (mocap-sit intact, no mocap-walk rewrite).
+- **Collapse event 37:** CLEARED via VM reboot #32 (boot Nov 19 20:11 UTC, still current). Parent gate probes 1422a/b FULL-OK ~14:22 CST; worker probes 2498a/b FULL-OK this run (see below). Disk 76% used, 37G free; /tmp 2% used.
+
+## Step results (all PASS, verified firsthand)
+
+1. **Duplicate check — PASS.** No `BATCH-2498-SUMMARY.md` existed in `western-heart-anims/` or `/tmp` before this run (checked first); re-checked immediately before writing — still absent. New file written by this run only.
+2. **Gate probes — PASS.** `hidden_files/worker-probe-2498b.txt` create rc=0 + append rc=0; `western-heart-anims/worker-probe-2498a.txt` create rc=0 + append rc=0. Both tails verified by read-back.
+3. **Upstream re-list — PASS.** `hidden_files/wh_batch2498_check_run.py` rc=0. Fresh upstream JSON `hidden_files/wh_batch2498_fresh_upstream.json`, md5 `81dbbd3cfd32687a2368223b52f7932b` — identical to `wh_batch2497_fresh_upstream.json` (unchanged). Counts 13/16/11/15/2/5, ALL 6 DIRS IDENTICAL vs `wh_batch2497_fresh_upstream.json` (name/sha/size/type).
+4. **Manifest + staging + previews — PASS.** Manifest `wiring-manifest.json` md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired — identical to 2497. Staging 58 files / 115,629,453 B (staging 41 / staging-ual2 2 / staging-cape-jones 15) — identical to 2497. Previews 205 files — identical to 2497. 0 missing staged_path, 0 missing preview. No differences from 2497.
+5. **Loader check — PASS.** `hidden_files/wh_batch2498_loader_check.mts` via bun, EXIT 0. Vocab 83. idle / attack-punch / sit-couch / guard / dance all resolve; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; attack-punch pendingReason null. `guard` resolves to `cmu-guard-13-17`, clip `13_17 (Boxing) TRIMMED guard hold`, preview `previews/b2-guard-1317-3236.png`, verification `verified-direct-preview`, frames `3176-3296 TRIM (preview 3236)`. Identical to the 2491 GUARD precedent.
+6. **Eye-check GUARD — PASS firsthand.** `previews/b2-guard-1317-3236.png`, md5 `572dbcce1e9e95ced921fd38a9800822` — matches the 2491 GUARD precedent md5 exactly. 343,278 B, 640x640 RGBA. Grey joint-render stick figure on a dark background over a light grey floor plane: feet planted wide apart on the ground plane, knees slightly bent, torso upright, both forearms/fists raised up in front of the face/chest in a boxing guard, one leg forward. Clearly a guard hold — not idle (fists not relaxed at sides, stance not neutral), not walk (no stride, feet planted), not run (no airborne stride or forward lean), not sit (standing, hips high), not dance (no raised arm or hip step), not attack-punch (no fist extended forward). Loader resolves action `guard` (cmu-guard-13-17, 13_17 Boxing TRIMMED guard hold, preview `previews/b2-guard-1317-3236.png`).
+7. **GitHub + Pages — PASS (state unchanged).** `hidden_files/gh_check_2498.py` rc=0. Main head `76adf22d` (PR #427 merge, 2026-11-13T16:43:40Z). 13 open PRs [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428] — same as 2497. Pages API 404 (not enabled, same as before). Live site text-fetch only: fresh-start Pages HTTP 404, Netlify mochiichao-fresh-start.netlify.app HTTP 503 (paused/usage-exceeded, same as before). **Pages/site still down.** PR #428 ("Docs: sourcing rule", Mars, 2026-11-19) noted ONLY — NOT merged, NOT adopted (conflicts with the standing no-commercial-files / no-leaked-source boundary; needs Mars's direct confirmation). No browser task started.
+
+## What was NOT done
+
+- No push, no PR, no merge, no Pages rebuild, no force-push, no deletions, no hand edits to sheets. Check + re-run + land only. Batch 2499 NOT started.
+
+## Next
+
+- **Next batch: 2499 SIT** (443rd home-landed / 472nd consecutive if it lands). Re-land queue after this batch: 2499–2530 = 32 batches. 2531–2536 remain UNVERIFIED — do not adopt as passed without a summary.

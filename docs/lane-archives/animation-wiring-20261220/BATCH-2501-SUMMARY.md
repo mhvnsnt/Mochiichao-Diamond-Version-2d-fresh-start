@@ -1,0 +1,23 @@
+# BATCH 2501 — IDLE — PASS (re-run + land, collapse event 38 clearance)
+
+- **Batch:** 2501 IDLE — **445th home-landed / 474th consecutive**
+- **Run:** 2026-11-19 ~16:04–16:06 CST (22:04–22:06 UTC), LAND run (home writes working). Full re-run from upstream: batch 2501 was already run once as CHECK-ONLY during event 38 (summary /tmp only, 4,868 B, md5 301a9fe3, per parent); that /tmp record was destroyed by the reboot #33 /tmp wipe, so it was re-run fully and landed on home. Rotation: 2500 WALK -> 2501 IDLE. Check scripts adapted on home from the 2500 scripts (`wh_batch2501_check_run.py`, `wh_batch2501_loader_check.mts`, `gh_check_2501.py` copied + adapted; idle already in the loader's resolved-actions loop; script docstring corrected to event 38 / reboot #33 / 2501 IDLE). DIRS line verified by hand before running (cape-jones sit dir `3d-assets/animation/mocap-sit` intact, no mocap-walk rewrite — the 2500 lesson).
+- **Collapse event 38:** CLEARED via VM reboot #33 (boot Nov 19 22:00 UTC, still current). Parent gate probes 1601a/b FULL-OK ~16:02 CST; worker probes 2501a/b FULL-OK this run (see below). Disk 76% used, 37G free; /tmp 1% used.
+
+## Step results (all PASS, verified firsthand)
+
+1. **Duplicate check — PASS.** No `BATCH-2501-SUMMARY.md` existed in `western-heart-anims/` or `/tmp` before this run (checked first); re-checked immediately before writing (~22:06 UTC) — still absent. No other 2501 worker running (`ps` clean). New file written by this run only.
+2. **Gate probes — PASS.** `hidden_files/wh_batch2501_gate_a.txt` create rc=0 + append rc=0, tails verified by read-back (own firsthand lines 2026-11-19T22:04:38Z); `hidden_files/wh_batch2501_bulk.txt` 5,500 B bulk write rc=0.
+3. **Upstream re-list — PASS.** `hidden_files/wh_batch2501_check_run.py` rc=0. Fresh upstream JSON `hidden_files/wh_batch2501_fresh_upstream.json`, md5 `81dbbd3cfd32687a2368223b52f7932b` — identical to `wh_batch2500_fresh_upstream.json` (unchanged). Counts 13/16/11/15/2/5, ALL 6 DIRS IDENTICAL vs `wh_batch2500_fresh_upstream.json` (name/sha/size/type).
+4. **Manifest + staging + previews — PASS.** Manifest `wiring-manifest.json` md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired — identical to 2500. Staging 58 files / 115,629,453 B — identical to 2500. Previews 205 files — identical to 2500. 0 missing staged_path, 0 missing preview. No differences from 2500.
+5. **Loader check — PASS.** `hidden_files/wh_batch2501_loader_check.mts` via bun, EXIT 0. Vocab 83. idle / walk / attack-punch / sit / sit-couch / guard / dance all resolve; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; attack-punch pendingReason null. `idle` resolves to `quat-idle`, clip `Idle_Loop`, preview `previews/idle.png`, verification `verified-direct-preview`, frames `0-60`, notes "Standing idle, arms relaxed."
+6. **Eye-check IDLE — PASS firsthand.** Loader-named `idle` preview `previews/idle.png`, md5 `7805f8f2dfd9ce1098ca8c436e633457`, 379,394 B, 640x640 RGBA — md5 matches the event-38 cross-check value exactly. Orange mannequin figure standing upright on a light grey floor plane, three-quarter front view: both feet planted on the ground plane (one slightly forward, one slightly back, neither lifted), arms hanging relaxed at the sides with hands loosely curled near the thighs, torso upright, head slightly bowed. Unambiguously standing idle — not walk (no stride split, no foot off the ground), not run (no lean, no airborne pose), not sit (standing, hips high), not guard (no fists raised), not dance (no raised arm or hip step), not attack-punch (no fist extended).
+7. **GitHub + Pages — PASS (state unchanged).** `hidden_files/gh_check_2501.py` rc=0. Main head `76adf22d` (PR #427 merge, 2026-11-13T16:43:40Z). 13 open PRs [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428] — same as 2500. Pages API 404 (not enabled, same as before). Live site text-fetch only: fresh-start Pages HTTP 404, Netlify mochiichao-fresh-start.netlify.app HTTP 503 (paused/usage-exceeded, same as before). **Pages/site still down.** PR #428 ("Docs: sourcing rule", Mars, 2026-11-19) noted ONLY — NOT merged, NOT adopted (conflicts with the standing no-commercial-files / no-leaked-source boundary; needs Mars's direct confirmation). No browser task started.
+
+## What was NOT done
+
+- No push, no PR, no merge, no Pages rebuild, no force-push, no deletions, no hand edits to sheets. Check + re-run + land only. Batch 2502 NOT started.
+
+## Next
+
+- **Next batch: 2502 RUN** (446th home-landed / 475th consecutive if it lands). Re-land queue after this batch: 2502–2530 = 29 batches. 2531–2536 remain UNVERIFIED — do not adopt as passed without a summary.

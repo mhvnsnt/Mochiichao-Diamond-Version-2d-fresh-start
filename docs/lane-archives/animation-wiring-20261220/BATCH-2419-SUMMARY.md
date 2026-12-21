@@ -1,0 +1,12 @@
+# Batch 2419 summary — animation-wiring check-only (2026-11-18 ~16:47-16:52 CST)
+
+- Upstream check (6 dirs, GitHub Contents API): entry counts 13/16/11/15/2/5; md5 81dbbd3cfd32687a2368223b52f7932b; ALL 6 DIRS IDENTICAL vs 2418. Consecutive-count lineage: 383rd home-landed / 392nd (md5 chain incl. /tmp-only during-block runs).
+- Local re-verification: manifest md5 a0ae2efdfd3e18ffa7ce28066f7a1baf, 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview.
+- Loader check (wh_batch2419_loader_check.mts, bun): PASS, same resolutions as 2367-2418 (idle quat-idle, attack-punch quat-attack-punch, sit-couch cj-sit-couch-113-15, guard cmu-guard-13-17, dance cmu-dance-lambada; intro/attack-kick null; vocab 83).
+- Eye-check SIT PASS firsthand: previews/b6-sitcouch-11315-106-side.png, md5 3019183259b893c27bd6a7673acab420, 335,395 B — seated stick figure: hips low, thighs horizontal forward, shins vertical, feet on the ground plane, torso upright, arms forward resting — a seated hold, not a stand, walk, or crouch, matching the manifest note (cj-sit-couch-113-15, seated hold ~71-150, preview frame 106).
+- GitHub check (gh_check_2419.py, live API): main head 76adf22d (PR #427, 2026-11-13T16:43:40Z), open PRs 12 same set [47,48,49,51,52,53,54,55,56,57,58,312], Pages API 404 (not enabled). No new live-browser re-check this run — Pages 404 was confirmed by live browser at 12:48 and by fetch at ~14:35, and head/PRs/Pages API are unchanged since. Restore decision still pending Mars (asked 2026-11-17 21:28 CST).
+- Gate: attempt-33 gate OPEN — probe 2419a create+append FULL-OK, tail-verified 22:47Z; home writes working post-clearance; disk 37G free / 76%. No quota recurrence this run.
+- Scripts: 2419 scripts pre-authored on home by the 2418 run (check_run / loader_check / gh_check), ran as-is this run; no re-authoring needed.
+- No push, no PR, no new files pulled, no workers spawned. Check-only run.
+- Records landed on home: wh_batch2419_fresh_upstream.json (8,196 B), wh_batch2419_check_run.py, wh_batch2419_loader_check.mts, gh_check_2419.py, wh_probe_2419a.txt (38 B, gate evidence, kept) (hidden_files), BATCH-2419-SUMMARY.md (western-heart-anims), run-log-20261118-1647.md (hidden_files), daily-log entry.
+- Next: batch 2420, eye-check WALK (previews/walk.png) — rotation SIT→WALK→IDLE→RUN→ATTACK-PUNCH→DANCE→GUARD. Scripts pre-authored (wh_batch2420_check_run.py py_compile OK, PREV head 2419; loader check + gh_check copied).

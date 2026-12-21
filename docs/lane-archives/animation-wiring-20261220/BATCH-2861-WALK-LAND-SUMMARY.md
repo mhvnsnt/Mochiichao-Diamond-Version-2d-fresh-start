@@ -1,0 +1,92 @@
+# BATCH-2861-WALK-LAND-SUMMARY
+
+Verdict: LANDED (local staging only)
+Chain: 2860 GUARD -> 2861 WALK -> next 2862 RUN (settled rotation WALK/RUN/DANCE/GUARD)
+Run: 2026-12-05 03:47 CST animation-wiring-continue, worker series run0347 (job mochiichao-animation-wiring-continue)
+Date landed: 2026-12-05
+
+## Gate probes (run0347, FULL-OK)
+- a) hidden_files/worker-probe-run0347-a.txt — 56 B, md5 d0f9dc7c06a49d5dd9a41a697697182c, create rc=0, append rc=0, tails "probe A create run0347 2861 WALK" / "probe A append run0347"
+- b) lane worker-probe-run0347-b.txt — 56 B, md5 f77d3fc936ba3c17eef3b78344abd82f, create rc=0, append rc=0, tails "probe B create run0347 2861 WALK" / "probe B append run0347"
+- c) /tmp/worker-probe-run0347-c.txt — 56 B, md5 bb4e06aadf81b5203bddb2f56067359d, create rc=0, append rc=0, tails "probe C create run0347 2861 WALK" / "probe C append run0347"
+- d) ~/worker-probe-run0347-d.txt — 56 B, md5 9a837a471531388d94a8fb8404c78121, create rc=0, append rc=0, tails "probe D create run0347 2861 WALK" / "probe D append run0347"
+- bulk hidden_files/worker-bulk-run0347.txt — 5500 B exact, md5 23350b3ee6f02028c2d68babc7aa78b9, rc=0
+Gate: PASS (4/4 probes + bulk, no EDQUOT/ENOSPC).
+
+## Fresh upstream (own script)
+- Script: hidden_files/fetch_upstream_2861_run0347_worker.py — md5 e26c66c6d3facf4d5e3afcbc3d1d3534, rc=0 (dynamic_credentials add_surrogate_to_request, custom.github-api, api.github.com only, redirects disabled; connector proven firsthand: github_api.py me -> login mhvnsnt)
+- Output: hidden_files/wh_batch2861_run0347_worker_upstream.json — md5 624099ffcbf609e540dd7239aad7c87d
+- 6 dirs, 62 entries: AshLane-prototype/public/motion/ual 5; cape-jones mocap-cmu 15; cape-jones mocap-sit 2; western-heart anims/show/cape-jones 13; western-heart fighting 16; western-heart oss/community 11
+- cmp vs wh_batch2861_run0345_parent_fresh_upstream.json: IDENTICAL (cmp rc=0)
+- Changed: 0/62 = 0.00%. No drift; nothing new pulled or wired. No unwired CANDIDATE batch exists upstream this run.
+
+## Repo state (from same script + curl)
+- western-heart main: 39c142e5add6e38fc4afa3833681181f5ea13155, 2026-12-05T03:07:36Z, Merge PR #1889 workshop/studio system
+- fresh-start main: 4d43886e6b0122c8160409a41c6a2b096ec63fed, 2026-12-05T02:59:21Z, Merge PR #432 docs workshop/studio system
+- fresh-start open PRs: 14 — 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312, 428, 429
+- gh-pages branch: HTTP 404 Not Found (does not exist)
+- Pages https://mhvnsnt.github.io/Mochiichao-Diamond-Version-2d-fresh-start/ : HTTP 404, 9115 B, title "Site not found · GitHub Pages", md5 1eb970ce5a18bec7165f016df8238566
+Playable/deployable: NOT claimed (Pages does not serve the game).
+
+## Previous batch
+- BATCH-2860-GUARD-LAND-SUMMARY.md — 7940 B, md5 5096c8adead992f332c02a2b6f03316e, 80 lines (read in full this session)
+
+## Manifest/inventory/loader (read-only, unmodified)
+- wiring-manifest.json — 158555 B, md5 5fea771be977af36996052af5091355d
+- retarget-manifest.json — 318263 B, md5 1ed2f6bc64156d5afc676e660f85bd35
+- INVENTORY.md — 64015 B, md5 a34f1491b0711723af27593d4d720659
+- wiring-loader.ts — 10850 B, md5 e0f9940cc2ec8c0958dcc8f4378d37a9
+
+## Loader check (own .mts, bun rc=0)
+- Script: hidden_files/wh_batch2861_run0347_worker_loader_check.mts — 3164 B, md5 a3cd59269117304aac36e3abc203ee41
+- Log: hidden_files/wh_batch2861_run0347_worker_loader_check.log — 2573 B, md5 971a10727facf365e9362ace34dd7e56
+- clips_total=128; pending_not_wired=3 (intro, attack-kick (from 143_24), A_TPose) — all deliberately unwired with full-frame proofs in the manifest
+- retarget-manifest: clips=125; wiring retarget_status {pending: 128}
+- verification counts: 111 verified-direct-preview + 10 verified-joint-render + 5 partial-direct-preview + 2 verified-fk-stick-render = 128
+- human-player: 88 actions, 88 resolved; human-npc: 88 actions, 88 resolved
+- WALK first-resolved (both slots): quat-walk | Walk_Loop | frames 0-32 | staging/assets/free-pull-1/quaternius/gltf-animations/glTF/AnimationLibrary_Godot_Standard.gltf | preview previews/walk.png | verified-direct-preview
+- strict action=="walk" clips: 3
+  - index 1 quat-walk | Walk_Loop | frames 0-32 | verified-direct-preview | preview previews/walk.png | characters [human-player, human-npc]
+  - index 114 cj-walk-02-01 | 02_01 (cape-jones motion) | frames 1-344 | verified-direct-preview | preview previews/b5-walk-0201-173-side.png | characters [human-player, human-npc]
+  - index 115 cj-walk-07-01 | 07_01 (cape-jones motion) | frames 1-317 | verified-direct-preview | preview previews/b5-walk-0701-159-side.png | characters [human-player, human-npc]
+- walk-variant clips: 4
+  - index 37 quat-crouch-walk | action crouch-walk | Crouch_Fwd_Loop | frames 0-48 | verified-direct-preview | preview previews/b3-quat-Crouch_Fwd_Loop.png | characters [human-player, human-npc]
+  - index 72 quat-walk-formal | action walk-formal | Walk_Formal_Loop | frames 0-32 | verified-direct-preview | preview previews/b3-quat-Walk_Formal_Loop.png | characters [human-player, human-npc]
+  - index 109 ual2-walk-carry | action walk-carry | Walk_Carry_Loop | frames 0-48 | verified-direct-preview | preview previews/b4-ual2-Walk_Carry_Loop.png | characters [human-player, human-npc]
+  - index 113 ual2-walk-zombie | action walk-zombie | Zombie_Walk_Fwd_Loop | frames 0-32 | verified-direct-preview | preview previews/b4-ual2-Zombie_Walk_Fwd_Loop.png | characters [human-player, human-npc]
+- pending checks: intro -> reason present (len 1687), playClip null both slots; attack-kick -> pendingReason absent (exact-match), playClip null; A_TPose -> reason present (len 143), playClip null; attack-kick (from 143_24) -> reason present (len 1227), playClip null
+- missing previews=0, missing staged=0
+
+## WALK eye-check (viewed firsthand with muse.read, 7/7 PASS)
+- previews/walk.png — 378836 B, md5 2cadfb9aca0e68e8d3acdf7b2654cd9b — orange mannequin mid-stride, one leg forward / one back, arms relaxed at sides. PASS (unambiguous walk stride).
+- previews/b5-walk-0201-173-side.png — 319455 B, md5 c467137825e49f00278b72c3183fd784 — grey stick skeleton in side view, legs in scissor stride (one planted, one swinging forward), arms hanging. PASS (walk stride in profile).
+- previews/b5-walk-0701-159-side.png — 325027 B, md5 1f582443b0547a2d1665bd8c46e70c28 — grey stick skeleton in side view, one leg extended forward, one trailing, upright torso. PASS (walk stride in profile).
+- previews/b3-quat-Crouch_Fwd_Loop.png — 384484 B, md5 0c72d1fcbe4d7c3cfc0c79ab23a69d3b — orange mannequin in deep crouch, knees bent, torso leaning forward, mid-step. PASS (crouch-walk, distinct from crouch idle).
+- previews/b3-quat-Walk_Formal_Loop.png — 381257 B, md5 6ef02cea0e88d9dbce2b36c493a040b8 — orange mannequin upright formal walk stride, arms straight at sides. PASS (walk-formal).
+- previews/b4-ual2-Walk_Carry_Loop.png — 386824 B, md5 f0ca0b02c11f4e3743f06c76c4654768 — orange mannequin mid-stride with both arms raised forward at chest height in a carrying pose. PASS (walk-carry).
+- previews/b4-ual2-Zombie_Walk_Fwd_Loop.png — 388059 B, md5 977278482c69bf3f4994bac3624c2cf7 — orange mannequin hunched, head down, dragging step with arms hanging. PASS (walk-zombie).
+Eye-check: 7/7 = 100.00% PASS.
+
+## Inventory coverage (this run, firsthand)
+- All CANDIDATE animation sources in INVENTORY.md are staged locally and wired: 16 CMU fighting BVH + 1 lambada BVH + 9 community FBX + Quaternius UAL1 FBX + UAL glTF/bin + UAL2 GLB (AshLane-prototype) + cape-jones 15 BVH + 1 sit FBX + show/UAL/wired-clips indexes + skeletons/bone maps. Wired clips 128/128 = 100.00%; pending-not-wired 3/3 deliberate (intro, attack-kick from 143_24, A_TPose).
+- Not pulled by design: 8 Quaternius CC0 part GLBs (part meshes, not animation clips — task scope is animation GLBs/indexes only); all RESTRICTED material (cape-jones baked GLBs, T3/T7/WWF/WMXIX/Urban Reign banks, MADE JSONs, owner motion bank, roster/game meshes) stays unpulled; local-only rules unchanged.
+- Hard limits held: local staging only, no GitHub push, no work-clone git changes, no src/assets changes, no Kaggle, no payments. Manifest/loader unmodified this run (no new batch to wire).
+
+## Counts
+- Before land file: lane-home files 4320, BATCH-*.md 2746, *-LAND-SUMMARY.md 314, recursive files 5433 (find . -type f). Note: lane count includes worker-probe-run0347-b.txt created by this run's gate probes.
+- After land file (expected): lane-home files 4321, BATCH-*.md 2747, *-LAND-SUMMARY.md 315, recursive files 5434
+
+## Owed (counts + percentages)
+- Actions wired: 88/88 = 100.00% resolved per slot (human-player, human-npc); 0 owed
+- Clips wired: 128 total; verification split 111 verified-direct-preview + 10 verified-joint-render + 5 partial-direct-preview + 2 verified-fk-stick-render = 128/128 = 100.00% with a preview on disk
+- Retarget: 0/128 = 0.00% retargeted; 128/128 = 100.00% still pending — owed in full (blocked on rigging-coordinator target rigs; not attempted by this lane)
+- Pending not wired: 3 (intro, attack-kick (from 143_24), A_TPose) — 0/3 = 0.00% wired, by design (no clean source segment / bind pose; closed at full-frame level in batches 8/9)
+- Upstream drift: 0/62 = 0.00% changed; 0 owed from drift
+- Loader: 88/88 = 100.00% resolved both slots; 0 owed
+- Eye-check: 7/7 = 100.00% PASS; 0 owed
+- Pages: HTTP 404; playable/deployable owed (not claimed)
+- Open PRs on fresh-start: 14 still open (incl. #428, #429); 0 merged by this worker
+- Next in chain: 2862 RUN
+
+## Guardrails
+Local staging only. NO GitHub push, NO PR, NO repo writes, NO git commits, NO deletions, NO overwrites. Manifest/INVENTORY/loader read-only. CMU/open + Quaternius CC0 motion only. No Pokemon/Sonic proprietary files. No held confirmation items decided. Playable/deployable NOT claimed.

@@ -1,0 +1,11 @@
+# BATCH 2370 — upstream check + local re-verification (2026-11-18 ~01:18 CST)
+
+- Upstream: **339th consecutive upstream-identical check**, md5 `81dbbd3cfd32687a2368223b52f7932b`, all 6 dirs identical vs batch 2369 (name/sha/size/type). Entry counts unchanged: western-heart anims/show/cape-jones 13, cmu-mocap/fighting 16, game/assets/anim/oss/community 11, cape-jones mocap-cmu 15, mocap-sit 2, AshLane UAL 5.
+- Manifest: md5 `a0ae2efdfd3e18ffa7ce28066f7a1baf`, 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4, 0 missing staged_path, 0 missing preview. Counts identical to 2367/2368/2369.
+- Loader PASS: `wh_batch2370_loader_check.mts` (node) — idle → quat-idle, attack-punch → quat-attack-punch, sit-couch → cj-sit-couch-113-15, guard → cmu-guard-13-17, dance → cmu-dance-lambada; intro / attack-kick null; Pistol_Shoot / A_TPose pending reasons unchanged; vocab 83. Same resolutions as 2367/2368/2369.
+- Eye-check GUARD PASS: `previews/b2-guard-1317-3236.png` (640x640 RGBA, md5 `572dbcce1e9e95ced921fd38a9800822`, clip cmu-guard-13-17, CMU 13_17 trim 3176-3296, frame 3236) — stick figure in a boxing guard: feet planted in a staggered stance, torso upright, both fists raised in front of face/chest, elbows tucked; distinct from idle/walk/sit. Viewed firsthand.
+- GitHub state (this run): live main head unchanged (`76adf22d`, merge PR #427, Regions 3-5 NPC wiring, 2026-11-13T16:43:40Z); open PRs 12, same set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]; Pages still HTTP 404 firsthand via curl (ETag `6abd0db9-239b`, same as prior runs). Restore decision still pending Mars.
+- Gate probes 0118a/b FULL-OK ~01:18 (home root + hidden_files create+append, tail-verified; probe files removed by exact name after verification). Reboot #15 HOLDING (boot ~06:55 UTC, uptime 23 min); disk 37G free / 76%; no new collapse.
+- No workers active; no PR batch started; no push; no new files pulled.
+- Next: batch 2371, eye-check DANCE (`previews/b2-dance-lambada-36.png`), script pre-authored (`hidden_files/wh_batch2371_check_run.py`, py_compile OK, PREV head 2370).
+- Still owed from event-21 arc (other parents' items, not started here): (a) HF [2692]-[2720] reconstruction, (b) daily-log event-21 entries reconstruction.

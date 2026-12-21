@@ -1,0 +1,12 @@
+# BATCH 2367 SUMMARY — 2026-11-18 ~01:01 CST
+
+- Upstream check: 336th consecutive upstream-identical check, md5 81dbbd3c, all 6 dirs identical vs batch 2366 (name/sha/size/type).
+- Manifest a0ae2efd unchanged: 127 clips wired, staging 58 files / 115,629,453 B, previews 205, pending 4 (batch4_not_wired: A_TPose).
+- Loader check: PASS (wh_batch2367_loader_check.mts, Node v24.22.1, vocab 83; idle -> quat-idle, attack-punch -> quat-attack-punch, sit-couch -> cj-sit-couch-113-15, guard -> cmu-guard-13-17, dance -> cmu-dance-lambada; intro/attack-kick null; pendingReason Pistol_Shoot / A_TPose unchanged).
+- Eye-check TALK PASS (rotation slot for this batch): previews/b5-talk-1808-1251.png (640x640 RGBA, 337,716 B, md5 1c8d64fcd5c6d5ec8f966a90d48fca79) — FK stick figure standing, both arms raised with hands open at shoulder/head height, elbows bent, gesturing while talking (clip cj-talk-18-08, CMU 18_08 frame 1251), distinct from idle (arms relaxed at sides), guard (fists up at face), wave (one arm raised high), and dance (one arm raised + stepping hips). Viewed firsthand.
+- VM REBOOT #15 holding (boot 2026-11-18 06:54:59 UTC; uptime 7 min at 07:02 UTC): no collapse event assigned — no failed writes observed; gate probes 0101a/b FULL-OK ~01:01 (home root + hidden_files create+append, tail-verified; 1825 append [0101] OK). Disk 37G free / 76%. Parallel parent's MEMORY.md entry (probes 0103a/b FULL-OK ~01:03) corroborates. /tmp reboot clear, NOT a wipe, wipe count stays 31.
+- GitHub state: live main head unchanged (pushed_at 2026-11-13T16:43:40Z, "Wire Mythar R5-047 — Regions 3-5 NPC wiring", PR #427); open PRs 12, same set [47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 312]. Pages API 404 + gh-pages branch 404 + browser.open upstream HTTP 404 firsthand this run — restore decision pending Mars.
+- No workers active; no PR batch started; no push; no new files pulled (upstream identical). Parallel 01:00 run was a duplicate corroboration of 2366 only; batch 2367 was not in flight when this run started (no 2367 artifacts existed), so this run is the 2367 record of first instance, not a duplicate.
+- Next: batch 2368, eye-check WALK (rotation per 0018 list), script pre-authored (hidden_files/wh_batch2368_check_run.py).
+
+Records: hidden_files/wh_batch2367_fresh_upstream.json (md5 81dbbd3c), hidden_files/wh_batch2367_loader_check.mts, hidden_files/run-log-20261118-0101.md, hidden_files/gh_check_20261118-0101.out.json.
